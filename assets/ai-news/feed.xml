@@ -5,7 +5,70 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 28 Nov 2026 06:17:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 16:45:59 +0000</lastBuildDate>
+    <item>
+      <title>[P1] Google DeepMind 工程师分享 Gemini 4 Neon 编程 Agent 的五项实践</title>
+      <link>https://www.qbitai.com/2026/11/513555.html</link>
+      <guid isPermaLink="false">ai-news-302</guid>
+      <pubDate>Sat, 28 Nov 2026 14:29:15 +0000</pubDate>
+      <description>Philipp Schmid 分享了使用 Gemini 4 Neon 编程时的五项调整，涵盖精简指令、规范工具接口、按需加载 Skills、视觉验收和分阶段交接。
+核心看点：精简全局 GEMINI.md，删除过时、重复或冲突的规则，保留通用安全要求与回复偏好。；在工具的 JSON Schema 中集中定义参数类型、允许值和必填字段，删去系统指令中的重复说明及容易被机械照搬的示例。；项目指令只保留代码中难以推断的约定，将具体流程拆成按需加载的 Skills。；用截图或短录屏传达 UI 和动效要求，交付前让 Agent 查看实际渲染结果。；长任务按阶段交接，记录目标、关键决定和文件路径，再开启新会话。并行任务可从当前会话分叉。
+简评：这些调整直接针对编程 Agent 的两类上下文开销。冲突指令会消耗额外的思考 Token，压缩摘要遗漏代码细节也可能让模型重复读取文件。Schmid 报告称，精简规则后任务准确率有所提升，并将约 50 万 Token 作为自动压缩兜底的经验触发点。这些观察来自他的日常使用和测试。</description>
+    </item>
+    <item>
+      <title>[P0] 中国电信发布 Xing4.1-Preview：8192 张昇腾 910C 训练，开放 285B 模型权重</title>
+      <link>https://www.qbitai.com/2026/11/513535.html</link>
+      <guid isPermaLink="false">ai-news-303</guid>
+      <pubDate>Sat, 28 Nov 2026 14:12:50 +0000</pubDate>
+      <description>Xing4.1-Preview 是一款面向编程和长程 Agent 任务的 MoE 模型，总参数 285B，单 token 激活 17B，支持百万 token 上下文。中国电信同步开放权重和 API，并公开 32 页技术报告。
+核心看点：模型使用 8192 张昇腾 910C 和 MindSpore 从头训练，开放 MindSpore 与 PyTorch 格式权重，支持通过 Transformers、SGLang 和 vLLM 部署。；在 SuperCLUE 2026 年 11 月榜单中，模型以 96.2 分并列 Agent 场景第三，以 73.3 分位列代码场景第三。；技术报告披露了面向昇腾的模型架构与集群优化；据报告，整套训练系统改造使端到端吞吐提升约 15%–30%。；团队公开了基于 TeleGym 的长程 Agent 后训练方案，并披露正在昇腾平台上训练同系列万亿参数模型。
+简评：此次发布的价值不只在于开放权重和提供 API，还在于公开了架构选型、集群通信和显存管理等经过八千卡规模验证的工程取舍，为同类训练项目提供了具体参照。榜单排名反映的是特定评测表现；报告所述吞吐增益也应结合其测试配置和序列长度理解。</description>
+    </item>
+    <item>
+      <title>[P1] Sakana AI CEO 详解自研模型 Sawara，瞄准日本制造业与本地部署</title>
+      <link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</link>
+      <guid isPermaLink="false">ai-news-304</guid>
+      <pubDate>Sat, 28 Nov 2026 14:00:00 +0000</pubDate>
+      <description>Sakana AI 计划于 2027 年初发布小型基础模型 Sawara，随后推出更大版本，以支持日本工业应用并满足敏感场景的本地部署需求。
+核心看点：CEO David Ha 将物理 AI 和制造业列为长期方向，并指出日本短期内也需要能在本地部署的 AI 安全能力。；Sawara 将补上 Sakana AI 的基础模型预训练能力。现有 Fugu 系统调用外部大语言模型按任务编排 Agent，Namazu 则基于 Meta 和 DeepSeek 的开放权重模型做日语适配。；日本政府机构对训练数据可审计性、模型定制和本地部署的要求，影响了 Sawara 的开发与部署规划。
+简评：Ha 将小型 Sawara 定位为适合本地部署的版本，与日本政府客户对数据审计和模型定制的要求相呼应。他预计日本仍会使用美国系统，自研模型将为敏感场景增加本土选项。此次采访披露的是研发路线和预期发布时间，模型表现仍待发布后验证。</description>
+    </item>
+    <item>
+      <title>[P1] xAI 前联创创办 Epochal，推出面向 Agent 的历史网页回测平台 Time Portal</title>
+      <link>https://www.qbitai.com/2026/11/513507.html</link>
+      <guid isPermaLink="false">ai-news-305</guid>
+      <pubDate>Sat, 28 Nov 2026 12:53:02 +0000</pubDate>
+      <description>Epochal 推出覆盖约 30 年互联网历史的 Time Portal，让 Agent 在不接触后续网页和软件版本的环境中重做预测，目前仅在美国开放免费限量测试。
+核心看点：张国栋、戴自航和 Manuel Kroiss 共同创办 Epochal，团队称用 90 天搭建了 Time Portal。；据报道，平台追踪逾 7 万亿个 URL，收录逾 1 万亿份历史网页，部分记录的时间粒度可达分钟级。；搜索、网页读取和沙箱均受目标时间约束；没有符合时间要求的网页快照时，系统不会返回较晚版本。；在团队用 Kalshi 和 Polymarket 的 347 道预测题进行的测试中，Time Portal 重测误差与实时预测基准的相关系数为 0.98，接入当前互联网和断网两组分别为 0.16 和 0.49。；免费限量测试支持 API、SDK 和在线 Playground，目前仅限美国使用。
+简评：Time Portal 的价值在于降低历史预测回测中的信息泄漏，让 Agent 只能通过工具获取目标时点已存在的信息。0.98 衡量的是重测误差与实时基准的一致性，不是预测准确率，也不能证明训练能提升对新事件的预测能力。文章描述的时间约束针对外部环境，并未证明模型本身不记得历史结果。</description>
+    </item>
+    <item>
+      <title>[P0] 报道称 Claude 协作完成的黎曼猜想 Lean 证明通过两组独立验证</title>
+      <link>https://www.qbitai.com/2026/11/513484.html</link>
+      <guid isPermaLink="false">ai-news-306</guid>
+      <pubDate>Sat, 28 Nov 2026 12:42:37 +0000</pubDate>
+      <description>据量子位报道，MIT 与滑铁卢大学研究人员分别复核了约 7.6 万行的精简版 Lean 证明，五项定理与题面匹配，六种检查全部通过。
+核心看点：数学家 Levent Alpöge 与 Claude 合作完成原版证明，Anthropic 研究人员随后与 Claude 一起重写并公开精简版。；MIT 在两台机器上离线编译，导出的证明文件逐字节一致；滑铁卢大学从源码重新构建了全部 794 个模块。；Comparator 确认五项定理与题面匹配，涵盖经典黎曼猜想及其对狄利克雷 L 函数的推广，且只依赖 Lean 的三条标准公理。；两组均使用 Claude Code 协助验证流程，数学推导由 Lean 内核等六种检查器复核。；据报道，克莱数学研究所官网仍将黎曼猜想标为「Active」。
+简评：这项工作的 AI 意义在于，人机协作产出了一份可由第三方从源码重建、核对题面并交叉检查的形式化证明。Claude 参与原版构建和重写，Claude Code 协助验证流程，但模型并不负责判定推导是否成立。独立机器验证也不等于克莱数学研究所已正式认定；按报道，面向同行的可读论证仍在整理。</description>
+    </item>
+    <item>
+      <title>[P0] Anthropic 数学家公布 Claude 协助完成的黎曼猜想证明，称收到死亡威胁</title>
+      <link>https://www.qbitai.com/2026/11/513463.html</link>
+      <guid isPermaLink="false">ai-news-307</guid>
+      <pubDate>Sat, 28 Nov 2026 12:25:48 +0000</pubDate>
+      <description>据量子位报道，Levent Alpöge 与 Claude 用约六周完成一份声称证明黎曼猜想的论证，并公开约 1737 万行 Lean 代码。他随后在 X 上称收到死亡威胁。
+核心看点：据 Alpöge 自述，他负责选择研究方向，Claude 推进具体推导，并提出将一项数学操作迭代约 √X 次的关键构想。；Alpöge 公开了 Lean 代码，并坦言自己尚未完全掌握论证涉及的部分数学。；Anthropic 未披露此次研究的算力开销，报道中的千万美元级成本属于推测。；证明公开后，部分网友质疑 Alpöge 的实际贡献。他回应称，证明体现了自己的数学理解和多年准备。
+简评：如果独立验证确认这份 Lean 代码证明了黎曼猜想，这将是 AI 辅助数学研究的里程碑。按 Alpöge 的自述，Claude 还提出了影响证明路线的数学构想，显示模型可能在形式化之外参与论证探索。正文主要依据当事人自述描述分工和推导过程，独立验证仅见于文末的相关新闻标题，具体结果仍需查阅验证报告。</description>
+    </item>
+    <item>
+      <title>[P1] 卡帕西用 Claude Code 制作《文明》风格的美国数据地图，多国网友接力</title>
+      <link>https://www.qbitai.com/2026/11/513428.html</link>
+      <guid isPermaLink="false">ai-news-308</guid>
+      <pubDate>Sat, 28 Nov 2026 05:54:46 +0000</pubDate>
+      <description>卡帕西用 Claude Code 将美国524个都市区及小都市区的数据做成交互地图，引发网友制作西班牙、英国、菲律宾等版本。
+核心看点：地图采用《文明》风格的六边形地块，支持缩放、搜索和浏览人口、GDP、就业、收入及住房数据。；据卡帕西披露，他使用 Claude Code 桌面端的 Opus 5.5，运行约7小时，生成约4.5万行代码，消耗个人订阅约半周的额度。；原版主要用于浏览地图和比较城市，不具备《文明》式的动态演化机制。；网友在本地化版本中加入了地区对比、3D 地形等功能，也把同类做法用于互动教材和机械演示。
+简评：这个案例展示了 AI 编程工具如何把静态统计数据做成可探索的网页。对经济地理教学而言，学生可以在同一界面对照城市的产业、人口和收入；但交互体验并不能替代对数据来源和统计口径的核验。约7小时的运行和半周额度消耗也说明，快速做出原型不等于零成本。</description>
+    </item>
     <item>
       <title>[P1] Antigravity 更新：Auto 模式不必要的审批减少 15%，新增原生 GitHub 集成</title>
       <link>https://x.com/_mohansolo/status/2126383370091556884</link>
@@ -212,69 +275,6 @@
       <description>GPT-6.2 Astra 和 Sol 修正了上线时的错误折扣；相比上周，触及套餐用量上限的速度分别快 40% 和 25%，历史用量不追缴差额。
 核心看点：上线时的计费错误使大多数用户的 Astra 和 Sol 用量获得了不应有的折扣，其他模型未受影响。；发帖者称，修正后 GPT-6.2 Astra 和 Sol 的用量额度仍分别比 GPT-6 Astra 和 GPT-6.1 Sol 更耐用。；Go、Plus、Pro 和 Business 用户将获赠一次可留待以后使用的额度重置机会。
 简评：这次修正影响的是订阅套餐的用量扣减，帖文没有宣布 API 涨价。对经常用满额度的用户而言，上周的使用体验不再适合作为估算日常额度消耗的基准。</description>
-    </item>
-    <item>
-      <title>[P1] Karpathy 用 Claude Opus 5.5 将美国公开数据做成《文明》风格地图</title>
-      <link>https://x.com/karpathy/status/2125779541952246039</link>
-      <guid isPermaLink="false">ai-news-55</guid>
-      <pubDate>Thu, 26 Nov 2026 02:31:52 +0000</pubDate>
-      <description>Karpathy 称，Claude Opus 5.5 用约 7 小时编写了 4.5 万行代码，将 31 个公开数据源整合进一张可交互的美国地图。
-核心看点：项目使用 Claude Code 桌面端，推理强度设为 medium，并开启 ultracode。；地形、GDP、就业和交通等数据被统一映射到 25 公里六边形网格，GDP 在游戏界面中表现为「金币产出」。；地图提供 19 种专题视图和 524 个都会区的城市视图，还可对 3,100 多个县的数据生成与地图联动的表格和散点图。；应用已上线，界面提供源码入口，但仍有部分州和领地未覆盖。
-简评：这个案例的看点不是代码行数，而是编码 Agent 将异构公开数据对齐到统一空间网格，并做成可浏览、可比较的交互工具。原帖展示了长任务的端到端产出，但没有给出数据准确性或代码可维护性的评估，因此不宜把这次演示视为模型基准。</description>
-    </item>
-    <item>
-      <title>[P1] Hugging Face 复现多 Agent 强化学习：4 个 Agent 学会共享信息</title>
-      <link>https://huggingface.co/blog/training-swarms</link>
-      <guid isPermaLink="false">ai-news-14</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <description>4 个 Agent 共享 Qwen3-0.6B，在数字排序任务中训练 75 步后，训练成功率从 6.6% 升至 82.3%，每次尝试生成的 token 减少 37.4%。
-核心看点：每个 Agent 只知道自己的数字，任一成员提交完整且正确的排序结果，全队即算成功。；团队共享奖励，成功时的奖励随生成 token 数增加而降低，发送消息本身没有独立奖励。；第 75 步的检查点在 32 道留出题中答对 26 道，成功率为 81.25%。；训练期间，每队平均广播次数从 2.38 次增至 5.73 次，同时生成 token 从约 1.28 万降至约 8000。；文章估算，复现示例使用两张 H200 运行约 5 小时，成本约 50 美元。
-简评：这项复现展示了小模型如何通过团队奖励学会汇总分散在各成员手中的信息。任务设计要求成员交换私有输入，因此等 token 预算下，多 Agent 协作能否胜过单 Agent，仍需在两种配置都能独立完成的任务上检验。37.4% 的 token 降幅来自训练数据，留出测试只报告了成功率。</description>
-    </item>
-    <item>
-      <title>[P1] 标普考虑下调英伟达信用评级，关注公司治理及对黄仁勋的依赖</title>
-      <link>https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/</link>
-      <guid isPermaLink="false">ai-news-157</guid>
-      <pubDate>Wed, 25 Nov 2026 22:44:32 +0000</pubDate>
-      <description>标普预计在90天内完成审查，可能将英伟达信用评级从AA下调至AA-；若降级，依赖英伟达担保的AI基础设施企业也可能面临更高融资成本。
-核心看点：尽管英伟达财务表现强劲，黄仁勋被免职后复任仍引发标普对高管监督、继任规划和关键人物风险的担忧。；若评级降至AA-，英伟达仍将维持投资级，但自身借款成本可能上升，依赖其担保的AI云服务商也可能被要求提供更多抵押品。；英伟达8月宣布拟与六家金融机构安排5000亿美元的AI基础设施融资，原条款下由英伟达担保25%的贷款；据报道，贷款方此前已要求提高担保比例。
-简评：这项审查对AI行业的影响主要在融资端：当AI基础设施企业依赖英伟达的信用获得贷款时，英伟达的治理风险就可能传导至这些企业。标普尚未决定降级，后续值得关注的是贷款方是否会进一步提高担保比例或抵押要求。</description>
-    </item>
-    <item>
-      <title>[P1] Gemini Live 的 Guided Vision 登陆 iOS，提供实时视觉辅助</title>
-      <link>https://x.com/GeminiApp/status/2125685936344236471</link>
-      <guid isPermaLink="false">ai-news-159</guid>
-      <pubDate>Wed, 25 Nov 2026 20:19:55 +0000</pubDate>
-      <description>iOS 用户可在 Gemini Live 中共享摄像头画面，实时听取周围环境的语音描述，并根据口头提示调整镜头。
-核心看点：Guided Vision 现已在 iOS 版 Gemini Live 中可用。；功能与盲人和低视力用户群体共同开发，支持对话式视觉辅助。
-简评：口头镜头调整提示是这项功能值得关注的设计。用户可以根据提示重新对准想了解的物体或区域，再听取更新后的描述，整个过程无需依赖屏幕取景。</description>
-    </item>
-    <item>
-      <title>[P1] ChatGPT 合并 Chat 与 Work 用量额度，部分重度用户或更早触顶</title>
-      <link>https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/</link>
-      <guid isPermaLink="false">ai-news-160</guid>
-      <pubDate>Wed, 25 Nov 2026 20:03:27 +0000</pubDate>
-      <description>OpenAI 已向少量 Pro 用户推出统一的 Chat 与 Work 体验，两者共用用量额度；Instant 仍可不限量使用，且不计入共享额度。
-核心看点：OpenAI 表示，预计大多数用户不必更频繁地等待额度重置，但少数用量最高的用户可能更早触顶。；共享额度耗尽后，用户仍可继续使用 Instant。；据 OpenAI 支持页面，共享额度计划于 12 月扩大推送范围。
-简评：这次更新不仅合并了界面，也改变了用量的计算方式。对同时高频使用 Chat 和 Work 的订阅者来说，一边消耗的额度会减少另一边的可用额度。Instant 保留了触顶后继续对话的选择，但没有消除用户对高级推理模型可用量减少的担忧。</description>
-    </item>
-    <item>
-      <title>[P1] Anthropic CEO 驳斥将治理权交给 AI 的说法，称或需限制递归自我改进</title>
-      <link>https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/</link>
-      <guid isPermaLink="false">ai-news-162</guid>
-      <pubDate>Wed, 25 Nov 2026 19:44:24 +0000</pubDate>
-      <description>Dario Amodei 强调，AI 可以自动化具体任务，但人类应保留最终决策权；Anthropic 不认为在缺乏实质性人类监督或理解的情况下，让 Claude 自主开发下一代前沿模型是安全的。
-核心看点：Amodei 称 Anthropic 主张人类向 AI 交出自主权的说法“荒谬”，并重申支持对 AI 实施民主监督。；他将具体任务的自动化与向 AI 移交治理权区分开来，并表示可能有必要限制递归自我改进（RSI）。；Anthropic 称 Claude 编写了公司代码库中超过 80% 的合并代码；METR 的独立评估认为，Anthropic 模型的改进速度约为历史水平的两倍，主要得益于 AI 辅助研发。；Anthropic 在 IPO 文件中将每一代 Claude 加速下一代模型研发的过程称为“闭环”。
-简评：AI 辅助研发提速不等于模型已经能够在无人协助下自我改进。Amodei 的表态划出了一条原则性边界：自动化可以深入研发流程，但不能取代人类的最终决策。报道尚未说明，当 AI 参与越来越多的模型研发与评估工作时，Anthropic 将如何判定人类监督仍然有效，以及何时会对自动化设限。</description>
-    </item>
-    <item>
-      <title>[P1] 科研任务能交给 AI Agent 到什么程度？Ai2 访谈 17 位科学家</title>
-      <link>https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents</link>
-      <guid isPermaLink="false">ai-news-15</guid>
-      <pubDate>Wed, 25 Nov 2026 18:52:55 +0000</pubDate>
-      <description>Ai2 访谈了 17 位在美国工作的科学家，发现他们不仅关心 AI Agent 的结果是否正确，也关心过程能否核查、数据访问是否越权，以及谁为结果负责。
-核心看点：访谈归纳出科研信任的五个维度：可验证性、隐私、客观性、问责和透明度。；Ai2 建议由科学家参与设计评测，例如检验文献综述 Agent 是否遗漏反面证据，以及编程 Agent 是否访问了未经授权的文件。；受访者对 AI 参与构思、写作和同行评审的界限看法不一，分歧涉及技能培养、智力贡献和保密义务。；研究属于探索性访谈，不代表科学界共识，也未对特定 Agent 进行实证评测。
-简评：这篇文章提出了一个具体的评测转向：科研 Agent 不仅要交付正确结果，还要让研究者查清它用了什么证据和方法、访问了哪些数据。可审计的操作记录和细粒度权限控制因此值得纳入评测，但文中的参与式基准仍是提案，尚未验证其效果。</description>
     </item>
   </channel>
 </rss>
