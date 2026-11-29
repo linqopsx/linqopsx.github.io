@@ -5,7 +5,52 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:02:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 22:30:16 +0000</lastBuildDate>
+    <item>
+      <title>[P1] 英伟达 CEO 黄仁勋本周将赴美国国会作证，预计被问及芯片销售</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week</link>
+      <guid isPermaLink="false">ai-news-447</guid>
+      <pubDate>Sun, 29 Nov 2026 21:43:48 +0000</pubDate>
+      <description>据 The Verge 报道，黄仁勋本周将接受美国国会两院质询，预计众议员将追问英伟达向可能涉嫌向中国走私芯片的中间商销售芯片一事。
+核心看点：黄仁勋计划于周二参加众议院三个委员会的闭门会议，其中包括情报委员会和外交事务委员会。；英伟达总法律顾问 Tim Teter 将于周三接受部分众议院委员会成员的闭门质询。；众议员预计还会询问黄仁勋与 Alice Huang 的关系；报道提及对后者的间谍嫌疑，但未证实相关指控。
+简评：值得关注的是，美国国会将如何审视 AI 芯片经中间商销售时的出口合规风险。这是质询日程和预期议题，不是调查结论，也不意味着出口管制政策已经改变。</description>
+    </item>
+    <item>
+      <title>[P1] Varun Mohan 澄清账号封禁原因，当事人称已解封</title>
+      <link>https://x.com/_mohansolo/status/2127065492393431175</link>
+      <guid isPermaLink="false">ai-news-449</guid>
+      <pubDate>Sun, 29 Nov 2026 15:41:47 +0000</pubDate>
+      <description>Varun Mohan 表示，封禁与账号长期闲置后激活试用有关，并排除了 Antigravity 使用因素。当事人确认账号已恢复。
+核心看点：Mohan 表示会继续认真处理此类个案。；当事人称，过去几周曾与 DeepMind 团队沟通模型和产品相关事项。
+简评：这次公开回应明确了单个账号的封禁归因。帖文提供的信息仅限于该个案，无法据此判断长期闲置后激活试用通常会触发哪些账号限制。</description>
+    </item>
+    <item>
+      <title>[P0] 印度 AI 编程平台 Rocket 将于 12 月 31 日关停，用户需提前导出代码和数据</title>
+      <link>https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</link>
+      <guid isPermaLink="false">ai-news-450</guid>
+      <pubDate>Sun, 29 Nov 2026 15:36:00 +0000</pubDate>
+      <description>Lovable 和 Replit 的印度竞争对手 Rocket 已停止接受新购买，并通知用户在 2026 年 12 月 31 日关停前下载代码和数据。
+核心看点：Rocket 已通过邮件通知用户关停日期，并在网站的套餐购买环节显示关停提示。；公司发言人称，联合创始人兼 CEO Vishal Virani 因严重健康问题无法继续履职，投资者随后取消了原定融资，公司当时只剩约两个月的运营资金。；Moneycontrol 报道称，财务尽调发现营收等数据存在出入；Rocket 否认营收数据不一致，并称财务尽调尚未完成。；Rocket 已委托外部机构监督清算；其官网称累计有超过 150 万人使用过该平台。
+简评：这不是单项功能下线，而是整个平台停止运营。对现有用户而言，最紧迫的是在截止日前导出代码和数据，并确认项目能否脱离 Rocket 继续运行。融资取消的原因和营收争议应分开看：前者有公司发言人的说明，后者仍存在相互矛盾的说法。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI 研究员 Noam Brown 建议有机会的学生提前加入 AI 实验室</title>
+      <link>https://www.qbitai.com/2026/11/513767.html</link>
+      <guid isPermaLink="false">ai-news-451</guid>
+      <pubDate>Sun, 29 Nov 2026 14:27:27 +0000</pubDate>
+      <description>o1 联合开发者 Noam Brown 认为，AI 已开始帮助研发下一代模型，但仍不擅长长期规划，因此能把握研究方向的人才现阶段仍然重要。
+核心看点：Brown 在 No Limit 扑克机器人编程大赛上建议，有能力进入前沿 AI 实验室的学生不必等到毕业再入行。他透露，自己曾招募多名跳过大四的学生。；据 Brown 自述，GPT-5.5 和 GPT-5.6 让他开发扑克机器人的效率提高了约 10 至 20 倍，Astra 则能凭一条 Prompt 写出河牌求解器。；Brown 认为，更强的模型有望进一步加速 AI 研发，但当前模型在长期规划、组织工作和发现方向错误方面仍有短板。；他把当前阶段称为人机互补的「半人马时期」，并指出自然语言思维链未必是模型推理的最佳形式。
+简评：这次访谈的技术看点是，模型已能在边界明确的编程任务中显著提速，但这不等于能独立推进长期研究。10 至 20 倍提效是 Brown 在熟悉任务中的个人经验，并非通用基准；递归自我改进也是他对研发趋势的判断，而非已证实的闭环。提前入行的建议针对已有机会进入前沿实验室的学生，不宜泛化为普遍的辍学建议。</description>
+    </item>
+    <item>
+      <title>[P1] WorldScape Policy 2.5-Preview 无需 Agent 登顶 RoboDojo-Sim 主榜</title>
+      <link>https://www.qbitai.com/2026/11/513753.html</link>
+      <guid isPermaLink="false">ai-news-452</guid>
+      <pubDate>Sun, 29 Nov 2026 14:27:14 +0000</pubDate>
+      <description>Manifold AI 的世界动作模型以 36.05 分登顶 RoboDojo-Sim 主榜，并获 Bench2Dex 纯视觉赛道第一；Flash 版在 RTX 4090 上将单个动作块的推理耗时降至 40 毫秒以内。
+核心看点：WorldScape Policy 2.5-Preview 不借助 Agent 即在 RoboDojo-Sim 主榜排名第一，并在记忆专项取得 62.22% 的成功率。；模型通过上下文学习（ICL），结合一次完整示范与自身执行历史，定位当前步骤应参考的示范片段，无需更新模型参数。；团队报告，在训练至 25 万步的对照实验中，采用 ICL 的世界动作模型在未见任务上的成功率为 66%，VLA 对照为 28%，相差 38 个百分点。；Flash 版通过因果结构调整和少步蒸馏，在 RTX 4090 上将单个动作块的推理耗时从约 1 秒降至 40 毫秒以内。；据报道，基于 WorldScape Policy 的物流拣选工作站稳态节拍约为每小时 500 件，峰值为每小时 680 件，连续运行 3 天无失误。
+简评：值得关注的是，模型无需调用 Agent，就能结合示范和执行历史推进多步操作，而 Flash 版则降低了动作生成的延迟。不过，仿真榜单衡量的是指定任务中的表现，40 毫秒也只是单个动作块的推理耗时，并非端到端响应时间。物流拣选案例提供了实际部署证据，但单一工作站的三天记录还不足以说明模型在不同产线上的长期可靠性。</description>
+    </item>
     <item>
       <title>[P1] WorkBuddy 日活破千万，成为腾讯主力办公 Agent</title>
       <link>https://www.qbitai.com/2026/11/513721.html</link>
@@ -230,51 +275,6 @@
       <description>Hy3D 3.6 面向专业 3D 制作，重点改善高模表面、部件结构和 PBR 材质贴图，已通过腾讯云 Token Hub 提供 API。
 核心看点：新版本重点改善几何表面平整度、部件边界和角色细节，为重拓扑、烘焙和局部精修提供更易加工的资产底稿。；模型用 VAE 将几何和纹理压缩为统一的稀疏潜在表示，再由 DiT 根据参考图生成几何和纹理；后训练结合优胜样本 SFT 与偏好数据 DPO。；腾讯组织数百位专业 3D 美术与建模师参与盲测，称几何、纹理和可用性优于同类模型；报道未披露对照模型名称或量化结果。；Miora、LAP 和 WorkRally 已接入 Hy3D 3.6；报道未说明该版本是否开放权重。
 简评：这次更新的价值在于让生成高模更容易接入后续制作，而不只是让预览图更好看。更清晰的部件边界和更平整的表面有助于美术判断哪些结构值得保留、哪些需要重建，但高模与 PBR 贴图仍是制作底稿，并不等同于可直接交付的资产。腾讯的内部盲测提供了初步信号，实际收益还需用重拓扑、烘焙和返工耗时等指标验证。</description>
-    </item>
-    <item>
-      <title>[P1] 具身智能圆桌：通用大模型擅长任务规划，为何研发仍优先投入实时控制？</title>
-      <link>https://www.qbitai.com/2026/11/513125.html</link>
-      <guid isPermaLink="false">ai-news-8</guid>
-      <pubDate>Fri, 27 Nov 2026 03:33:11 +0000</pubDate>
-      <description>智源 REAL 物理 AI 开放日圆桌上，多家机器人公司认为，通用大模型的仿真高分不等于实机可用，近期更应优先投入动作生成与底层控制。
-核心看点：与会者普遍倾向优先投入 S1（动作与技能）和 S0（实时控制与执行），而非继续重投入自研 S2（认知与任务规划）。；银河通用称，单靠 Agent 调用工具就能在仿真基准中取得高分，但端侧算力、云端延迟和 Token 开销仍限制实机部署。；西湖机器人以人形运动控制的 50 Hz（约 20 毫秒一个周期）为例，指出团队测试的 27B 级开源模型做轨迹预测时，速度仍明显落后于专用模型。；与会者认同软硬协同的重要性，但对是否自研硬件、应优先投入基础研发还是尽早推进商业化，给出了不同答案。
-简评：这场讨论区分了两种容易混淆的能力：在仿真中规划出正确步骤，以及在真实环境中按时、稳定地执行。通用模型在第一项上表现更好，并不意味着它能满足第二项对实时性和可靠性的要求。评估机器人是否可用，不能只看任务得分，还要结合实机端到端延迟、成功率和部署成本。</description>
-    </item>
-    <item>
-      <title>[P1] 一目科技公布 YIMU xEco，从视触觉传感器扩展到机器人灵巧操作平台</title>
-      <link>https://www.qbitai.com/2026/11/513101.html</link>
-      <guid isPermaLink="false">ai-news-9</guid>
-      <pubDate>Fri, 27 Nov 2026 03:23:25 +0000</pubDate>
-      <description>一目科技 CEO 李智强在十周年全员信中公布 YIMU xEco，计划整合触觉传感器、灵巧手、机械臂与开发工具，让机器人操作技能可复用、可部署。
-核心看点：硬件端将触觉传感器、灵巧手 YIMU xHand 与机械臂协同设计，目标是减少客户在结构、电气和算法上的适配工作。；软件端 YIMU xStudio 将接近、闭合、松开等原子动作组合成抓取、旋拧、插接等可复用的 Skill。；社区和云服务 YIMU xWorld 支持设备连接、远程操作和开发者协作；平台计划打通人工演示、仿真训练、真机强化学习与部署流程。；公司明确不自研通用大脑模型、不自营数据资产业务、不直接运营行业应用，计划通过开放接口接入第三方模型。
-简评：这次升级针对的是传感器装上机器人之后的两项落地成本：硬件集成，以及为每个新任务重复开发技能。前者尝试通过上肢一体化设计解决，后者依赖 Skill 能否跨任务、跨场景复用。报道未给出集成耗时、任务成功率或技能复用率等量化数据，因此目前更适合视为一项平台战略，而非已验证的能力突破。</description>
-    </item>
-    <item>
-      <title>[P0] 腾讯发布混元 Hy3D 3.6，面向专业 3D 资产生成的 API 已上线</title>
-      <link>https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&amp;mid=2247499159&amp;idx=1&amp;sn=95de07805aca28681c983f8a73bdb8e9</link>
-      <guid isPermaLink="false">ai-news-51</guid>
-      <pubDate>Fri, 27 Nov 2026 03:02:00 +0000</pubDate>
-      <description>腾讯发布原生 3D 生成模型 Hy3D 3.6，重点改善高模几何和 PBR 材质贴图，已通过腾讯云 Token Hub 提供 API。
-核心看点：新版本重点优化几何表面平整度、部件边界、面部与服装细节，以及贴图与模型形体的匹配度。；模型用 VAE 将几何和纹理压缩为统一的稀疏潜在表示，再用 DiT 生成与参考图相符的资产；后训练结合 SFT 和 DPO。；腾讯称，数百名专业 3D 美术与建模师参与的内部盲测中，Hy3D 3.6 的几何、纹理和可用性表现优于同类模型，但文章未披露对比模型或量化结果。；Miora、LAP 和 WorkRally 已接入新模型；文章未宣布开放 Hy3D 3.6 的权重。
-简评：这次升级的重点是让生成资产更容易进入后续制作，而不只是让展示效果更好。更平整的表面和更清晰的部件边界有助于美术师判断哪些区域可以保留、哪些需要精修或重建，PBR 贴图则可用于渲染和引擎内验证。不过，发布材料尚未给出重拓扑、烘焙等环节的实测返工时间，实际生产效率仍需验证。</description>
-    </item>
-    <item>
-      <title>[P1] Hugging Face 优化 Trainium3 上的 LTX-2.5：22–23 秒生成 10 秒带声视频</title>
-      <link>https://huggingface.co/blog/video-trainium3</link>
-      <guid isPermaLink="false">ai-news-104</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <description>模型加载后，LTX-2.5 在 32 个 Trainium3 NeuronCores 上生成一段 10 秒、2048×1024 的带声视频耗时 22–23 秒，接近 LTX API 的官方标称速度。
-核心看点：初版用 4 个 NeuronCores 生成 960×544 视频耗时 5 分 20 秒；优化版用 32 核，在像素数约为初版 4 倍的情况下，端到端耗时缩短至约 1/14。；4 路张量并行让 Transformer 装入设备，叠加 8 路序列并行后，高分辨率阶段的计算图才能加载。；最大端到端收益来自主机侧优化：消除重复文本编码、调整 CPU 线程分配，并将视频解码移至 NeuronCores；主机侧耗时从约 280 秒降至约 8 秒。；工作流用 JSON 分镜编排短片，并以相邻镜头的首尾帧作为生成条件，帮助维持角色外观和动作连续性。
-简评：这是一篇有实测数据的推理工程复盘：序列并行解决了高分辨率计算图无法加载的问题，而最大的延迟降幅来自主机侧优化。约 14 倍的差距来自不同核数和分辨率下的两套配置，不能视为同配置加速；与 LTX API 的比较也只是参考，双方分辨率不同，本地计时不含模型加载，文章也没有提供可直接对比的 CUDA 实测。</description>
-    </item>
-    <item>
-      <title>[P1] 英伟达据报要求合作伙伴暂停向东南亚四国交付服务器</title>
-      <link>https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/</link>
-      <guid isPermaLink="false">ai-news-153</guid>
-      <pubDate>Thu, 26 Nov 2026 20:03:54 +0000</pubDate>
-      <description>据《华尔街日报》报道，英伟达要求戴尔、超微电脑等合作伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚交付服务器，以评估区域合作伙伴是否符合美国出口要求。
-核心看点：报道未说明暂停交付将持续多久。；据报道，中国企业此前可远程使用这些国家数据中心的英伟达芯片，美国商务部于本月早些时候堵住了这一漏洞。；智库 Institute for Progress 估计，此类境外数据中心约提供中国 AI 算力的 24%。
-简评：这次暂停交付显示，美国出口规则的变化已影响东南亚 AI 服务器供应。约 24% 的估算反映的是此类境外数据中心对中国 AI 算力的贡献，报道未量化此次暂停交付会影响多少算力。</description>
     </item>
   </channel>
 </rss>
