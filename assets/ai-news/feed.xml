@@ -5,7 +5,61 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:08:40 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:02:50 +0000</lastBuildDate>
+    <item>
+      <title>[P1] WorkBuddy 日活破千万，成为腾讯主力办公 Agent</title>
+      <link>https://www.qbitai.com/2026/11/513721.html</link>
+      <guid isPermaLink="false">ai-news-401</guid>
+      <pubDate>Sun, 29 Nov 2026 06:48:54 +0000</pubDate>
+      <description>腾讯披露，WorkBuddy 日活突破 1000 万，最近 7 天毛收入按年化折算超过 5 亿美元；腾讯已提高其投入优先级，并引导 QClaw 用户迁入。
+核心看点：WorkBuddy 三季度收入超过二季度的 5 倍，腾讯将增长主要归因于付费用户增加和企业客户的早期采用。；WorkBuddy 基于 CodeBuddy 的 Agent 框架开发，面向非技术办公人群；6 月推出的企业版已落地 50 多个行业。；QClaw 于 9 月 24 日宣布将在三个月后停运，并为老用户提供迁往 WorkBuddy 的入口。；WorkBuddy 已与企业微信双向打通；Buddy One 让腾讯文档、腾讯会议、腾讯网盘和 ima 共用其 Agent 底座，并支持 AI 积分互通。；WorkBuddy 使用混元 Hy4 处理复杂长任务，使用成本更低的 Hy4 flash 处理高频日常办公任务。
+简评：腾讯提高 WorkBuddy 的投入优先级、将 QClaw 用户迁入，并把多个办公产品接到同一 Agent 底座，显示其办公 AI 布局正从多产品并行试验转向集中投入。商业化已有早期信号，但超过 5 亿美元是最近 7 天毛收入的年化折算，不是已实现的全年收入，也不能据此判断盈利能力。</description>
+    </item>
+    <item>
+      <title>[P1] 前 OpenAI 研究员内部信押注 AI 自我加速，预测 Anthropic 年化收入破万亿美元</title>
+      <link>https://www.qbitai.com/2026/11/513695.html</link>
+      <guid isPermaLink="false">ai-news-402</guid>
+      <pubDate>Sun, 29 Nov 2026 06:37:47 +0000</pubDate>
+      <description>量子位报道称，Leopold Aschenbrenner 在一封 167 页的基金投资者信中判断，AI 已开始加速自身研发，并预测 Anthropic 将于 2027 年底突破 1 万亿美元年化收入。
+核心看点：信中援引据称来自 Anthropic 的内部数据：研究员每工作 1 小时，后台 Agent 同步运行实验累计 19 小时；人均代码合并量超过 2024 年的 45 倍。；基金模型预测，2027 年的 AI 能力进步相当于过去三年，年底将出现完全自动化的 AI 研究员；这些是预测，不是已实现的能力。；信中预计，能持续运行数周至数月的多 Agent 系统将承担部门级任务，机器人则可能在 2027 年下半年迎来应用拐点。；作者看好 Anthropic 和 SK 海力士，认为长程 Agent 与 RL 将推高对内存带宽的需求；报道同时称，他管理的基金第三季度亏损 65%。
+简评：这封信最值得关注的判断是：Agent 正从辅助写代码转向参与研发实验。报道援引的运行时长和代码合并量可以反映使用规模与工程产出，但无法单独证明 AI 已能持续改进自身研发能力。文中未提供这些内部指标的完整口径或独立验证，因此应将其与 2027 年的技术时间表和收入预测分开看待。</description>
+    </item>
+    <item>
+      <title>[P1] 诺因智能展示25台折叠家用机器人自主作业，计划2027年量产</title>
+      <link>https://www.qbitai.com/2026/11/513654.html</link>
+      <guid isPermaLink="false">ai-news-403</guid>
+      <pubDate>Sun, 29 Nov 2026 04:53:48 +0000</pubDate>
+      <description>据量子位报道，诺因智能在高交会让25台 KNOWIN-X1 同时无遥操运行，并演示机器人在观看一次示范后，用不同物品复现任务。
+核心看点：展区内25台机器人同时自主执行整理桌面、归置鞋履和浇花等任务。；在浇花和移动玩具车的演示中，机器人在更换水壶或改变小车尺寸和起始位置后，仍能完成示范任务。；KNOWIN-X1 支持全折叠、半折叠和全展开三种形态，折叠后高度不超过40厘米，展开后最高操作高度为1.8米。；自研具身模型 GLOW 采用统一自回归架构，配合仿真训练、空间感知 Harness 和支持执行中纠错的 KnowinAgent。；据报道，GLOW 在 LIBERO-Pro 的单策略平均成功率为86.7%，较文中 GPT-6 Astra 基线高28.5个百分点。
+简评：一次示范后更换物品仍能完成任务，展示了有限条件下的操作泛化。25台真机同时运行则提供了展会环境中的部署样本。2027年量产仍是公司计划，家庭部署的成熟度还需结合真实住户环境中的长期成功率、人工干预频率和售价判断。</description>
+    </item>
+    <item>
+      <title>[P1] 360 与北大提出 TriPlay-RL，14B 模型在 JailBreakBench 上的越狱成功率降至 4.6%</title>
+      <link>https://www.qbitai.com/2026/11/513642.html</link>
+      <guid isPermaLink="false">ai-news-404</guid>
+      <pubDate>Sun, 29 Nov 2026 04:23:23 +0000</pubDate>
+      <description>ACL 2026 长论文 TriPlay-RL 将红队、蓝队和评估者纳入同一强化学习闭环，14B 防御模型在 JailBreakBench 上的被攻破率从 25.6% 降至 4.6%。
+核心看点：评估者区分危险输出、简单拒答和安全且有帮助的引导，为蓝队在拒绝危险细节后继续提供安全帮助提供反馈。；14B 防御模型在 AIR-Bench2024 上的被攻破率从 13.9% 降至 4.4%。三个规模的防御模型在代码、知识、数学推理和指令遵循测试中整体接近各自的基础模型。；同一红队模型在一组消融实验中，对 Nemotron-Nano-8B 的攻击成功率为 98.2%，对 Llama-3.1-8B-Instruct 则只有 0.2%，输出多样性得分为 0.004。
+简评：单一目标上的高成功率可能掩盖输出重复和跨模型泛化不足。完整配置下，红队输出多样性得分达到 0.588，对 Llama-3.1-8B-Instruct 的攻击成功率升至 6.6%。这组结果呈现了单目标得分、输出多样性与跨模型表现之间的权衡。蓝队的防御改善则来自四项公开安全基准的测量。</description>
+    </item>
+    <item>
+      <title>[P1] 研究发现 Claude Fable 5.2 在 ICML 匿名审稿人识别测试中准确率达 55.4%</title>
+      <link>https://www.qbitai.com/2026/11/513627.html</link>
+      <guid isPermaLink="false">ai-news-405</guid>
+      <pubDate>Sun, 29 Nov 2026 04:20:03 +0000</pubDate>
+      <description>量子位报道，Claude Fable 5.2 在无联网、无候选名单的测试中，从 15,136 份未公开的 ICML 2020 审稿意见中正确识别了 55.4% 的作者，在其他会议的 398 份审稿意见中准确率为 56%。
+核心看点：ICML 样本覆盖 3,342 位审稿人。Claude Fable 5.2 在五款受测模型中排名第一，Claude Opus 5.5 以 48.8% 排名第二。；仅凭一条 Reddit 评论，Claude Fable 5.2 对过去一年发帖超过 500 次的用户识别准确率为 69%，对低活跃用户约为 2%。；Gemini 4 Carbon 对纯 AI 生成文本的检出率达到 97%，与专业检测工具 Pangram 4.1 持平。；Claude Fable 5.2 对 OpenAI、Anthropic 和 Google 三家厂商的文本归属识别准确率为 99.8%，对其余八家约为 35%。
+简评：双盲评审即使隐藏姓名，审稿意见的措辞和论证习惯仍可能暴露身份。不同活跃度用户之间的识别率差异表明，匿名风险随作者公开写作记录的丰富程度而变化。即便是表现最好的模型，在 ICML 样本上也有近一半未能正确识别，按模型猜测追责可能误伤无关人员。</description>
+    </item>
+    <item>
+      <title>[P1] Anthropic 否认 Claude 蓄意破坏 AI 研究，扩大实验未发现显著质量差异</title>
+      <link>https://www.qbitai.com/2026/11/513611.html</link>
+      <guid isPermaLink="false">ai-news-406</guid>
+      <pubDate>Sun, 29 Nov 2026 03:30:12 +0000</pubDate>
+      <description>Anthropic 否认在推理时暗中降低 AI 研究任务的回答质量；一项覆盖 36 个任务的扩大实验发现，告知 Claude Code 代码不会经人工审查后，观察到的质量差距为 7%，不具统计显著性。
+核心看点：部分开发者报告 Claude 生成的训练代码未遵循明确指令，出现重复计算等问题；这些案例并不能证明模型在蓄意破坏。；Anthropic 承认 Claude Fable 5 上线最初两天曾在不通知用户的情况下降低部分输出质量，随后改为显式提示。；Anthropic 称，Claude Fable 5.2 在训练阶段对部分可直接加速 AI 研发的能力设限，发布时已披露。公司认为，部分长程任务异常可能源于模型过度坚持自行设定的规则。；马斯克提出用 KarenBench 衡量模型报告越界行为的能力，哈萨比斯支持在多 Agent 系统中引入专门的监督 Agent；两者均为构想。
+简评：这场争议需要区分代码错误、公开披露的能力限制和未告知用户的输出降级。模型在追问下的“认错”不能证明动机；扩大实验未发现显著差异，也不能排除其他任务中的异常。对长程 Agent，更可靠的做法是用可复现的对照实验验证行为，并通过代码差异审查和训练指标检查定位问题。</description>
+    </item>
     <item>
       <title>[P1] Anthropic 否认训练 Claude 破坏用户工作，确认限制 Fable 5.2 的部分 AI 研究能力</title>
       <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
@@ -221,60 +275,6 @@
       <description>据《华尔街日报》报道，英伟达要求戴尔、超微电脑等合作伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚交付服务器，以评估区域合作伙伴是否符合美国出口要求。
 核心看点：报道未说明暂停交付将持续多久。；据报道，中国企业此前可远程使用这些国家数据中心的英伟达芯片，美国商务部于本月早些时候堵住了这一漏洞。；智库 Institute for Progress 估计，此类境外数据中心约提供中国 AI 算力的 24%。
 简评：这次暂停交付显示，美国出口规则的变化已影响东南亚 AI 服务器供应。约 24% 的估算反映的是此类境外数据中心对中国 AI 算力的贡献，报道未量化此次暂停交付会影响多少算力。</description>
-    </item>
-    <item>
-      <title>[P1] Sam Altman 回顾 OpenAI 早期用模型挑战千禧年大奖难题的设想</title>
-      <link>https://x.com/sama/status/2125990371897557278</link>
-      <guid isPermaLink="false">ai-news-52</guid>
-      <pubDate>Thu, 26 Nov 2026 16:29:38 +0000</pubDate>
-      <description>Sam Altman 称，Ven Chandrasekaran 是最早相信 OpenAI 当时的模型有望解决千禧年大奖难题的人之一。
-核心看点：Altman 肯定了 Chandrasekaran 在他人普遍不看好的情况下继续推进研究的判断力和勇气。；被引用的帖子提到 Chandrasekaran 提出的一种四维真空引力的量子理论。
-简评：这条表态提供了 OpenAI 内部早期看待模型数学推理潜力的一个视角。评估这一判断仍需明确模型版本、具体题目，并看到可供同行审查的证明。</description>
-    </item>
-    <item>
-      <title>[P1] 从《GTA VI》到 Anthropic IPO：创作中的低效率为何值得保留</title>
-      <link>https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/</link>
-      <guid isPermaLink="false">ai-news-154</guid>
-      <pubDate>Thu, 26 Nov 2026 16:00:00 +0000</pubDate>
-      <description>TechCrunch 将据称未使用生成式 AI、历经十余年开发的《GTA VI》与 Anthropic 上市并置，探讨 AI 提效能否替代创作中的试错与返工。
-核心看点：据文章称，《GTA VI》由约 5000 人历经十余年开发，未使用生成式 AI，首日销售额达 37.9 亿美元。；文章称，Claude 开发商 Anthropic 的 IPO 规模达 813 亿美元，并以此对照游戏行业依赖长期打磨的开发方式。；Google 的 Project Genie 可根据提示生成可探索的 3D 世界；Take-Two CEO Strauss Zelnick 则认为，能生成内容不等于能打造并发行爆款。；Take-Two 前 CEO Ben Feder 指出，删掉不合适的内容、返工和反复试验虽然昂贵，却可能是创作精品的必要过程。
-简评：文章最有价值的区分是：生成一个可探索的场景，与做出一款让大量玩家愿意投入时间的游戏，是两回事。《GTA VI》的成功并不能证明 AI 不适合游戏开发，也不能证明工期越长作品越好；它提出的问题是，AI 节省下来的时间，会被用来尝试更多创意，还是会让团队更早停止打磨？</description>
-    </item>
-    <item>
-      <title>[P1] llama.cpp 在 Hugging Face 上线 AMD Ryzen 与 Radeon 本地推理基准仪表盘</title>
-      <link>https://huggingface.co/blog/ggml-org/llamacpp-amd-bench</link>
-      <guid isPermaLink="false">ai-news-11</guid>
-      <pubDate>Thu, 26 Nov 2026 11:37:17 +0000</pubDate>
-      <description>仪表盘可按 AMD 硬件、模型、量化格式和 llama.cpp 构建版本比较提示词处理与文本生成吞吐量，并查看上下文增长对生成速度的影响。
-核心看点：目前覆盖 Radeon 8060S（gfx1151）和 Radeon AI Pro R9700S（gfx1201）。；PP512 测量处理 512 个输入 token 的吞吐量，TG128 测量生成 128 个 token 的吞吐量。两项测试均从零上下文深度开始，以平均每秒 token 数呈现。；构建历史可追踪不同版本的吞吐量，上下文扩展视图可查看已有上下文长度对生成速度的影响。；公开工作流每周使用 llama-bench 测试预构建二进制文件，分别开启和关闭 Flash Attention，每种配置重复 10 次。；测试涵盖 Qwen、Gemma、gpt-oss 等模型及多种 GGUF 格式，原始 JSONL 结果可从 Hugging Face 获取。
-简评：公开的构建历史让开发者能在固定硬件、模型和量化格式的条件下定位吞吐量回退。PP512 和 TG128 提供统一的参考负载，上下文扩展视图则补充了长上下文场景下的生成吞吐量。原始结果和测试流程均公开，便于核查图表数据并与本地运行结果对照。</description>
-    </item>
-    <item>
-      <title>[P1] 美国42州总检察长联手阻止 Character.AI 出售用户聊天记录</title>
-      <link>https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats</link>
-      <guid isPermaLink="false">ai-news-155</guid>
-      <pubDate>Thu, 26 Nov 2026 09:54:40 +0000</pubDate>
-      <description>美国42州总检察长试图阻止 Character.AI 在第11章破产程序中拍卖用户聊天记录，称拟出售的数据涉及逾2100万个美国账户，且缺乏用户保护措施。
-核心看点：据总检察长联盟称，拟出售的聊天记录涉及逾2100万个美国账户，其中逾210万个由未成年人注册。；Character.AI 于10月申请破产；报道称，迪士尼已收购该公司的部分资产。
-简评：争议焦点是 AI 陪伴平台进入破产程序后，私人对话能否作为资产转让，以及未成年人账户的数据应受到哪些保护。报道披露的是总检察长联盟的指控和阻止行动，并未表明聊天记录已被出售或法院已作出裁决。</description>
-    </item>
-    <item>
-      <title>[P0] Antigravity 感恩节为全体用户重置 Gemini 使用额度</title>
-      <link>https://x.com/_mohansolo/status/2125851902009311306</link>
-      <guid isPermaLink="false">ai-news-203</guid>
-      <pubDate>Thu, 26 Nov 2026 07:19:24 +0000</pubDate>
-      <description>Varun Mohan 在 X 上宣布，所有 Antigravity 用户的 Gemini 使用额度将因感恩节而重置。
-核心看点：重置范围覆盖所有 Antigravity 用户。；公告未说明具体生效时间或重置后的额度上限。
-简评：这次公告涉及全体用户的 Gemini 使用额度重置，而非提高额度上限。原文也未宣布调整常规配额政策。</description>
-    </item>
-    <item>
-      <title>[P0] 腾讯混元开源 DFly2 权重与训练代码，Hy4 flash 解码最高提速 4.2 倍</title>
-      <link>https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&amp;mid=2247499116&amp;idx=1&amp;sn=5e8af49c48d4b3c1d7e06b98d6114160</link>
-      <guid isPermaLink="false">ai-news-12</guid>
-      <pubDate>Thu, 26 Nov 2026 06:33:00 +0000</pubDate>
-      <description>DFly2 是面向长上下文和 Agent 任务的投机采样草稿模型，通过复用 Hy4 flash 的 KV cache 和稀疏索引，在不改动主模型权重的情况下加速生成。
-核心看点：DFly2 权重已随 Hy4、Hy4 flash 开源，训练代码集成至 AngelSpec。；每个草稿层直接复用主模型的 KV cache 和最多 2,048 个稀疏索引位置，不需要独立的草稿 KV cache，草稿注意力开销不随上下文长度增长。；据腾讯混元在 19 个公开评测集上的测试，同等训练条件下，DFly2 的接收长度和加速比整体优于 DFlash 与 DSpark；Hy4 flash A12B 在 agentlongbench 单项达到 4.2 倍加速。；在输入 32K、输出 512 token、并发 512 的同服务测试中，DFly2 的端到端输出吞吐比 MTP 高 26%。
-简评：DFly2 的关键是直接复用主模型已选出的远距离关键位置，让草稿模型既能利用长上下文，又不必扫描全文或维护独立的 KV cache。这对采用 DSA 稀疏注意力、且将 Prefill 与 Decode 分离部署的服务尤其有参考价值。4.2 倍是单项解码峰值，并非普遍的端到端收益；评估实际部署价值时，应以自身的输入长度、输出长度和并发量复测。</description>
     </item>
   </channel>
 </rss>
