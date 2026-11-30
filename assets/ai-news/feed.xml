@@ -5,7 +5,34 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 22:30:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:01:00 +0000</lastBuildDate>
+    <item>
+      <title>[P0] Axiom Math 宣布证明全实数域和 CM 域上的扩展黎曼猜想</title>
+      <link>https://www.qbitai.com/2026/11/513824.html</link>
+      <guid isPermaLink="false">ai-news-453</guid>
+      <pubDate>Mon, 30 Nov 2026 03:49:14 +0000</pubDate>
+      <description>据量子位报道，Axiom Math 基于 Levent Alpöge 与 Claude 的证明框架，将结论推广至全实数域、CM 域及这些数域上的部分 L 函数，并发布了证明报告和代码。
+核心看点：据报道，Axiom Math 同步公开了 73 页证明报告和 133 万行代码。；证明范围涵盖两类各有无穷多个成员的数域，完整的扩展黎曼猜想仍待解决。；团队将原框架中的复乘椭圆曲线构造推广至复乘阿贝尔簇，并引入平均 Colmez 公式和 Brumer–Stark 定理处理推广中的技术障碍。
+简评：报道所述成果最值得关注的是，Claude 参与构建的证明框架成为后续研究的起点。Axiom Math 保留了行列式双向估计中主要项抵消的机制，并复用此前关于准扩展黎曼猜想的成果来选取辅助素数、控制求和尾项。报道呈现的是团队宣布的证明结果，结论仍有待独立审阅。</description>
+    </item>
+    <item>
+      <title>[P0] 范式智能首次开放自研基础模型权重，Phai-A1 与 Phai-M1 上线</title>
+      <link>https://www.qbitai.com/2026/11/513820.html</link>
+      <guid isPermaLink="false">ai-news-454</guid>
+      <pubDate>Mon, 30 Nov 2026 03:41:09 +0000</pubDate>
+      <description>范式智能在 Hugging Face 和 ModelScope 开放代码与 Agent 模型 Phai-A1、音画同步视频生成模型 Phai-M1 的权重，支持本地部署与领域微调。
+核心看点：两款模型于 11 月 18 日开放线上体验，11 月 25 日开放权重下载。；Phai-A1 采用 35B MoE 架构，原生支持百万 Token Context Window。据官方介绍，该模型可在单张消费级显卡上运行。；据官方评测，Phai-A1 在 SWE-bench Verified 等六项软件工程与通用基准上领先同级 35B MoE 模型。；据官方介绍，Phai-M1 可在 3 分钟内生成 15 秒高清视频，并在同一流程中生成同步音频。；据范式智能披露，Phai 系列已在国产算力平台上跑通全部核心后训练流程。
+简评：权重开放让开发者可以在自己的环境中部署和微调两款模型。Phai-A1 的单卡运行与百万 Token Context Window 分别是厂商披露的能力，报道未给出百万 Token 输入下的显存需求和推理速度。Phai-M1 将画面与音频放在同一流程中生成，可减少短视频制作中的配音与对轨环节。</description>
+    </item>
+    <item>
+      <title>[P1] 嬴彻智能重卡累计运营12亿公里，三年增长逾20倍</title>
+      <link>https://www.qbitai.com/2026/11/513789.html</link>
+      <guid isPermaLink="false">ai-news-455</guid>
+      <pubDate>Mon, 30 Nov 2026 00:41:41 +0000</pubDate>
+      <description>量子位梳理了嬴彻科技如何将规模化货运数据转化为场景库，用于端到端模型训练、闭环仿真和车队运营优化，并为L4试运营积累经验。
+核心看点：据报道，截至2026年10月底，嬴彻前装量产智能重卡系统累计商业运营12亿公里，较8月底增加约2亿公里。；端到端模型显式编码载荷、制动能力和挂车姿态等车辆参数，使规划能够考虑重卡动力学约束。；真实运营场景库ROSL通过随机采样和视觉语言模型标注，积累了数十万级高价值场景，可用于识别覆盖盲区和构建回归评测集。；Freight World Model以统一3D场景支持摄像头和激光雷达的可控仿真，独立安全模块可在必要时限制或覆盖端到端模型输出。；报道提到，嬴彻已开展L4全无人轻卡公开道路商业试运营，并在现有货运运营中报告了3%至7%的百公里能耗降幅。
+简评：货运智驾的工程难点集中在载荷变化、挂车动力学以及车队调度。嬴彻的实践展示了如何把真实运营中少见的事件转化为可重复训练和评测的场景。12亿公里是前装量产智能重卡系统的运营口径，L4全无人轻卡仍处于试运营阶段，其安全表现和运营成本还需结合试运营数据评估。</description>
+    </item>
     <item>
       <title>[P1] 英伟达 CEO 黄仁勋本周将赴美国国会作证，预计被问及芯片销售</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week</link>
@@ -248,33 +275,6 @@
       <description>LingBot-Map 2.0 可在流式建图中修正内部几何记忆，LingBot-Navi 则能跨任务复用和局部更新空间记忆，并在机器人端侧运行。
 核心看点：LingBot-Map 2.0 将纠偏写回模型缓存，后续帧可基于修正后的几何上下文继续建图，无需依赖外部回环检测模块。；在 VBR 的 7 条长轨迹上，中途纠偏后，已处理片段的平均绝对轨迹误差从 13.57 米降至 6.63 米，后续片段从 23.58 米降至 14.87 米。；LingBot-Navi 在 GOAT-Bench 和自建评测子集上的端到端导航成功率分别为 56.09% 和 32.36%，路径长度加权成功率（SPL）分别为 38.04% 和 26.35%。；在 Jetson Thor 上，已有场景编码时，按物体描述进行一次全局规划约需 577 毫秒，局部规划单步约需 95 毫秒。；两款模型均开放代码与权重；LingBot-Navi 同时开放覆盖 511 个真实采集场景的数据集。
 简评：这次发布的关键不只是让机器人记住走过的地方，而是让记忆可修正、可复用。Map 2.0 的实验显示，纠偏收益能延续到尚未处理的画面；Navi 则让机器人换任务后不必从头搜索。不过，目标移位后，即使允许到旧位置复查，成功率也只有 15.33%。端侧延迟是在已有场景编码下测得的模块耗时，不能视为完整任务耗时。</description>
-    </item>
-    <item>
-      <title>[P0] 蚂蚁灵波发布 LingBot-Map 2.0，开源可复用空间记忆的导航模型 LingBot-Navi</title>
-      <link>https://www.qbitai.com/2026/11/513211.html</link>
-      <guid isPermaLink="false">ai-news-5</guid>
-      <pubDate>Fri, 27 Nov 2026 04:05:18 +0000</pubDate>
-      <description>LingBot-Map 2.0 能在单目流式建图时直接修正模型内部的空间记忆；LingBot-Navi 可跨任务复用这些记忆，按自然语言指令寻找目标并规划路线。
-核心看点：LingBot-Map 2.0 通过几何上下文重塑（GCR）复用局部几何、重新对齐历史记忆，无需重新编码图像或调用外部位姿图优化后端。；据团队报告，在最长 5.2 公里的 VBR 城市轨迹测试中，平均轨迹误差由 31.12 米降至 4.72 米；单张 RTX 5090 上的在线推理速度为 27.51 帧/秒。；LingBot-Navi 支持端侧部署，在 GOAT-Bench 和团队自建评测子集的端到端闭环仿真中，导航成功率分别为 56.09% 和 32.36%。；两款模型的代码和技术报告均已公开，同时开放 LingBot-Map 2.0 Pure Streaming 版及 LingBot-Navi 的权重，以及覆盖 511 个真实采集场景的数据集。
-简评：关键变化不是事后修正输出轨迹，而是直接更新后续建图和导航所依赖的空间记忆。团队报告称，保持 LingBot-Navi 权重不变、仅将建图底座从 1.0 换成 2.0，两套完整评测集的导航成功率分别提高 4.15 和 2.35 个百分点。这说明更准确的地图在所测条件下能直接改善导航，无需重训导航模型。不过，报道中的端到端导航结果来自闭环仿真，尚不足以判断实体机器人长期连续作业的可靠性。</description>
-    </item>
-    <item>
-      <title>[P1] 20 个 AI Agent 用 4 天优化 Quickwit，总热查询耗时下降 31%</title>
-      <link>https://www.qbitai.com/2026/11/513163.html</link>
-      <guid isPermaLink="false">ai-news-6</guid>
-      <pubDate>Fri, 27 Nov 2026 03:53:49 +0000</pubDate>
-      <description>TabbyML 的多 Agent 团队在 4 天内完成约 350 次实验，最终保留 6 项优化；按相同的 40 条查询重算，Quickwit 的热查询评分优于 ClickBench 数据湖类别此前的公开成绩。
-核心看点：在 1 亿行数据、40 条查询的测试中，总热查询耗时从 40.5 秒降至 27.9 秒，单条查询耗时最高下降 87%。；热查询耗时的几何平均值从 403 毫秒降至 304 毫秒，低于按相同查询集重算的 Duckflight 公开成绩（354 毫秒）。；人类设定优化目标和约束，Agent 分工定位瓶颈、审查方案，并在隔离环境中实施改动和验证结果。；一项改动让目标查询提速且通过全部 40 条查询的结果校验，却因可能改变访问次数相同时的 IP 排序而被否决。；在后续索引实验中，Agent 独立定位到维护者已知的 WAL 写入锁瓶颈；阶段性内部测试中，1 亿条日志的索引构建写入阶段耗时缩短近 60%。
-简评：这项实践最值得关注的不是实验数量，而是团队把性能测量和正确性审查分开：即使基准提速、结果校验全通过，可能改变查询语义的改动也不予保留。它展示了多 Agent 在目标明确、实验可重复的条件下推进系统优化的能力，但同口径热查询成绩不能代表冷查询或生产负载下的表现，也不足以证明这套流程能普遍替代资深工程师。</description>
-    </item>
-    <item>
-      <title>[P0] 腾讯混元发布原生 3D 生成模型 Hy3D 3.6，升级高模与 PBR 贴图</title>
-      <link>https://www.qbitai.com/2026/11/513155.html</link>
-      <guid isPermaLink="false">ai-news-7</guid>
-      <pubDate>Fri, 27 Nov 2026 03:45:19 +0000</pubDate>
-      <description>Hy3D 3.6 面向专业 3D 制作，重点改善高模表面、部件结构和 PBR 材质贴图，已通过腾讯云 Token Hub 提供 API。
-核心看点：新版本重点改善几何表面平整度、部件边界和角色细节，为重拓扑、烘焙和局部精修提供更易加工的资产底稿。；模型用 VAE 将几何和纹理压缩为统一的稀疏潜在表示，再由 DiT 根据参考图生成几何和纹理；后训练结合优胜样本 SFT 与偏好数据 DPO。；腾讯组织数百位专业 3D 美术与建模师参与盲测，称几何、纹理和可用性优于同类模型；报道未披露对照模型名称或量化结果。；Miora、LAP 和 WorkRally 已接入 Hy3D 3.6；报道未说明该版本是否开放权重。
-简评：这次更新的价值在于让生成高模更容易接入后续制作，而不只是让预览图更好看。更清晰的部件边界和更平整的表面有助于美术判断哪些结构值得保留、哪些需要重建，但高模与 PBR 贴图仍是制作底稿，并不等同于可直接交付的资产。腾讯的内部盲测提供了初步信号，实际收益还需用重拓扑、烘焙和返工耗时等指标验证。</description>
     </item>
   </channel>
 </rss>
