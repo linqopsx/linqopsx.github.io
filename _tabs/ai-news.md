@@ -7,7 +7,7 @@ permalink: /ai-news/
 toc: false
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/ai-news.css' | relative_url }}?v=20261127c">
+<link rel="stylesheet" href="{{ '/assets/css/ai-news.css' | relative_url }}?v=20261201">
 
 <section
   id="ai-news-app"

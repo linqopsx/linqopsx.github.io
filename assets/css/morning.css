@@ -6,39 +6,59 @@
    ========================================================================== */
 
 .morning-site {
-  /* Content Layer — Light Mode (Apple iOS 26 HIG Semantic Tokens) */
-  --ios-canvas: #f2f2f7;
+  /* Content Layer — Light Mode (iOS 26 × LEC-UI L0–L3 Progressive Surfaces) */
+  --ios-canvas: #fbfbfc;
   --ios-surface: #ffffff;
-  --ios-surface-2: #f2f2f7;
-  --ios-row-hover: rgba(120, 120, 128, 0.06);
-  --ios-ink: #000000;
+  --ios-surface-2: #f3f3f5;
+  --lec-surface-elevated: #ffffff;
+  --lec-well: rgba(0, 0, 0, 0.055);
+  --ios-row-hover: rgba(0, 0, 0, 0.032);
+  --ios-ink: #0b0b0c;
   --ios-text: #1c1c1e;
-  --ios-muted: rgba(60, 60, 67, 0.72);
-  --ios-faint: rgba(60, 60, 67, 0.42);
-  --ios-fill: rgba(120, 120, 128, 0.12);
-  --ios-sep: rgba(60, 60, 67, 0.14);
+  --ios-muted: #5c5c64;
+  --ios-faint: #6a6a73;
+  --ios-fill: rgba(0, 0, 0, 0.06);
+  --ios-sep: rgba(0, 0, 0, 0.08);
+  --lec-border-strong: rgba(0, 0, 0, 0.14);
+  --lec-surface-highlight: rgba(255, 255, 255, 0.85);
   --ios-blue: #007aff;
   --ios-blue-hover: #0066d6;
   --ios-blue-soft: rgba(0, 122, 255, 0.11);
   --ios-indigo: #5856d6;
   --ios-indigo-soft: rgba(88, 86, 214, 0.12);
-  --ios-green: #34c759;
-  --ios-green-soft: rgba(52, 199, 89, 0.12);
+  --ios-green: #007447;
+  --ios-green-soft: rgba(0, 116, 71, 0.11);
   --ios-orange: #ff9500;
   --ios-orange-soft: rgba(255, 149, 0, 0.12);
-  --ios-red: #ff3b30;
-  --ios-red-soft: rgba(255, 59, 48, 0.12);
+  --ios-red: #c62938;
+  --ios-red-soft: rgba(198, 41, 56, 0.11);
+
+  /* LEC-UI Fluid Motion Easing */
+  --lec-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --lec-ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --lec-ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
 
   /* Navigation Layer — Liquid Glass (Light) */
-  --ios-glass-bg: rgba(255, 255, 255, 0.72);
-  --ios-glass-border: rgba(255, 255, 255, 0.78);
-  --ios-glass-active: rgba(0, 0, 0, 0.065);
+  --ios-glass-bg: rgba(255, 255, 255, 0.76);
+  --ios-glass-border: rgba(0, 0, 0, 0.09);
+  --ios-glass-active: rgba(0, 0, 0, 0.06);
   --ios-glass-shadow:
-    inset 0 1px 0.5px rgba(255, 255, 255, 0.92),
-    inset 0 -1px 1px rgba(0, 0, 0, 0.04),
-    0 10px 30px -10px rgba(0, 0, 0, 0.12),
-    0 1px 4px rgba(0, 0, 0, 0.06);
-  --ios-card-shadow: 0 1px 2px rgba(0, 0, 0, 0.03), 0 6px 20px -12px rgba(0, 0, 0, 0.08);
+    inset 0 1px 0 rgba(255, 255, 255, 0.92),
+    inset 0 -0.5px 0 rgba(0, 0, 0, 0.04),
+    0 12px 32px -10px rgba(0, 0, 0, 0.12),
+    0 2px 6px rgba(0, 0, 0, 0.05);
+  --ios-card-shadow:
+    inset 0 1px 0 var(--lec-surface-highlight),
+    0 1px 2px rgba(0, 0, 0, 0.032),
+    0 6px 20px rgba(0, 0, 0, 0.036);
+  --lec-card-shadow-hover:
+    inset 0 1px 0 var(--lec-surface-highlight),
+    0 14px 32px rgba(0, 0, 0, 0.085),
+    0 2px 6px rgba(0, 0, 0, 0.045);
+  --lec-thumb-shadow:
+    inset 0 0.5px 0 rgba(255, 255, 255, 0.85),
+    0 1px 3px rgba(0, 0, 0, 0.12),
+    0 0.5px 1px rgba(0, 0, 0, 0.08);
 
   --ios-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
   --ios-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -81,38 +101,61 @@
 }
 
 [data-bs-theme="dark"] .morning-site {
-  /* Content Layer — Dark Mode (Apple iOS 26 HIG Semantic Tokens) */
-  --ios-canvas: #000000;
-  --ios-surface: #1c1c1e;
-  --ios-surface-2: #2c2c2e;
-  --ios-row-hover: rgba(120, 120, 128, 0.18);
-  --ios-ink: #ffffff;
-  --ios-text: #e5e5ea;
-  --ios-muted: rgba(235, 235, 245, 0.68);
-  --ios-faint: rgba(235, 235, 245, 0.36);
-  --ios-fill: rgba(120, 120, 128, 0.28);
-  --ios-sep: rgba(84, 84, 88, 0.45);
-  --ios-blue: #0a84ff;
-  --ios-blue-hover: #409cff;
-  --ios-blue-soft: rgba(10, 132, 255, 0.18);
-  --ios-indigo: #5e5ce6;
-  --ios-indigo-soft: rgba(94, 92, 230, 0.22);
-  --ios-green: #30d158;
-  --ios-green-soft: rgba(48, 209, 88, 0.16);
-  --ios-orange: #ff9f0a;
-  --ios-orange-soft: rgba(255, 159, 10, 0.16);
-  --ios-red: #ff453a;
-  --ios-red-soft: rgba(255, 69, 58, 0.16);
+  /* Content Layer — Dark Mode (LEC-UI Obsidian L0–L3 Progressive Surfaces) */
+  --ios-canvas: #0b0c0e;
+  --ios-surface: #181a20;
+  --ios-surface-2: #15171c;
+  --lec-surface-elevated: #20232b;
+  --lec-well: rgba(255, 255, 255, 0.08);
+  --ios-row-hover: rgba(255, 255, 255, 0.055);
+  --ios-ink: #f4f4f6;
+  --ios-text: #e2e3e9;
+  --ios-muted: #a0a1ab;
+  --ios-faint: #8a8b96;
+  --ios-fill: rgba(255, 255, 255, 0.09);
+  --ios-sep: rgba(255, 255, 255, 0.09);
+  --lec-border-strong: rgba(255, 255, 255, 0.16);
+  --lec-surface-highlight: rgba(255, 255, 255, 0.12);
+  --ios-blue: #3b96ff;
+  --ios-blue-hover: #5aa7ff;
+  --ios-blue-soft: rgba(59, 150, 255, 0.16);
+  --ios-indigo: #6e6cf0;
+  --ios-indigo-soft: rgba(110, 108, 240, 0.2);
+  --ios-green: #4fd6a0;
+  --ios-green-soft: rgba(79, 214, 160, 0.15);
+  --ios-orange: #ffb340;
+  --ios-orange-soft: rgba(255, 179, 64, 0.16);
+  --ios-red: #f58aa6;
+  --ios-red-soft: rgba(245, 138, 166, 0.16);
 
   /* Navigation Layer — Liquid Glass (Dark) */
-  --ios-glass-bg: rgba(36, 36, 40, 0.72);
-  --ios-glass-border: rgba(255, 255, 255, 0.15);
-  --ios-glass-active: rgba(255, 255, 255, 0.12);
+  --ios-glass-bg: rgba(24, 26, 32, 0.76);
+  --ios-glass-border: rgba(255, 255, 255, 0.14);
+  --ios-glass-active: rgba(255, 255, 255, 0.11);
   --ios-glass-shadow:
-    inset 0 1px 0.5px rgba(255, 255, 255, 0.22),
-    inset 0 -1px 1px rgba(0, 0, 0, 0.45),
-    0 12px 32px -8px rgba(0, 0, 0, 0.65);
-  --ios-card-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    inset 0 -0.5px 0 rgba(0, 0, 0, 0.55),
+    0 14px 36px -8px rgba(0, 0, 0, 0.65);
+  --ios-card-shadow:
+    inset 0 1px 0 var(--lec-surface-highlight),
+    0 1px 2px rgba(0, 0, 0, 0.4),
+    0 8px 24px rgba(0, 0, 0, 0.28);
+  --lec-card-shadow-hover:
+    inset 0 1px 0 var(--lec-surface-highlight),
+    0 16px 36px rgba(0, 0, 0, 0.55),
+    0 2px 8px rgba(0, 0, 0, 0.35);
+  --lec-thumb-shadow:
+    inset 0 0.5px 0 rgba(255, 255, 255, 0.16),
+    0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+@supports (color: color(display-p3 1 1 1)) {
+  .morning-site {
+    --ios-blue: color(display-p3 0.17 0.56 1);
+  }
+  [data-bs-theme="dark"] .morning-site {
+    --ios-blue: color(display-p3 0.23 0.59 1);
+  }
 }
 
 .morning-site [hidden] { display: none !important; }
@@ -1965,5 +2008,158 @@
 
   .poetize-avatar img {
     transition: none;
+  }
+}
+
+/* ==========================================================================
+   LEC-UI Craft & Fluid Motion Refinement Layer
+   - Hairline borders + top specular highlights + two-part ambient shadows
+   - Tactile 85ms press compression + 220ms spring release
+   - Recessed search well with ⌘K keycap + tabular numerals
+   ========================================================================== */
+
+.morning-site #search {
+  position: relative;
+  max-width: 156px;
+  gap: 6px;
+  background: var(--lec-well);
+  border: 1px solid var(--ios-sep) !important;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.05);
+  transition: border-color 0.16s var(--lec-ease-out), background-color 0.16s var(--lec-ease-out), box-shadow 0.16s var(--lec-ease-out);
+}
+
+.morning-site #search:focus-within {
+  background: var(--lec-surface-elevated);
+  border-color: var(--ios-blue) !important;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ios-blue) 18%, transparent);
+}
+
+/* Hairline Specular Cards (Solid Non-Glass Content Layer) */
+.morning-site .ios-widget,
+.morning-site .ios-list-card,
+.morning-site .poetize-profile-card,
+.morning-site .poetize-side-card,
+.morning-post main > article,
+.morning-page main > article,
+.morning-site #panel-wrapper section {
+  border: 1px solid var(--ios-sep);
+  box-shadow: var(--ios-card-shadow);
+}
+
+.morning-site .ios-featured {
+  transition: border-color 0.18s var(--lec-ease-out), transform 0.22s var(--lec-ease-spring), box-shadow 0.22s var(--lec-ease-out);
+}
+
+.morning-site .ios-featured:hover {
+  border-color: var(--lec-border-strong);
+  transform: translateY(-2px);
+  box-shadow: var(--lec-card-shadow-hover);
+}
+
+.morning-site .ios-featured:active {
+  transform: translateY(0) scale(0.988);
+  transition-duration: 95ms;
+}
+
+/* Tactile Press & Spring Release on Interactive Controls */
+.morning-navigation nav a,
+.morning-theme-toggle,
+.morning-admin,
+.poetize-profile-actions .subscriber-count,
+.poetize-social-pill,
+.poetize-tag-link,
+.morning-site #panel-wrapper .post-tag,
+.morning-site .pagination .page-link {
+  transition:
+    color 0.16s var(--lec-ease-out),
+    background-color 0.16s var(--lec-ease-out),
+    border-color 0.16s var(--lec-ease-out),
+    box-shadow 0.16s var(--lec-ease-out),
+    transform 0.22s var(--lec-ease-spring);
+}
+
+.morning-navigation nav a:active,
+.morning-theme-toggle:active,
+.morning-admin:active,
+.poetize-profile-actions .subscriber-count:active,
+.poetize-social-pill:active,
+.poetize-tag-link:active,
+.morning-site #panel-wrapper .post-tag:active,
+.morning-site .pagination .page-link:active {
+  transform: scale(0.965);
+  transition-duration: 85ms;
+}
+
+/* Active Nav Pill — Floating Elevated Specular Thumb */
+.morning-navigation nav a[aria-current="page"] {
+  background: var(--lec-surface-elevated);
+  border: 1px solid var(--ios-sep);
+  box-shadow: var(--lec-thumb-shadow);
+}
+
+/* Primary & Secondary Pills — Hardware Specular Edge */
+.poetize-profile-actions .subscriber-count {
+  border: 1px solid color-mix(in srgb, var(--ios-blue) 85%, #000);
+  box-shadow:
+    inset 0 0.5px 0 rgba(255, 255, 255, 0.35),
+    0 1px 2px color-mix(in srgb, var(--ios-blue) 30%, transparent);
+}
+
+.poetize-social-pill,
+.poetize-tag-link,
+.morning-site #panel-wrapper .post-tag {
+  border: 1px solid var(--ios-sep);
+  box-shadow: inset 0 0.5px 0 var(--lec-surface-highlight);
+}
+
+.poetize-social-pill:hover,
+.poetize-tag-link:hover,
+.morning-site #panel-wrapper .post-tag:hover {
+  border-color: color-mix(in srgb, var(--ios-blue) 32%, var(--ios-sep));
+}
+
+/* Tabular Numerals Across All Stats, Dates & Counters */
+.poetize-stats strong,
+.poetize-tag-link small,
+.ios-row time,
+.morning-site time,
+.morning-site .pagination .page-link,
+[data-site-uptime] {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .morning-site .ios-featured,
+  .morning-navigation nav a,
+  .morning-theme-toggle,
+  .morning-admin,
+  .poetize-profile-actions .subscriber-count,
+  .poetize-social-pill,
+  .poetize-tag-link,
+  .morning-site #panel-wrapper .post-tag,
+  .morning-site .pagination .page-link {
+    transition: opacity 0.14s ease, color 0.14s ease, background-color 0.14s ease;
+  }
+
+  .morning-site .ios-featured:hover,
+  .morning-site .ios-featured:active,
+  .morning-navigation nav a:active,
+  .morning-theme-toggle:active,
+  .morning-admin:active,
+  .poetize-profile-actions .subscriber-count:active,
+  .poetize-social-pill:active,
+  .poetize-tag-link:active,
+  .morning-site #panel-wrapper .post-tag:active,
+  .morning-site .pagination .page-link:active {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .morning-site {
+    --ios-glass-bg: rgba(255, 255, 255, 0.96);
+  }
+  [data-bs-theme="dark"] .morning-site {
+    --ios-glass-bg: rgba(24, 26, 32, 0.96);
   }
 }

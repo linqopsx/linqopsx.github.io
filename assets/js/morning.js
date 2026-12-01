@@ -77,4 +77,18 @@
     const days = Math.max(1, Math.floor((Date.now() - start.getTime()) / 86400000) + 1);
     uptime.textContent = `本站已安静运行 ${days} 天`;
   }
+
+  // Keyboard Search Shortcut (⌘K / Ctrl+K)
+  const searchInput = document.querySelector('#search-input');
+  if (searchInput) {
+    document.addEventListener('keydown', e => {
+      if ((e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        searchInput.focus();
+        searchInput.select();
+      } else if (e.key === 'Escape' && document.activeElement === searchInput) {
+        searchInput.blur();
+      }
+    });
+  }
 })();

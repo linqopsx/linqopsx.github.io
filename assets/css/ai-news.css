@@ -508,3 +508,98 @@
     margin-left: 0;
   }
 }
+
+/* ==========================================================================
+   LEC-UI Craft & Fluid Motion Refinement for AI News
+   ========================================================================== */
+
+.ainews-digest {
+  box-shadow: var(--ios-card-shadow);
+}
+
+.ainews-model-tabs,
+.ainews-seg {
+  background: var(--lec-well, var(--ios-surface-2));
+  border-color: var(--ios-sep);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.055);
+}
+
+.ainews-model-tab,
+.ainews-seg button,
+.ainews-tag-chip,
+.ainews-rss-btn,
+.ainews-clear-btn,
+.ainews-pager button {
+  transition:
+    color 0.16s var(--lec-ease-out, ease),
+    background-color 0.16s var(--lec-ease-out, ease),
+    border-color 0.16s var(--lec-ease-out, ease),
+    box-shadow 0.16s var(--lec-ease-out, ease),
+    transform 0.22s var(--lec-ease-spring, ease);
+}
+
+.ainews-model-tab:active,
+.ainews-seg button:active,
+.ainews-tag-chip:active,
+.ainews-rss-btn:active,
+.ainews-clear-btn:active,
+.ainews-pager button:not(:disabled):active {
+  transform: scale(0.965);
+  transition-duration: 85ms;
+}
+
+.ainews-model-tab.is-active,
+.ainews-seg button.is-active {
+  background: var(--lec-surface-elevated, var(--ios-surface));
+  box-shadow: var(--lec-thumb-shadow, 0 1px 3px rgba(0, 0, 0, 0.12));
+}
+
+.ainews-search {
+  background: var(--lec-well, var(--ios-surface-2));
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.05);
+  transition: border-color 0.16s var(--lec-ease-out, ease), background-color 0.16s var(--lec-ease-out, ease), box-shadow 0.16s var(--lec-ease-out, ease);
+}
+
+.ainews-search:focus {
+  background: var(--lec-surface-elevated, var(--ios-surface));
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ios-blue, #007aff) 18%, transparent);
+}
+
+.ainews-card {
+  border-color: var(--ios-sep);
+  box-shadow: var(--ios-card-shadow);
+  transition:
+    border-color 0.18s var(--lec-ease-out, ease),
+    transform 0.22s var(--lec-ease-spring, ease),
+    box-shadow 0.22s var(--lec-ease-out, ease);
+}
+
+.ainews-card:hover {
+  border-color: var(--lec-border-strong, var(--ios-blue));
+  transform: translateY(-2px);
+  box-shadow: var(--lec-card-shadow-hover, 0 14px 32px rgba(0, 0, 0, 0.09));
+}
+
+.ainews-model-count,
+.ainews-card-meta time,
+.ainews-digest-head time,
+.ainews-page-info {
+  font-variant-numeric: tabular-nums;
+}
+
+.ainews-tag-chip {
+  border-color: var(--ios-sep);
+  box-shadow: inset 0 0.5px 0 var(--lec-surface-highlight, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ainews-card:hover,
+  .ainews-model-tab:active,
+  .ainews-seg button:active,
+  .ainews-tag-chip:active,
+  .ainews-rss-btn:active,
+  .ainews-clear-btn:active,
+  .ainews-pager button:active {
+    transform: none;
+  }
+}
