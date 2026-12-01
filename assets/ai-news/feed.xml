@@ -5,7 +5,169 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:53:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:18:05 +0000</lastBuildDate>
+    <item>
+      <title>[P1] FoodMarble 完成 890 万美元 A 轮融资，拟用 AI 解读居家呼气检测数据</title>
+      <link>https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/</link>
+      <guid isPermaLink="false">ai-news-491</guid>
+      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
+      <description>FoodMarble 正利用呼气读数、饮食和症状记录训练 AI 模型，计划推出个性化饮食指导和语音记餐，并为医生生成诊前摘要。
+核心看点：售价 299 美元的 AIRE 2 可在家测量与肠道微生物发酵相关的氢气和甲烷，App 将读数与饮食及症状记录结合，帮助用户识别潜在诱因。；据公司披露，超过 10 万名用户累计完成逾 1000 万次呼气测量，相关数据已支持 30 多项同行评审研究。；公司称，美国已有逾 1000 名医护人员使用临床设备 MedAIRE 2，患者可在家完成医生开具的呼气检测。；本轮融资将用于拓展美国业务、升级传感与 AI 平台，并扩大涉及 GLP-1 用药和个性化肠道微生物组干预方案的临床研究。
+简评：这项 AI 应用的看点是纵向数据：同一用户的多次呼气读数可与饮食及症状记录对应。呼气检测反映的是发酵活动，并不直接测定微生物组。报道披露了具体功能规划，但未给出上线时间、模型评估结果或临床验证数据；已有的同行评审研究也不能视为对拟推出 AI 功能的验证。</description>
+    </item>
+    <item>
+      <title>[P0] AWS 首次开放 Claude 本地部署，企业可在自有数据中心运行</title>
+      <link>https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link>
+      <guid isPermaLink="false">ai-news-490</guid>
+      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
+      <description>AWS 与 Anthropic 在 re:Invent 宣布，企业将可通过 AI Factories 和 Amazon Bedrock 在自有数据中心运行 Claude。
+核心看点：AI Factories 由 AWS 全托管，可使用 AWS Trainium 芯片或 Nvidia GPU。客户提供机房和电力，AWS 负责其余基础设施。；双方同时宣布 Claude Managed Agents for Amazon Bedrock，支持企业在自己的 AWS 基础设施中运行基于 Claude 的 Agent。；据 AWS 介绍，Nitro v7 可隔离工作负载，使 AWS 和 Anthropic 均无法访问企业的提示词、模型输出和上传文件。
+简评：Claude 的部署范围首次扩展到企业自有数据中心，让对物理基础设施和数据访问有严格要求的受监管机构多了一种选择。随着企业采用可自行部署的开放权重模型，AWS 的托管方案让 Anthropic 也能进入这类部署场景。</description>
+    </item>
+    <item>
+      <title>[P1] DeepSeek 开源 DeepInfer 昇腾生产级推理代码</title>
+      <link>https://mp.weixin.qq.com/s?__biz=Mzk0OTYwNzc3NQ==&amp;mid=2247485923&amp;idx=1&amp;sn=f40cec241cef77420101c605af8e202b</link>
+      <guid isPermaLink="false">ai-news-492</guid>
+      <pubDate>Tue, 01 Dec 2026 12:22:00 +0000</pubDate>
+      <description>DeepSeek 开源已承接 DeepSeek V4.1 Flash 线上流量的昇腾推理代码；平均输入 98K Tokens 时，P50 首字时延为 277 ms。
+核心看点：开源版本优化了核心算子、通信、内存管理、推理流程和任务调度。；DeepSeek V4.1 Flash 已在华为昇腾 950DT-PC16 UBL128 机型上承接大规模线上流量。；在平均输入 98K Tokens 的线上负载下，P50 首字时延为 277 ms，单流输出速度为 138 Tokens/s。；按闲时价格折算，每卡每小时收入为 118 元。；代码仓库：https://github.com/deepseek-ai/DeepInfer
+简评：这次开放的是经过线上流量验证的推理代码，不是模型权重。对计划在昇腾上部署大模型的团队，算子、通信和调度实现提供了可复用的工程参考。披露的时延与速度对应特定模型、机型和负载；每卡每小时 118 元是按闲时价格折算的收入，不代表利润或推理成本。</description>
+    </item>
+    <item>
+      <title>[P1] 小米 DriveFoundry 技术报告：用候选轨迹串联车端决策与训练纠错</title>
+      <link>https://www.qbitai.com/2026/12/514239.html</link>
+      <guid isPermaLink="false">ai-news-494</guid>
+      <pubDate>Tue, 01 Dec 2026 10:30:08 +0000</pubDate>
+      <description>小米拆分自动驾驶中的候选生成与选择错误，并用同一份决策记录指导车端按需推理和车下数据修订。
+核心看点：Xiaomi-Drive-o1 的感知、因果分析、动作规划、世界预测和价值评估共享模型骨干。0.8B 模型联合训练后，在相同快速推理路径和 token 用量下，5 秒轨迹最小平均位移误差从 1.93 米降至 0.89 米。；加入因果链监督后，施工和静止车辆专项测试的决策 F1 分别从 68.5% 升至 89.0%、从 57.0% 升至 82.5%。；世界模型为候选轨迹评分提供未来视觉信息。同一测试集上，所选轨迹的平均位移误差基本不变，碰撞率从 13.17% 降至 11.40%。；在 1,607 个 AlpaSim 场景中，Xiaomi-Drive-o1-9B 的近距离接触率和驶离道路率低于 34B Alpamayo 2 Super，但后者的行程进度和综合得分更高。；团队在搭载 NVIDIA RTX 4090 的实车测试配置上以 10 Hz 运行推理流水线。
+简评：报告最有价值的工程思路，是区分「没提出好方案」和「有好方案却没选中」。前者值得补充场景证据、重新规划，并在训练时补充替代行为；后者应优先复核后果预测和评分。同一份候选记录让车端如何分配算力、车下如何修订标注都有据可查。组件实验支持这套设计的部分收益，但仿真指标和实车推理频率不能替代道路安全验证。数据闭环的下一步验证，是在相同标注和训练预算下，比较多轮修订后同类错误的复发率。</description>
+    </item>
+    <item>
+      <title>[P0] 阶跃星辰发布旗舰模型 Step 5，评测单任务 API 成本较预览版下降 36%</title>
+      <link>https://www.qbitai.com/2026/12/514193.html</link>
+      <guid isPermaLink="false">ai-news-495</guid>
+      <pubDate>Tue, 01 Dec 2026 09:39:13 +0000</pubDate>
+      <description>Step 5 支持 1M Context Window，主打 Agent 编程与办公；Artificial Analysis 综合智能指数较预览版提升 11 分至 40 分，评测输出 Token 减少 53%。
+核心看点：Step 5 延续预览版架构，总参数 600B、激活参数 27B；此前以 HungerG 为代号在 Qoder 和 OpenCode 社区亮相。；据报道，Step 5 在 Artificial Analysis 已知参数规模低于 1T 的参评模型中排名第一；评测任务的加权平均输出约为 53K Token。；研发团队将端到端任务延迟设为后训练的核心优化目标：难题触发更深推理，证据充分时直接行动，仅在预期收益超过协作开销时委派子 Agent。；量子位单次实测中，Step 5 用 18 分钟生成一款 3D 网页游戏，花费 5.5 元；用 8 分钟生成 21 页 PPT，花费 3.4 元。
+简评：这次发布值得关注的是，Step 5 在同一评测中同时提高了综合得分、减少了输出 Token 并降低了单任务 API 成本。36% 是该评测口径下的成本降幅，不等于 API 单价下调；媒体演示的耗时和账单也不能代表其他工作流。评估实际部署价值，还应在相同交付质量下比较端到端耗时、任务成功率和总成本。</description>
+    </item>
+    <item>
+      <title>[P1] 腾讯发布 HyBioBench，评测 7 款模型处理真实生命科学任务的能力</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&amp;mid=2247499173&amp;idx=1&amp;sn=e5da207dace717f1419b34eb7eea7e0d</link>
+      <guid isPermaLink="false">ai-news-496</guid>
+      <pubDate>Tue, 01 Dec 2026 09:34:00 +0000</pubDate>
+      <description>腾讯混元与腾讯生命科学实验室发布 HyBioBench，涵盖 19 道真实科研任务；据官方评测，GPT-6 Astra 以 78.5% 的端到端单轮通过率领跑，Hy4 为 50.8%。
+核心看点：基准包含 13 道端到端科研任务和 6 道专项任务，覆盖组学、医学影像和药物建模等多种场景。；7 款模型在统一的 Claude Code 运行框架下逐题独立运行 5 轮，共完成 665 次有效评测。；端到端任务要求主指标和全部生物学子指标同时达标；GPT-6.1 Sol 和 Qwen4-Max 的单轮通过率分别为 72.3% 和 56.9%。；按文中统一口径折算，GPT-6 Astra 的单轮 API 成本中位数为 51.60 美元，Qwen4-Max 和 Hy4 分别为 3.57 和 2.50 美元。；腾讯计划陆续开源任务定义、评测代码和运行环境，并探索用湿实验验证模型表现。
+简评：这项基准的价值不只在于排名，还在于检验 Agent 能否从带噪声的原始数据出发，完成分析、建模和验证。结果显示，领先模型的通过率优势伴随更高的 API 成本，而常规建模表现不能代表模型在复杂任务上的稳定性。评测目前仅限离线干实验，不能据此推断模型已能独立承担科研判断或在湿实验中取得同等结果。</description>
+    </item>
+    <item>
+      <title>[P0] 百度开源文心 Unlimited SVG：每 Token 激活约 0.5B 参数，可在本地生成可编辑矢量图</title>
+      <link>https://www.qbitai.com/2026/12/514133.html</link>
+      <guid isPermaLink="false">ai-news-497</guid>
+      <pubDate>Tue, 01 Dec 2026 09:25:58 +0000</pubDate>
+      <description>百度发布可本地运行的文心 Unlimited SVG，将位图重绘为可逐元素编辑的 SVG，演示涵盖论文架构图和机械工程图。
+核心看点：模型已在 Hugging Face 和 GitHub 发布，支持本地运行。；DeepEncoder 可将一张 2048×2048 图像压缩为 1024 个视觉 Token。；MoE 解码时每生成一个 Token 激活约 0.5B 参数；据团队称，生成超过 1 万 Token 的 SVG 时仍可保持实时输出。；生成的 SVG 可按图形元素编辑；演示中，模型还尝试补绘被前景遮挡的背景。
+简评：这次发布的实用价值在于把位图转成能继续编辑的设计稿，而不只是生成一张放大后仍清晰的图。约 0.5B 指每 Token 的激活参数，并非模型总参数量。文章展示了复杂图纸的重绘案例，但未提供与 GPT-6.2 Astra 或 Claude Fable 5.2 的系统对比，也未验证工程尺寸精度，因此不能据此认定模型具备同等级的通用视觉能力，或能替代专业 CAD 文件。</description>
+    </item>
+    <item>
+      <title>[P0] 印度政府领投 Soket AI 2700 万美元种子轮，Eka-1 开放权重</title>
+      <link>https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/</link>
+      <guid isPermaLink="false">ai-news-498</guid>
+      <pubDate>Tue, 01 Dec 2026 08:30:00 +0000</pubDate>
+      <description>Soket AI 在 Hugging Face 以 Apache 2.0 许可开放 263 亿参数模型 Eka-1 的权重；印度政府在种子轮中提供约 2100 万美元支持，主要为算力和存储资源。
+核心看点：2700 万美元种子轮包含约 2100 万美元政府支持和 600 万美元私人投资；政府支持约六成为可转股投资，四成为拨款。；Soket 通过印度数据中心运营商 Yotta 获得约 1536 张 Nvidia H100 GPU 为期一年的使用权。；Eka-1 采用混合架构，每个 token 激活约 30 亿参数，面向数学、编程、推理和 Agent 任务。；训练优先覆盖 22 种印度语言及约 20 种其他全球南方语言；据创始人称，模型约 25 GB，可在搭载 M3 芯片的 MacBook 上本地运行。；据创始人称，最终一轮训练花费 200 万至 300 万美元，包含前期实验在内的研发总成本为 1000 万至 1200 万美元。
+简评：P0 的依据是 Eka-1 权重已开放，而非融资规模。IndiaAI Mission 通过提供算力和存储支持本土基础模型研发，因此 2700 万美元的轮次规模不等于同额现金到账。开放权重便于第三方检验模型的多语言表现和本地部署成本，但报道未提供独立基准结果，公司也尚未签下付费客户，能力和商业需求仍待验证。</description>
+    </item>
+    <item>
+      <title>[P1] Aries Global 获 5 亿美元非稀释性融资，将扩大 AI 软件并购</title>
+      <link>https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/</link>
+      <guid isPermaLink="false">ai-news-499</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+      <description>General Catalyst 旗下基金提供 5 亿美元收购融资，换取被收购企业的部分收入；Aries Global 计划派驻工程师，将 AI 集成到这些企业的产品中。
+核心看点：Aries Global 已收购超过 10 家企业，包括法国安全与访问管理软件公司 IS Decisions，并计划长期持有被收购企业。；此前收购标的的年度经常性收入（ARR）为 1500 万至 2000 万美元，目前正洽谈收购一家 ARR 达 2.5 亿美元的企业，交易尚未敲定。；General Catalyst 的 Customer Value Fund 通常为销售和营销支出提供融资，此次则直接为收购出资，并分享被收购企业的部分收入。
+简评：这笔融资扩大了 Aries Global 可考虑的收购规模。其联合创始人称，公司将派驻工程师把 AI 集成到现有产品中，希望通过收入增长而非削减成本来改善现金流。报道未披露具体 AI 功能或实际营收成效，因此融资规模并不能证明这套策略已经奏效。</description>
+    </item>
+    <item>
+      <title>[P0] AGY 重置所有用户的 Gemini 额度，Gemini 3.8 Flash 和 Argon 将下线</title>
+      <link>https://x.com/_mohansolo/status/2127648858826223888</link>
+      <guid isPermaLink="false">ai-news-500</guid>
+      <pubDate>Tue, 01 Dec 2026 06:19:52 +0000</pubDate>
+      <description>Varun Mohan 宣布重置 AGY 上所有用户的 Gemini 使用额度，并将下线部分模型，把容量集中到 Neon 等模型。
+核心看点：Gemini 额度重置覆盖 AGY 的所有用户。；Gemini 3.8 Flash 和 Argon 将从 AGY 下线。；AGY 将精简模型选择器，并把容量集中到 Neon 等模型。
+简评：此次调整同时涉及全体用户的额度重置和部分模型下线。下线范围仅指 AGY，不能据此判断这些模型在其他渠道的可用性。公告未说明重置后的具体额度或模型下线时间。</description>
+    </item>
+    <item>
+      <title>[P0] 报道称 Anthropic 内部 Claude 完成 4 项格密码研究，385 个定理通过 Lean 4 验证</title>
+      <link>https://www.qbitai.com/2026/12/514115.html</link>
+      <guid isPermaLink="false">ai-news-502</guid>
+      <pubDate>Tue, 01 Dec 2026 04:01:15 +0000</pubDate>
+      <description>据量子位报道，Anthropic 公开了由内部 Claude 模型完成的 4 篇格密码论文及形式化证明，涉及结构化格的量子算法和非结构化格的安全性归约。
+核心看点：据报道，Claude 自行提出研究命题，并用 Lean 4 形式化验证了 385 个密码学与复杂性定理。；其中一篇论文给出了针对特定结构化格问题的准多项式时间量子算法。外部审阅者估计，其运行成本远超现有 NIST 标准参数下的现实算力。；另外三篇论文推进了非结构化格的困难性归约，其中一篇给出了仅依赖经典归约的公钥加密安全性结果。；Anthropic 在公开成果前将草案交由外部密码学家评估，参与审阅的专家建议继续推进后量子迁移。
+简评：这项工作的 AI 意义在于，模型据报道同时承担了提出新命题和构建机器可检验证明的任务。评估其密码学影响还需结合 Lean 4 中定理的形式化陈述、计算模型和适用参数。按文中审阅者的估算，现有 ML-KEM 和 ML-DSA 的实际安全影响有限。</description>
+    </item>
+    <item>
+      <title>[P1] 亿脑万象在联合国工发组织大会发布工业物理大模型 IIINNOW</title>
+      <link>https://www.qbitai.com/2026/12/514071.html</link>
+      <guid isPermaLink="false">ai-news-503</guid>
+      <pubDate>Tue, 01 Dec 2026 03:45:57 +0000</pubDate>
+      <description>亿脑万象发布面向制造业的 IIINNOW，以物理机理约束方案生成，再用工业数据和工程软件校验，并在义乌签约推进轻工业应用。
+核心看点：IIINNOW 在维也纳举行的联合国工业发展组织成立 60 周年大会上发布。；据团队介绍，模型基于近 30 年积累的设计、工艺、生产、测试和质量反馈数据，并利用千万级知识图谱。；模型面向材料选择、结构设计和工艺规划等环节，支持力、热、电等物理要素的预测与逆向设计，最终方案由工程师决定。；亿脑万象已与义乌全球数贸中心及五家行业协会签署战略合作协议。
+简评：值得关注的是，IIINNOW 将物理约束和工程校验纳入方案生成流程。义乌合作为验证轻工场景提供了渠道，但签约不等于产线成效。文章未披露公开访问方式、量化基准或产线验证结果，尚无法判断模型能减少多少打样、缩短多少研发时间，或能否跨品类稳定复用。</description>
+    </item>
+    <item>
+      <title>[P1] 自变量具身黑客松实测 WALL-OSS-1.0，30 支队伍在 48 小时内提交 150 项任务</title>
+      <link>https://www.qbitai.com/2026/12/514038.html</link>
+      <guid isPermaLink="false">ai-news-504</guid>
+      <pubDate>Tue, 01 Dec 2026 00:40:23 +0000</pubDate>
+      <description>自变量向参赛队伍提供已发布的 WALL-OSS-1.0、API 和机器人本体，队伍可直接调用模型，并用上层 Agent 编排叠衣、套圈等真机任务。
+核心看点：赛制允许选手跳过数据采集和专项训练，自行搭建 Harness，并接入通用模型或其他具身模型的 API。；港科大冠军队用 Agent 监控叠衣进度，在抓取失误时重新尝试，并将任务从黑色短袖迁移到灰色长袖。；湖南大学队用 DeepSeek 拆解多形状拼图任务，再调用 WALL-API-1.0 执行抓取和嵌入动作。；据报道，超过 90% 的队伍在最终测评中选择 WALL-API-1.0。WALL-OSS-1.0 在另一个涵盖 312 项任务的开放式评测中取得 55.1% 的零样本成功率。
+简评：叠衣案例展示了分层架构如何处理执行偏差：上层 Agent 检查任务进度并触发重试，下层具身模型执行抓取和翻折。赛场案例体现了这种架构在短周期真机开发中的可行性。圆桌讨论还指出，产线部署需要在重复作业中衡量准确率、效率和长期稳定性。</description>
+    </item>
+    <item>
+      <title>[P1] 腾讯初光论坛观察：游戏 AI 从生成 Demo 走向可控生产</title>
+      <link>https://www.qbitai.com/2026/12/514008.html</link>
+      <guid isPermaLink="false">ai-news-505</guid>
+      <pubDate>Tue, 01 Dec 2026 00:33:12 +0000</pubDate>
+      <description>量子位梳理了腾讯初光论坛上的游戏 AI 工程实践：Agent 接入专业制作工具，AI 教练借助 Harness 提升长程交互准确性，世界模型研究则聚焦场景一致性和运动控制。
+核心看点：据报道，Steam 新作主动披露使用 AI 的比例从 2024 年的 10.9% 升至 2026 年年中的 30% 以上。；《鸥买嘎》团队借助 AI 开发定制关卡编辑器，将单个关卡可尝试的版本从 2 个增至 20 个，但项目总耗时并未缩短。；腾讯 ARC Lab 演示了多模态模型调用 Blender 生成精细毛发的流程，产出可在现有 3D 制作管线中继续编辑。；腾讯 GNPC 团队称，在同一基座模型下，将确定性计算与语言生成分离，并校验攻略的适用条件，使 AI 教练的千轮会话准确率从不足 30% 升至超过 80%。；WorldCrafter 关注重访场景时的布局与外观一致性，VerseCrafter 支持在统一坐标系下编辑镜头和物体的运动轨迹。
+简评：报道中最有参考价值的是 AI 教练的工程案例：把盘面计算和规则校验交给确定性组件，让模型专注于理解意图和生成建议。准确率来自团队披露的特定业务测试，不能直接外推到其他游戏。独立开发者的案例也说明，原型做得更快不等于更早交付，节省下来的时间可能会用来验证更多设计方案。</description>
+    </item>
+    <item>
+      <title>[P1] Anthropic 称其 AI 未破解现行加密标准</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world</link>
+      <guid isPermaLink="false">ai-news-506</guid>
+      <pubDate>Mon, 30 Nov 2026 23:06:28 +0000</pubDate>
+      <description>The Verge 报道称，Anthropic 否认其 AI 已破解现行加密标准；此前，该公司一名工程师分享的密码学事件审查小组网站引发了猜测。
+核心看点：Anthropic 软件工程师 Steve Weis 在 X 上分享了密码学事件审查小组的网站。；网站列出了来自斯坦福大学、MIT 和 IBM Research 等机构的密码学专家，并将如何披露重大加密破解事件列为关注议题之一。；网站最初只提供了声明的占位链接；据报道，声明后来已发布，但所给摘录未引述其内容。
+简评：讨论如何披露重大密码学突破，不等于确认突破已经发生。现有材料仅支持转述 Anthropic 对其自身 AI 的说法，未提供独立验证，也不足以判断是否存在其他密码学进展。</description>
+    </item>
+    <item>
+      <title>[P1] Anthropic 发布 Claude 辅助完成的四篇格密码学论文，现行标准未受实际威胁</title>
+      <link>https://x.com/AnthropicAI/status/2127538548119339339</link>
+      <guid isPermaLink="false">ai-news-507</guid>
+      <pubDate>Mon, 30 Nov 2026 23:01:32 +0000</pubDate>
+      <description>Anthropic 借助未发布的 Claude 模型取得格密码学理论成果：一种量子算法仅在远超实际部署的密钥规模下有渐近优势，不构成对现行 ML-KEM 和 ML-DSA 的实际威胁。
+核心看点：在实际密钥规模下，新方法仍远慢于现有方法；Anthropic 的测试未发现它能扩展为对广泛部署方案的实际威胁。；其中一篇论文降低了 Anthropic 对结构化格长期安全性的信心，另外三篇则增强了其对非结构化格的整体信心。；Anthropic 在公开论文前，已将草稿分享给外部密码学家和美国政府。；Anthropic 建议继续推进后量子密码迁移，采用混合部署，并保留快速切换算法的能力。
+简评：这项发布的 AI 看点是，未公开的 Claude 模型参与了可由外部研究者检验的理论研究。文章未披露模型版本，也未说明模型独立完成了哪些环节，因此不能据此认定通用推理能力取得突破。对安全团队而言，值得关注的是结构化格的长期风险信号，而不是把渐近复杂度的改进误读为对现行标准的破解。</description>
+    </item>
+    <item>
+      <title>[P1] Hugging Face 2026 年秋季开源 AI 报告：开放模型在编程上逼近闭源前沿</title>
+      <link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
+      <guid isPermaLink="false">ai-news-508</guid>
+      <pubDate>Mon, 30 Nov 2026 22:15:02 +0000</pubDate>
+      <description>Hugging Face 报告称，领先开放模型在部分基准上仅落后闭源前沿约 2 至 5 个月，部分任务成本显著更低，但科学研究工作流仍有明显差距。
+核心看点：Qwen3.8-27B 首月获赞超过 1.3 万，创 Hugging Face 新模型首月获赞纪录；平台获赞最多的模型中，多数来自中国团队。；在采用相同 Agent 框架的 DeepSWE 评测中，GLM-5.3 的任务解决率为 69%，Claude Fable 5 为 70%；平均每题成本分别为 3.99 美元和 13.41 美元。；在 Terminal-Bench-Science 上，权重可下载的模型最高得分为 13%，而 GPT-6 Astra 得分为 63%。；Hugging Face Hub 已收录逾 300 万个公开模型；机器人数据集和评测数据集的数量均增至一年前的约 15 倍。；2026 年前 9 个月，Agent、工具及 MCP 基础设施约占可分类新增 Spaces 的 20%，高于 2024 年的 3%。
+简评：这是一份生态与基准分析，不是新模型发布。对模型选型而言，同一 Agent 框架下的 DeepSWE 结果比跨框架排行榜更有参考价值：开放模型在该评测中以约三成的成本取得接近的解决率。但这一优势不能直接外推到科学研究工作流，Hub 点赞数也应视为社区关注度，而非模型能力指标。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI 呼应 Anthropic：建议为前沿 AI 设定动态能力上限，但未提出执行机制</title>
+      <link>https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/</link>
+      <guid isPermaLink="false">ai-news-509</guid>
+      <pubDate>Mon, 30 Nov 2026 21:17:40 +0000</pubDate>
+      <description>OpenAI 高管建议根据安全与对齐技术的成熟度调整 AI 能力上限，并要求企业在跨越能力门槛时证明防护充分，但未说明由谁执行。
+核心看点：Sam Altman 和 Greg Brockman 主张建立共享安全标准，避免采取更谨慎做法的公司在竞争中吃亏。；OpenAI 提出用困惑度（perplexity）衡量模型能力，但该指标难以跨实验室比较，也无法反映思维链推理带来的能力提升；公布的数值来自内部代码库，外界无法核验。；OpenAI 称在一系列安全事件后，于 9 月暂停了最强模型的训练和评估；TechCrunch 尚未确认暂停是否仍在继续。；与 Anthropic CEO Dario Amodei 提出的立法建议不同，OpenAI 的文章未提及政府参与，也未给出执行机制。
+简评：这是一项值得关注的治理主张，不是已生效的行业规则。要让分级安全标准真正约束各家公司，至少需要解决两个问题：如何用可独立核验、可跨实验室比较的指标判定模型跨过了哪道门槛，以及由谁核查防护是否达标。OpenAI 的文章尚未回答这两个问题。</description>
+    </item>
     <item>
       <title>[P1] ChatGPT 6.2 Astra 用 20 分钟找到 1808 年五大湖素描册的作者线索</title>
       <link>https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/</link>
@@ -16,6 +178,24 @@
 简评：这个案例展示了 AI 在历史研究中的一个具体用处：把不同学科文献中原本不易相遇的线索联系起来，让研究者找到可核验的一手史料。汉弗莱斯仍需查阅日记并撰写成果；一次成功归属不足以证明模型能稳定完成同类任务，也不能外推为高层次的历史阐释能力。</description>
     </item>
     <item>
+      <title>[P1] Sam Altman：很难再对 AI 的未来四年作出类似预测</title>
+      <link>https://x.com/sama/status/2127482054468386835</link>
+      <guid isPermaLink="false">ai-news-511</guid>
+      <pubDate>Mon, 30 Nov 2026 19:17:03 +0000</pubDate>
+      <description>Sam Altman 引用自己对 AI 从对话助手发展到自主执行任务、再到发现新知识的预测，坦言不知道如何对接下来的四年作出类似判断。
+核心看点：早先的预测描绘了三个阶段：对话答疑和提供建议、自主执行任务、自主发现新知识。；这次发帖没有给出新的能力预测、产品计划或时间表。
+简评：值得关注的是 Altman 对预测不确定性的公开表态。引文描述的是他此前设想的能力演进顺序，并未断言这些能力将在未来四年内实现。</description>
+    </item>
+    <item>
+      <title>[P1] ChatGPT 发布四周年：Sam Altman 呼吁为 AI 发展设限，确保人类保有控制权</title>
+      <link>https://x.com/sama/status/2127481816756216165</link>
+      <guid isPermaLink="false">ai-news-512</guid>
+      <pubDate>Mon, 30 Nov 2026 19:16:06 +0000</pubDate>
+      <description>Sam Altman 回顾了 ChatGPT 自早期预览版发布以来的进步，并表示对未来四年仍有期待，但认为需要设置一些限制，确保人类继续掌握控制权。
+核心看点：Altman 在 X 上转引了四年前宣布推出 ChatGPT 的原帖。；他认为 AI 已远超当初的预览版，并为社会带来了实际价值。；他对未来四年更为谨慎，但没有说明具体应设置哪些限制。
+简评：这条帖子的看点不只是四周年回顾，而是 Altman 把人类能否继续掌握控制权列为 AI 进一步发展的条件。这是值得关注的公开表态，但帖子没有公布具体治理措施、产品更新或发布计划。</description>
+    </item>
+    <item>
       <title>[P1] OpenAI 反诉苹果，指控其通过前员工获取商业秘密</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit</link>
       <guid isPermaLink="false">ai-news-457</guid>
@@ -23,6 +203,15 @@
       <description>继苹果指控前工程师将商业秘密带到 OpenAI、用于推进其首款 AI 硬件后，OpenAI 在加州提起反诉，指控苹果通过一名前 OpenAI 员工获取机密信息并妨碍竞争。
 核心看点：OpenAI 指控苹果通过一名前 OpenAI 员工获取机密信息。；OpenAI 还指控苹果以威胁和胁迫破坏供应商关系，并以不公平的用工政策阻碍员工跳槽。；苹果此前指控，加入 OpenAI 的前苹果工程师窃取了商业秘密，用于推进 OpenAI 的首款 AI 硬件。
 简评：这起纠纷值得关注，因为苹果将商业秘密指控与 OpenAI 的首款 AI 硬件计划联系起来，而 OpenAI 的反诉又将争议扩大到人才流动和供应商关系。报道未提供法院认定，也未披露硬件规格或发布时间。</description>
+    </item>
+    <item>
+      <title>[P1] Sam Altman 提议为超级智能超越人类的程度设定上限</title>
+      <link>https://x.com/sama/status/2127475421830852976</link>
+      <guid isPermaLink="false">ai-news-513</guid>
+      <pubDate>Mon, 30 Nov 2026 18:50:41 +0000</pubDate>
+      <description>Sam Altman 主张限制超级智能超越人类的程度，以确保人类保有控制权；随着安全措施更可信、人类能力提升，上限可逐步放宽。
+核心看点：Altman 认为，远超人类理解范围的 AI 系统也可能超出人类的控制范围。；短期内，系统是否可被有效监测、能否实现对齐，将制约 AI 的发展。；长期来看，社会需要决定能接受 AI 比人类聪明多少。
+简评：这是一项关于如何维持人类控制权的原则性提议，不是已宣布的政策。帖文没有说明如何衡量 AI 与人类的能力差距，也未提出由谁设定上限、依据什么证据放宽上限。</description>
     </item>
     <item>
       <title>[P1] OpenAI：人类必须掌握未来，超级智能应受到约束</title>
@@ -86,195 +275,6 @@
       <description>Anthropic 将下一代模型的预训练从 11 月推迟至次年 1 月，以加强模型权重保护、改善对齐；CEO Dario Amodei 提议为利用新模型加速下一代研发设立 60 至 90 天等待期。
 核心看点：Amodei 表示，延期并非由特定安全事件触发，小规模内部研发也未暂停。；逾 100 名原本从事强化学习（RL）、预训练和推理的技术员工转向对齐、安全、监控和防护项目。；Amodei 建议由有资质的政府机构监督：模型达到特定能力门槛但安全措施未同步跟上时，应叫停训练或部署；他还建议引入强制测试和驻场评估。；为防范完全递归自我改进（RSI），Amodei 提议在用能力显著提升的模型加速下一代研发前等待 60 至 90 天，而 Anthropic 自身的试验仅等待 14 天。；独立评估机构 METR 称，Anthropic 过去一年的能力提升速度接近翻倍，加速主要来自使用自家 AI；Anthropic 以商业敏感为由隐去了 METR 认为重要的大部分证据。
 简评：这次调整推迟的是预训练启动，并非已公布的模型发布日期。至少六周的延期和百余名技术人员转岗表明，Anthropic 已为加强安全投入调整研发排期，但其 14 天内部试验与 CEO 倡议的 60 至 90 天法定等待期仍有明显差距。报道还指出，公司此前反对加州 SB 1047 中较广泛的事前执法权，因此应区分 CEO 的公开倡议、公司实际执行的措施和游说立场。</description>
-    </item>
-    <item>
-      <title>[P1] 技嘉称涉沪报道的 Nvidia GB300 样机最初交付马来西亚，后续流向不明</title>
-      <link>https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/</link>
-      <guid isPermaLink="false">ai-news-465</guid>
-      <pubDate>Mon, 30 Nov 2026 15:45:19 +0000</pubDate>
-      <description>技嘉称，出货记录显示一台 Nvidia GB300 样机于 2025 年底交付马来西亚客户，但公司尚不清楚设备如何进入中国。
-核心看点：技嘉表示，出货前已取得所需出口许可，并已联系该客户核实情况；若确认违反合同，将停止后续供货。；彭博社此前报道称，其查阅的融资文件列出上海同一数据中心的 Nvidia GB300 和 GB200 系统，两者均采用 Blackwell 架构。；马来西亚贸易部门正与海关核查 AI 芯片进口及可能的再出口是否合规；技嘉未披露客户身份。；据报道，在美国收紧出口管制之际，Nvidia 已暂停向马来西亚、新加坡、泰国和印度尼西亚交付服务器。
-简评：技嘉披露的记录只说明样机的首站交付，尚不能证明设备之后的流转路径，也不能据此认定违规。对 AI 基础设施采购而言，更直接的变化是 Nvidia 暂停向东南亚四国交付服务器；技嘉表示将协助受影响客户办理美国出口许可。</description>
-    </item>
-    <item>
-      <title>[P1] 苹果与美联社、BBC 等媒体达成授权协议，为 Siri AI 引入实时报道</title>
-      <link>https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc</link>
-      <guid isPermaLink="false">ai-news-466</guid>
-      <pubDate>Mon, 30 Nov 2026 15:15:41 +0000</pubDate>
-      <description>苹果宣布与多家新闻机构建立商业合作，Siri AI 可在回答中纳入获授权的历史和实时报道，以提供更准确、更新及时的网络信息。
-核心看点：合作方包括美联社、BBC、CNN、《大西洋月刊》和《华盛顿邮报》等新闻机构。；授权范围涵盖历史与实时报道，合作方也包括地方媒体。
-简评：这次产品迭代扩充的是 Siri AI 回答可用的新闻来源，并非发布新模型。实时报道有望改善时效性较强的问题的回答，但所给报道未说明上线范围、来源呈现方式，也未提供准确率改善的数据。</description>
-    </item>
-    <item>
-      <title>[P1] Anthropic CEO 再呼吁为前沿 AI 开发设立「限速」规则</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown</link>
-      <guid isPermaLink="false">ai-news-467</guid>
-      <pubDate>Mon, 30 Nov 2026 15:10:04 +0000</pubDate>
-      <description>Anthropic CEO Dario Amodei 建议立法限制用 AI 开发下一代模型的速度，并提出让 AI 公司等待 60 至 90 天，以防范递归自我改进风险。
-核心看点：Amodei 所说的递归自我改进，是指 AI 在没有人类干预、过程也不为人类所理解的情况下，自主开发下一代模型。；Amodei 表示，当前 AI 尚不具备这种能力。；The Verge 指出，在 Amodei 再次呼吁放慢开发速度的同时，Anthropic 仍在稳步发布新的前沿模型。
-简评：这是一项针对未来风险的立法主张，不是已生效的监管规则，也不意味着 Anthropic 已调整模型发布节奏。报道摘录未交代 60 至 90 天等待期的触发条件和执行方式。</description>
-    </item>
-    <item>
-      <title>[P0] IBM 开放 Granite Docling V2：2B 与 500M 模型一步转换结构化文档</title>
-      <link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
-      <guid isPermaLink="false">ai-news-468</guid>
-      <pubDate>Mon, 30 Nov 2026 15:10:01 +0000</pubDate>
-      <description>IBM 以 Apache 2.0 开放两款视觉语言模型，可将整页文档转为保留版式和阅读顺序的结构化数据；据官方测试，500M 版单 GPU 吞吐量为每秒 18.49 页。
-核心看点：据 IBM 报告，2B 版在十项文档转换基准中准确率最高，面向密集排版、小字号、复杂表格和公式等场景。；500M 版准确率接近 2B 版，速度快于上一代 Granite Docling 258M，并仅对难读页面做更细致的处理。；两款模型均输出开放格式 DocLang，保留元素类型、页面位置和阅读顺序，也可按需仅提取表格、公式或文本。；DocLang 可通过 Docling 转为 Markdown、HTML 或 JSON；模型支持 Transformers、vLLM 和 Apple 芯片上的 MLX-VLM。
-简评：这次发布的价值不只是识别文字，而是把表格、公式和阅读顺序一并保留下来，减少搜索、RAG 和 Agent 在文档入库时丢失结构信息。2B 版更适合优先考虑准确率的任务，500M 版更适合批量转换；每秒 18.49 页是官方单 GPU 测试结果，不宜直接视为生产环境吞吐量。</description>
-    </item>
-    <item>
-      <title>[P1] 苹果与多家新闻机构达成合作，为 Siri AI 提供更新的资讯</title>
-      <link>https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/</link>
-      <guid isPermaLink="false">ai-news-469</guid>
-      <pubDate>Mon, 30 Nov 2026 15:05:53 +0000</pubDate>
-      <description>苹果将把美联社、BBC、CNN 等媒体的报道纳入 Siri AI 的知识来源，让它在回答问题时提供更新的资讯和来源链接。
-核心看点：首批合作方包括美联社、《大西洋月刊》、BBC、《卫报》《华盛顿邮报》，也有《亚利桑那共和报》等地方媒体。；苹果表示将逐步增加合作媒体，但未披露协议条款；据 The Information 援引消息人士报道，合作媒体从一个收入池获得报酬。；此次合作基于 9 月推出的 Apple Intelligence 版 Siri；该版本支持更自然的对话，可理解用户的个人情境和屏幕内容，并在回答信息类问题时附上来源链接。
-简评：这次更新扩大的是 Siri AI 的信息来源，并非发布新模型。国际和地方媒体的加入有望让 Siri 更好地回答时事和地方新闻问题。在多家 AI 企业因使用新闻内容面临版权诉讼的背景下，苹果选择与媒体直接合作，但报道未说明内容接入方式或报道更新频率。</description>
-    </item>
-    <item>
-      <title>[P1] 黄仁勋宣布英伟达将加强 AI 芯片出口管制合规，增设三个高管岗位</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance</link>
-      <guid isPermaLink="false">ai-news-470</guid>
-      <pubDate>Mon, 30 Nov 2026 15:03:11 +0000</pubDate>
-      <description>英伟达计划强化合规、培训和运营流程，并增设三个高管岗位，以防止受禁运国家获得其最先进的 AI 芯片。
-核心看点：新增首席合规官、首席安全官和全球情报与国家安全副总裁三个岗位。；首席合规官将同时向 CEO 和董事会汇报，另外两个岗位直接向 CEO 汇报。
-简评：首席合规官直接向董事会汇报，意味着董事会将获得一条直接了解出口合规情况的渠道。不过，报道摘录未披露芯片分销流程将如何调整，也无法据此判断新措施能否有效减少违规转售。</description>
-    </item>
-    <item>
-      <title>[P1] Google 新增训练数据设置：保留搜索服务记录也可退出生成式 AI 训练</title>
-      <link>https://blog.google/products-and-platforms/products/search/search-services-history-controls/</link>
-      <guid isPermaLink="false">ai-news-471</guid>
-      <pubDate>Mon, 30 Nov 2026 15:00:00 +0000</pubDate>
-      <description>Google 将在未来几个月内面向全球逐步推出新设置，用户可保留搜索服务历史记录，同时选择不将今后在搜索、地图和购物等服务中的活动用于训练生成式 AI 模型。
-核心看点：无需关闭搜索服务历史记录，即可选择不将未来活动用于生成式 AI 模型训练。；设置涵盖 Google 搜索、地图和购物等服务。；用户可在「搜索服务历史记录」页面查看和管理该设置。
-简评：这次更新将是否保留活动记录与是否允许这些活动用于模型训练分开，让用户可以独立选择。公告明确提到的是未来活动，未说明此前的数据会如何处理。</description>
-    </item>
-    <item>
-      <title>[P1] Caelus Space 获 300 万美元融资，用 AI 分析卫星影像预警建筑与桥梁风险</title>
-      <link>https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/</link>
-      <guid isPermaLink="false">ai-news-473</guid>
-      <pubDate>Mon, 30 Nov 2026 14:23:06 +0000</pubDate>
-      <description>Caelus Space 获得 300 万美元种子前融资，其 AI 产品利用卫星影像识别地面和建筑的微小位移，帮助保险公司和基建运营商筛查结构风险。
-核心看点：Caelus Space 称其位移测量精度可达 2 毫米，并结合自有岩土失效模式数据库判断异常位移是否构成结构风险。；公司称，回溯分析显示其模型本可在佛州 Surfside 公寓倒塌一年多前识别不稳定迹象，但这并非事前预警实绩。；据联合创始人透露，公司已有 3 家付费客户，包括一家大型保险公司和一家再保险公司。；公司目前使用每 6 天采集一次的卫星数据，计划部署自有卫星，以每天多次获取更清晰的影像。
-简评：这项技术的近期价值在于帮助保险公司和基建运营商从大量资产中筛出需要优先现场检查的对象。2 毫米是公司报告的位移测量精度，并不代表倒塌预测的准确率。现有案例来自事后分析，能否在实际部署中提前预警，还需看前瞻性验证中的预警提前量、误报率和漏报率。</description>
-    </item>
-    <item>
-      <title>[P1] CPU 初创公司 Nuvacore 获超 2 亿美元 A 轮融资，押注 AI Agent 带动需求</title>
-      <link>https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/</link>
-      <guid isPermaLink="false">ai-news-474</guid>
-      <pubDate>Mon, 30 Nov 2026 14:11:43 +0000</pubDate>
-      <description>Coatue 领投 Nuvacore 超 2 亿美元 A 轮融资，公司估值超过 22 亿美元，计划为 AI Agent 等工作负载打造高能效通用 CPU。
-核心看点：Nuvacore 由前苹果工程师联合创立，成立仅八个月，芯片设计仍处于早期阶段，目标是在未来几年推出首款产品。；Arm 是战略投资者；Coatue 联合创始人 Thomas Laffont 加入公司董事会。；AI Agent 的网页搜索、代码执行等任务正在带动 CPU 需求，这是 Nuvacore 选择通用 CPU 而非专用推理芯片的背景。
-简评：这笔融资反映出投资者开始关注模型推理之外的 Agent 工作负载。网页搜索和代码执行可以增加 CPU 需求，但这并不意味着模型推理会大规模从 GPU 转向 CPU。CEO 关于 CPU 需求最终可能超过 GPU 的说法仍是预测，报道也未披露首款芯片的性能或能效数据。</description>
-    </item>
-    <item>
-      <title>[P1] NVIDIA 开源 AutoFA：从评测分数追查模型为何失败</title>
-      <link>https://huggingface.co/blog/nvidia/autofa</link>
-      <guid isPermaLink="false">ai-news-475</guid>
-      <pubDate>Mon, 30 Nov 2026 13:56:10 +0000</pubDate>
-      <description>AutoFA 结合固定分类与迭代式失败发现；在四项视觉基准逐项运行时，它从 4,110 次失败中识别出 31 种达到质量标准的失败模式，单轮 Agent 基线仅识别出 1 种。
-核心看点：自上而下的分析引用运行轨迹和评分结果，将失败归因于模型、评测框架或任务与评分器，并通过第二轮复核确认、修订或撤回归因。；自下而上的分析由 Agent 提出失败机制假设并生成可复用的 Python 检测器，再检验覆盖率、精确率以及检出的样本是否确实表现出所称行为。；在 BabyVision 上，原本占失败案例 89% 的宽泛观察错误类别被进一步拆解，其中布局或结构误读占 43%，对象或属性误读占 31%，数量误读占 11%。；在 CharXiv 上，21% 的失败涉及模型在已有证据不支持时仍按题型惯例作答，另有 11% 的失败被归因于参考答案错误。；合并四项基准运行时，两种方法的三项指标几何均值同为 0.75；AutoFA 的行为吻合率更高（88% 对 75%），但覆盖率更低（53% 对 63%）。
-简评：AutoFA 的价值在于区分该改模型还是该改评测：按题型惯例强行作答，可以用包含“无答案”或“无法判断”的训练样本针对性改善；参考答案错误则应修正基准。逐项运行的结果显示，迭代分析能找到更多具体的失败模式，但合并运行并未提高综合指标，且行为吻合率来自 LLM 裁判抽样复核。这些标签适合用来确定排查优先级，不宜直接当作已证实的根因。</description>
-    </item>
-    <item>
-      <title>[P1] AWS Quick 推出 AI 原生文档、表格和演示工具，挑战微软与谷歌</title>
-      <link>https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/</link>
-      <guid isPermaLink="false">ai-news-476</guid>
-      <pubDate>Mon, 30 Nov 2026 13:47:50 +0000</pubDate>
-      <description>AWS 为 Quick 新增 Docs、Sheets 和 Slides，支持 AI Agent 在云端文件内直接协作；Docs 将于 2026 年 12 月开启预览，其余两款将于 2027 年 1 月跟进。
-核心看点：AI Agent 可直接更新内容、发表评论、回复反馈并留下修订记录；独立光标会显示 Agent 正在编辑的位置。；员工可将项目、对话和历史决策等个人上下文带入文件；Agent 也可根据新邮件、评论等信息建议修改草稿。；AWS Quick 起价为每用户每月 20 美元。
-简评：AWS Quick 此前已集成 Word、Excel、PowerPoint 和 Outlook，此次则提供自有办公工具，与微软和谷歌展开更直接的竞争。区别在于，Agent 不只是生成初稿，也能在共享文件中参与编辑和反馈，并让协作者看见修改发生在哪里。三款工具仍将分批进入预览，报道未给出正式上线时间。</description>
-    </item>
-    <item>
-      <title>[P1] AWS 推出三款 AI 办公应用，挑战 Microsoft 365 和 Google Workspace</title>
-      <link>https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides</link>
-      <guid isPermaLink="false">ai-news-477</guid>
-      <pubDate>Mon, 30 Nov 2026 13:14:30 +0000</pubDate>
-      <description>AWS 在企业工作空间 AWS Quick 中推出 Quick Docs、Quick Sheets 和 Quick Slides，支持员工与 AI Agent 在云端协作，并接入实时数据。
-核心看点：三款应用分别面向文档、电子表格和演示文稿。；AWS 表示，新应用从设计之初就考虑了人与 Agent 的协作，而不是在传统办公软件上追加 AI 功能。；新应用支持连接实时数据源。
-简评：AWS 将竞争焦点放在 Agent 如何参与日常办公，而不只是能否生成内容。实时数据连接是值得关注的设计，但报道节选未说明 Agent 能执行哪些操作、企业如何管理权限，也未披露定价或开放范围。</description>
-    </item>
-    <item>
-      <title>[P0] 字节跳动发布 Seed Audio 1.5：支持视频参考与分轨输出，单次最长生成 6 分钟</title>
-      <link>https://mp.weixin.qq.com/s?__biz=MzkzMDY5MzYxNg==&amp;mid=2247494880&amp;idx=1&amp;sn=122dbb1505df4bcdbdfc6aae371c3982</link>
-      <guid isPermaLink="false">ai-news-478</guid>
-      <pubDate>Mon, 30 Nov 2026 12:33:00 +0000</pubDate>
-      <description>Seed Audio 1.5 支持组合文本、音频和视频参考生成音频，可按角色或声音类别分轨，并支持 30 多个语种的视频翻配。模型已上线即梦和剪映，火山引擎 API 计划于发布当周上线。
-核心看点：新增视频参考，可结合画面、文本和最多 6 段参考音频生成与画面匹配的对白、音效和音乐。；支持 30 多个语种的视频翻配，可沿用原视频的说话时段，并尽量保留说话人的音色和情绪。；分轨支持按指令提取单个角色、特定音效或多类声音的组合，不限于预设类别。；单次生成上限从约 2 分钟延长至 6 分钟，时间戳控制从对白扩展到音乐、音效和环境声。；官方主观评测显示，纯人声分轨可用率超过 96%，四类时间戳控制任务的可用率均超过 85%。
-简评：这次升级的关键不只是生成更长的音频，而是让成品更容易进入后期流程：视频参考可减少手动描述画面和对齐声画的工作，分轨则让制作人员能单独调整对白、音效和环境声。不过，文中的可用率来自官方主观评测；官方也指出，复杂长音频仍可能漏掉部分指令，分轨仍可能串音，复杂时间戳的精度也有待提高。</description>
-    </item>
-    <item>
-      <title>[P1] Arm 展示端侧离线实时语音翻译，单核 CPU 可运行实时语音合成</title>
-      <link>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</link>
-      <guid isPermaLink="false">ai-news-479</guid>
-      <pubDate>Mon, 30 Nov 2026 11:16:32 +0000</pubDate>
-      <description>Arm 将语音检测、识别、翻译和合成模型串联成离线翻译应用，其中 2-bit 量化的 Hy-MT2 1.8B 据文中介绍仅需约 600 MB 内存。
-核心看点：离线翻译流水线使用 Silero VAD 检测语音、Parakeet TDT 0.6B 转写、Hy-MT2 1.8B 翻译，再由 Qwen3-TTS 或 Phonon-31M 合成语音。；Parakeet TDT 0.6B 支持 25 种欧洲语言并可自动识别输入语言；Hy-MT2 1.8B 支持 33 种语言的互译，但这不等于整条语音流水线覆盖 33 种语言。；据文中数据，Qwen3-TTS 0.6B Custom Voice 在 Galaxy S26 上借助单核 Arm CPU 和 SME2 加速达到约 240 ms 延迟。；Phonon-31M 在 Raspberry Pi 5 上以单核 Arm CPU 实现约 128 ms 延迟，语音生成速度为实时播放的 2.5 倍。；Arm AI Portal 和 Arm 的 Hugging Face 空间提供数百个针对 Arm 优化的模型；演示还把大部分翻译组件复用到离线电子书阅读器中。
-简评：这篇文章的看点不是新模型发布，而是展示如何把多个专用模型组合成断网可用的应用。2-bit 量化降低了翻译模型的内存门槛，但文中的毫秒级数字只衡量语音合成，不能视为端到端翻译延迟。评估实际部署时，还需在目标设备上验证整条流水线的延迟、语言覆盖和翻译质量。</description>
-    </item>
-    <item>
-      <title>[P0] Qwen 发布全双工实时语音模型 Qwen-Audio-3.1-Live，已开放试用</title>
-      <link>https://x.com/Alibaba_Qwen/status/2127335657353969688</link>
-      <guid isPermaLink="false">ai-news-480</guid>
-      <pubDate>Mon, 30 Nov 2026 09:35:19 +0000</pubDate>
-      <description>Qwen-Audio-3.1-Live 可在接收用户语音的同时生成回应、推理并调用工具，支持接入自定义后端模型和业务 Agent，现可在 QwenCloud 试用。
-核心看点：交错双流架构将用户音频与助手状态对齐到同一时间轴，让模型同时学习说什么和何时开口。；模型可根据新到的音频纠正对插话和停顿的误判，并跟进用户刚提到的细节。；持续接收语音时，模型可同步进行口译、跟读或语音调整，推理与工具调用无需暂停。；实时任务框架整合语音、后端模型或自定义 Agent、工具、上下文和任务管理，使对话与任务执行并行。
-简评：这次发布的关键是，用户不必等助手完成工具调用才能继续说话。对客服和车载助手而言，这意味着用户可以在任务执行过程中补充信息。公告未披露端到端延迟、打断处理准确率或定价，实际体验仍需通过试用验证。</description>
-    </item>
-    <item>
-      <title>[P1] 百度百舸优化具身智能数据管线：Ego 视频位姿恢复的 GPU 用时下降约 43%</title>
-      <link>https://www.qbitai.com/2026/11/513919.html</link>
-      <guid isPermaLink="false">ai-news-481</guid>
-      <pubDate>Mon, 30 Nov 2026 08:52:41 +0000</pubDate>
-      <description>据百度披露，百舸将 MegaSaM 处理每小时 Ego 视频所需的算力从 11.36 降至 6.48 GPU 小时，并在特定 8 卡测试中将 π₀.₅ 的单轮训练时间从 61.4 分钟缩短至 26 分钟。
-核心看点：在 10 段 EgoLife 视频的测试中，MegaSaM 的单位视频 GPU 用时下降约 43%；百度另报告 Droid-W 的 GPU 用时下降 31%。；位姿恢复管线通过限制 CPU 线程数、预取数据和缓存中间结果，减少资源争用、GPU 等待和重复计算。；在单机 8 卡、无 NVLink 的 LIBERO 测试中，优化后的 π₀.₅ 训练吞吐达到基线的 2.36 倍；另一次 1000 步对照测试中，平均训练损失仅相差 0.0001。；百舸用 Lance 宽表分别保存原始视频、标注和评分，并记录处理版本，使团队更新模型或标注方法时只需重跑受影响的步骤。；百度称其已为 70 多家具身智能产业链企业提供全栈 AI 基础设施服务。
-简评：这篇报道的实质是两项工程改进：降低每小时视频的处理成本，以及让多轮实验复用已有数据产物。前者节省单次处理的算力，后者减少迭代时需要重做的工作。文中的加速数据来自百度披露的特定样本和硬件配置；训练损失接近也不等于机器人在真实任务中的成功率不变。</description>
-    </item>
-    <item>
-      <title>[P1] 百川 Baichuan-M4 接入山东省医疗 AI 平台，成为循证底座模型</title>
-      <link>https://www.qbitai.com/2026/11/513915.html</link>
-      <guid isPermaLink="false">ai-news-482</guid>
-      <pubDate>Mon, 30 Nov 2026 08:37:57 +0000</pubDate>
-      <description>百川智能与国家超算济南中心达成战略合作，将 Baichuan-M4 私有化部署至山东省医疗健康人工智能服务平台，供省内医疗机构及生态伙伴按需调用。
-核心看点：Baichuan-M4 已在济南超算专属算力环境中完成部署，通过省级平台提供医学理解、临床推理和循证溯源能力。；百川智能计划同步接入“百小医”医疗智能体和医生端智能工作站，在辅助诊疗、病历质控、基层分级诊疗、慢病管理及医学科研等场景开展示范。；据百川智能供稿，Baichuan-M4 在济南超算与山东大学等联合研发的 MedEvidence Bench 上，医学证据追溯总分排名第一。
-简评：这次合作的实质是把现有模型接入省级公共服务平台，而非发布新模型或向公众开放访问。统一入口有望减少基层机构重复部署的成本，但循证评测排名不能替代临床验证；报道未披露实际接入机构数量、使用规模或临床应用成效。</description>
-    </item>
-    <item>
-      <title>[P1] Netomi 用 OpenAI 模型实时调整企业网站和 App 的用户体验</title>
-      <link>https://openai.com/business/customer-stories/netomi-2026</link>
-      <guid isPermaLink="false">ai-news-483</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-      <description>Netomi 的 ADX Studio 将事件流、图结构世界模型和预先推理相结合，根据访客行为、库存变化和品牌规则实时调整内容、优惠与页面布局。
-核心看点：流式 Agent 架构持续跟踪页面元素及用户交互，不必等访客主动发起对话才调整体验。；图结构世界模型把商品、内容素材、策略和可执行操作表示为节点，可覆盖数百万节点和数千万条连接。；系统在访客到来前用 OpenAI 模型推理并存储结论，访问期间复用这些结论，把实时推理集中在发生变化的信息上。；Cortex 支持用自然语言分析表现和请求调整；Experience Simulator 可在上线前用合成受众测试变更。；ADX Studio 使用 GPT‑Live 支持语音交互，并借助 OpenAI Intelligent UI 在页面内呈现可操作的选项。
-简评：这篇客户案例的工程看点是把可复用的推理前置：先梳理商品、素材和规则之间的关系，再根据现场变化决定是否需要进一步推理。这为低延迟的网页 Agent 提供了一种设计思路，但文章未披露实际延迟、单次访问成本或转化率数据，尚无法判断规模化部署的实际收益。</description>
-    </item>
-    <item>
-      <title>[P1] 中国 AIoT 产业年会发布工业 Agent 分级白皮书，提出五级授权框架</title>
-      <link>https://www.qbitai.com/2026/11/513878.html</link>
-      <guid isPermaLink="false">ai-news-484</guid>
-      <pubDate>Mon, 30 Nov 2026 07:57:12 +0000</pubDate>
-      <description>2027 中国 AIoT 产业年会发布产业图谱和工业 Agent 分级白皮书，并分享工厂、楼宇和家庭场景的部署实践。
-核心看点：智次方研究院发布《2027中国AIoT产业全景图谱》，梳理连接与感知、算力与模型、智能终端及行业应用。；研华科技与智次方·物联网智库联合发布白皮书，提出从数据看板、智能建议到执行协同、流程自主和意图驱动的 L1 至 L5 分级，以风险和实测可靠度作为授权依据。；研华介绍了 IWS-WISE 工业智能站在昆山智能工厂的应用，覆盖能源管理、视觉安全和 SMT 运维。；达实智能在楼宇中部署了由 1 个超级 Agent 和 15 个场景 Agent 组成的应用框架，面向办公、物业和能碳管理。
-简评：这篇会议报道最值得关注的是工业 Agent 的授权边界：系统能给出建议，并不意味着它已适合接管现场流程。白皮书把任务风险和实测可靠度纳入授权判断，为企业决定何时从辅助决策过渡到规则内自主执行提供了框架。文中列出了部署案例，但未披露量化成效或跨场景验证数据，因此还不能据此判断框架的普适性或部署收益。</description>
-    </item>
-    <item>
-      <title>[P1] 天翼云与无问芯穹合资公司翼芯智能揭牌，聚焦国产芯片推理优化</title>
-      <link>https://www.qbitai.com/2026/11/513872.html</link>
-      <guid isPermaLink="false">ai-news-485</guid>
-      <pubDate>Mon, 30 Nov 2026 07:03:30 +0000</pubDate>
-      <description>天翼云与无问芯穹成立翼芯智能，计划开发面向国产芯片的高性能推理引擎，并适配 DeepSeek、GLM、Kimi、千问等模型。
-核心看点：翼芯智能于 11 月 26 日正式揭牌，双方此前已签署战略合作协议。；合资公司计划结合天翼云的算力资源和 Token 运营体系，以及无问芯穹的异构芯片适配与推理优化能力。；服务重点包括政务信创、金融私有化部署和智算中心 Token 服务，并计划将芯片适配、性能调优、版本迭代和运维保障标准化。
-简评：这次揭牌的实质是把双方的战略合作落实到合资实体，尝试将逐项目的适配与调优沉淀为可复用的推理引擎能力。稿件由天翼云提供，未披露具体芯片型号、吞吐或成本实测数据，也未公布引擎上线时间，因此目前尚无法判断实际性能和成本收益。</description>
-    </item>
-    <item>
-      <title>[P0] 物原科技发布 TensorOrbit：从图像生成机器人训练环境，支持虚拟试错后真机验证</title>
-      <link>https://www.qbitai.com/2026/11/513865.html</link>
-      <guid isPermaLink="false">ai-news-486</guid>
-      <pubDate>Mon, 30 Nov 2026 06:34:16 +0000</pubDate>
-      <description>物原科技发布物理世界模拟器 TensorOrbit，在单个案例中用 10 秒将桌面照片转为交互环境，并演示了机器人控制程序在虚拟环境中迭代后直接上真机验证。
-核心看点：TensorOrbit 可从图像或第一视角视频构建交互环境，根据机器人动作预测物体运动和形变。物原科技称已转换 100 万个场景。；同一桌面场景的演示中，TensorOrbit 用 10 秒生成交互环境，GPT-6.2 Astra 在传统仿真器中重建用了 3 小时 42 分钟。；超过 100 个 GPT-6.2 Astra Agent 并行探索，形成覆盖 30 项任务的技能，包括刚体移动、铰接机构操作和柔性物体处理。技能迭代的物理反馈来自 TensorOrbit，真机用于验证。；在物原科技组织的四组盲评中，评审参照真实录像判断预测效果，TensorOrbit 的偏好得分为 72.6% 至 92.3%。该分数不等于真机任务成功率。
-简评：关键进展不是生成更逼真的视频，而是让世界模型提供足以指导 Agent 修正控制程序的物理反馈，把部分试错从真机移到可并行的虚拟环境。报道给出了拉链操作的真机验证，但未披露完整的逐任务成功率和失败案例，因此还不能判断这套方法能在多大范围内替代传统仿真或真机迭代。</description>
     </item>
   </channel>
 </rss>
