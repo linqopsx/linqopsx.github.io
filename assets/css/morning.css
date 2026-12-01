@@ -2158,8 +2158,144 @@
 @media (prefers-reduced-transparency: reduce) {
   .morning-site {
     --ios-glass-bg: rgba(255, 255, 255, 0.96);
+    --ios-glass-border: rgba(0, 0, 0, 0.16);
   }
   [data-bs-theme="dark"] .morning-site {
     --ios-glass-bg: rgba(24, 26, 32, 0.96);
+    --ios-glass-border: rgba(255, 255, 255, 0.24);
+  }
+  .morning-navigation,
+  .morning-topbar-actions,
+  .morning-site .pagination,
+  .ios-mobile-tabbar {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+}
+
+/* ==========================================================================
+   LEC-UI Full HIG Audit Refinements
+   1. Scroll Edge Feathering under Floating Glass Topbar
+   2. Concentric Corner Alignment + 68ch Reading Measure + Optical Tracking
+   3. Dark Mode Image Glare Protection
+   4. Complete Increased-Contrast (@media prefers-contrast: more)
+   5. Clean Print Stylesheet (@media print)
+   ========================================================================== */
+
+/* 1. Scroll Edge Feathering (replaces hard edge under sticky floating chrome) */
+.morning-site:not(.morning-home) #topbar-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 -18px 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    var(--ios-canvas) 0%,
+    color-mix(in srgb, var(--ios-canvas) 82%, transparent) 58%,
+    transparent 100%
+  );
+}
+
+/* 2. Concentric Corners & Optical Typography */
+.morning-post main > article > .content > :is(p, ul, ol, blockquote) {
+  max-width: 68ch;
+}
+
+.morning-post main > article > header h1,
+.morning-page main > article > h1 {
+  letter-spacing: -0.03em;
+}
+
+.morning-site div.highlighter-rouge {
+  border-radius: 12px;
+}
+
+.morning-site blockquote {
+  border-radius: 0 12px 12px 0;
+}
+
+.ios-row-thumb {
+  border-radius: 12px;
+}
+
+.ios-tag-pill,
+.poetize-tag-link small {
+  letter-spacing: 0.015em;
+}
+
+/* 3. Dark Mode Image Glare Softening */
+[data-bs-theme="dark"] .morning-post main .content img,
+[data-bs-theme="dark"] .morning-page main .content img {
+  filter: brightness(0.92) contrast(1.03);
+  transition: filter 0.2s var(--lec-ease-out);
+}
+
+[data-bs-theme="dark"] .morning-post main .content img:hover,
+[data-bs-theme="dark"] .morning-page main .content img:hover {
+  filter: none;
+}
+
+/* 4. Increased Contrast Accessibility Matrix */
+@media (prefers-contrast: more) {
+  .morning-site {
+    --ios-muted: #3a3a40;
+    --ios-faint: #4a4a52;
+    --ios-sep: rgba(0, 0, 0, 0.28);
+    --lec-border-strong: rgba(0, 0, 0, 0.45);
+    --ios-glass-border: rgba(0, 0, 0, 0.32);
+  }
+
+  [data-bs-theme="dark"] .morning-site {
+    --ios-muted: #c8c9d4;
+    --ios-faint: #b0b1be;
+    --ios-sep: rgba(255, 255, 255, 0.28);
+    --lec-border-strong: rgba(255, 255, 255, 0.45);
+    --ios-glass-border: rgba(255, 255, 255, 0.36);
+  }
+
+  .morning-site :focus-visible {
+    outline-width: 2.5px;
+    outline-offset: 2px;
+  }
+}
+
+/* 5. Clean Editorial Print Stylesheet */
+@media print {
+  .morning-site {
+    --ios-canvas: #ffffff;
+    --ios-surface: #ffffff;
+    --ios-ink: #000000;
+    --ios-text: #111111;
+    --ios-muted: #444444;
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+
+  .morning-site #topbar-wrapper,
+  .morning-site #panel-wrapper,
+  .morning-site .ios-mobile-tabbar,
+  .morning-site #back-to-top,
+  .morning-site #tail-wrapper,
+  .morning-site .poetize-hero-scrim,
+  .morning-site .poetize-waves,
+  .morning-site .poetize-scroll-down,
+  .morning-site .poetize-aside {
+    display: none !important;
+  }
+
+  .morning-post main > article,
+  .morning-page main > article {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .morning-site pre,
+  .morning-site blockquote,
+  .morning-site table tr,
+  .morning-site .ainews-card {
+    break-inside: avoid;
   }
 }

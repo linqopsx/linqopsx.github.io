@@ -592,7 +592,21 @@
   box-shadow: inset 0 0.5px 0 var(--lec-surface-highlight, transparent);
 }
 
+.ainews-commentary {
+  border-radius: 0 10px 10px 0;
+}
+
+.ainews-priority,
+.ainews-region-pill,
+.ainews-digest-badge {
+  letter-spacing: 0.015em;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .ainews-skeleton {
+    animation: none;
+  }
+
   .ainews-card:hover,
   .ainews-model-tab:active,
   .ainews-seg button:active,
@@ -601,5 +615,15 @@
   .ainews-clear-btn:active,
   .ainews-pager button:active {
     transform: none;
+  }
+}
+
+@media print {
+  .ainews-head-actions,
+  .ainews-model-tabs,
+  .ainews-filters,
+  .ainews-clear-btn,
+  .ainews-pager {
+    display: none !important;
   }
 }
