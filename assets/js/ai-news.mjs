@@ -301,7 +301,8 @@ if (root) {
     const tagLower = state.tag.toLowerCase();
     const filtered = state.staticArticles.filter(a => {
       if (state.source === 'x' && !isXArticle(a)) return false;
-      if (state.source === 'blog' && isXArticle(a)) return false;
+      if (state.source === 'official' && (isXArticle(a) || a.category !== 'official')) return false;
+      if (state.source === 'media' && (isXArticle(a) || a.category === 'official')) return false;
       if (state.region && a.region !== state.region) return false;
       if (state.priority && String(a.priority).toUpperCase() !== state.priority.toUpperCase()) return false;
       if (tagLower) {

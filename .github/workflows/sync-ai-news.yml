@@ -2,8 +2,8 @@ name: "Sync AI News"
 
 on:
   schedule:
-    # Every 4 hours (UTC)
-    - cron: "0 */4 * * *"
+    # Every 3 hours at :23 UTC (off-peak to avoid GitHub Actions :00 queue drops)
+    - cron: "23 */3 * * *"
   workflow_dispatch:
 
 permissions:

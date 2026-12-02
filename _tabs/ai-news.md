@@ -43,8 +43,9 @@ toc: false
     <div class="ainews-filter-row">
       <div class="ainews-seg" data-filter-source role="tablist" aria-label="来源筛选">
         <button type="button" class="is-active" data-val="">全部</button>
-        <button type="button" data-val="x">𝕏 动态</button>
-        <button type="button" data-val="blog">博客与媒体</button>
+        <button type="button" data-val="x">𝕏 高管与一线</button>
+        <button type="button" data-val="official">官方动态</button>
+        <button type="button" data-val="media">科技媒体</button>
       </div>
       <div class="ainews-seg" data-filter-region role="tablist" aria-label="地区筛选">
         <button type="button" class="is-active" data-val="">全部地区</button>
@@ -78,4 +79,4 @@ toc: false
 </section>
 
 <noscript>请启用 JavaScript 以加载 AI 前沿资讯列表。</noscript>
-<script type="module" src="{{ '/assets/js/ai-news.mjs' | relative_url }}?v=20261127c"></script>
+<script type="module" src="{{ '/assets/js/ai-news.mjs' | relative_url }}?v=20261202"></script>
