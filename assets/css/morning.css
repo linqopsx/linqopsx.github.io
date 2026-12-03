@@ -2489,3 +2489,93 @@
     transform: none;
   }
 }
+
+/* ==========================================================================
+   Cross-Document View Transitions & Navigation Loading Bar
+   ========================================================================== */
+
+@view-transition {
+  navigation: auto;
+}
+
+.morning-site #topbar-wrapper {
+  view-transition-name: lec-topbar;
+}
+
+.morning-site .ios-mobile-tabbar {
+  view-transition-name: lec-tabbar;
+}
+
+::view-transition-old(lec-topbar),
+::view-transition-new(lec-topbar),
+::view-transition-old(lec-tabbar),
+::view-transition-new(lec-tabbar) {
+  animation: none;
+}
+
+::view-transition-old(root) {
+  animation: lec-vt-out 0.14s cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+
+::view-transition-new(root) {
+  animation: lec-vt-in 0.22s cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+
+@keyframes lec-vt-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes lec-vt-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root) {
+    animation: lec-vt-out 0.12s ease both;
+  }
+  ::view-transition-new(root) {
+    animation: lec-vt-fade-in 0.12s ease both;
+  }
+}
+
+@keyframes lec-vt-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Top Navigation Progress Bar (for slow/cold network transitions) */
+.lec-nav-loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2.5px;
+  z-index: 95;
+  background: linear-gradient(90deg, var(--ios-blue), var(--ios-indigo));
+  box-shadow: 0 0 10px color-mix(in srgb, var(--ios-blue) 45%, transparent);
+  transform-origin: left center;
+  transform: scaleX(0);
+  opacity: 0;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.lec-nav-loader.is-active {
+  opacity: 1;
+  transform: scaleX(0.84);
+  transition: transform 2.4s cubic-bezier(0.12, 0.8, 0.2, 1), opacity 0.14s ease;
+}
+
+@media print {
+  .lec-nav-loader {
+    display: none !important;
+  }
+}

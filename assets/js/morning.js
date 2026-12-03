@@ -215,4 +215,75 @@
   if (topNav) {
     window.initLecSlider(topNav, 'a[aria-current="page"]', true);
   }
+
+  // Fallback Hover Prefetch (for browsers without Speculation Rules API)
+  const supportsSpeculation = typeof HTMLScriptElement !== 'undefined' && HTMLScriptElement.supports?.('speculationrules');
+  const saveData = navigator.connection?.saveData;
+  if (!supportsSpeculation && !saveData) {
+    const prefetched = new Set();
+    const prefetchLink = a => {
+      if (!a || !a.href || a.target === '_blank' || a.hasAttribute('download')) return;
+      let u;
+      try { u = new URL(a.href, location.origin); } catch { return; }
+      if (u.origin !== location.origin) return;
+      if (u.pathname === location.pathname && u.search === location.search) return;
+      if (u.pathname.startsWith('/admin/') || u.pathname.startsWith('/assets/')) return;
+      const key = u.pathname + u.search;
+      if (prefetched.has(key)) return;
+      prefetched.add(key);
+      const link = document.createElement('link');
+      link.rel = 'prefetch';
+      link.as = 'document';
+      link.href = u.href;
+      document.head.append(link);
+    };
+    let hoverTimer = null;
+    document.addEventListener('pointerover', e => {
+      const a = e.target.closest('a[href]');
+      if (!a) return;
+      clearTimeout(hoverTimer);
+      hoverTimer = setTimeout(() => prefetchLink(a), 80);
+    }, { passive: true });
+    document.addEventListener('pointerdown', e => {
+      const a = e.target.closest('a[href]');
+      if (a) prefetchLink(a);
+    }, { passive: true });
+    document.addEventListener('touchstart', e => {
+      const a = e.target.closest('a[href]');
+      if (a) prefetchLink(a);
+    }, { passive: true });
+  }
+
+  // Top Navigation Loading Bar (delayed 90ms to avoid flicker on instant cache/prerender hits)
+  let navLoader = null;
+  let navLoaderTimer = null;
+  const resetNavLoader = () => {
+    clearTimeout(navLoaderTimer);
+    if (navLoader) {
+      navLoader.classList.remove('is-active');
+      navLoader.style.transform = 'scaleX(0)';
+    }
+  };
+  document.addEventListener('click', e => {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest('a[href]');
+    if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+    let u;
+    try { u = new URL(a.href, location.origin); } catch { return; }
+    if (u.origin !== location.origin) return;
+    if (u.pathname === location.pathname && u.search === location.search) return;
+    if (u.pathname.startsWith('/admin/')) return;
+    if (!navLoader) {
+      navLoader = document.createElement('div');
+      navLoader.className = 'lec-nav-loader';
+      navLoader.setAttribute('aria-hidden', 'true');
+      document.body.append(navLoader);
+    }
+    resetNavLoader();
+    navLoaderTimer = setTimeout(() => {
+      navLoader.getBoundingClientRect();
+      navLoader.classList.add('is-active');
+    }, 90);
+  });
+  window.addEventListener('pageshow', resetNavLoader);
 })();
