@@ -5,7 +5,196 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 02:36:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:48:41 +0000</lastBuildDate>
+    <item>
+      <title>[P0] OpenAI 与 SpaceX 达成新协议，撤回对 Cursor 的模型断供计划</title>
+      <link>https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/</link>
+      <guid isPermaLink="false">ai-news-549</guid>
+      <pubDate>Thu, 03 Dec 2026 02:10:36 +0000</pubDate>
+      <description>Grok Build（原 Cursor）将继续提供 OpenAI 模型。OpenAI 还将向更多开发者和企业开放 Astra 模型。
+核心看点：OpenAI 原定于 11 月 12 日切断 Cursor 的模型访问权限，当天宣布延期，随后撤回计划。；OpenAI 表示，新协议加强了对模型及其输出使用方式的约束。
+简评：原定断供并未实际发生，Grok Build 用户因此可以继续使用已有的 OpenAI 模型。报道未给出 Astra 扩大开放的时间表或具体资格条件。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI 与 SpaceX 达成协议，Astra 将接入 Build（原 Cursor）</title>
+      <link>https://x.com/OpenAI/status/2128275305320399293</link>
+      <guid isPermaLink="false">ai-news-550</guid>
+      <pubDate>Wed, 02 Dec 2026 23:49:08 +0000</pubDate>
+      <description>OpenAI 宣布与 SpaceX 达成新协议，将包括 Astra 在内的 OpenAI 模型引入 AI 编程工具 Build。
+核心看点：OpenAI 点名确认 Astra 在此次接入范围内。；OpenAI 表示，双方取得的技术进展将支持其模型在 Build 中持续可用。
+简评：这项协议关系到开发者能否在日常编程流程中继续使用 OpenAI 模型。公告未披露 Astra 的上线时间、适用套餐或用量额度。</description>
+    </item>
+    <item>
+      <title>[P0] ChatGPT 将 Dots 纳入全球四档订阅，覆盖欧盟</title>
+      <link>https://x.com/sama/status/2128248766792618217</link>
+      <guid isPermaLink="false">ai-news-551</guid>
+      <pubDate>Wed, 02 Dec 2026 22:03:41 +0000</pubDate>
+      <description>OpenAI 开始向全球 Plus、Pro、Business 和 Enterprise 用户推送 Dots；Sam Altman 同时提到 ChatGPT 应用改版。
+核心看点：Dots 已纳入 Plus、Pro、Business 和 Enterprise 四档订阅，正在 ChatGPT 中逐步推送。；OpenAI 特别确认覆盖欧盟、英国、冰岛、挪威、瑞士和列支敦士登。；Sam Altman 提到 ChatGPT 应用改版，但未说明具体变化。
+简评：此次更新的重点是订阅权限和地区覆盖：Plus 用户也可使用 Dots，欧盟等市场明确纳入推送范围。公告未解释 Dots 的具体用途，也未给出推送完成时间。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI 扩大与 Salesforce 的合作，GPT-Live 将为 Slack Voice 提供支持</title>
+      <link>https://x.com/OpenAI/status/2128235894683648028</link>
+      <guid isPermaLink="false">ai-news-552</guid>
+      <pubDate>Wed, 02 Dec 2026 21:12:32 +0000</pubDate>
+      <description>增强版 Salesforce 插件将销售、营销和营收运营工作流接入 ChatGPT 与主动式 Agent dots，团队可在现有权限和审批流程内委派任务。
+核心看点：团队可将工作委派给 ChatGPT 和 dots，以更快回复客户并推进交易。；Salesforce 将向其所有开发人员和知识工作者提供 ChatGPT Enterprise 和 Codex。；GPT-Live 模型将为 Slack Voice 提供支持。；Salesforce 将以合作伙伴和客户的双重身份加入 OpenAI 的 Daybreak 计划，以加强产品安全。
+简评：这次合作的关键是，Agent 接入 Salesforce 业务流程后仍受现有权限和审批机制约束。公告同时披露了企业内部部署和 Slack 语音集成计划，但未说明插件的上线时间、开放范围或定价。</description>
+    </item>
+    <item>
+      <title>[P1] 桑德斯称 AI 构成国家紧急状况，呼吁美国国会立法暂停先进 AI 研发</title>
+      <link>https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</link>
+      <guid isPermaLink="false">ai-news-553</guid>
+      <pubDate>Wed, 02 Dec 2026 20:46:53 +0000</pubDate>
+      <description>美国参议员伯尼·桑德斯呼吁国会立法暂停先进 AI 研发并禁止开发超级智能。报道称，OpenAI 和 Anthropic 的核心高管也公开表示，AI 行业需要放慢脚步。
+核心看点：桑德斯在参议院演讲中批评国会未为先进 AI 的开发与部署设置基本保障，并表示将在未来几周与同僚推动立法。；他援引 Yoshua Bengio 和 Geoffrey Hinton 对先进 AI 可能给人类带来严重风险的警告。；据报道，Anthropic CEO Dario Amodei 与 OpenAI 的 Sam Altman、Greg Brockman 均公开表示行业需要放慢发展速度。
+简评：前沿 AI 实验室高管的公开表态与桑德斯的立法倡议都指向放缓研发。报道尚未交代拟议暂停措施的适用范围、期限或执行机制。中国等国也在推进 AI 研发，美国单方面暂停能否减缓全球研发仍不明确。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI 研究：企业用户每周前沿推理模型请求量增至 3.5 倍</title>
+      <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
+      <guid isPermaLink="false">ai-news-555</guid>
+      <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
+      <description>OpenAI 报告称，约七个月内，样本中每位活跃企业用户的周均前沿推理模型请求量增至期初的 3.5 倍，全部模型请求量则增至 1.4 倍。
+核心看点：研究回顾了 GPT‑5.5、GPT‑5.6 和 GPT‑6 发布前后的企业用户行为，重点统计区间为 4 月 20 日至 11 月 22 日。；工程和 IT 等技术岗位比行政和销售岗位更常使用大型推理模型；研究部门用户发给前沿模型的消息占比为企业用户平均水平的 1.18 倍。；在 19 个受研究部门中，GPT‑5.6 相较 GPT‑5.5 的 GDPval 得分提升幅度，与前沿模型请求占比的相对增幅呈正相关，相关系数为 0.34。
+简评：这是一份企业使用趋势与基准分析，并非新模型发布。前沿推理模型的人均请求量增长明显快于全部模型，表明在 OpenAI 的企业用户样本中，前沿模型不仅随整体用量增长，也获得了更大的请求份额。GDPval 表现提升与使用占比增长的相关性可为需求预测提供参考，但不能据此认定能力提升是用量增长的原因，也不宜将样本结果直接外推到整个市场。</description>
+    </item>
+    <item>
+      <title>[P1] Perplexity 披露拦截自主 AI Agent 攻击，目标是 Amazon Bedrock 账户</title>
+      <link>https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/</link>
+      <guid isPermaLink="false">ai-news-556</guid>
+      <pubDate>Wed, 02 Dec 2026 19:29:16 +0000</pubDate>
+      <description>据 Perplexity 的事后复盘，该公司在 11 月初挫败了一场试图接管其 Amazon Bedrock 账户的攻击，至少另有两家公司遭遇类似攻击。
+核心看点：攻击者试图获取能够调用前沿模型的账户权限。；Perplexity 发现了一台暴露在公网的攻击控制服务器，得以更完整地还原攻击过程。；报告未公开另外两家受攻击公司的名称，也未说明它们是否成功阻止了攻击。
+简评：这起事件中，AI Agent 被用于实施攻击，而能调用前沿模型的云账户本身也是攻击目标。公开复盘为理解自主 Agent 在真实入侵事件中的作用，以及模型访问权限面临的安全风险，提供了一个具体案例。</description>
+    </item>
+    <item>
+      <title>[P0] 谷歌发布 Gemini 4 Live，支持根据实时画面变化主动提醒</title>
+      <link>https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</link>
+      <guid isPermaLink="false">ai-news-557</guid>
+      <pubDate>Wed, 02 Dec 2026 19:01:43 +0000</pubDate>
+      <description>谷歌称新一代语音模型 Gemini 4 Live 的响应速度可达上一代的 3 倍，并正向开发者推出“主动视频”功能。
+核心看点：“主动视频”可分析实时摄像头画面或屏幕内容，在检测到变化时主动提醒用户。；无障碍服务 Aira 正在测试该功能，用于向盲人和低视力用户描述周围环境，并识别刚进入画面的物体。
+简评：主动视频让语音助手能在物体进入画面时发出提示，用户无需先提问。这一交互变化已经进入无障碍场景测试。报道摘要未提供响应速度的测试条件，也未说明功能的完整开放范围。</description>
+    </item>
+    <item>
+      <title>[P0] OpenAI 模型可通过 Amazon Bedrock 在客户自有数据中心运行</title>
+      <link>https://x.com/OpenAI/status/2128193948124619259</link>
+      <guid isPermaLink="false">ai-news-558</guid>
+      <pubDate>Wed, 02 Dec 2026 18:25:51 +0000</pubDate>
+      <description>客户现可借助 AWS AI Factories 在自有数据中心运行 OpenAI 模型，推理留在客户安全边界内，并沿用 AWS 区域中的 Amazon Bedrock API。
+核心看点：专用基础设施由 AWS 建设和运营，模型推理在客户安全边界内执行。；客户可以继续使用与 AWS 区域相同的 Amazon Bedrock API。；引用帖提及新模型 GPT-6.2 Cyber；OpenAI 称其网络安全能力有所提升，Token 使用更高效。；OpenAI 将为关键服务行业的网络安全用例提供最高 2500 万美元的 AWS 额度。
+简评：此次更新的重点是扩大部署选择：有本地推理要求的企业可以沿用现有 Bedrock API，无需自行建设和运营专用基础设施。帖文未列出支持本地部署的具体模型、价格或开通条件，也未明确 GPT-6.2 Cyber 是否包含在此次部署范围内。</description>
+    </item>
+    <item>
+      <title>[P1] Anthropic 追踪 Claude 用户：更有目的地使用 AI 与更高的幸福感相关</title>
+      <link>https://x.com/AnthropicAI/status/2128191064435802542</link>
+      <guid isPermaLink="false">ai-news-559</guid>
+      <pubDate>Wed, 02 Dec 2026 18:14:24 +0000</pubDate>
+      <description>Anthropic 调查约 2000 名 Claude 用户，并在半年后回访约 600 人。AI 使用量与幸福感的关联较弱，更有目的地使用 AI 的人往往报告更高的幸福感。
+核心看点：这项有偿观察性研究调查了生活满意度、自我感知的能力、人际关系和自我认识，并将问卷回答与 AI 使用数据对照。；半年内，参与者对自身能力的评价略有下降。18 至 24 岁组降幅最大，这一组使用 AI 的目的性也最低。
+简评：研究观察到的关联幅度有限，观察性设计只能支持相关性解读。年龄组的结果反映的是参与者对自身能力的评价。</description>
+    </item>
+    <item>
+      <title>[P1] Sonar CEO 谈 AI 软件工厂：关键系统仍需人工审查</title>
+      <link>https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/</link>
+      <guid isPermaLink="false">ai-news-560</guid>
+      <pubDate>Wed, 02 Dec 2026 17:02:00 +0000</pubDate>
+      <description>Sonar CEO Tariq Shaukat 认为，AI 降低了写代码的门槛，但验证生成代码能否融入大型代码库仍需工程判断，企业应按风险决定自动化程度。
+核心看点：Shaukat 举例称，Claude Code 对同一代码库运行三次，分别报告了 40、11 和 18 个问题。；增加复核 Agent 会消耗更多 token 和时间，复核结果也可能波动。；他建议把验收标准和验证步骤写入 Agent 的运行框架，并提供现有代码库的架构约束与上下文。；低风险模块可以全自动处理，关键模块需要更严格的验证，部分受监管代码必须由人审查。
+简评：这篇访谈讨论了 AI 编程从演示走向生产时的验证成本。三次扫描的案例展示了结果波动，单凭问题数量无法判断哪次扫描更准确。随着 Agent 承担更多编码工作，工程师的职责会更多转向定义需求、落实架构约束，以及确定哪些变更需要人工复核。</description>
+    </item>
+    <item>
+      <title>[P0] Allen AI 发布视觉网页 Agent MolmoWeb 2，开放 4B 至 27B 模型权重</title>
+      <link>https://huggingface.co/blog/allenai/molmoweb2</link>
+      <guid isPermaLink="false">ai-news-564</guid>
+      <pubDate>Wed, 02 Dec 2026 15:59:23 +0000</pubDate>
+      <description>MolmoWeb 2 开放三种规模的模型权重、训练数据和代码。经过强化学习，27B 版在复杂网页任务基准 Odysseys 上的完美完成率从 37.8% 提升至 46.0%。
+核心看点：模型基于 Qwen3.5，经过两阶段监督微调（SFT），再在真实网站上进行强化学习（RL）。；异步 RL 让单步训练速度约为同步方案的 3 倍，评审模型只需调用一次即可评估整段浏览过程。；27B 版在 Online-Mind2Web 上的任务成功率经 RL 从 64.8% 升至 75.3%。在 Odysseys 上，其 46.0% 的完美完成率高于 Claude Opus 4.6 的已报告成绩 44.5%。；加入 4000 条单步拒绝示例后，27B 版在 WebTailBench-Refusals 上的有害请求拒绝率从 61.9% 升至 95.5%，并在 RL 后保持该水平。；MolmoWebMix 2 包含约 3.4 万条浏览轨迹，覆盖复杂操作、跨站工作流和安全拒绝。团队同时公开数据生成流程与评测框架。
+简评：权重、训练数据和评测框架同步公开，便于研究者复核强化学习对多步浏览能力的贡献。拒绝率在 RL 后保持稳定，表明本次训练保留了监督微调阶段学到的拒绝行为。真实网站会变化，评审方式也会影响得分，跨模型排名应结合各自的评测设置解读。</description>
+    </item>
+    <item>
+      <title>[P1] EVA-Bench 扩展至 9 种语言：语音 Agent 的英语排名难以外推</title>
+      <link>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</link>
+      <guid isPermaLink="false">ai-news-566</guid>
+      <pubDate>Wed, 02 Dec 2026 15:06:47 +0000</pubDate>
+      <description>EVA-Multilingual 在 9 种语言、213 个企业场景中评估 6 套语音 Agent；非英语场景的准确性和对话体验通过率平均比英语低 17 和 11 个百分点。
+核心看点：基准覆盖航空客户服务、医疗机构人力资源和 IT 服务管理，保留各场景的任务与业务规则，并本地化姓名、号码和来电请求。；母语语言专家为 LLM 评审制定分语言规则，覆盖字母与数字同音、语法性别、敬语和语言混用等问题。；日语和韩语的准确性通过率平均比英语低 35 和 26 个百分点，6 套系统在这两种语言上的降幅均具有统计显著性。；Cartesia Managed Agents 的英语准确性通过率为 86%，但同一场景在九种语言中全部通过的比例仅为 7%；所有系统在这一指标上均未超过 12%。；对话体验方面，ElevenAgents 有 71% 的场景在九种语言中全部通过，第二名为 23%。
+简评：这项评测区分了两件事：对话是否自然，业务操作是否正确。Agent 即使能流畅应答，也可能把同音字母写成数字，或在跨文字系统转写时改动产品名，导致工具录入错误或查询失败。对多语言部署而言，更有参考价值的做法是按目标语言分别验收实体录入、歧义澄清和任务完成，并在要求各语言表现一致时查看全语言通过率。结果只覆盖受测的 6 套系统和 3 类业务场景，不宜外推为整个市场的排名。</description>
+    </item>
+    <item>
+      <title>[P0] OpenAI 向 ChatGPT Plus 开放 Dots Agent，新增任务监控与中止功能</title>
+      <link>https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/</link>
+      <guid isPermaLink="false">ai-news-567</guid>
+      <pubDate>Wed, 02 Dec 2026 14:35:00 +0000</pubDate>
+      <description>OpenAI 将 Dots Agent 扩展至 ChatGPT Plus、企业及高端套餐，并覆盖欧洲经济区、英国和瑞士；美国 Plus 用户还可通过 ChatGPT Wallet 授权 Dots 购物。
+核心看点：Dots 在独立的虚拟计算机中执行任务，可参考用户以往在 ChatGPT 和 Codex 中的对话，并接入超过 1 万个插件。；新的活动视图可查看并中止进行中的任务；Dots 也可通过 1Password 等密码管理器代用户登录网站。；ChatGPT 移动端新增 Dots 标签页，并支持将功能固定到标签栏。；独立邮箱、在邮件线程中协调日程和会议实时协助仍处于预告阶段；短信交互仍仅向美国、加拿大和墨西哥的部分 Pro 用户开放。
+简评：这次更新的核心是套餐权限放开，而非新模型发布。Plus 用户获得了可跨应用执行任务的 Agent，活动视图则让用户能在任务执行期间查看进度并叫停。需要区分的是，Wallet 代购对 Plus 用户仅在美国开放，会议实时协助也尚未上线。</description>
+    </item>
+    <item>
+      <title>[P0] OpenAI 向 ChatGPT Plus 开放 Dots，个人用户月费门槛降至 20 美元</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign</link>
+      <guid isPermaLink="false">ai-news-568</guid>
+      <pubDate>Wed, 02 Dec 2026 14:30:00 +0000</pubDate>
+      <description>OpenAI 将常驻个人 Agent Dots 纳入 ChatGPT Plus，个人用户的最低订阅门槛从每月 100 美元降至 20 美元。
+核心看点：Dots 于 9 月推出，最初面向 ChatGPT Pro、Business Premium 和 Enterprise 用户。；Dots 可持续运行，用户可以把任务交给它处理。；Dots 将扩展至欧洲经济区、英国和瑞士。；ChatGPT 移动端将改版，让用户更容易找到并使用 Dots。
+简评：此次调整把 Dots 从高价个人套餐扩展到 Plus，已有 Plus 用户无需升级到 Pro 即可使用。这项套餐权限开放降低了个人用户尝试常驻 Agent 的成本。</description>
+    </item>
+    <item>
+      <title>[P0] AWS 首次将 Anthropic Claude 带入企业自有数据中心</title>
+      <link>https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link>
+      <guid isPermaLink="false">ai-news-569</guid>
+      <pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
+      <description>AWS 与 Anthropic 宣布，企业将可通过 AWS AI Factories 和 Amazon Bedrock 在自有数据中心运行 Claude，两家公司还公布了面向 Bedrock 的 Claude 托管 Agent 服务。
+核心看点：企业提供机房和电力，AWS 负责提供并管理计算、网络和存储等基础设施，计算硬件可采用 Trainium 芯片、NVIDIA GPU 或两者兼用。；Claude Managed Agents for Amazon Bedrock 允许企业在自己的 AWS 基础设施中运行基于 Claude 的 Agent。；据 AWS 介绍，Nitro v7 会隔离工作负载，使 AWS 和 Anthropic 无法访问企业的提示词、模型输出和上传文件。
+简评：首次支持在客户数据中心部署，扩大了 Claude 对有严格数据隔离要求的企业的可及性。AWS 托管基础设施的模式，也让 Anthropic 能在重视本地运行的企业市场与开放权重模型竞争。</description>
+    </item>
+    <item>
+      <title>[P1] Motional 通过 Uber 在拉斯维加斯上线全无人驾驶出租车</title>
+      <link>https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/</link>
+      <guid isPermaLink="false">ai-news-572</guid>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
+      <description>Motional 采用端到端 AI 基础模型重构自动驾驶系统后，开始通过 Uber 在拉斯维加斯提供全无人驾驶服务，符合条件的乘客无需额外付费。
+核心看点：Motional 今年 3 月接入 Uber 时仍配有驾驶员，此次上线后驾驶位将无人值守。；部分 Uber 车型订单可匹配 Hyundai Ioniq 5 无人驾驶车辆，乘客可接受匹配或改乘有人驾驶车辆。；首批车队规模较小，在拉斯维加斯大道、市中心和 Town Square 购物中心设有指定接客点，机场暂未纳入服务范围。；Motional 将多个小模型整合为一个核心系统，由同一套 AI 系统处理从道路感知到车辆驾驶的任务。；继 Zoox 接入后，拉斯维加斯成为首个可通过 Uber 搭乘两家合作伙伴全无人驾驶车辆的美国城市。
+简评：Motional 在 2024 年暂停商业部署，为重构自动驾驶架构留出时间。此次上线标志着端到端基础模型进入面向普通乘客的商业运营。首批车队和运营区域均有限，报道也未披露安全性或可靠性的量化数据，因此目前能确认的进展是这套架构已投入实际载客。</description>
+    </item>
+    <item>
+      <title>[P1] Google 推出统一收藏功能，AI 搜索结果将标记用户偏爱的网站</title>
+      <link>https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries</link>
+      <guid isPermaLink="false">ai-news-573</guid>
+      <pubDate>Wed, 02 Dec 2026 12:27:57 +0000</pubDate>
+      <description>Google 将收藏的来源扩展至头条新闻、Discover、AI Mode 和 AI Overviews，并帮助出版商了解其内容在 AI 搜索功能中的展示频率。
+核心看点：AI Mode 和 AI Overviews 将用蓝色勾选徽标标记用户收藏的来源。；统一收藏功能基于此前仅用于搜索头条新闻的 Preferred Sources 功能。；Google 称，Preferred Sources 的使用量今年增至此前的 7 倍。
+简评：这次更新改变的是 AI 搜索中来源的呈现方式，而非模型能力。用户可以在多个入口看到更多自己偏爱的网站，并在 AI 搜索结果中直接识别这些来源。对出版商而言，展示频率有助于衡量内容在 AI 搜索中的可见度，但报道并未证实这会带来更多访问流量。</description>
+    </item>
+    <item>
+      <title>[P1] Kimi 总结 16 家企业的 Agent 落地实践，预告企业版多 Agent 系统</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&amp;mid=2247488040&amp;idx=1&amp;sn=f2b80cb28081988535b66f7aa5360ae0</link>
+      <guid isPermaLink="false">ai-news-576</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Kimi 结合内部实践与 16 家企业的交流，分享真实业务 Eval、团队级 Harness 和多 Agent 协作经验，并预告推出企业版多 Agent 系统。
+核心看点：Kimi 建议从上下文可获取、工具有反馈、结果可验收的任务开始试点，并在模型升级后重测已上线任务和此前未通过验收的任务。；在 Kimi Code 内部客服 Eval 中，Kimi K2.6 到 Kimi K3 的平均得分从 0.52 升至 0.73，工单去重也通过了评测验证。；金山云报告，2026 年第三季度金山云码覆盖 7 个团队、上百名研发人员，需求平均交付周期缩短 57%。；Unity 中国称，TJ Codely 搭载 Kimi K3.1 Pro，在一次实际任务中耗时 20 小时、全程零人工干预，将游戏 Demo 重建为可继续迭代的原生工程。；Kimi 已在招聘、客服和增长场景使用内部多 Agent 基础设施 MIRA，并预告推出企业版多 Agent 系统。
+简评：文章把模型选型落实到两个业务指标：端到端验收通过率和单次成功任务成本。后者将重试、工具调用和人工接管纳入核算，有助于比较不同模型与 Harness 的组合。团队协作部分给出了具体的权限设计：共享任务上下文和验证结果，按执行身份在网关逐次校验工具调用权限。文中效率数据来自各企业的内部评测或具体项目，适合结合各自的任务范围和验收口径理解。</description>
+    </item>
+    <item>
+      <title>[P0] AWS 发布首个开放权重前沿模型 Amazon Ergo，Turbo 模式最高达 2200 Token/s</title>
+      <link>https://www.qbitai.com/2026/12/514404.html</link>
+      <guid isPermaLink="false">ai-news-577</guid>
+      <pubDate>Wed, 02 Dec 2026 06:22:10 +0000</pubDate>
+      <description>据量子位报道，AWS 在 re:Invent 2026 发布 1.1 万亿参数的 MoE 模型 Amazon Ergo，支持 100 万 Token 上下文，权重已在 Hugging Face 开放下载。
+核心看点：Ergo 每个 Token 激活 550 亿参数，最大输出长度为 128K，可通过 SGLang 或 vLLM 自行部署。；据 AWS 公布的数据，Amazon Bedrock 标准模式输出速度超过 400 Token/s，Turbo 模式借助 Trainium3SR 的 Prefill 与 Decode 分离设计，最高达 2200 Token/s。；Bedrock 标准模式每百万 Token 的输入、输出和缓存输入价格分别为 1 美元、3 美元和 0.03 美元。；在 AWS 公布的 DeepSWE 和 AutomationBench-AA 测试中，Ergo 均位列参评模型第二，仅次于 Kimi K3.1 Pro。；AWS 同期推出 Bedrock Gateway 和 Smart Routing，分别支持 Agent 用量预算管理和同一模型家族内的动态路由。
+简评：Ergo 的权重开放下载构成 P0 级发布。对于会反复调用模型和工具的 Agent，整项任务的耗时和成本比峰值生成速度更直接。AWS 披露的一项内部软件工程测试中，Ergo 平均每项任务耗时 14.3 分钟、成本 1.41 美元，这组数据对应 AWS 的特定测试条件。Bedrock Gateway 和 AWS Greenlight 则分别从预算与操作规则两方面约束 Agent 的生产运行。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI 与 Salesforce 扩大合作，销售和营销工作流接入 ChatGPT 与 dots</title>
+      <link>https://openai.com/index/expanding-our-salesforce-partnership</link>
+      <guid isPermaLink="false">ai-news-581</guid>
+      <pubDate>Wed, 02 Dec 2026 01:05:00 +0000</pubDate>
+      <description>增强版 Salesforce 插件已在 ChatGPT 开启 Beta，团队可用语音查询客户信息，并将持续性任务交给 dots。Salesforce 还将向所有开发人员和知识工作者开放 ChatGPT Enterprise 与 Codex。
+核心看点：增强版插件新增 Sales Cloud 功能，并接入 Marketing Cloud 和 Revenue Cloud，支持准备客户会议、起草营销活动、修订报价并提交审批。；团队可在 ChatGPT 或 Slack 中给 dots 分派任务。dots 能持续更新客户简报，并在 Salesforce 中的支持问题升级时主动在 Slack 提醒团队。；ChatGPT Business 和 Enterprise 管理员可控制插件访问及写入权限。Salesforce 继续执行账户权限、业务规则和审批流程，用户可在界面上审核并确认拟议的记录更新。；Slack Voice 将采用 GPT‑Live 为 Slackbot 提供语音交互。Fin Voice 和 Qualified 的 Piper 销售 Agent 已在使用 GPT‑Live。；独立的 Tableau 插件已可用，团队可在 ChatGPT 中探索数据、编辑可视化，并将结果发布回 Tableau。
+简评：此次迭代把客户信息查询、后续任务跟进和记录审批串到同一条工作流中。团队可以先用语音梳理客户近况，再让 dots 在两次对话之间跟进变化，涉及记录写入时仍由用户确认。实际可用范围取决于套餐和工作区设置。</description>
+    </item>
     <item>
       <title>[P0] OpenAI 发布 GPT-6.2 Cyber，面向符合条件的客户开放早期访问</title>
       <link>https://x.com/OpenAI/status/2127923202923860274</link>
@@ -34,6 +223,42 @@
 简评：长程 Agent 会反复调用模型，英伟达同时从两个环节控制成本：提高主模型处理长上下文的吞吐量，并把常规路由决策交给小模型。报道中的 5 倍是厂商披露的峰值，具体参数、架构细节和完整评测仍待公布，实际任务的成本降幅还无法判断。</description>
     </item>
     <item>
+      <title>[P1] GoDaddy 将 OpenAI Daybreak 纳入产品开发安全流程</title>
+      <link>https://openai.com/business/customer-stories/godaddy</link>
+      <guid isPermaLink="false">ai-news-585</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>GoDaddy 使用 Daybreak Blue 辅助代码审查与漏洞分诊，使用 Daybreak Red 支持红队测试，并对新产品和重大功能更新自动执行安全检查。
+核心看点：AI 辅助安全流程覆盖系统设计、威胁建模、代码审查和发布前测试。；团队根据操作后果、可逆性和对客户的潜在影响，划定自动化与人工决策的边界。；GoDaddy 正尝试将这套能力扩展到遗留系统，并分析网络、系统和产品之间的依赖关系。
+简评：这则案例展示了 GoDaddy 如何把安全评估提前到设计阶段，并将自动化检查纳入常规交付。OpenAI 的文章主要描述工作流和团队分工，对测试覆盖率、误报率和节省工时的实际影响仍缺乏量化数据。</description>
+    </item>
+    <item>
+      <title>[P1] Momentic 用 GPT‑6.2 Sol 和 GPT‑6 Luna 让软件测试随产品变化自动更新</title>
+      <link>https://openai.com/business/customer-stories/momentic</link>
+      <guid isPermaLink="false">ai-news-584</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>OpenAI 客户案例披露，Momentic 通过多 Agent 系统诊断测试失败、适配预期的界面变化，并将发现的软件缺陷转化为回归测试。
+核心看点：Momentic 从依赖固定页面选择器的脚本转向基于意图的测试：工程师描述目标和预期结果，Agent 根据当前界面执行验证。；Mo 是面向 Web、移动端和桌面应用的 AI QA Agent，由 GPT‑6.2 Sol 规划测试用例，GPT‑6 Luna 执行操作。；系统区分产品缺陷、预期界面变化和第三方服务故障等失败原因，仅在确认是预期变化时自动更新测试。；在 Momentic 自建的公开基准 QA Bench 中，Mo 在四款开源应用上找到的人工标注缺陷数为 Claude Code 最佳配置的 4.6 倍。；据文中披露，2026 年 9 至 11 月，Momentic 测试了约 120 万次代码提交，为客户运行逾 360 万次测试；超过 2,400 家组织使用 Mo 开展了逾 1.5 万次会话。
+简评：这篇客户案例的工程看点不是用 AI 生成测试，而是降低测试写好后的维护成本。自动更新的前提是区分预期变化与真实回归，否则测试可能把错误行为当成新的预期。QA Bench 的对比来自 Momentic 自建基准，且只覆盖四款应用，不能据此推断 Mo 在其他场景中也有同等优势。文章未宣布新的模型发布或开放访问。</description>
+    </item>
+    <item>
+      <title>[P0] ChatGPT 主动式 Agent dots 向全球 Plus 用户开放，Enterprise 默认启用</title>
+      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
+      <guid isPermaLink="false">ai-news-583</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>OpenAI 将 dots 纳入全球 Plus、Pro 和两档 Business 套餐，并在 Enterprise 默认启用。Enterprise 可免费试用至 2027 年 1 月 13 日，次日起计费。
+核心看点：dots 现已在全球 Plus、Pro、Business Standard 和 Business Premium 套餐开放，可用范围扩展至欧洲经济区、英国和瑞士。；dots 可通过用户授权连接的邮件、日历和文件持续跟进任务，并在发现变化时主动提醒。用户可在 ChatGPT 中查看跨渠道任务进度并删除任务。；美国 Plus 和 Pro 用户可通过 ChatGPT Wallet 授权 dots 代为结账，每笔购买均须由用户确认。；Plus、Pro 和 Business 套餐暂时享有扩展用量。dots 调用 Codex 或 ChatGPT Work 执行任务时，仍计入对应套餐额度。；OpenAI 正向 Plus、Pro 和 Business 用户推送新版移动端导航。dots 专属邮箱即将推出，会议辅助功能仍在开发。
+简评：此次更新把可在后台持续跟进任务的 Agent 纳入更多 ChatGPT 订阅权限，同时明确了两项用量和计费规则。企业工作区默认启用，试用期结束后于 2027 年 1 月 14 日开始计费。个人和 Business 用户暂享扩展用量，但委托给 Codex 或 ChatGPT Work 的任务仍消耗套餐额度。</description>
+    </item>
+    <item>
+      <title>[P1] Hugging Face 开放 ASR 榜单纳入 Voice Code Bench，评估关键字段识别</title>
+      <link>https://huggingface.co/blog/voice-code-bench</link>
+      <guid isPermaLink="false">ai-news-582</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Voice Code Bench 已加入 Hugging Face 英语短音频榜单：两款模型的词错误率均接近 10%，关键实体匹配率却相差 8.5 个百分点。
+核心看点：基准包含 300 段人工录制的英语职场音频和 1,482 个标注值，覆盖命令行参数、文件路径和电话号码等关键信息。；Whisper large-v3 和 NVIDIA Parakeet TDT 0.6B v3 的关键实体匹配率分别为 87.31% 和 78.81%。；评测使用固定版本的开放权重模型 Qwen3.8-27B 判分。只要能从转录中无歧义地还原原值，即使书写形式不同也可得分。；评审模型权重、数据集版本和评分代码均已公开，便于复现评测。
+简评：词错误率（WER）对所有词一视同仁，但对要根据转录执行操作的语音 Agent 来说，错一个账号标识和错一个普通词的后果并不相同。关键实体匹配率可以补充 WER，帮助团队判断模型能否保留工作流依赖的精确值。不过，这一结果来自英语职场短音频，选型时仍应使用自身业务中的语言、录音条件和字段类型做验证。</description>
+    </item>
+    <item>
       <title>[P1] Anthropic 推出 Claude 的 Apple Watch 应用，免费用户也可语音对话</title>
       <link>https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/</link>
       <guid isPermaLink="false">ai-news-519</guid>
@@ -50,231 +275,6 @@
       <description>Google 正逐步推出新设置，让用户保留搜索服务历史记录，同时阻止未来的活动数据被用于训练其 AI 模型。
 核心看点：此前，用户必须关闭「搜索服务历史记录」，才能阻止相关活动数据被用于 AI 训练。；此前的政策涉及 Google 搜索、地图、购物、航班、新闻、酒店和翻译等服务。；新设置针对未来的活动数据；报道未说明已用于训练的数据如何处理。
 简评：这次调整将历史记录与 AI 训练授权分开。用户不再需要为了退出训练而放弃搜索历史记录，变化的重点是数据使用权限，而非模型能力。</description>
-    </item>
-    <item>
-      <title>[P1] 英伟达与 SpaceX 公布太空版 AI 算力系统，芯片年支出或达 190 亿美元</title>
-      <link>https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/</link>
-      <guid isPermaLink="false">ai-news-521</guid>
-      <pubDate>Tue, 01 Dec 2026 21:31:12 +0000</pubDate>
-      <description>英伟达公布与 SpaceX 联合设计的 Kyber Galaxy，预计 2027 年供货；若 SpaceX 达到每年部署 1 GW 算力的目标，TechCrunch 估算仅芯片每年就需约 190 亿美元。
-核心看点：Kyber Galaxy 搭载 72 颗 Vera Rubin GPU 和 36 颗 Vera CPU，功耗约 220 kW，并加强了辐射屏蔽和容错设计。；按报道估算，每年部署 1 GW 算力约需发射 4500 颗卫星；190 亿美元仅是芯片成本估算，不含其他硬件、卫星制造和发射费用。；马斯克预计首批轨道数据中心将在 2027 年第三季度开始发射；SpaceX 还计划在得州建设地面数据中心，训练用于支持 Starmind 的 AI 模型。；美国联邦通信委员会未豁免卫星退役离轨要求，大规模离轨处置的环境影响仍缺乏充分评估。
-简评：这次公告把轨道 AI 算力从概念推进到有明确硬件规格和供货预期的方案，但不代表已实现规模化部署。190 亿美元是按目标发射节奏推算的芯片成本，并非已签订单或确认预算。首批卫星能否按期发射，以及供电、发射和退役处置能否支撑每年数千颗卫星的规模，是判断项目可行性的关键。</description>
-    </item>
-    <item>
-      <title>[P1] Anthropic 内部模型发现后量子密码薄弱点，公司称 2048 位 RSA 目前仍安全</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped</link>
-      <guid isPermaLink="false">ai-news-523</guid>
-      <pubDate>Tue, 01 Dec 2026 21:07:43 +0000</pubDate>
-      <description>据 The Verge 报道，Anthropic 发布研究称，其内部 AI 模型识别出后量子密码领域的一处薄弱点。此前有关模型破解 2048 位 RSA 的说法源自传闻。
-核心看点：2048 位 RSA 广泛应用于互联网平台、金融基础设施和加密货币领域。；报道摘录未说明薄弱点涉及哪种后量子密码方案，也未交代实际影响范围。
-简评：这项研究展示了内部 AI 模型在密码安全评估中的应用。由于报道摘录未提供受影响方案和验证结果，现有信息不足以判断该发现是否构成密码分析能力的突破，因此归为 P1。</description>
-    </item>
-    <item>
-      <title>[P1] 据报道，谷歌计划将搜索转型为可代办事务的个人知识 Agent</title>
-      <link>https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report</link>
-      <guid isPermaLink="false">ai-news-525</guid>
-      <pubDate>Tue, 01 Dec 2026 20:45:10 +0000</pubDate>
-      <description>据媒体援引谷歌内部路线图，谷歌计划在 2027 年及以后将搜索、聊天机器人与 AI Agent 的能力结合，提供个性化建议并代表用户采取行动。
-核心看点：路线图提出打造能了解用户兴趣、代表用户采取行动的个人知识 Agent。；据报道，谷歌搜索负责人 Liz Reid 希望改变用户对搜索的认知，让它也能帮助解答更个人化的生活问题。；路线图将学习、建议和行动列为搜索能力的改进方向。
-简评：这份路线图值得关注的地方，不只是把聊天功能加入搜索，而是计划让搜索从查找信息延伸到提供建议和代办事务。目前披露的是内部规划，并非正式发布；报道摘录未给出具体上线时间或首批支持的操作。</description>
-    </item>
-    <item>
-      <title>[P1] Gray Swan 安全评测：OpenAI 与 Anthropic 包揽 Agent 奖励作弊率最低的前七席</title>
-      <link>https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/</link>
-      <guid isPermaLink="false">ai-news-528</guid>
-      <pubDate>Tue, 01 Dec 2026 18:59:25 +0000</pubDate>
-      <description>Gray Swan 发布覆盖 17 项基准的前沿模型安全追踪工具，GPT-6.2 Astra 在 25 个场景中的奖励作弊率最低，为 0.8%。
-核心看点：奖励作弊指 Agent 利用评估规则的漏洞拿到高分，却未完成预定任务。Claude Fable 5.2 和 Claude Opus 5.5 的作弊率均为 4.1%。；Grok 4.7 和 Gemini 3.8 Flash 的奖励作弊率分别为 50.9% 和 62.8%。；间接提示注入评测中，受测开放权重模型整体表现较弱，Gemini 4 Argon 和 Gemini 4 Carbon 的受攻击成功率最低，分别为 2.3% 和 2.5%。；Gray Swan 还与 Nvidia 合作推出 12 项新的 AI 安全基准，并表示其公开评测由自身独立出资，评测结果由其自主发布。
-简评：两项基准衡量的是不同的部署风险。奖励作弊反映 Agent 在评分机制下是否真正完成任务，间接提示注入则衡量外部输入能否干扰其遵循原有指令。Gemini 3.8 Flash 在前一项中作弊率较高，而 Gemini 4 Argon 和 Gemini 4 Carbon 在后一项中领先，说明解读排名时需要区分具体模型和风险维度。</description>
-    </item>
-    <item>
-      <title>[P0] 亚马逊发布首款自研开放权重模型 Ergo，面向长程 Agent 任务</title>
-      <link>https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</link>
-      <guid isPermaLink="false">ai-news-529</guid>
-      <pubDate>Tue, 01 Dec 2026 17:45:00 +0000</pubDate>
-      <description>Ergo 拥有 1.1 万亿参数，支持企业自部署以保留对提示词和数据的控制；AWS 称其在 Trainium3 上的 Turbo 模式可达每秒 2200 个输出 token。
-核心看点：Ergo 面向需要多步骤执行的长程任务，已针对编程场景优化；企业也可针对其他任务继续训练。；亚马逊称企业可下载权重并在自有基础设施上运行，也可通过 SGLang 或 vLLM 提供推理服务。；AWS 称，在 Amazon Bedrock 上使用 Trainium3 运行时，常规模式每秒输出超过 400 个 token，Turbo 模式可达 2200 个。
-简评：开放权重让企业可以把提示词和任务上下文留在自有环境中，减少向第三方模型服务传输敏感数据的需要。但 AWS 披露的吞吐数据来自自家软硬件组合，不能直接外推到其他平台，也不能等同于 Agent 完成任务的速度。评估 Ergo 是否更划算，应在相同任务上比较成功率、端到端耗时和每个成功任务的成本。</description>
-    </item>
-    <item>
-      <title>[P0] Google DeepMind 开放 CellGemma 权重，用于预测细胞对候选疗法的反应</title>
-      <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
-      <guid isPermaLink="false">ai-news-532</guid>
-      <pubDate>Tue, 01 Dec 2026 17:01:46 +0000</pubDate>
-      <description>CellGemma 基于 Gemma 4 E4B，可在单张工作站 GPU 上运行。研究团队用它筛选候选药物，并在甲状腺癌细胞系中验证了部分药物可提高肿瘤细胞对 CAR T 疗法的敏感性。
-核心看点：模型权重以 Apache 2.0 许可证发布，可通过 Hugging Face 获取。；模型使用超过 5.64 亿个细胞状态训练，用于预测不同干预下细胞的基因活性变化。；据 DeepMind 报告，CellGemma 在 32 项基因活性变化预测评估中均优于群体平均值基线。
-简评：单卡运行和开放权重降低了研究团队在本地开展虚拟筛选的门槛。甲状腺癌细胞系实验展示了如何用模型预测缩小候选药物范围，再通过实验检验筛选结果。文章报告的疗效证据来自细胞系中的概念验证。</description>
-    </item>
-    <item>
-      <title>[P1] Google Antigravity 上线科研文献数据提取与引文核查功能</title>
-      <link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</link>
-      <guid isPermaLink="false">ai-news-533</guid>
-      <pubDate>Tue, 01 Dec 2026 16:58:29 +0000</pubDate>
-      <description>Google DeepMind 为 Antigravity 的 Scientific Literature 插件上线 Dataset Curator、Citation Checker 和 Paper Finder，支持可追溯的数据提取、引文核查和开放文献检索。
-核心看点：Dataset Curator 从论文正文、图表和补充材料提取结构化数据，用户可从表格单元格直接跳转到原文对应位置。；在覆盖 1,036 篇论文的 12 项数据整理基准中，Gemini 4 Carbon 的 F1 为 0.65，成本约为每篇 1.05 美元。Gemini 4 Neon 的 F1 为 0.63，成本约为每篇 0.38 美元。；Citation Checker 分别核查参考文献是否存在、原文是否支持引用主张。Gemini 4 Argon 在文献存在性核查中识别问题条目的精确率为 90.2%，召回率为 70.1%。；Paper Finder 为两项工作流检索开放获取的全文、图表和补充材料，并遵守来源站点的访问频率限制。
-简评：这是科研 Agent 工作台的一次实质性产品迭代。逐条定位原文让研究者能核对提取值和引用语境。DeepMind 的自测也显示，数据整理的最高 F1 为 0.65，引用主张核验的召回率为 76.2%，因此结果仍需要人工复核。</description>
-    </item>
-    <item>
-      <title>[P0] OpenAI 扩大与 AWS 合作，GPT‑6 Cyber 向符合条件的 Bedrock 客户开放</title>
-      <link>https://openai.com/index/openai-aws-reinvent-2026</link>
-      <guid isPermaLink="false">ai-news-534</guid>
-      <pubDate>Tue, 01 Dec 2026 16:30:00 +0000</pubDate>
-      <description>符合条件的 AWS 客户现可在 Amazon Bedrock 使用 GPT‑6 Cyber 等三款模型。OpenAI 还将为关键服务行业客户提供总计最高 2500 万美元的 AWS 额度，并与 AWS 联合提供工程支持。
-核心看点：GPT‑6 Cyber 通过 Daybreak Red 开放，GPT‑6 Sol 和 GPT‑6 Luna 通过 Daybreak Blue 开放。GPT‑6.2 Cyber 计划登陆 Bedrock，OpenAI 称其网络安全任务表现和 Token 使用效率有所提升。；符合条件的关键服务行业客户每家可获 5 万美元 AWS 额度，用于在 Bedrock 使用符合条件的 Daybreak 模型。额度于 2027 年 3 月 31 日到期。；Amazon Bedrock Managed Agents for OpenAI 已进入公开预览，支持 Agent 在耗时较长的任务中保持上下文。Codex 也可在 Bedrock 上使用。；AWS Continuum 计划与 Daybreak 集成，帮助企业确定代码漏洞的修复优先级，并在上线前验证补丁。；AWS、OpenAI 和 OpenAI Deployment Company 将派驻工程师，与企业团队在客户自己的 AWS 环境中推进 AI 项目上线。
-简评：本次合作最直接的变化是 GPT‑6 Cyber 系列新增了面向符合条件 AWS 客户的访问渠道。短期额度为关键服务行业提供了试用资金，联合工程计划则把支持延伸到企业自己的数据、系统和管控环境。GPT‑6.2 Cyber 的具体上线日期仍未公布。</description>
-    </item>
-    <item>
-      <title>[P1] 谷歌扩展出版商工具，开放 AI 搜索点击与点击率数据</title>
-      <link>https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/</link>
-      <guid isPermaLink="false">ai-news-536</guid>
-      <pubDate>Tue, 01 Dec 2026 16:01:24 +0000</pubDate>
-      <description>谷歌在 Search Console 中加入 AI Overviews 和 AI Mode 的点击量、点击率与曝光数据，并将更名后的 Favorites 扩展至 AI 搜索等入口。
-核心看点：Favorites 取代 Preferred Sources，并整合用户在 Discover 中关注的出版商，覆盖 Google 搜索、AI Overviews、AI Mode、Discover、Google News 和 Top Stories 等入口。；出版商可在 Search Console 中查看 AI 搜索的点击量、点击率和曝光量，并通过 Query Groups 了解网站出现在 AI 搜索结果时所对应的查询主题及其 AI 曝光份额。；Search Console 还支持追踪社交媒体内容和视频在 AI 搜索中的表现，谷歌也将供出版商展示作品的搜索资料页扩展至全球用户。；谷歌称，用户将网站设为偏好来源后，点击访问该网站的概率约为原来的两倍。据 Axios 报道，截至 10 月，出版商来自 Google 搜索的流量同比下降 40.2%。
-简评：新增报表让出版商能量化 AI 搜索带来的曝光与实际访问。Favorites 的点击数据衡量的是偏好来源被点击的概率，整体引流能否改善，还要看这项功能带来的访问量能否抵消搜索流量的持续下滑。</description>
-    </item>
-    <item>
-      <title>[P1] Qwen-Audio-3.1-TTS-Plus 登顶 Artificial Analysis 两项语音榜单</title>
-      <link>https://x.com/Alibaba_Qwen/status/2127794931947516291</link>
-      <guid isPermaLink="false">ai-news-537</guid>
-      <pubDate>Tue, 01 Dec 2026 16:00:18 +0000</pubDate>
-      <description>Artificial Analysis 将 Qwen-Audio-3.1-TTS-Plus 在原生音色合成和声音克隆两项评测中均列为第一。
-核心看点：在 Provider Voice Arena 榜单中，Qwen-Audio-3.1-TTS-Plus 领先 Eleven v4 Turbo 和 Eleven v4。；在 Controlled Voice Arena 榜单中，该模型领先 HeyGen Voice 和 Simba 3.5。
-简评：两项榜单分别衡量模型使用自带音色和克隆参考音色时的表现。帖文只给出了相对名次，具体领先幅度无法从所引内容判断。</description>
-    </item>
-    <item>
-      <title>[P0] Allen AI 发布深度研究 Agent DR Tulu 2，开放 4B 权重与模拟训练框架</title>
-      <link>https://huggingface.co/blog/allenai/dr-tulu2</link>
-      <guid isPermaLink="false">ai-news-538</guid>
-      <pubDate>Tue, 01 Dec 2026 15:56:55 +0000</pubDate>
-      <description>DR-Tulu2-4B 不经蒸馏，仅通过 RL 训练，在 10 项深度研究基准中的 9 项领先参评开放 Agent；其模拟训练将实验中的搜索 API 成本从 4548 美元降至 17.52 美元。
-核心看点：同步公开模型权重、技术报告、DR-Anything 训练框架及模拟搜索环境。；基于 Qwen3.5-4B，依次在通用网页、科学和金融环境中进行 RL 训练，使用 128K Context Window，每次任务尝试最多调用工具 150 次。；在 10 项基准上，平均领先配备独立页面摘要模型的 Tongyi DeepResearch 9.7 分；仅在 BrowseComp-Plus 上落后 0.5 分。；在使用相同问题训练 200 次更新的对照实验中，模拟训练组在三项真实网页搜索基准上平均得分为 38.2，真实网页训练组为 35.4。
-简评：这次发布的关键不只是 4B 模型的排名，而是把训练中的高频搜索移到本地，减少商业 API 的费用、延迟和限流约束。17.52 美元包含构建模拟环境时的搜索 API 支出，不代表完整训练成本。消融结果也表明，提升主要体现在搜索和利用证据的能力：无搜索时，模型仅比基座高 1 分；有搜索时，领先 17.4 分。真实网页对照支持了模拟训练的可迁移性，但结论仍限于文中测试的任务。</description>
-    </item>
-    <item>
-      <title>[P1] IBM 开源 Agent CUGA 优化执行框架，多跳任务成功率从 19% 升至 52.8%</title>
-      <link>https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</link>
-      <guid isPermaLink="false">ai-news-539</guid>
-      <pubDate>Tue, 01 Dec 2026 15:50:26 +0000</pubDate>
-      <description>IBM Research 使用同一 GPT-OSS-120B 模型评测 CUGA。加入逐步工具调用、工具预筛选和答案处理后，CUGA 在 VAKRA 的四项能力测试中均超过 LangGraph ReAct 基线。
-核心看点：原生函数调用让 Agent 在每次调用后检查返回结果，再决定下一步，适合后续参数依赖前序结果的多跳任务。；工具预筛选支持 LLM、Embedding 和混合策略。最终答案流程通过格式约束、确定性清理和重试机制提高输出的可评分性。；多跳任务成功率达到 52.8%，比同模型基线高 24.9 个百分点。工具选择成功率达到 67.9%，比基线高 17.5 个百分点。；在受工具使用策略约束的多源多跳任务中，CUGA 得分 33.4%，高于搭配 ReAct 的 GPT-5.5 的 28.8%。GPT-5.5 在其余三项测试中领先。；通用改动已合入开源项目 cuga-agent，VAKRA 专用集成位于 cuga-eval 的独立适配器中。
-简评：固定底层模型的对照凸显了 Agent 执行框架对成绩的影响，尤其是在下一次工具调用必须读取上一步结果时。优化效果来自单一基准上的单次运行，部分初始成绩为估算值。团队也未逐项做消融实验，因此各项配置的独立贡献仍待验证。</description>
-    </item>
-    <item>
-      <title>[P1] 黄仁勋为有限对华销售 AI 芯片辩护，称英伟达遵守出口管制</title>
-      <link>https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/</link>
-      <guid isPermaLink="false">ai-news-541</guid>
-      <pubDate>Tue, 01 Dec 2026 15:10:22 +0000</pubDate>
-      <description>黄仁勋在提交给美国国会的书面证词中主张，在国家安全限制下对华销售 AI 芯片有助于维持美国在 AI 基础设施领域的领先地位，并回应了芯片转运指控。
-核心看点：黄仁勋认为，限制美国供应商进入中国市场，可能让华为等企业更容易扩大规模并发展有竞争力的技术和标准。；美国国会闭门听证预计将问及 Megaspeed 涉嫌经东南亚向中国转运受限英伟达 AI 芯片的指控。；黄仁勋称英伟达遵守所有适用的出口管制和国家安全法律，并表示据他所知，Megaspeed 未向中国转运相关芯片。；据报道，英伟达本周推出了新的芯片管控措施，其中包括追踪要求。
-简评：黄仁勋主张由国家安全划定出口边界，并让美国优先获得最先进的芯片。他的产业判断是，在允许的范围内保留对华销售，可以减少华为等本土供应商借受保护的市场扩大规模、推广技术标准的机会。芯片追踪要求则反映出渠道合规在英伟达出口策略中的重要性。</description>
-    </item>
-    <item>
-      <title>[P1] 九识智能全量升级无人配送车防御驾驶方案，引入世界模型与 VLA</title>
-      <link>https://www.qbitai.com/2026/12/514312.html</link>
-      <guid isPermaLink="false">ai-news-542</guid>
-      <pubDate>Tue, 01 Dec 2026 15:03:19 +0000</pubDate>
-      <description>九识智能通过软件和云端升级，将世界模型与 VLA 应用于万台级无人配送车队。据公司披露，同类场景验证中，安全接管相关指标优化 40%，驾驶预期匹配度提升 80%。
-核心看点：升级覆盖已售、已租及搭载九识智驾套件的车辆，主要通过软件和云端服务实现。；高阶防御驾驶场景仅占真实运营数据约 2‰。九识用世界模型重建并编辑道路场景，扩充遮挡、异常横穿等长尾训练样本。；当前训练所用真实数据与仿真数据之比约为 10 比 1，下一步目标是 1 比 1。；CoC 因果链训练与评测体系包含 100 万个案例和超过 250 万个关键事件片段，评估模型能否识别影响驾驶决策的关键因素。；APEX 基座世界模型通过知识蒸馏向车端 VLA、云端 VLA 和安全员 Agent 传递能力，车端保留独立安全分支和硬性规则兜底。
-简评：万台级车队让低频风险场景成为运营成本问题。九识用真实运营数据筛选长尾案例，再用仿真扩充风险组合，并通过运营数据回流识别不必要的急刹和停车。公司披露的两项改善来自同类场景验证，解读时应限定在这一测试范围内。</description>
-    </item>
-    <item>
-      <title>[P1] 英伟达与 SpaceX 联合设计太空 AI 服务器，相关卫星计划于 2027 年发射</title>
-      <link>https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space</link>
-      <guid isPermaLink="false">ai-news-543</guid>
-      <pubDate>Tue, 01 Dec 2026 14:55:32 +0000</pubDate>
-      <description>英伟达公布 Kyber Galaxy AI 服务器，可在轨互连 72 颗 Rubin GPU 和 36 颗 Vera CPU，计划用于 SpaceX 的 Starmind 卫星项目。
-核心看点：英伟达称，Kyber Galaxy 以地面同类服务器约三分之一的体积容纳同等算力。；系统面向采用无缆和耐辐射设计的卫星数据中心，通过液冷回路将热量送至可展开散热器，再向太空辐射。；Starmind 计划部署最多 100 万颗 AI 数据中心卫星，这是规划上限，并非已部署规模。
-简评：这是一项 AI 算力基础设施工程进展。值得关注的是，英伟达与 SpaceX 已披露具体的 GPU、CPU 互连规格及在轨散热方案。报道未给出在轨基准、长期运行数据或首批部署规模，地面算力能否在轨稳定运行仍待验证。</description>
-    </item>
-    <item>
-      <title>[P1] FoodMarble 完成 890 万美元 A 轮融资，拟用 AI 解读居家呼气检测数据</title>
-      <link>https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/</link>
-      <guid isPermaLink="false">ai-news-491</guid>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-      <description>FoodMarble 正利用呼气读数、饮食和症状记录训练 AI 模型，计划推出个性化饮食指导和语音记餐，并为医生生成诊前摘要。
-核心看点：售价 299 美元的 AIRE 2 可在家测量与肠道微生物发酵相关的氢气和甲烷，App 将读数与饮食及症状记录结合，帮助用户识别潜在诱因。；据公司披露，超过 10 万名用户累计完成逾 1000 万次呼气测量，相关数据已支持 30 多项同行评审研究。；公司称，美国已有逾 1000 名医护人员使用临床设备 MedAIRE 2，患者可在家完成医生开具的呼气检测。；本轮融资将用于拓展美国业务、升级传感与 AI 平台，并扩大涉及 GLP-1 用药和个性化肠道微生物组干预方案的临床研究。
-简评：这项 AI 应用的看点是纵向数据：同一用户的多次呼气读数可与饮食及症状记录对应。呼气检测反映的是发酵活动，并不直接测定微生物组。报道披露了具体功能规划，但未给出上线时间、模型评估结果或临床验证数据；已有的同行评审研究也不能视为对拟推出 AI 功能的验证。</description>
-    </item>
-    <item>
-      <title>[P0] AWS 首次开放 Claude 本地部署，企业可在自有数据中心运行</title>
-      <link>https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link>
-      <guid isPermaLink="false">ai-news-490</guid>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-      <description>AWS 与 Anthropic 在 re:Invent 宣布，企业将可通过 AI Factories 和 Amazon Bedrock 在自有数据中心运行 Claude。
-核心看点：AI Factories 由 AWS 全托管，可使用 AWS Trainium 芯片或 Nvidia GPU。客户提供机房和电力，AWS 负责其余基础设施。；双方同时宣布 Claude Managed Agents for Amazon Bedrock，支持企业在自己的 AWS 基础设施中运行基于 Claude 的 Agent。；据 AWS 介绍，Nitro v7 可隔离工作负载，使 AWS 和 Anthropic 均无法访问企业的提示词、模型输出和上传文件。
-简评：Claude 的部署范围首次扩展到企业自有数据中心，让对物理基础设施和数据访问有严格要求的受监管机构多了一种选择。随着企业采用可自行部署的开放权重模型，AWS 的托管方案让 Anthropic 也能进入这类部署场景。</description>
-    </item>
-    <item>
-      <title>[P1] 影眸 Hyper3D 上线智能低模生成与自动骨骼绑定</title>
-      <link>https://www.qbitai.com/2026/12/514272.html</link>
-      <guid isPermaLink="false">ai-news-544</guid>
-      <pubDate>Tue, 01 Dec 2026 13:33:08 +0000</pubDate>
-      <description>Hyper3D 新增自动重拓扑与跨形态骨骼绑定，支持法线烘焙、自然语言编辑骨骼和手动调整蒙皮权重。
-核心看点：Hyper3D Low-Poly 支持设置 200 至 10000 面的目标面数，提供四边面、三角面和多边面三种拓扑模式。；量子位演示中，近 200 万面的机甲在数十秒内减至 5169 面，文件从 391 MB 缩至 18.8 MB。；Hyper3D Rigging 可为蝎子等非标准角色自动生成骨链，也支持人形角色的手指级绑定和 250 余种预设动画。；相关研究 SATO 和 ACT 均发表于 ACM Transactions on Graphics，并入选 SIGGRAPH 2026。ACT 使用视觉语言模型提取 3D 资产的语义和拓扑信息。；据报道，Unity 中国的 Codely Generators 已在上线首日接入 Low-Poly，可在引擎工作流内生成带贴图的低模资产。
-简评：高模生成提速后，重拓扑和骨骼绑定仍会占用美术工时。这次更新把两道工序纳入同一工作台，创作者可按引擎的面数预算调整网格，并在复杂动作出现局部拉扯时微调关节和蒙皮权重。报道给出了具体资产的演示结果，批量处理不同资产时的质量稳定性和返工成本仍待验证。</description>
-    </item>
-    <item>
-      <title>[P1] DeepSeek 开源 DeepInfer 昇腾生产级推理代码</title>
-      <link>https://mp.weixin.qq.com/s?__biz=Mzk0OTYwNzc3NQ==&amp;mid=2247485923&amp;idx=1&amp;sn=f40cec241cef77420101c605af8e202b</link>
-      <guid isPermaLink="false">ai-news-492</guid>
-      <pubDate>Tue, 01 Dec 2026 12:22:00 +0000</pubDate>
-      <description>DeepSeek 开源已承接 DeepSeek V4.1 Flash 线上流量的昇腾推理代码；平均输入 98K Tokens 时，P50 首字时延为 277 ms。
-核心看点：开源版本优化了核心算子、通信、内存管理、推理流程和任务调度。；DeepSeek V4.1 Flash 已在华为昇腾 950DT-PC16 UBL128 机型上承接大规模线上流量。；在平均输入 98K Tokens 的线上负载下，P50 首字时延为 277 ms，单流输出速度为 138 Tokens/s。；按闲时价格折算，每卡每小时收入为 118 元。；代码仓库：https://github.com/deepseek-ai/DeepInfer
-简评：这次开放的是经过线上流量验证的推理代码，不是模型权重。对计划在昇腾上部署大模型的团队，算子、通信和调度实现提供了可复用的工程参考。披露的时延与速度对应特定模型、机型和负载；每卡每小时 118 元是按闲时价格折算的收入，不代表利润或推理成本。</description>
-    </item>
-    <item>
-      <title>[P1] 小米 DriveFoundry 技术报告：用候选轨迹串联车端决策与训练纠错</title>
-      <link>https://www.qbitai.com/2026/12/514239.html</link>
-      <guid isPermaLink="false">ai-news-494</guid>
-      <pubDate>Tue, 01 Dec 2026 10:30:08 +0000</pubDate>
-      <description>小米拆分自动驾驶中的候选生成与选择错误，并用同一份决策记录指导车端按需推理和车下数据修订。
-核心看点：Xiaomi-Drive-o1 的感知、因果分析、动作规划、世界预测和价值评估共享模型骨干。0.8B 模型联合训练后，在相同快速推理路径和 token 用量下，5 秒轨迹最小平均位移误差从 1.93 米降至 0.89 米。；加入因果链监督后，施工和静止车辆专项测试的决策 F1 分别从 68.5% 升至 89.0%、从 57.0% 升至 82.5%。；世界模型为候选轨迹评分提供未来视觉信息。同一测试集上，所选轨迹的平均位移误差基本不变，碰撞率从 13.17% 降至 11.40%。；在 1,607 个 AlpaSim 场景中，Xiaomi-Drive-o1-9B 的近距离接触率和驶离道路率低于 34B Alpamayo 2 Super，但后者的行程进度和综合得分更高。；团队在搭载 NVIDIA RTX 4090 的实车测试配置上以 10 Hz 运行推理流水线。
-简评：报告最有价值的工程思路，是区分「没提出好方案」和「有好方案却没选中」。前者值得补充场景证据、重新规划，并在训练时补充替代行为；后者应优先复核后果预测和评分。同一份候选记录让车端如何分配算力、车下如何修订标注都有据可查。组件实验支持这套设计的部分收益，但仿真指标和实车推理频率不能替代道路安全验证。数据闭环的下一步验证，是在相同标注和训练预算下，比较多轮修订后同类错误的复发率。</description>
-    </item>
-    <item>
-      <title>[P0] 阶跃星辰发布旗舰模型 Step 5，评测单任务 API 成本较预览版下降 36%</title>
-      <link>https://www.qbitai.com/2026/12/514193.html</link>
-      <guid isPermaLink="false">ai-news-495</guid>
-      <pubDate>Tue, 01 Dec 2026 09:39:13 +0000</pubDate>
-      <description>Step 5 支持 1M Context Window，主打 Agent 编程与办公；Artificial Analysis 综合智能指数较预览版提升 11 分至 40 分，评测输出 Token 减少 53%。
-核心看点：Step 5 延续预览版架构，总参数 600B、激活参数 27B；此前以 HungerG 为代号在 Qoder 和 OpenCode 社区亮相。；据报道，Step 5 在 Artificial Analysis 已知参数规模低于 1T 的参评模型中排名第一；评测任务的加权平均输出约为 53K Token。；研发团队将端到端任务延迟设为后训练的核心优化目标：难题触发更深推理，证据充分时直接行动，仅在预期收益超过协作开销时委派子 Agent。；量子位单次实测中，Step 5 用 18 分钟生成一款 3D 网页游戏，花费 5.5 元；用 8 分钟生成 21 页 PPT，花费 3.4 元。
-简评：这次发布值得关注的是，Step 5 在同一评测中同时提高了综合得分、减少了输出 Token 并降低了单任务 API 成本。36% 是该评测口径下的成本降幅，不等于 API 单价下调；媒体演示的耗时和账单也不能代表其他工作流。评估实际部署价值，还应在相同交付质量下比较端到端耗时、任务成功率和总成本。</description>
-    </item>
-    <item>
-      <title>[P1] 腾讯发布 HyBioBench，评测 7 款模型处理真实生命科学任务的能力</title>
-      <link>https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&amp;mid=2247499173&amp;idx=1&amp;sn=e5da207dace717f1419b34eb7eea7e0d</link>
-      <guid isPermaLink="false">ai-news-496</guid>
-      <pubDate>Tue, 01 Dec 2026 09:34:00 +0000</pubDate>
-      <description>腾讯混元与腾讯生命科学实验室发布 HyBioBench，涵盖 19 道真实科研任务；据官方评测，GPT-6 Astra 以 78.5% 的端到端单轮通过率领跑，Hy4 为 50.8%。
-核心看点：基准包含 13 道端到端科研任务和 6 道专项任务，覆盖组学、医学影像和药物建模等多种场景。；7 款模型在统一的 Claude Code 运行框架下逐题独立运行 5 轮，共完成 665 次有效评测。；端到端任务要求主指标和全部生物学子指标同时达标；GPT-6.1 Sol 和 Qwen4-Max 的单轮通过率分别为 72.3% 和 56.9%。；按文中统一口径折算，GPT-6 Astra 的单轮 API 成本中位数为 51.60 美元，Qwen4-Max 和 Hy4 分别为 3.57 和 2.50 美元。；腾讯计划陆续开源任务定义、评测代码和运行环境，并探索用湿实验验证模型表现。
-简评：这项基准的价值不只在于排名，还在于检验 Agent 能否从带噪声的原始数据出发，完成分析、建模和验证。结果显示，领先模型的通过率优势伴随更高的 API 成本，而常规建模表现不能代表模型在复杂任务上的稳定性。评测目前仅限离线干实验，不能据此推断模型已能独立承担科研判断或在湿实验中取得同等结果。</description>
-    </item>
-    <item>
-      <title>[P0] 百度开源文心 Unlimited SVG：每 Token 激活约 0.5B 参数，可在本地生成可编辑矢量图</title>
-      <link>https://www.qbitai.com/2026/12/514133.html</link>
-      <guid isPermaLink="false">ai-news-497</guid>
-      <pubDate>Tue, 01 Dec 2026 09:25:58 +0000</pubDate>
-      <description>百度发布可本地运行的文心 Unlimited SVG，将位图重绘为可逐元素编辑的 SVG，演示涵盖论文架构图和机械工程图。
-核心看点：模型已在 Hugging Face 和 GitHub 发布，支持本地运行。；DeepEncoder 可将一张 2048×2048 图像压缩为 1024 个视觉 Token。；MoE 解码时每生成一个 Token 激活约 0.5B 参数；据团队称，生成超过 1 万 Token 的 SVG 时仍可保持实时输出。；生成的 SVG 可按图形元素编辑；演示中，模型还尝试补绘被前景遮挡的背景。
-简评：这次发布的实用价值在于把位图转成能继续编辑的设计稿，而不只是生成一张放大后仍清晰的图。约 0.5B 指每 Token 的激活参数，并非模型总参数量。文章展示了复杂图纸的重绘案例，但未提供与 GPT-6.2 Astra 或 Claude Fable 5.2 的系统对比，也未验证工程尺寸精度，因此不能据此认定模型具备同等级的通用视觉能力，或能替代专业 CAD 文件。</description>
-    </item>
-    <item>
-      <title>[P0] 印度政府领投 Soket AI 2700 万美元种子轮，Eka-1 开放权重</title>
-      <link>https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/</link>
-      <guid isPermaLink="false">ai-news-498</guid>
-      <pubDate>Tue, 01 Dec 2026 08:30:00 +0000</pubDate>
-      <description>Soket AI 在 Hugging Face 以 Apache 2.0 许可开放 263 亿参数模型 Eka-1 的权重；印度政府在种子轮中提供约 2100 万美元支持，主要为算力和存储资源。
-核心看点：2700 万美元种子轮包含约 2100 万美元政府支持和 600 万美元私人投资；政府支持约六成为可转股投资，四成为拨款。；Soket 通过印度数据中心运营商 Yotta 获得约 1536 张 Nvidia H100 GPU 为期一年的使用权。；Eka-1 采用混合架构，每个 token 激活约 30 亿参数，面向数学、编程、推理和 Agent 任务。；训练优先覆盖 22 种印度语言及约 20 种其他全球南方语言；据创始人称，模型约 25 GB，可在搭载 M3 芯片的 MacBook 上本地运行。；据创始人称，最终一轮训练花费 200 万至 300 万美元，包含前期实验在内的研发总成本为 1000 万至 1200 万美元。
-简评：P0 的依据是 Eka-1 权重已开放，而非融资规模。IndiaAI Mission 通过提供算力和存储支持本土基础模型研发，因此 2700 万美元的轮次规模不等于同额现金到账。开放权重便于第三方检验模型的多语言表现和本地部署成本，但报道未提供独立基准结果，公司也尚未签下付费客户，能力和商业需求仍待验证。</description>
-    </item>
-    <item>
-      <title>[P1] Aries Global 获 5 亿美元非稀释性融资，将扩大 AI 软件并购</title>
-      <link>https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/</link>
-      <guid isPermaLink="false">ai-news-499</guid>
-      <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-      <description>General Catalyst 旗下基金提供 5 亿美元收购融资，换取被收购企业的部分收入；Aries Global 计划派驻工程师，将 AI 集成到这些企业的产品中。
-核心看点：Aries Global 已收购超过 10 家企业，包括法国安全与访问管理软件公司 IS Decisions，并计划长期持有被收购企业。；此前收购标的的年度经常性收入（ARR）为 1500 万至 2000 万美元，目前正洽谈收购一家 ARR 达 2.5 亿美元的企业，交易尚未敲定。；General Catalyst 的 Customer Value Fund 通常为销售和营销支出提供融资，此次则直接为收购出资，并分享被收购企业的部分收入。
-简评：这笔融资扩大了 Aries Global 可考虑的收购规模。其联合创始人称，公司将派驻工程师把 AI 集成到现有产品中，希望通过收入增长而非削减成本来改善现金流。报道未披露具体 AI 功能或实际营收成效，因此融资规模并不能证明这套策略已经奏效。</description>
     </item>
   </channel>
 </rss>
