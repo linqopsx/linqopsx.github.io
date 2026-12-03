@@ -79,4 +79,4 @@ toc: false
 </section>
 
 <noscript>请启用 JavaScript 以加载 AI 前沿资讯列表。</noscript>
-<script type="module" src="{{ '/assets/js/ai-news.mjs' | relative_url }}?v=20261202"></script>
+<script type="module" src="{{ '/assets/js/ai-news.mjs' | relative_url }}?v=20261203"></script>

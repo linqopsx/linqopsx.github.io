@@ -207,9 +207,11 @@ if (root) {
     els.sourceSeg?.querySelectorAll('button').forEach(b => b.classList.toggle('is-active', b.dataset.val === ''));
     els.regionSeg.querySelectorAll('button').forEach(b => b.classList.toggle('is-active', b.dataset.val === ''));
     els.prioritySeg.querySelectorAll('button').forEach(b => b.classList.toggle('is-active', b.dataset.val === ''));
+    segSliders.forEach(s => s?.sync());
     renderModelTabs();
     renderHotTags();
     loadArticles();
+    window.showLecToast?.('已清空筛选条件');
   }
 
   function renderArticles(data) {
@@ -223,6 +225,7 @@ if (root) {
 
     if (!items.length) {
       els.list.innerHTML = `<div class="ainews-state-box">
+        <img class="lec-empty-emoji" src="/assets/img/lec-icons/emoji/eyes.webp" width="44" height="44" alt="" aria-hidden="true">
         <p>当前筛选条件下暂无 AI 资讯。</p>
         ${hasActiveFilters() ? '<button type="button" class="ainews-state-btn" data-empty-clear>清空筛选</button>' : ''}
       </div>`;
@@ -359,6 +362,13 @@ if (root) {
     }
   }
 
+  // LEC-UI Fluid Sliding Thumbs on Segmented Controls
+  const segSliders = [
+    window.initLecSlider?.(els.sourceSeg, 'button.is-active', false),
+    window.initLecSlider?.(els.regionSeg, 'button.is-active', false),
+    window.initLecSlider?.(els.prioritySeg, 'button.is-active', false)
+  ];
+
   // Filter Events
   els.sourceSeg?.addEventListener('click', e => {
     const btn = e.target.closest('button[data-val]');
@@ -366,6 +376,7 @@ if (root) {
     state.source = btn.dataset.val;
     state.page = 1;
     els.sourceSeg.querySelectorAll('button').forEach(b => b.classList.toggle('is-active', b === btn));
+    segSliders[0]?.sync();
     loadArticles();
   });
 
@@ -375,6 +386,7 @@ if (root) {
     state.region = btn.dataset.val;
     state.page = 1;
     els.regionSeg.querySelectorAll('button').forEach(b => b.classList.toggle('is-active', b === btn));
+    segSliders[1]?.sync();
     loadArticles();
   });
 
@@ -384,6 +396,7 @@ if (root) {
     state.priority = btn.dataset.val;
     state.page = 1;
     els.prioritySeg.querySelectorAll('button').forEach(b => b.classList.toggle('is-active', b === btn));
+    segSliders[2]?.sync();
     loadArticles();
   });
 

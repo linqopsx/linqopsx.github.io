@@ -91,4 +91,128 @@
       }
     });
   }
+
+  // LEC-UI L2 Non-Blocking Hardware Toast (hover-pause, aria-live)
+  let toastEl = null;
+  let toastTimer = null;
+  let toastRemaining = 2400;
+  let toastStart = 0;
+
+  window.showLecToast = function showLecToast(message) {
+    if (!message) return;
+    if (!toastEl) {
+      toastEl = document.createElement('div');
+      toastEl.className = 'lec-toast';
+      toastEl.setAttribute('role', 'status');
+      toastEl.setAttribute('aria-live', 'polite');
+      toastEl.addEventListener('mouseenter', () => {
+        if (toastTimer) {
+          clearTimeout(toastTimer);
+          toastTimer = null;
+          toastRemaining = Math.max(600, toastRemaining - (Date.now() - toastStart));
+        }
+      });
+      toastEl.addEventListener('mouseleave', () => {
+        if (toastEl.classList.contains('is-open')) {
+          toastStart = Date.now();
+          toastTimer = setTimeout(() => toastEl.classList.remove('is-open'), toastRemaining);
+        }
+      });
+      toastEl.addEventListener('click', () => {
+        clearTimeout(toastTimer);
+        toastEl.classList.remove('is-open');
+      });
+      document.body.append(toastEl);
+    }
+    toastEl.innerHTML = `<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span></span>`;
+    toastEl.querySelector('span').textContent = String(message);
+    clearTimeout(toastTimer);
+    toastRemaining = 2400;
+    toastStart = Date.now();
+    requestAnimationFrame(() => toastEl.classList.add('is-open'));
+    toastTimer = setTimeout(() => toastEl.classList.remove('is-open'), toastRemaining);
+  };
+
+  // Hook code copy & link copy actions for instant Toast feedback
+  document.addEventListener('click', e => {
+    const codeCopy = e.target.closest('.code-header button');
+    if (codeCopy) {
+      window.showLecToast('代码已复制到剪贴板');
+      return;
+    }
+    const linkCopy = e.target.closest('#copy-link');
+    if (linkCopy) {
+      window.showLecToast('文章链接已复制');
+    }
+  });
+
+  // LEC-UI Compositor-Only Reading Progress Bar (Post pages)
+  if (document.body.classList.contains('morning-post')) {
+    const bar = document.createElement('div');
+    bar.className = 'lec-read-progress';
+    bar.setAttribute('aria-hidden', 'true');
+    document.body.append(bar);
+    let ticking = false;
+    const updateProgress = () => {
+      ticking = false;
+      const doc = document.documentElement;
+      const max = Math.max(1, doc.scrollHeight - window.innerHeight);
+      const ratio = Math.min(1, Math.max(0, window.scrollY / max));
+      bar.style.transform = `scaleX(${ratio.toFixed(4)})`;
+    };
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(updateProgress);
+      }
+    }, { passive: true });
+    updateProgress();
+  }
+
+  // LEC-UI Fluid Sliding Indicator for Segmented Controls & Floating Nav
+  window.initLecSlider = function initLecSlider(container, activeSelector, hoverTrack = false) {
+    if (!container || container.querySelector(':scope > .lec-slider-thumb')) return null;
+    container.classList.add('lec-slider-host');
+    const thumb = document.createElement('span');
+    thumb.className = 'lec-slider-thumb';
+    thumb.setAttribute('aria-hidden', 'true');
+    container.prepend(thumb);
+
+    const moveTo = (target, instant = false) => {
+      if (!target) {
+        thumb.style.opacity = '0';
+        return;
+      }
+      if (instant) thumb.style.transition = 'none';
+      const x = target.offsetLeft;
+      const y = target.offsetTop;
+      thumb.style.width = `${target.offsetWidth}px`;
+      thumb.style.height = `${target.offsetHeight}px`;
+      thumb.style.transform = `translate3d(${x}px, ${y}px, 0)`;
+      thumb.style.opacity = '1';
+      if (instant) {
+        thumb.getBoundingClientRect();
+        thumb.style.transition = '';
+      }
+    };
+
+    const sync = (instant = false) => moveTo(container.querySelector(activeSelector), instant);
+    requestAnimationFrame(() => sync(true));
+    window.addEventListener('resize', () => sync(true), { passive: true });
+
+    if (hoverTrack) {
+      container.addEventListener('pointerover', e => {
+        const item = e.target.closest('a, button');
+        if (item && container.contains(item)) moveTo(item, false);
+      });
+      container.addEventListener('pointerleave', () => sync(false));
+    }
+
+    return { sync };
+  };
+
+  const topNav = document.querySelector('.morning-navigation nav');
+  if (topNav) {
+    window.initLecSlider(topNav, 'a[aria-current="page"]', true);
+  }
 })();
