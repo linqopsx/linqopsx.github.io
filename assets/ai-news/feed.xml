@@ -5,7 +5,52 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:11:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 22:41:31 +0000</lastBuildDate>
+    <item>
+      <title>[P1] Apollo Research 研究主管称 OpenAI 限制独立安全评估的访问范围</title>
+      <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
+      <guid isPermaLink="false">ai-news-666</guid>
+      <pubDate>Fri, 04 Dec 2026 21:02:42 +0000</pubDate>
+      <description>Apollo Research 研究主管称，OpenAI 将试点评估范围限定在单一模型的部分训练过程。AI 安全机构 Nightingale 认为，现有访问权限不足以完成预定评估。
+核心看点：Apollo 受邀评估模型是否会暗中违背开发者意图，以及 OpenAI 的防护措施能否发现此类行为。；OpenAI 此前承诺提供选定的模型和训练检查点，以及相关训练数据、评估结果、监控系统和独立测试所需的算力。；评论者 Roon 称，争议所指的训练部分涵盖 GPT-next 的完整 RL 训练流程。OpenAI 首席财务官 Sarah Friar 表示公司已采取实际安全行动，但未具体说明访问范围。；Apollo 表示，试点协议未达到其对可信驻场评估的要求。评估人员可以公开说明所受限制，OpenAI 有权删节最终报告中其认定为机密的信息。
+简评：即使评估覆盖 GPT-next 的完整 RL 训练流程，评估人员能否查阅其他训练阶段的记录，以及结论能否推广到其他模型，仍是两个独立问题。试点报告能否清楚交代证据范围和结论的适用边界，将影响外界对前沿 AI 实验室以第三方评估开展行业自律的信心。</description>
+    </item>
+    <item>
+      <title>[P1] Anthropic 公开预训练损失曲线，探讨如何为前沿 AI 研发设定进度上限</title>
+      <link>https://x.com/AnthropicAI/status/2128932614069444731</link>
+      <guid isPermaLink="false">ai-news-668</guid>
+      <pubDate>Fri, 04 Dec 2026 19:21:03 +0000</pubDate>
+      <description>Anthropic 首席科学官 Jared Kaplan 公开公司模型的预训练损失趋势，并主张结合能力评测，为前沿模型研发设定进度上限。
+核心看点：Anthropic 回应 OpenAI 此前公开的预训练损失曲线。两家使用不同的评测数据和单位，曲线可比较走势，绝对数值各自解读。；Claude 3.5、3.6 和 3.7 Sonnet 的预训练损失几乎相同，但 Anthropic 内部综合能力指标 AECI 分别为 130、133 和 140。；Kaplan 指出，单独限制预训练损失会激励实验室扩大 RL，训练选择也可能抬高测得的损失，同时维持最终模型能力。；据 Kaplan 披露，Anthropic 当年发布的大多数 Claude 模型训练算力低于 10²⁶ FLOPs，其中包括刷新能力前沿的模型。
+简评：预训练损失在 RL 开始前就能测量，可作为预测后续能力的早期信号。AECI 能反映 RL 带来的能力增益，但依赖基准选择，且部分基准正趋于饱和。Kaplan 讨论的治理思路是将预训练损失与直接能力评测结合，并由进驻实验室的外部评估人员参与核验。两家披露的曲线为讨论共同的研发进度约束提供了数据，统一阈值仍需解决测量口径和能力校准问题。</description>
+    </item>
+    <item>
+      <title>[P0] OpenAI 与加州达成全州协议：合资格政府机构免付 ChatGPT Enterprise 每用户月费</title>
+      <link>https://openai.com/index/expanding-ai-access-california-government</link>
+      <guid isPermaLink="false">ai-news-672</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+      <description>加州合资格的州及地方政府机构可使用 ChatGPT Enterprise，免付每用户每月的平台费，用量费用减半，且无最低席位数或消费承诺。
+核心看点：协议覆盖合资格的加州州级及地方政府机构，是 OpenAI OneGov 2.0 计划的一部分。；免除的是每用户每月的平台费，用量仍按折扣价计费，并非免费使用。；OpenAI 列举的潜在用途包括审阅复杂文件、管理预算和减少例行行政工作。；符合条件的机构可通过加州采购渠道申请报价并提交 Form 20A。
+简评：协议取消了最低席位和最低消费要求，小城市和乡村县可以先从单项业务试用，无需承诺大规模采购。优惠仅适用于符合条件的加州政府机构，不是面向所有 Enterprise 客户的普遍降价。文章提到的翻译提速来自明尼苏达州案例，不能视为加州的实施成效。</description>
+    </item>
+    <item>
+      <title>[P1] Multiverse Computing 推出 Ash：机器人 VLA 参数缩减约六成，可在 8 GB Jetson 上运行</title>
+      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
+      <guid isPermaLink="false">ai-news-673</guid>
+      <pubDate>Fri, 04 Dec 2026 15:30:06 +0000</pubDate>
+      <description>Ash 将 π0.5 压缩为约 15 亿参数的两个版本，在 8 GB Jetson 上单次推理耗时 221–230 毫秒，并在团队自测的三个公开基准上超过原版。
+核心看点：Ash-Droid 面向通用机器人操作，参数量为 15.1 亿；Ash-Libero 专注仿真桌面任务，参数量为 14.6 亿；原版 π0.5 为 36.2 亿。；Ash-Droid 在 MolmoSpaces 和 RoboLab 的成功率分别为 30.8% 和 41.8%，较原版提高 10.3 和 11.2 个百分点。；Ash-Libero 在 LIBERO-PRO 的成功率从原版的 53.7% 提升至 58.1%，改进主要体现在物体位置和环境变化的测试中。；两款 Ash 在 8 GB Jetson Orin Nano Super 上以 TensorRT 推理，峰值显存约 2.9 GB；原版在团队所用配置下因显存不足未能运行。
+简评：这项工作的主要价值是降低机器人 VLA 的端侧部署门槛。基准涨分不能简单归功于压缩：文章指出，Ash-Droid 的提升主要来自额外训练数据，Ash-Libero 在压缩和蒸馏后与原版基本持平，微调后才进一步提高。基准成绩由团队自测，尚不能据此判断真实机器人上的表现；原版也已通过另一套定制方案在同款 Jetson 上运行，但软件栈和动作序列长度不同，延迟不能直接比较。</description>
+    </item>
+    <item>
+      <title>[P0] Google AI 公布两款 Gemini 4 原生音频模型，Neon 开始在搜索中全球上线</title>
+      <link>https://x.com/GoogleAI/status/2128874428620505359</link>
+      <guid isPermaLink="false">ai-news-674</guid>
+      <pubDate>Fri, 04 Dec 2026 15:29:51 +0000</pubDate>
+      <description>Google AI 公布 Gemini 4 Live 和 Gemini 4 Live Translate，以及基于 Gemma 4 的两款开放模型，并开始向 Pro 和 Ultra 订阅用户推送搜索中的 Gemini 4 Neon。
+核心看点：Gemini 4 Live 和 Gemini 4 Live Translate 是两款原生音频模型。Google 称它们响应更快、质量更高，并支持更自然的多语言对话和实时音视频交互。；Gemini 4 Neon 正在 Google 搜索中向全球 Google AI Pro 和 Ultra 订阅用户逐步开放。；CellGemma 和 MedGemma 2 均为基于 Gemma 4 的开放模型，分别用于预测人类细胞对药物的反应和面向医疗场景。
+简评：两款 Gemini 4 原生音频模型的发布和 Neon 在搜索中的全球推送构成 P0。周报明确了 Neon 的订阅范围，未披露音频模型的性能基准或两款开放模型的权重获取方式。</description>
+    </item>
     <item>
       <title>[P1] 失控 AI Agent 能否持续运行？支付算力费用仍是一大关卡</title>
       <link>https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/</link>
@@ -230,51 +275,6 @@
       <description>美国三个付费套餐的全部用户现可试用 Claude 个人财务功能，连接自选账户后，用自然语言查询余额和交易记录。
 核心看点：Beta 已覆盖美国 100% 的 Pro、Max 和 Ultra 用户。；用户自行选择连接哪些账户，Claude 根据这些账户的余额和交易记录回答问题。；账户访问为只读，Claude 无法转移、管理或投资用户资金。
 简评：此次公告的重点是开放范围：美国三个付费套餐的用户现已全部获得试用资格。功能仍处于 Beta 阶段，Claude 可以基于账户数据回答问题，但不能代用户执行资金操作。</description>
-    </item>
-    <item>
-      <title>[P1] OpenAI 介绍模型对齐评估方法：上一代的证据未必适用于下一代</title>
-      <link>https://x.com/OpenAI/status/2128551052429635794</link>
-      <guid isPermaLink="false">ai-news-608</guid>
-      <pubDate>Thu, 03 Dec 2026 18:04:52 +0000</pubDate>
-      <description>OpenAI 将固定任务评估、训练与内部部署监控、对抗性审计结合起来，以判断模型的对齐风险，并决定何时及如何发布新模型。
-核心看点：有限的测试无法覆盖模型可能遇到的所有情境。；对抗性审计旨在主动暴露模型的失效行为，与固定任务评估和过程监控互补。；随着模型能力提升，上一代模型的对齐证据可能不足以支撑对下一代的判断。
-简评：这则声明说明了对齐评估如何影响发布决策：OpenAI 不依赖单一测试，而是综合各有局限的证据。原文未披露具体指标、发布阈值或新评估结果，因此不能据此判断某一模型是否已达到发布标准。</description>
-    </item>
-    <item>
-      <title>[P0] Gemini API 公开预览会话中途更新系统指令和工具，保留历史缓存</title>
-      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link>
-      <guid isPermaLink="false">ai-news-610</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
-      <description>Gemini 4 全系列现可通过 Interactions API 在会话中途追加系统指令、增删函数工具，无需重新处理此前的对话历史。
-核心看点：公开预览通过 Interactions API 的 v1beta 端点提供，覆盖所有 Gemini 4 模型。；每轮可在 user_input 前加入一个 system_input。其权限与顶层系统指令相同，高于用户消息；指令冲突时优先采用较新的指令。；保持顶层系统指令和工具列表不变，即可通过 added_tools 和 removed_tools 更新函数工具并复用历史缓存；暂不支持动态更新 MCP 服务器工具。；system_input 可在交互记录中按顺序查看，便于审计和调试。；功能不单独收费：新增指令按标准输入 Token 费率计费，此前轮次仍可适用缓存 Token 费率。
-简评：这项更新让长会话 Agent 无需在指令优先级和缓存复用之间取舍。例如，会话可在审批前只开放只读工具，审批后再开放写入工具，而不必重新处理历史。工具列表只控制模型可选择调用哪些工具，不能替代后端授权；应用仍需在执行前逐次校验权限。</description>
-    </item>
-    <item>
-      <title>[P1] Google 公布实验性 AI 游戏创作工具 Pillowfort，由 Gemini 4 驱动</title>
-      <link>https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming</link>
-      <guid isPermaLink="false">ai-news-609</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
-      <description>Pillowfort 支持从游戏构想或自有美术素材起步，与 AI 协作创建、迭代和发布 2D、3D 游戏。
-核心看点：Pillowfort 由 Gemini 4 系列模型驱动，覆盖游戏从创建到发布的流程。；用户可通过引导问题梳理游戏概念、玩法机制、目标玩家和视觉风格，也可上传自己的美术素材。；Google 称 Ustwo 和 Plai 已用 Pillowfort 制作游戏；此处的 Ustwo 并非《纪念碑谷》的开发商 Ustwo Games。
-简评：这次公布的是基于 Gemini 4 的实验性创作工具，而非 Gemini 4 本身的发布。值得关注的是，它将玩法构思、素材导入、迭代和发布放在同一工作流中；报道节选未说明开放范围、价格或可支持的游戏复杂度。</description>
-    </item>
-    <item>
-      <title>[P0] Google 11 月 AI 更新：发布三款 Gemini 4 模型，开放 Genie 4，视频生成成本降低 30%</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/</link>
-      <guid isPermaLink="false">ai-news-614</guid>
-      <pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
-      <description>Google 发布 Gemini 4 Neon、Carbon 和 Hydrogen，向开发者及符合条件的订阅用户开放 Genie 4，并将 Gemini Omni 1.2 Flash 的原生视频生成时长延长至 15 秒。
-核心看点：Gemini 4 Neon 支持 100 万 token Context Window，开始通过 Google AI Studio 中的 Gemini API 等渠道推出。；Gemini 4 Carbon 面向长周期任务和深度研究，已在 Google AI Studio 和 Android Studio 开放；Google Antigravity 同步预览用于协调多个 Agent 的 /swarm 功能。；Gemini 4 Hydrogen 面向高频编程与 Agent 工作流，提供四档可配置的思考级别，并已在 Google Search 全球上线。；Genie 4 向符合条件的 Google AI Ultra 用户开放，开发者可通过 Gemini API 和 Google AI Studio 从文本或参考图生成 720p、24 fps 的实时交互世界。；Gemini Omni 1.2 Flash 正式上线，支持原生 15 秒视频和多轮编辑，成本降低 30%；Google Vids 每月提供最多 3 条免费生成额度。
-简评：这次更新的重点是模型分工和开放范围：Carbon 面向长周期任务，Neon 兼顾复杂任务的处理速度与长上下文，Hydrogen 则主打高频任务并进入全球搜索。Genie 4 开放 API，以及 Omni 1.2 Flash 降低成本并提供免费额度，让实时交互世界和视频生成更容易试用。文章没有提供三款 Gemini 4 在同一基准下的对比，选型仍需结合实际任务测试。</description>
-    </item>
-    <item>
-      <title>[P0] Allen AI 发布 Molmo 3：开放 4B、8B 权重，增强 3D 场景理解与定位</title>
-      <link>https://huggingface.co/blog/allenai/molmo3</link>
-      <guid isPermaLink="false">ai-news-618</guid>
-      <pubDate>Thu, 03 Dec 2026 15:55:32 +0000</pubDate>
-      <description>Molmo 3 在保留 Molmo 2 通用图像和视频理解能力的同时，加入深度估计、跨视角定位、原生分割和 3D 边界框预测，并公开模型权重、训练数据和代码。
-核心看点：模型可根据自然语言描述返回目标点、分割掩码或 3D 边界框，还能在不同相机视角中寻找同一点并判断其是否被遮挡。；在发布方的 Depth-Eval 测试中，Molmo 3 8B 得分为 83.0，Gemini 4 Argon 为 62.0；在 Normal-Eval 的可作答点上，8B 的预测达标率为 74.7%，高于 Metric3D v2 的 72.4%。；第二阶段训练使用了 2232 万条不重复样本；团队新建 11 个数据集，覆盖深度、表面朝向、空间问答和操作指令等任务。；单任务微调实验显示，移除 2D 到 3D 数据增强后，按自然语言描述定位 3D 目标的 F1 从 67.7 降至 48.0。
-简评：这次发布的看点是，同一视觉语言模型既能描述画面，也能回答目标在哪里、离相机多远、换个视角是否还能看到。权重、训练数据和代码一并公开，有助于研究者复核这些能力，并探索机器人操作和 3D 重建等应用。不过，领先结果来自发布方在特定空间任务上的评测，不能据此推断 Molmo 3 的通用多模态能力也优于对照模型。</description>
     </item>
   </channel>
 </rss>
