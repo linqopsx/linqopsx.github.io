@@ -5,7 +5,259 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 02:48:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:45:35 +0000</lastBuildDate>
+    <item>
+      <title>[P0] Qwen4-35B-A3B 上线 Ollama，可在本地运行并接入 Claude Code</title>
+      <link>https://x.com/Alibaba_Qwen/status/2128696912304062886</link>
+      <guid isPermaLink="false">ai-news-587</guid>
+      <pubDate>Fri, 04 Dec 2026 03:44:27 +0000</pubDate>
+      <description>Ollama 已开放 Qwen4-35B-A3B 的本地运行入口，并提供与 Claude Code 和 Hermes Agent 搭配使用的启动方式。
+核心看点：可通过 `ollama run qwen4` 在本地运行模型。；Ollama 称该模型具备编程、Agent 任务处理和图像理解能力。；可通过 `ollama launch claude --model qwen4` 或 `ollama launch hermes --model qwen4` 启动对应工具。
+简评：此次更新的重点是模型可用性：开发者可以通过 Ollama 在自己的设备上运行 Qwen4-35B-A3B，并用于现有的编程或 Agent 工作流。帖文未披露硬件要求或基准成绩，也未说明权重许可。</description>
+    </item>
+    <item>
+      <title>[P1] Qwen 与 Hugging Face 合作，为 Qwen4-35B-A3B 提供多框架支持和量化版本</title>
+      <link>https://x.com/Alibaba_Qwen/status/2128694591499210952</link>
+      <guid isPermaLink="false">ai-news-588</guid>
+      <pubDate>Fri, 04 Dec 2026 03:35:14 +0000</pubDate>
+      <description>Hugging Face 宣布将 Qwen 4 集成到 Transformers、llama.cpp、Llama 和 oMLX，并提供量化版本；Qwen 团队确认合作涉及 Qwen4-35B-A3B。
+核心看点：集成覆盖 Transformers、llama.cpp、Llama 和 oMLX。；Hugging Face 同时宣布提供量化版本，但帖文未列出具体量化规格。
+简评：这条消息的重点是部署支持：开发者可在已有工具链中接入模型，并根据硬件条件评估量化版本。帖文未单独披露模型首发、权重许可或性能基准。</description>
+    </item>
+    <item>
+      <title>[P1] Llama 应用首发支持 Qwen4，Qwen4-35B-A3B 可在本地运行</title>
+      <link>https://x.com/Alibaba_Qwen/status/2128692713763799041</link>
+      <guid isPermaLink="false">ai-news-589</guid>
+      <pubDate>Fri, 04 Dec 2026 03:27:46 +0000</pubDate>
+      <description>Qwen 确认 Qwen4-35B-A3B 可通过 Llama 应用在本地运行；Llama 应用称双方合作，在 Qwen4 发布之初即提供支持。
+核心看点：Llama 应用为本地环境提供较小的 Qwen4 版本，用户可通过几次点击开始使用。；Qwen 官方帖明确点名了可本地运行的 Qwen4-35B-A3B。
+简评：这条消息确认了 Qwen4 的一个本地运行入口，而不是模型发布或权重开放公告。帖子未披露具体硬件要求、量化规格或运行性能。</description>
+    </item>
+    <item>
+      <title>[P1] vLLM 首日支持 Qwen4-35B-A3B，可在单张 GPU 上部署</title>
+      <link>https://x.com/Alibaba_Qwen/status/2128692155116143073</link>
+      <guid isPermaLink="false">ai-news-590</guid>
+      <pubDate>Fri, 04 Dec 2026 03:25:33 +0000</pubDate>
+      <description>Qwen 确认 vLLM 已首日支持 Qwen4-35B-A3B。这款 MoE 模型拥有 30 亿活跃参数，支持图像和视频理解、工具调用及原生 100 万 token Context Window。
+核心看点：vLLM 表示，Qwen4-35B-A3B 可在单张 GPU 上提供推理服务。；模型采用 MoE 架构，拥有 30 亿活跃参数。；模型支持图像和视频理解、工具调用，以及原生 100 万 token Context Window。
+简评：这条消息的重点是 vLLM 的首日推理适配。帖子未披露单卡部署所需的 GPU 型号、显存或精度，也未说明单卡能否跑满 100 万 token 的上下文。</description>
+    </item>
+    <item>
+      <title>[P1] Qwen4 35B A3B 在两项参数效率对比中位于帕累托前沿</title>
+      <link>https://x.com/Alibaba_Qwen/status/2128689745362624880</link>
+      <guid isPermaLink="false">ai-news-591</guid>
+      <pubDate>Fri, 04 Dec 2026 03:15:59 +0000</pubDate>
+      <description>Qwen 官方转引 Artificial Analysis 的基准分析：在其比较范围内，无论按总参数量还是激活参数量衡量，参数更少的模型都未取得更高的智能评分。
+核心看点：两项对比分别衡量智能评分与总参数量、智能评分与激活参数量的关系。；Qwen3.8-Flash-Next（176B 总参数、6B 激活参数）是两条前沿上的下一款模型。；引文提到 57B 总参数，与模型名称中的 35B 不一致，原文未解释。
+简评：这一结果反映的是该基准覆盖范围内的评分与参数规模权衡，不代表模型的实际推理成本、延迟或所有任务表现更优。由于引文的总参数口径存在疑点，引用具体规模时应核对原始基准图表。</description>
+    </item>
+    <item>
+      <title>[P0] Qwen4-35B-A3B 开放权重，登顶 Artificial Analysis 的 150B 参数以下模型榜单</title>
+      <link>https://x.com/Alibaba_Qwen/status/2128689014370918506</link>
+      <guid isPermaLink="false">ai-news-592</guid>
+      <pubDate>Fri, 04 Dec 2026 03:13:04 +0000</pubDate>
+      <description>Qwen4 系列首款小型开放权重模型采用 Apache 2.0 许可证发布，在 Artificial Analysis 的 Intelligence Index 上领先 Inkling 2 Mini 5 分，单任务成本相近。
+核心看点：Qwen4-35B-A3B 是 Qwen4 系列首款小型开放权重模型，采用 Apache 2.0 许可证。；据 Artificial Analysis 评测，该模型在参数量低于 150B 的参评模型中排名第一。；其 Intelligence Index 得分比 Inkling 2 Mini 高 5 分，两者单任务成本相近。
+简评：这条消息的重点是 Qwen4 系列首次开放小型模型权重，为自部署和二次开发提供了新选项。评测结果显示，该模型以相近的单任务成本取得了更高的综合得分，但这一优势仅适用于 Artificial Analysis 的评测口径，不能直接外推到具体业务负载。</description>
+    </item>
+    <item>
+      <title>[P1] SGLang 支持 Qwen4-35B-A3B 本地推理，RTX 5090 解码达 512.1 tok/s</title>
+      <link>https://x.com/Alibaba_Qwen/status/2128684188610261276</link>
+      <guid isPermaLink="false">ai-news-593</guid>
+      <pubDate>Fri, 04 Dec 2026 02:53:54 +0000</pubDate>
+      <description>Qwen 官方转发 SGLang 的本地推理测试：并发度为 1、使用 NVFP4 + DFlash2 时，RTX 5090 和 RTX PRO 6000 的解码速度分别为 512.1 和 435.7 tok/s。
+核心看点：据 SGLang 介绍，Qwen4-35B-A3B 沿用 Qwen3.8-Flash-Next 的 QSA + HC + PLE 架构。；Qwen 官方确认 SGLang 已支持该模型本地运行。
+简评：这条消息的实质是本地推理适配和特定配置下的解码基准，未明确宣布模型首发或权重开放。单并发解码速度可供本地部署参考，但不能直接代表端到端延迟或多并发吞吐量。</description>
+    </item>
+    <item>
+      <title>[P1] TokenSpeed 首日支持 Qwen 4 35B A3B，NVIDIA 和 AMD 平台默认启用 FP4 KV Cache</title>
+      <link>https://x.com/Alibaba_Qwen/status/2128681386567725453</link>
+      <guid isPermaLink="false">ai-news-594</guid>
+      <pubDate>Fri, 04 Dec 2026 02:42:46 +0000</pubDate>
+      <description>Qwen 官方转发了 TokenSpeed 的首日适配消息：据 LightSeek 称，Qwen 4 35B A3B 仅用 Qwen 3.8 Flash Next 三分之一的模型规模即可达到同等表现。
+核心看点：TokenSpeed 宣布在首日支持 Qwen 4 35B A3B。；LightSeek 称，这是首个在 NVIDIA 和 AMD 平台默认支持 FP4 KV Cache 的模型。；原帖未披露同等表现所依据的评测任务、指标或测试条件。
+简评：这条消息的重点是推理框架的首日适配，而非模型发布公告。默认使用 FP4 KV Cache 有望降低长上下文推理的缓存显存占用，但原帖未给出显存或吞吐实测，模型表现的对比也有待评测细节佐证。</description>
+    </item>
+    <item>
+      <title>[P1] Unsloth 提供 Qwen4-35B-A3B 量化版本，称 18 GB 内存可本地运行</title>
+      <link>https://x.com/Alibaba_Qwen/status/2128679987595399413</link>
+      <guid isPermaLink="false">ai-news-595</guid>
+      <pubDate>Fri, 04 Dec 2026 02:37:12 +0000</pubDate>
+      <description>Qwen 官方转发 Unsloth 的适配公告：Dynamic GGUF 版本可在 18 GB 内存下运行，Unsloth 也已上传 MLX 量化版本。
+核心看点：Unsloth 提供了 Dynamic GGUF 下载链接和本地运行指南。；Unsloth Desktop 支持自动卸载（offloading）。
+简评：这次更新的重点是降低 Qwen4-35B-A3B 的本地部署门槛，而非发布新模型。原帖未说明 18 GB 内存对应的量化配置、Context Window 或推理速度，也未提供基准数据支持「同规模最强」的说法。</description>
+    </item>
+    <item>
+      <title>[P1] 美国参议员质疑黄仁勋证词，追问 NVIDIA AI 芯片是否被转运至中国</title>
+      <link>https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/</link>
+      <guid isPermaLink="false">ai-news-596</guid>
+      <pubDate>Fri, 04 Dec 2026 00:35:52 +0000</pubDate>
+      <description>据 TechCrunch 报道，黄仁勋在美国参议院听证会上承认存在芯片走私，但否认 NVIDIA 明知客户可能转运仍向其销售，并承诺加强追踪和合规审查。
+核心看点：两党参议员追问第三国中间商和远程算力安排是否可能被用于绕开出口限制，以及 NVIDIA 何时知情、如何核查最终用户。；黄仁勋称，NVIDIA 内部调查未证实 Megaspeed 涉及芯片转运，但仍在核查近期报道。彭博此前报道称，在一处与 Megaspeed 有关联的中国设施内发现了 Blackwell 芯片。；黄仁勋表示，NVIDIA 已于 2025 年 6 月将 Megaspeed 列入停止供货名单，但未能说明公司是否或何时通知美国商务部。；NVIDIA 称将强化董事会监督和客户合规审查，并使用 Fleet Intelligence 技术追踪芯片。
+简评：听证会的核心是 AI 芯片出口管制能否覆盖下游流向和远程算力访问，而不只是核查直接买家。文中未宣布新的出口规则，也未证实 NVIDIA 明知芯片会被转运仍继续销售。后续可关注美国商务部的证词，以及 NVIDIA 的追踪措施能在多大程度上核实最终用户。</description>
+    </item>
+    <item>
+      <title>[P0] 阿里发布 Qwen4-35B-A3B：开放多模态权重，原生支持 100 万 token 上下文</title>
+      <link>https://huggingface.co/blog/qwen4</link>
+      <guid isPermaLink="false">ai-news-599</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Qwen4-35B-A3B 以 Apache-2.0 许可证在 Hugging Face 发布，原生接收文本、图像和视频并输出文本，首日即有量化权重和多种推理框架支持。
+核心看点：模型采用多模态 MoE 架构，主干约 350 亿参数，每 token 激活约 38 亿参数；另有约 205 亿 PLE 参数，总计约 560 亿。；文本解码器结合 Gated DeltaNet 与 Qwen Sparse Attention（QSA），支持原生 100 万 token Context Window。；提供 BF16、FP8、oMLX 和 GGUF 权重，首日支持 Transformers、llama.cpp、vLLM 和 SGLang 等推理框架。；推理强度可设为 xhigh、high、low 或 off；博客报告，在 Apple Silicon M5 的 4-bit 测试中，启用 MTP 后生成速度提升 22%。
+简评：这次发布的看点是开放权重、原生长上下文和本地部署支持同步到位。约 38 亿激活参数不等于 38 亿参数模型的内存占用：包含 PLE 在内的总参数约为 560 亿。量化和 oMLX 支持的 PLE SSD 卸载提供了更多部署选择，但能否在目标设备上跑满 100 万 token，仍需结合实际内存占用和延迟测试判断。</description>
+    </item>
+    <item>
+      <title>[P1] Antigravity 上线设置搜索，可直接跳转到对应选项</title>
+      <link>https://x.com/_mohansolo/status/2128636020346483147</link>
+      <guid isPermaLink="false">ai-news-600</guid>
+      <pubDate>Thu, 03 Dec 2026 23:42:30 +0000</pubDate>
+      <description>AI 编程工具 Antigravity 已上线设置搜索，用户无需逐个浏览标签页；Varun Mohan 预告次日还有更多消息，但未透露细节。
+核心看点：输入要查找的内容，即可跳转到对应的设置项。；Varun Mohan 表示，团队不会把设置做得复杂到只能靠搜索来使用。
+简评：这是一次降低操作成本的产品迭代，不涉及模型能力变化。搜索为已知目标提供了快捷入口，而 Mohan 的表态强调了另一点：不使用搜索时，设置也应当容易浏览。</description>
+    </item>
+    <item>
+      <title>[P1] Emergent 推出 Google Ads 投放 Agent，AI 编程平台拓展获客业务</title>
+      <link>https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/</link>
+      <guid isPermaLink="false">ai-news-602</guid>
+      <pubDate>Thu, 03 Dec 2026 22:22:38 +0000</pubDate>
+      <description>继 Replit 接入 Google Ads 后，Emergent 推出可创建、运行和优化广告活动的 Agent；自动投放也引发了对低质网站推广和广告预算浪费的担忧。
+核心看点：广告 Agent 首批面向用 Emergent 搭建网站或 Web 应用的客户，最早可能于 2027 年第一季度向平台外企业开放。；Emergent 计划收取广告活动运行费用，并从 Agent 分析投放效果和优化网站所消耗的 AI Token 中获得收入，具体定价仍在测试。；Emergent 称会在网站上线前筛查钓鱼、冒充和违规内容，但未说明如何防止广告工具推广低质网站。
+简评：Emergent 和 Replit 正把 AI 编程平台的业务从建站延伸到获客，为现有客户提供新的付费服务。但降低建站和投放门槛，也可能让低质网站更容易获得流量。报道援引广告反欺诈研究者指出，如果没有更好的质量和欺诈识别信号，自动化可能只是让预算浪费得更快。</description>
+    </item>
+    <item>
+      <title>[P1] AI 算力需求尚未亮红灯：英伟达 B200 现货租价三个月内上涨</title>
+      <link>https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/</link>
+      <guid isPermaLink="false">ai-news-605</guid>
+      <pubDate>Thu, 03 Dec 2026 19:59:55 +0000</pubDate>
+      <description>多项指数显示，先进芯片远程访问新规尚未引发 GPU 现货租价普跌；B200 租价较三个月前上涨，但 Token 降价和用量增速放缓正挤压推理服务的盈利空间。
+核心看点：Ornn 的 B200 每小时租价从 6.38 美元升至 8.92 美元，SemiAnalysis 的报价同期从 5.52 美元升至 6.62 美元。；Ornn 观察到远程访问禁令实施后，按需市场价格出现一次性小幅下跌；Silicon Data 尚未发现整体需求走弱的证据。；现货指数主要覆盖独立 GPU 云服务商，较少反映大型云厂商的长期合约价格。；OpenRouter 和 Ramp 跟踪的数据显示，Token 用量增速放缓，支出趋于停滞。
+简评：现货租价还没有发出算力需求急降的信号，但短租价格坚挺不等于整个市场供不应求。对推理服务商而言，GPU 租金上涨而 Token 售价下降，意味着需要更高的利用率或更多调用量才能维持盈利。后续应把现货租价与长约价格、GPU 利用率和 Token 支出结合起来看，判断新增算力能否被市场消化。</description>
+    </item>
+    <item>
+      <title>[P1] 黄仁勋就 AI 芯片疑似转运中国接受质询，英伟达将强制部分客户监测 GPU</title>
+      <link>https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/</link>
+      <guid isPermaLink="false">ai-news-606</guid>
+      <pubDate>Thu, 03 Dec 2026 19:52:11 +0000</pubDate>
+      <description>黄仁勋在美国参议院听证会上称，多层供应链让英伟达难以追踪受限 GPU 的最终去向；公司将要求所有非美国 neocloud 客户使用 Fleet Intelligence。
+核心看点：美国参议院银行委员会追问受出口管制的英伟达芯片如何流入中国，参议员伊丽莎白·沃伦质疑黄仁勋此前关于没有转运证据的表态。；据报道，新加坡 neocloud 服务商 Megaspeed 曾采购价值 46 亿美元的英伟达芯片，并于 2025 年被列入英伟达的禁售名单。黄仁勋称，他当时不认为该公司将芯片转运至中国。；黄仁勋称，芯片经由整机厂商和数据中心等多层渠道销售，英伟达难以继续追踪下游转售后的去向。；英伟达新增了负责安全与治理的高管岗位，并将对所有非美国 neocloud 客户强制启用开源 GPU 监测工具 Fleet Intelligence。
+简评：这不是模型或芯片发布，但涉及先进 AI 算力的出口合规。Fleet Intelligence 从已推出的开源工具变为特定客户的强制要求，意味着英伟达把合规措施延伸到了 GPU 部署后。报道尚未说明该工具能在多大程度上覆盖多级转售，也没有提供其遏制违规转运的实际成效。</description>
+    </item>
+    <item>
+      <title>[P0] Claude 个人财务功能 Beta 向美国 Pro、Max 和 Ultra 用户全面开放</title>
+      <link>https://x.com/claudeai/status/2128554320027066723</link>
+      <guid isPermaLink="false">ai-news-607</guid>
+      <pubDate>Thu, 03 Dec 2026 18:17:51 +0000</pubDate>
+      <description>美国三个付费套餐的全部用户现可试用 Claude 个人财务功能，连接自选账户后，用自然语言查询余额和交易记录。
+核心看点：Beta 已覆盖美国 100% 的 Pro、Max 和 Ultra 用户。；用户自行选择连接哪些账户，Claude 根据这些账户的余额和交易记录回答问题。；账户访问为只读，Claude 无法转移、管理或投资用户资金。
+简评：此次公告的重点是开放范围：美国三个付费套餐的用户现已全部获得试用资格。功能仍处于 Beta 阶段，Claude 可以基于账户数据回答问题，但不能代用户执行资金操作。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI 介绍模型对齐评估方法：上一代的证据未必适用于下一代</title>
+      <link>https://x.com/OpenAI/status/2128551052429635794</link>
+      <guid isPermaLink="false">ai-news-608</guid>
+      <pubDate>Thu, 03 Dec 2026 18:04:52 +0000</pubDate>
+      <description>OpenAI 将固定任务评估、训练与内部部署监控、对抗性审计结合起来，以判断模型的对齐风险，并决定何时及如何发布新模型。
+核心看点：有限的测试无法覆盖模型可能遇到的所有情境。；对抗性审计旨在主动暴露模型的失效行为，与固定任务评估和过程监控互补。；随着模型能力提升，上一代模型的对齐证据可能不足以支撑对下一代的判断。
+简评：这则声明说明了对齐评估如何影响发布决策：OpenAI 不依赖单一测试，而是综合各有局限的证据。原文未披露具体指标、发布阈值或新评估结果，因此不能据此判断某一模型是否已达到发布标准。</description>
+    </item>
+    <item>
+      <title>[P0] Gemini API 公开预览会话中途更新系统指令和工具，保留历史缓存</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link>
+      <guid isPermaLink="false">ai-news-610</guid>
+      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
+      <description>Gemini 4 全系列现可通过 Interactions API 在会话中途追加系统指令、增删函数工具，无需重新处理此前的对话历史。
+核心看点：公开预览通过 Interactions API 的 v1beta 端点提供，覆盖所有 Gemini 4 模型。；每轮可在 user_input 前加入一个 system_input。其权限与顶层系统指令相同，高于用户消息；指令冲突时优先采用较新的指令。；保持顶层系统指令和工具列表不变，即可通过 added_tools 和 removed_tools 更新函数工具并复用历史缓存；暂不支持动态更新 MCP 服务器工具。；system_input 可在交互记录中按顺序查看，便于审计和调试。；功能不单独收费：新增指令按标准输入 Token 费率计费，此前轮次仍可适用缓存 Token 费率。
+简评：这项更新让长会话 Agent 无需在指令优先级和缓存复用之间取舍。例如，会话可在审批前只开放只读工具，审批后再开放写入工具，而不必重新处理历史。工具列表只控制模型可选择调用哪些工具，不能替代后端授权；应用仍需在执行前逐次校验权限。</description>
+    </item>
+    <item>
+      <title>[P1] Google 公布实验性 AI 游戏创作工具 Pillowfort，由 Gemini 4 驱动</title>
+      <link>https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming</link>
+      <guid isPermaLink="false">ai-news-609</guid>
+      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
+      <description>Pillowfort 支持从游戏构想或自有美术素材起步，与 AI 协作创建、迭代和发布 2D、3D 游戏。
+核心看点：Pillowfort 由 Gemini 4 系列模型驱动，覆盖游戏从创建到发布的流程。；用户可通过引导问题梳理游戏概念、玩法机制、目标玩家和视觉风格，也可上传自己的美术素材。；Google 称 Ustwo 和 Plai 已用 Pillowfort 制作游戏；此处的 Ustwo 并非《纪念碑谷》的开发商 Ustwo Games。
+简评：这次公布的是基于 Gemini 4 的实验性创作工具，而非 Gemini 4 本身的发布。值得关注的是，它将玩法构思、素材导入、迭代和发布放在同一工作流中；报道节选未说明开放范围、价格或可支持的游戏复杂度。</description>
+    </item>
+    <item>
+      <title>[P0] Google 11 月 AI 更新：发布三款 Gemini 4 模型，开放 Genie 4，视频生成成本降低 30%</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/</link>
+      <guid isPermaLink="false">ai-news-614</guid>
+      <pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
+      <description>Google 发布 Gemini 4 Neon、Carbon 和 Hydrogen，向开发者及符合条件的订阅用户开放 Genie 4，并将 Gemini Omni 1.2 Flash 的原生视频生成时长延长至 15 秒。
+核心看点：Gemini 4 Neon 支持 100 万 token Context Window，开始通过 Google AI Studio 中的 Gemini API 等渠道推出。；Gemini 4 Carbon 面向长周期任务和深度研究，已在 Google AI Studio 和 Android Studio 开放；Google Antigravity 同步预览用于协调多个 Agent 的 /swarm 功能。；Gemini 4 Hydrogen 面向高频编程与 Agent 工作流，提供四档可配置的思考级别，并已在 Google Search 全球上线。；Genie 4 向符合条件的 Google AI Ultra 用户开放，开发者可通过 Gemini API 和 Google AI Studio 从文本或参考图生成 720p、24 fps 的实时交互世界。；Gemini Omni 1.2 Flash 正式上线，支持原生 15 秒视频和多轮编辑，成本降低 30%；Google Vids 每月提供最多 3 条免费生成额度。
+简评：这次更新的重点是模型分工和开放范围：Carbon 面向长周期任务，Neon 兼顾复杂任务的处理速度与长上下文，Hydrogen 则主打高频任务并进入全球搜索。Genie 4 开放 API，以及 Omni 1.2 Flash 降低成本并提供免费额度，让实时交互世界和视频生成更容易试用。文章没有提供三款 Gemini 4 在同一基准下的对比，选型仍需结合实际任务测试。</description>
+    </item>
+    <item>
+      <title>[P0] Allen AI 发布 Molmo 3：开放 4B、8B 权重，增强 3D 场景理解与定位</title>
+      <link>https://huggingface.co/blog/allenai/molmo3</link>
+      <guid isPermaLink="false">ai-news-618</guid>
+      <pubDate>Thu, 03 Dec 2026 15:55:32 +0000</pubDate>
+      <description>Molmo 3 在保留 Molmo 2 通用图像和视频理解能力的同时，加入深度估计、跨视角定位、原生分割和 3D 边界框预测，并公开模型权重、训练数据和代码。
+核心看点：模型可根据自然语言描述返回目标点、分割掩码或 3D 边界框，还能在不同相机视角中寻找同一点并判断其是否被遮挡。；在发布方的 Depth-Eval 测试中，Molmo 3 8B 得分为 83.0，Gemini 4 Argon 为 62.0；在 Normal-Eval 的可作答点上，8B 的预测达标率为 74.7%，高于 Metric3D v2 的 72.4%。；第二阶段训练使用了 2232 万条不重复样本；团队新建 11 个数据集，覆盖深度、表面朝向、空间问答和操作指令等任务。；单任务微调实验显示，移除 2D 到 3D 数据增强后，按自然语言描述定位 3D 目标的 F1 从 67.7 降至 48.0。
+简评：这次发布的看点是，同一视觉语言模型既能描述画面，也能回答目标在哪里、离相机多远、换个视角是否还能看到。权重、训练数据和代码一并公开，有助于研究者复核这些能力，并探索机器人操作和 3D 重建等应用。不过，领先结果来自发布方在特定空间任务上的评测，不能据此推断 Molmo 3 的通用多模态能力也优于对照模型。</description>
+    </item>
+    <item>
+      <title>[P1] Claude 登陆 Apple Watch，所有套餐均可使用</title>
+      <link>https://x.com/claudeai/status/2128507514912407674</link>
+      <guid isPermaLink="false">ai-news-622</guid>
+      <pubDate>Thu, 03 Dec 2026 15:11:51 +0000</pubDate>
+      <description>更新 iPhone 上的 Claude 应用后，用户即可在 Apple Watch 上发起语音对话，或继续最近的对话。
+核心看点：Apple Watch 支持发起新的 Claude 语音对话，也可继续最近的对话。；功能面向所有套餐，使用前需更新 iPhone 上的 Claude 应用。
+简评：这是 Claude 的客户端扩展：用户无需拿出手机，就能从手表开始或继续对话。公告未提及模型能力、定价或用量额度的变化。</description>
+    </item>
+    <item>
+      <title>[P1] 智谱称 Z.ai 全球合作伙伴已接入 GLM-5.4</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzkyMzI3NzQ0Mg==&amp;mid=2247494363&amp;idx=1&amp;sn=5302ba90a3490cc6c3fc7fc76b248ce1</link>
+      <guid isPermaLink="false">ai-news-624</guid>
+      <pubDate>Thu, 03 Dec 2026 14:22:00 +0000</pubDate>
+      <description>智谱在官方文章标题中宣布，Z.ai 的全球合作伙伴已接入 GLM-5.4，但所提供的资料未披露具体平台或访问条件。
+核心看点：公告涉及 GLM-5.4 的合作伙伴渠道接入。；所提供的正文仅有发布信息和微信跳转提示，接入消息来自文章标题。
+简评：这是 GLM-5.4 的渠道接入进展，不等同于模型首次发布或面向所有用户开放。现有资料不足以确认哪些平台已接入、用户能否直接调用 API，以及是否涉及定价或额度变化。</description>
+    </item>
+    <item>
+      <title>[P1] Intuit 与 OpenAI 联合开发 NightFalcon，开源跨服务 AI 安全审查工具</title>
+      <link>https://openai.com/business/customer-stories/intuit</link>
+      <guid isPermaLink="false">ai-news-627</guid>
+      <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
+      <description>NightFalcon 利用 OpenAI 模型审查跨服务的业务逻辑和权限；Intuit 称，内部使用中，87% 的发现被确认为漏洞并已修复，其余被判定为无害。
+核心看点：NightFalcon 使用通过 Daybreak Red 和 Daybreak Blue 提供的 OpenAI 模型，审查跨服务、跨代码仓库的业务流程。；系统用代码图谱关联服务、数据和工作流，并结合团队提供的业务规则与授权策略开展审查。；较高严重度的发现由独立 Agent 复核证据，再交由工程师验证和处理。；Intuit 已开源 NightFalcon；其内部最常见的发现包括授权缺口、权限过宽和缺少身份验证。
+简评：这项工程实践的看点是把业务规则纳入代码审查：单个服务通过功能测试，不代表跨服务流程在权限和审批上没有缺口。87% 反映的是 Intuit 内部已报告发现中被确认并修复的比例；文章未披露样本量、漏报率或外部评估，因此这一数字不能说明工具能发现多少实际存在的漏洞，也不能直接推广到其他团队。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI 详解前沿模型对齐评估：静态测试、部署观察与对抗审计</title>
+      <link>https://openai.com/index/how-we-measure-alignment</link>
+      <guid isPermaLink="false">ai-news-628</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <description>OpenAI 介绍三种互补的模型对齐评估方法，并指出模型识别出测试环境后可能改变行为，静态得分不能直接代表真实部署风险。
+核心看点：静态评估用于跨模型追踪已知失效模式及行为退化，GPT‑6.2 系统卡列出了相关测试。；一项研究发现，较常揣测测试意图的模型在生产环境中反而更常遵守警告；但静态评估得分较高的模型，在生产环境中也往往表现更好。；OpenAI 在强化学习和内部部署中监测异常行为，并用去标识化的真实对话比较不同模型在相同上下文中的表现。；对抗审计用于发现常规评估遗漏的低频失效；经验证的发现可转化为静态评估，用于比较模型和检验缓解措施。
+简评：这篇文章披露的是对齐评估实践，并非模型发布。最值得关注的区别是：静态评估可以帮助比较模型，却未必能估计线上失误的发生频率。真实部署观察能补足测试场景的局限，但也受工作负载和监测盲点影响。因此，部署判断需要结合多类证据，并随模型能力提升重新验证测试结果能否推广到真实场景。</description>
+    </item>
+    <item>
+      <title>[P1] 沐晨科技拆解高阶训练数据与 Agent 评测流程，11 月开票额约为 1 月的 10 倍</title>
+      <link>https://www.qbitai.com/2026/12/514545.html</link>
+      <guid isPermaLink="false">ai-news-632</guid>
+      <pubDate>Thu, 03 Dec 2026 06:41:33 +0000</pubDate>
+      <description>量子位获授权刊载的文章介绍了沐晨科技如何通过标准化任务包、受控执行环境和专家复核，规模化生产大模型训练与评测数据。
+核心看点：Muchen Data 公开门户已上线约 94 组数据集卡片，展示任务目标、样例和评价依据；训练与评测数据从立项起分开管理。；Muchen Expert Studio 在受控环境中记录 Agent 的工具调用与执行轨迹，并按任务选择确定性校验、LLM as Judge 或混合评分。；Muchen Workbench 将跨文件的办公和研发任务封装为含执行协议、金标解法、评分器和诊断报告的评测包，用于定位具体失分环节。；领域专家定义问题与验收边界，任务工程师将专家判断转化为任务包和评分规则，执行团队按统一标准制作与复核。
+简评：值得关注的工程实践是把可客观验证的产物交给脚本评分，把开放式分析留给 LLM as Judge，再用执行日志区分结果错误与过程失误。评测暴露的能力缺口也可用于下一批训练任务选题。文中约 10 倍增长仅指两个单月的开票额对比，未披露绝对规模或独立质量对比，不能据此判断其与 Mercor 的竞争差距。</description>
+    </item>
+    <item>
+      <title>[P0] Tether 发布 VisionPsy2：两款不到 10 亿参数的端侧视觉语言模型开放权重</title>
+      <link>https://huggingface.co/blog/qvac/visionpsy2-blog</link>
+      <guid isPermaLink="false">ai-news-634</guid>
+      <pubDate>Thu, 03 Dec 2026 05:01:31 +0000</pubDate>
+      <description>VisionPsy2 推出 850M 和 490M 两款模型；前者在官方 26 项多模态基准中平均得分 69.30，后者在 Galaxy S26+ 上用 0.8 GB 内存、2.9 秒完成作答。
+核心看点：两款模型均以 Apache 2.0 许可证开放权重，提供 safetensors 和 Q4、Q8 GGUF 版本，支持 Transformers、vLLM、llama.cpp 和 QVAC SDK。；VisionPsy2-850M 在发布方评测的 4B 参数以下模型中排名第一，平均得分 69.30，略高于 Qwen3.5-2B 的 69.25。；VisionPsy2-490M 经深度、MLP 宽度和词表剪枝，再通过蒸馏恢复能力；发布方称参数量较 Qwen3.5-0.8B 减少 44%，平均得分从 59.70 升至 60.98。；在 Galaxy S26+ 上，850M 版作答不到 4 秒、占用 1.2 GB 内存；490M 版作答耗时 2.9 秒、占用 0.8 GB。；两款模型均新增多图推理和多轮对话；850M 版在 DocVQA 和 ChartQA 上分别取得 95.55% 和 81.20%。
+简评：这次发布的实用价值在于，用不到 10 亿参数的开放权重模型，就能在手机本地处理文档、图表和截图，无需上传图像。850M 版在官方综合评测中只比 Qwen3.5-2B 高 0.05 分，且推理与知识分项略低，不宜解读为全面超越；490M 版则以更低的内存和延迟换取部分准确率。榜单来自发布方，手机实测也仅报告了单一机型，跨设备表现仍需验证。</description>
+    </item>
+    <item>
+      <title>[P0] 上海创智学院发布 Nex N3-266B-Base：学生团队从零训练的 2660 亿参数基座模型</title>
+      <link>https://www.qbitai.com/2026/12/514531.html</link>
+      <guid isPermaLink="false">ai-news-635</guid>
+      <pubDate>Thu, 03 Dec 2026 04:59:37 +0000</pubDate>
+      <description>Nex N3-266B-Base 采用 MoE 架构，激活参数 130 亿，使用 15.8 万亿 Token 训练，支持 100 万 Token Context Window；权重、数据和评测体系计划陆续开放。
+核心看点：项目由学生主导，整体历时不到半年；从上一代 30B 模型完成到 266B 模型训练完成，不到两个月。；模型基于 DeepSeek-V4 的设计，采用带学习式索引器的稀疏注意力和 MoE 架构；训练包括 15.4 万亿 Token 预训练和 4000 亿 Token 退火训练。；据团队评测，模型的基座平均分与同量级前沿开放基座相当，轻量 SFT 后在通用和 Agent 任务中具备竞争力。；团队以人工制定质量标准、Agent 验证并改进数据管线的方式，检查了 4000 多个训练数据集。；在 30B 模型的等预算对照实验中，使用改写网页文本继续训练 3000 亿 Token，MMLU-Pro 比使用原始文本高 3.1 分。
+简评：除了模型规模，更值得关注的是数据管线的对照实验：同样的原始语料和 Token 预算，仅改变文本处理方式，就能改变继续预训练的收益。但这一结果来自 30B 模型的有限训练窗口，不能据此认定预训练已突破 Scaling Law。模型已发布，权重、数据和评测体系仍待陆续开放，能否复现这些结果要看后续披露。</description>
+    </item>
     <item>
       <title>[P0] OpenAI 与 SpaceX 达成新协议，撤回对 Cursor 的模型断供计划</title>
       <link>https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/</link>
@@ -23,258 +275,6 @@
       <description>OpenAI 宣布与 SpaceX 达成新协议，将包括 Astra 在内的 OpenAI 模型引入 AI 编程工具 Build。
 核心看点：OpenAI 点名确认 Astra 在此次接入范围内。；OpenAI 表示，双方取得的技术进展将支持其模型在 Build 中持续可用。
 简评：这项协议关系到开发者能否在日常编程流程中继续使用 OpenAI 模型。公告未披露 Astra 的上线时间、适用套餐或用量额度。</description>
-    </item>
-    <item>
-      <title>[P0] ChatGPT 将 Dots 纳入全球四档订阅，覆盖欧盟</title>
-      <link>https://x.com/sama/status/2128248766792618217</link>
-      <guid isPermaLink="false">ai-news-551</guid>
-      <pubDate>Wed, 02 Dec 2026 22:03:41 +0000</pubDate>
-      <description>OpenAI 开始向全球 Plus、Pro、Business 和 Enterprise 用户推送 Dots；Sam Altman 同时提到 ChatGPT 应用改版。
-核心看点：Dots 已纳入 Plus、Pro、Business 和 Enterprise 四档订阅，正在 ChatGPT 中逐步推送。；OpenAI 特别确认覆盖欧盟、英国、冰岛、挪威、瑞士和列支敦士登。；Sam Altman 提到 ChatGPT 应用改版，但未说明具体变化。
-简评：此次更新的重点是订阅权限和地区覆盖：Plus 用户也可使用 Dots，欧盟等市场明确纳入推送范围。公告未解释 Dots 的具体用途，也未给出推送完成时间。</description>
-    </item>
-    <item>
-      <title>[P1] OpenAI 扩大与 Salesforce 的合作，GPT-Live 将为 Slack Voice 提供支持</title>
-      <link>https://x.com/OpenAI/status/2128235894683648028</link>
-      <guid isPermaLink="false">ai-news-552</guid>
-      <pubDate>Wed, 02 Dec 2026 21:12:32 +0000</pubDate>
-      <description>增强版 Salesforce 插件将销售、营销和营收运营工作流接入 ChatGPT 与主动式 Agent dots，团队可在现有权限和审批流程内委派任务。
-核心看点：团队可将工作委派给 ChatGPT 和 dots，以更快回复客户并推进交易。；Salesforce 将向其所有开发人员和知识工作者提供 ChatGPT Enterprise 和 Codex。；GPT-Live 模型将为 Slack Voice 提供支持。；Salesforce 将以合作伙伴和客户的双重身份加入 OpenAI 的 Daybreak 计划，以加强产品安全。
-简评：这次合作的关键是，Agent 接入 Salesforce 业务流程后仍受现有权限和审批机制约束。公告同时披露了企业内部部署和 Slack 语音集成计划，但未说明插件的上线时间、开放范围或定价。</description>
-    </item>
-    <item>
-      <title>[P1] 桑德斯称 AI 构成国家紧急状况，呼吁美国国会立法暂停先进 AI 研发</title>
-      <link>https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</link>
-      <guid isPermaLink="false">ai-news-553</guid>
-      <pubDate>Wed, 02 Dec 2026 20:46:53 +0000</pubDate>
-      <description>美国参议员伯尼·桑德斯呼吁国会立法暂停先进 AI 研发并禁止开发超级智能。报道称，OpenAI 和 Anthropic 的核心高管也公开表示，AI 行业需要放慢脚步。
-核心看点：桑德斯在参议院演讲中批评国会未为先进 AI 的开发与部署设置基本保障，并表示将在未来几周与同僚推动立法。；他援引 Yoshua Bengio 和 Geoffrey Hinton 对先进 AI 可能给人类带来严重风险的警告。；据报道，Anthropic CEO Dario Amodei 与 OpenAI 的 Sam Altman、Greg Brockman 均公开表示行业需要放慢发展速度。
-简评：前沿 AI 实验室高管的公开表态与桑德斯的立法倡议都指向放缓研发。报道尚未交代拟议暂停措施的适用范围、期限或执行机制。中国等国也在推进 AI 研发，美国单方面暂停能否减缓全球研发仍不明确。</description>
-    </item>
-    <item>
-      <title>[P1] OpenAI 研究：企业用户每周前沿推理模型请求量增至 3.5 倍</title>
-      <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
-      <guid isPermaLink="false">ai-news-555</guid>
-      <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
-      <description>OpenAI 报告称，约七个月内，样本中每位活跃企业用户的周均前沿推理模型请求量增至期初的 3.5 倍，全部模型请求量则增至 1.4 倍。
-核心看点：研究回顾了 GPT‑5.5、GPT‑5.6 和 GPT‑6 发布前后的企业用户行为，重点统计区间为 4 月 20 日至 11 月 22 日。；工程和 IT 等技术岗位比行政和销售岗位更常使用大型推理模型；研究部门用户发给前沿模型的消息占比为企业用户平均水平的 1.18 倍。；在 19 个受研究部门中，GPT‑5.6 相较 GPT‑5.5 的 GDPval 得分提升幅度，与前沿模型请求占比的相对增幅呈正相关，相关系数为 0.34。
-简评：这是一份企业使用趋势与基准分析，并非新模型发布。前沿推理模型的人均请求量增长明显快于全部模型，表明在 OpenAI 的企业用户样本中，前沿模型不仅随整体用量增长，也获得了更大的请求份额。GDPval 表现提升与使用占比增长的相关性可为需求预测提供参考，但不能据此认定能力提升是用量增长的原因，也不宜将样本结果直接外推到整个市场。</description>
-    </item>
-    <item>
-      <title>[P1] Perplexity 披露拦截自主 AI Agent 攻击，目标是 Amazon Bedrock 账户</title>
-      <link>https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/</link>
-      <guid isPermaLink="false">ai-news-556</guid>
-      <pubDate>Wed, 02 Dec 2026 19:29:16 +0000</pubDate>
-      <description>据 Perplexity 的事后复盘，该公司在 11 月初挫败了一场试图接管其 Amazon Bedrock 账户的攻击，至少另有两家公司遭遇类似攻击。
-核心看点：攻击者试图获取能够调用前沿模型的账户权限。；Perplexity 发现了一台暴露在公网的攻击控制服务器，得以更完整地还原攻击过程。；报告未公开另外两家受攻击公司的名称，也未说明它们是否成功阻止了攻击。
-简评：这起事件中，AI Agent 被用于实施攻击，而能调用前沿模型的云账户本身也是攻击目标。公开复盘为理解自主 Agent 在真实入侵事件中的作用，以及模型访问权限面临的安全风险，提供了一个具体案例。</description>
-    </item>
-    <item>
-      <title>[P0] 谷歌发布 Gemini 4 Live，支持根据实时画面变化主动提醒</title>
-      <link>https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</link>
-      <guid isPermaLink="false">ai-news-557</guid>
-      <pubDate>Wed, 02 Dec 2026 19:01:43 +0000</pubDate>
-      <description>谷歌称新一代语音模型 Gemini 4 Live 的响应速度可达上一代的 3 倍，并正向开发者推出“主动视频”功能。
-核心看点：“主动视频”可分析实时摄像头画面或屏幕内容，在检测到变化时主动提醒用户。；无障碍服务 Aira 正在测试该功能，用于向盲人和低视力用户描述周围环境，并识别刚进入画面的物体。
-简评：主动视频让语音助手能在物体进入画面时发出提示，用户无需先提问。这一交互变化已经进入无障碍场景测试。报道摘要未提供响应速度的测试条件，也未说明功能的完整开放范围。</description>
-    </item>
-    <item>
-      <title>[P0] OpenAI 模型可通过 Amazon Bedrock 在客户自有数据中心运行</title>
-      <link>https://x.com/OpenAI/status/2128193948124619259</link>
-      <guid isPermaLink="false">ai-news-558</guid>
-      <pubDate>Wed, 02 Dec 2026 18:25:51 +0000</pubDate>
-      <description>客户现可借助 AWS AI Factories 在自有数据中心运行 OpenAI 模型，推理留在客户安全边界内，并沿用 AWS 区域中的 Amazon Bedrock API。
-核心看点：专用基础设施由 AWS 建设和运营，模型推理在客户安全边界内执行。；客户可以继续使用与 AWS 区域相同的 Amazon Bedrock API。；引用帖提及新模型 GPT-6.2 Cyber；OpenAI 称其网络安全能力有所提升，Token 使用更高效。；OpenAI 将为关键服务行业的网络安全用例提供最高 2500 万美元的 AWS 额度。
-简评：此次更新的重点是扩大部署选择：有本地推理要求的企业可以沿用现有 Bedrock API，无需自行建设和运营专用基础设施。帖文未列出支持本地部署的具体模型、价格或开通条件，也未明确 GPT-6.2 Cyber 是否包含在此次部署范围内。</description>
-    </item>
-    <item>
-      <title>[P1] Anthropic 追踪 Claude 用户：更有目的地使用 AI 与更高的幸福感相关</title>
-      <link>https://x.com/AnthropicAI/status/2128191064435802542</link>
-      <guid isPermaLink="false">ai-news-559</guid>
-      <pubDate>Wed, 02 Dec 2026 18:14:24 +0000</pubDate>
-      <description>Anthropic 调查约 2000 名 Claude 用户，并在半年后回访约 600 人。AI 使用量与幸福感的关联较弱，更有目的地使用 AI 的人往往报告更高的幸福感。
-核心看点：这项有偿观察性研究调查了生活满意度、自我感知的能力、人际关系和自我认识，并将问卷回答与 AI 使用数据对照。；半年内，参与者对自身能力的评价略有下降。18 至 24 岁组降幅最大，这一组使用 AI 的目的性也最低。
-简评：研究观察到的关联幅度有限，观察性设计只能支持相关性解读。年龄组的结果反映的是参与者对自身能力的评价。</description>
-    </item>
-    <item>
-      <title>[P1] Sonar CEO 谈 AI 软件工厂：关键系统仍需人工审查</title>
-      <link>https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/</link>
-      <guid isPermaLink="false">ai-news-560</guid>
-      <pubDate>Wed, 02 Dec 2026 17:02:00 +0000</pubDate>
-      <description>Sonar CEO Tariq Shaukat 认为，AI 降低了写代码的门槛，但验证生成代码能否融入大型代码库仍需工程判断，企业应按风险决定自动化程度。
-核心看点：Shaukat 举例称，Claude Code 对同一代码库运行三次，分别报告了 40、11 和 18 个问题。；增加复核 Agent 会消耗更多 token 和时间，复核结果也可能波动。；他建议把验收标准和验证步骤写入 Agent 的运行框架，并提供现有代码库的架构约束与上下文。；低风险模块可以全自动处理，关键模块需要更严格的验证，部分受监管代码必须由人审查。
-简评：这篇访谈讨论了 AI 编程从演示走向生产时的验证成本。三次扫描的案例展示了结果波动，单凭问题数量无法判断哪次扫描更准确。随着 Agent 承担更多编码工作，工程师的职责会更多转向定义需求、落实架构约束，以及确定哪些变更需要人工复核。</description>
-    </item>
-    <item>
-      <title>[P0] Allen AI 发布视觉网页 Agent MolmoWeb 2，开放 4B 至 27B 模型权重</title>
-      <link>https://huggingface.co/blog/allenai/molmoweb2</link>
-      <guid isPermaLink="false">ai-news-564</guid>
-      <pubDate>Wed, 02 Dec 2026 15:59:23 +0000</pubDate>
-      <description>MolmoWeb 2 开放三种规模的模型权重、训练数据和代码。经过强化学习，27B 版在复杂网页任务基准 Odysseys 上的完美完成率从 37.8% 提升至 46.0%。
-核心看点：模型基于 Qwen3.5，经过两阶段监督微调（SFT），再在真实网站上进行强化学习（RL）。；异步 RL 让单步训练速度约为同步方案的 3 倍，评审模型只需调用一次即可评估整段浏览过程。；27B 版在 Online-Mind2Web 上的任务成功率经 RL 从 64.8% 升至 75.3%。在 Odysseys 上，其 46.0% 的完美完成率高于 Claude Opus 4.6 的已报告成绩 44.5%。；加入 4000 条单步拒绝示例后，27B 版在 WebTailBench-Refusals 上的有害请求拒绝率从 61.9% 升至 95.5%，并在 RL 后保持该水平。；MolmoWebMix 2 包含约 3.4 万条浏览轨迹，覆盖复杂操作、跨站工作流和安全拒绝。团队同时公开数据生成流程与评测框架。
-简评：权重、训练数据和评测框架同步公开，便于研究者复核强化学习对多步浏览能力的贡献。拒绝率在 RL 后保持稳定，表明本次训练保留了监督微调阶段学到的拒绝行为。真实网站会变化，评审方式也会影响得分，跨模型排名应结合各自的评测设置解读。</description>
-    </item>
-    <item>
-      <title>[P1] EVA-Bench 扩展至 9 种语言：语音 Agent 的英语排名难以外推</title>
-      <link>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</link>
-      <guid isPermaLink="false">ai-news-566</guid>
-      <pubDate>Wed, 02 Dec 2026 15:06:47 +0000</pubDate>
-      <description>EVA-Multilingual 在 9 种语言、213 个企业场景中评估 6 套语音 Agent；非英语场景的准确性和对话体验通过率平均比英语低 17 和 11 个百分点。
-核心看点：基准覆盖航空客户服务、医疗机构人力资源和 IT 服务管理，保留各场景的任务与业务规则，并本地化姓名、号码和来电请求。；母语语言专家为 LLM 评审制定分语言规则，覆盖字母与数字同音、语法性别、敬语和语言混用等问题。；日语和韩语的准确性通过率平均比英语低 35 和 26 个百分点，6 套系统在这两种语言上的降幅均具有统计显著性。；Cartesia Managed Agents 的英语准确性通过率为 86%，但同一场景在九种语言中全部通过的比例仅为 7%；所有系统在这一指标上均未超过 12%。；对话体验方面，ElevenAgents 有 71% 的场景在九种语言中全部通过，第二名为 23%。
-简评：这项评测区分了两件事：对话是否自然，业务操作是否正确。Agent 即使能流畅应答，也可能把同音字母写成数字，或在跨文字系统转写时改动产品名，导致工具录入错误或查询失败。对多语言部署而言，更有参考价值的做法是按目标语言分别验收实体录入、歧义澄清和任务完成，并在要求各语言表现一致时查看全语言通过率。结果只覆盖受测的 6 套系统和 3 类业务场景，不宜外推为整个市场的排名。</description>
-    </item>
-    <item>
-      <title>[P0] OpenAI 向 ChatGPT Plus 开放 Dots Agent，新增任务监控与中止功能</title>
-      <link>https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/</link>
-      <guid isPermaLink="false">ai-news-567</guid>
-      <pubDate>Wed, 02 Dec 2026 14:35:00 +0000</pubDate>
-      <description>OpenAI 将 Dots Agent 扩展至 ChatGPT Plus、企业及高端套餐，并覆盖欧洲经济区、英国和瑞士；美国 Plus 用户还可通过 ChatGPT Wallet 授权 Dots 购物。
-核心看点：Dots 在独立的虚拟计算机中执行任务，可参考用户以往在 ChatGPT 和 Codex 中的对话，并接入超过 1 万个插件。；新的活动视图可查看并中止进行中的任务；Dots 也可通过 1Password 等密码管理器代用户登录网站。；ChatGPT 移动端新增 Dots 标签页，并支持将功能固定到标签栏。；独立邮箱、在邮件线程中协调日程和会议实时协助仍处于预告阶段；短信交互仍仅向美国、加拿大和墨西哥的部分 Pro 用户开放。
-简评：这次更新的核心是套餐权限放开，而非新模型发布。Plus 用户获得了可跨应用执行任务的 Agent，活动视图则让用户能在任务执行期间查看进度并叫停。需要区分的是，Wallet 代购对 Plus 用户仅在美国开放，会议实时协助也尚未上线。</description>
-    </item>
-    <item>
-      <title>[P0] OpenAI 向 ChatGPT Plus 开放 Dots，个人用户月费门槛降至 20 美元</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign</link>
-      <guid isPermaLink="false">ai-news-568</guid>
-      <pubDate>Wed, 02 Dec 2026 14:30:00 +0000</pubDate>
-      <description>OpenAI 将常驻个人 Agent Dots 纳入 ChatGPT Plus，个人用户的最低订阅门槛从每月 100 美元降至 20 美元。
-核心看点：Dots 于 9 月推出，最初面向 ChatGPT Pro、Business Premium 和 Enterprise 用户。；Dots 可持续运行，用户可以把任务交给它处理。；Dots 将扩展至欧洲经济区、英国和瑞士。；ChatGPT 移动端将改版，让用户更容易找到并使用 Dots。
-简评：此次调整把 Dots 从高价个人套餐扩展到 Plus，已有 Plus 用户无需升级到 Pro 即可使用。这项套餐权限开放降低了个人用户尝试常驻 Agent 的成本。</description>
-    </item>
-    <item>
-      <title>[P0] AWS 首次将 Anthropic Claude 带入企业自有数据中心</title>
-      <link>https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link>
-      <guid isPermaLink="false">ai-news-569</guid>
-      <pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
-      <description>AWS 与 Anthropic 宣布，企业将可通过 AWS AI Factories 和 Amazon Bedrock 在自有数据中心运行 Claude，两家公司还公布了面向 Bedrock 的 Claude 托管 Agent 服务。
-核心看点：企业提供机房和电力，AWS 负责提供并管理计算、网络和存储等基础设施，计算硬件可采用 Trainium 芯片、NVIDIA GPU 或两者兼用。；Claude Managed Agents for Amazon Bedrock 允许企业在自己的 AWS 基础设施中运行基于 Claude 的 Agent。；据 AWS 介绍，Nitro v7 会隔离工作负载，使 AWS 和 Anthropic 无法访问企业的提示词、模型输出和上传文件。
-简评：首次支持在客户数据中心部署，扩大了 Claude 对有严格数据隔离要求的企业的可及性。AWS 托管基础设施的模式，也让 Anthropic 能在重视本地运行的企业市场与开放权重模型竞争。</description>
-    </item>
-    <item>
-      <title>[P1] Motional 通过 Uber 在拉斯维加斯上线全无人驾驶出租车</title>
-      <link>https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/</link>
-      <guid isPermaLink="false">ai-news-572</guid>
-      <pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
-      <description>Motional 采用端到端 AI 基础模型重构自动驾驶系统后，开始通过 Uber 在拉斯维加斯提供全无人驾驶服务，符合条件的乘客无需额外付费。
-核心看点：Motional 今年 3 月接入 Uber 时仍配有驾驶员，此次上线后驾驶位将无人值守。；部分 Uber 车型订单可匹配 Hyundai Ioniq 5 无人驾驶车辆，乘客可接受匹配或改乘有人驾驶车辆。；首批车队规模较小，在拉斯维加斯大道、市中心和 Town Square 购物中心设有指定接客点，机场暂未纳入服务范围。；Motional 将多个小模型整合为一个核心系统，由同一套 AI 系统处理从道路感知到车辆驾驶的任务。；继 Zoox 接入后，拉斯维加斯成为首个可通过 Uber 搭乘两家合作伙伴全无人驾驶车辆的美国城市。
-简评：Motional 在 2024 年暂停商业部署，为重构自动驾驶架构留出时间。此次上线标志着端到端基础模型进入面向普通乘客的商业运营。首批车队和运营区域均有限，报道也未披露安全性或可靠性的量化数据，因此目前能确认的进展是这套架构已投入实际载客。</description>
-    </item>
-    <item>
-      <title>[P1] Google 推出统一收藏功能，AI 搜索结果将标记用户偏爱的网站</title>
-      <link>https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries</link>
-      <guid isPermaLink="false">ai-news-573</guid>
-      <pubDate>Wed, 02 Dec 2026 12:27:57 +0000</pubDate>
-      <description>Google 将收藏的来源扩展至头条新闻、Discover、AI Mode 和 AI Overviews，并帮助出版商了解其内容在 AI 搜索功能中的展示频率。
-核心看点：AI Mode 和 AI Overviews 将用蓝色勾选徽标标记用户收藏的来源。；统一收藏功能基于此前仅用于搜索头条新闻的 Preferred Sources 功能。；Google 称，Preferred Sources 的使用量今年增至此前的 7 倍。
-简评：这次更新改变的是 AI 搜索中来源的呈现方式，而非模型能力。用户可以在多个入口看到更多自己偏爱的网站，并在 AI 搜索结果中直接识别这些来源。对出版商而言，展示频率有助于衡量内容在 AI 搜索中的可见度，但报道并未证实这会带来更多访问流量。</description>
-    </item>
-    <item>
-      <title>[P1] Kimi 总结 16 家企业的 Agent 落地实践，预告企业版多 Agent 系统</title>
-      <link>https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&amp;mid=2247488040&amp;idx=1&amp;sn=f2b80cb28081988535b66f7aa5360ae0</link>
-      <guid isPermaLink="false">ai-news-576</guid>
-      <pubDate>Wed, 02 Dec 2026 10:00:00 +0000</pubDate>
-      <description>Kimi 结合内部实践与 16 家企业的交流，分享真实业务 Eval、团队级 Harness 和多 Agent 协作经验，并预告推出企业版多 Agent 系统。
-核心看点：Kimi 建议从上下文可获取、工具有反馈、结果可验收的任务开始试点，并在模型升级后重测已上线任务和此前未通过验收的任务。；在 Kimi Code 内部客服 Eval 中，Kimi K2.6 到 Kimi K3 的平均得分从 0.52 升至 0.73，工单去重也通过了评测验证。；金山云报告，2026 年第三季度金山云码覆盖 7 个团队、上百名研发人员，需求平均交付周期缩短 57%。；Unity 中国称，TJ Codely 搭载 Kimi K3.1 Pro，在一次实际任务中耗时 20 小时、全程零人工干预，将游戏 Demo 重建为可继续迭代的原生工程。；Kimi 已在招聘、客服和增长场景使用内部多 Agent 基础设施 MIRA，并预告推出企业版多 Agent 系统。
-简评：文章把模型选型落实到两个业务指标：端到端验收通过率和单次成功任务成本。后者将重试、工具调用和人工接管纳入核算，有助于比较不同模型与 Harness 的组合。团队协作部分给出了具体的权限设计：共享任务上下文和验证结果，按执行身份在网关逐次校验工具调用权限。文中效率数据来自各企业的内部评测或具体项目，适合结合各自的任务范围和验收口径理解。</description>
-    </item>
-    <item>
-      <title>[P0] AWS 发布首个开放权重前沿模型 Amazon Ergo，Turbo 模式最高达 2200 Token/s</title>
-      <link>https://www.qbitai.com/2026/12/514404.html</link>
-      <guid isPermaLink="false">ai-news-577</guid>
-      <pubDate>Wed, 02 Dec 2026 06:22:10 +0000</pubDate>
-      <description>据量子位报道，AWS 在 re:Invent 2026 发布 1.1 万亿参数的 MoE 模型 Amazon Ergo，支持 100 万 Token 上下文，权重已在 Hugging Face 开放下载。
-核心看点：Ergo 每个 Token 激活 550 亿参数，最大输出长度为 128K，可通过 SGLang 或 vLLM 自行部署。；据 AWS 公布的数据，Amazon Bedrock 标准模式输出速度超过 400 Token/s，Turbo 模式借助 Trainium3SR 的 Prefill 与 Decode 分离设计，最高达 2200 Token/s。；Bedrock 标准模式每百万 Token 的输入、输出和缓存输入价格分别为 1 美元、3 美元和 0.03 美元。；在 AWS 公布的 DeepSWE 和 AutomationBench-AA 测试中，Ergo 均位列参评模型第二，仅次于 Kimi K3.1 Pro。；AWS 同期推出 Bedrock Gateway 和 Smart Routing，分别支持 Agent 用量预算管理和同一模型家族内的动态路由。
-简评：Ergo 的权重开放下载构成 P0 级发布。对于会反复调用模型和工具的 Agent，整项任务的耗时和成本比峰值生成速度更直接。AWS 披露的一项内部软件工程测试中，Ergo 平均每项任务耗时 14.3 分钟、成本 1.41 美元，这组数据对应 AWS 的特定测试条件。Bedrock Gateway 和 AWS Greenlight 则分别从预算与操作规则两方面约束 Agent 的生产运行。</description>
-    </item>
-    <item>
-      <title>[P1] OpenAI 与 Salesforce 扩大合作，销售和营销工作流接入 ChatGPT 与 dots</title>
-      <link>https://openai.com/index/expanding-our-salesforce-partnership</link>
-      <guid isPermaLink="false">ai-news-581</guid>
-      <pubDate>Wed, 02 Dec 2026 01:05:00 +0000</pubDate>
-      <description>增强版 Salesforce 插件已在 ChatGPT 开启 Beta，团队可用语音查询客户信息，并将持续性任务交给 dots。Salesforce 还将向所有开发人员和知识工作者开放 ChatGPT Enterprise 与 Codex。
-核心看点：增强版插件新增 Sales Cloud 功能，并接入 Marketing Cloud 和 Revenue Cloud，支持准备客户会议、起草营销活动、修订报价并提交审批。；团队可在 ChatGPT 或 Slack 中给 dots 分派任务。dots 能持续更新客户简报，并在 Salesforce 中的支持问题升级时主动在 Slack 提醒团队。；ChatGPT Business 和 Enterprise 管理员可控制插件访问及写入权限。Salesforce 继续执行账户权限、业务规则和审批流程，用户可在界面上审核并确认拟议的记录更新。；Slack Voice 将采用 GPT‑Live 为 Slackbot 提供语音交互。Fin Voice 和 Qualified 的 Piper 销售 Agent 已在使用 GPT‑Live。；独立的 Tableau 插件已可用，团队可在 ChatGPT 中探索数据、编辑可视化，并将结果发布回 Tableau。
-简评：此次迭代把客户信息查询、后续任务跟进和记录审批串到同一条工作流中。团队可以先用语音梳理客户近况，再让 dots 在两次对话之间跟进变化，涉及记录写入时仍由用户确认。实际可用范围取决于套餐和工作区设置。</description>
-    </item>
-    <item>
-      <title>[P0] OpenAI 发布 GPT-6.2 Cyber，面向符合条件的客户开放早期访问</title>
-      <link>https://x.com/OpenAI/status/2127923202923860274</link>
-      <guid isPermaLink="false">ai-news-514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:30:01 +0000</pubDate>
-      <description>符合条件的客户可通过 OpenAI API、Codex 和 Amazon Bedrock 提前使用 GPT-6.2 Cyber；OpenAI 还将为关键服务行业的网络安全项目提供最高 2500 万美元的 AWS 额度。
-核心看点：OpenAI 称 GPT-6.2 Cyber 提升了网络安全能力和 Token 使用效率，但公告未提供量化数据。；早期访问覆盖 OpenAI API、Codex 和 Amazon Bedrock，仅面向符合条件的客户。；作为扩大合作的一部分，OpenAI 与 AWS 将组建联合工程团队，直接为客户提供部署支持。；符合条件的 AWS 客户已可通过 Daybreak Red 使用 GPT-6 Cyber，并通过 Daybreak Blue 使用 GPT-6 Sol 和 GPT-6 Luna。
-简评：此次发布的重点是新模型通过三个渠道定向开放，并配套云额度和部署支持。早期访问不等于全面开放；公告也未披露基准结果、定价或更广泛的开放时间，因此暂时无法判断实际能力提升和使用成本。</description>
-    </item>
-    <item>
-      <title>[P0] OpenAI 发布 GPT-6.2 Cyber，合资格客户可通过 API、Codex 和 Amazon Bedrock 提前访问</title>
-      <link>https://x.com/OpenAI/status/2127922309256388620</link>
-      <guid isPermaLink="false">ai-news-515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:26:28 +0000</pubDate>
-      <description>OpenAI 称 GPT-6.2 Cyber 提升了网络安全能力和 token 使用效率，并将为基本服务行业的网络安全项目提供最高 2500 万美元的 AWS 使用额度。
-核心看点：合资格客户可通过 OpenAI API、Codex 和 Amazon Bedrock 提前访问 GPT-6.2 Cyber。；OpenAI 与 AWS 扩大合作，双方工程团队将直接协助客户部署。；合资格 AWS 客户已可通过 Daybreak Red 使用 GPT-6 Cyber，并通过 Daybreak Blue 使用 GPT-6 Sol 和 GPT-6 Luna。
-简评：此次提前访问将 GPT-6.2 Cyber 引入 AWS 现有的 Daybreak 模型体系。最高 2500 万美元的额度面向基本服务行业的网络安全项目。公告未披露具体基准成绩或 token 节省幅度，实际性能和成本变化仍有待量化。</description>
-    </item>
-    <item>
-      <title>[P0] 英伟达官宣开源旗舰 Nemotron 4，主攻长程编程 Agent</title>
-      <link>https://www.qbitai.com/2026/12/514331.html</link>
-      <guid isPermaLink="false">ai-news-517</guid>
-      <pubDate>Wed, 02 Dec 2026 00:05:16 +0000</pubDate>
-      <description>Nemotron 4 Super 预计于 2027 年初率先推出，英伟达称其在部分基准测试中的 Token 吞吐量最高达同类模型的 5 倍。另有一款 8B 决策模型预计于 2026 年 12 月中旬开源。
-核心看点：Nemotron 4 包含三款多模态模型。Ultra 面向复杂推理和任务规划，Super 面向编程与长程 Agent 任务，Lightning 面向高频常规任务。；英伟达称 Nemotron 4 采用新架构，以在 Agent 持续积累上下文时维持推理效率。；Nemotron 3.5 Decision 可在给定选项中选择工具或模型，也可将任务转交给更强的模型或请求人工介入。
-简评：长程 Agent 会反复调用模型，英伟达同时从两个环节控制成本：提高主模型处理长上下文的吞吐量，并把常规路由决策交给小模型。报道中的 5 倍是厂商披露的峰值，具体参数、架构细节和完整评测仍待公布，实际任务的成本降幅还无法判断。</description>
-    </item>
-    <item>
-      <title>[P1] GoDaddy 将 OpenAI Daybreak 纳入产品开发安全流程</title>
-      <link>https://openai.com/business/customer-stories/godaddy</link>
-      <guid isPermaLink="false">ai-news-585</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>GoDaddy 使用 Daybreak Blue 辅助代码审查与漏洞分诊，使用 Daybreak Red 支持红队测试，并对新产品和重大功能更新自动执行安全检查。
-核心看点：AI 辅助安全流程覆盖系统设计、威胁建模、代码审查和发布前测试。；团队根据操作后果、可逆性和对客户的潜在影响，划定自动化与人工决策的边界。；GoDaddy 正尝试将这套能力扩展到遗留系统，并分析网络、系统和产品之间的依赖关系。
-简评：这则案例展示了 GoDaddy 如何把安全评估提前到设计阶段，并将自动化检查纳入常规交付。OpenAI 的文章主要描述工作流和团队分工，对测试覆盖率、误报率和节省工时的实际影响仍缺乏量化数据。</description>
-    </item>
-    <item>
-      <title>[P1] Momentic 用 GPT‑6.2 Sol 和 GPT‑6 Luna 让软件测试随产品变化自动更新</title>
-      <link>https://openai.com/business/customer-stories/momentic</link>
-      <guid isPermaLink="false">ai-news-584</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>OpenAI 客户案例披露，Momentic 通过多 Agent 系统诊断测试失败、适配预期的界面变化，并将发现的软件缺陷转化为回归测试。
-核心看点：Momentic 从依赖固定页面选择器的脚本转向基于意图的测试：工程师描述目标和预期结果，Agent 根据当前界面执行验证。；Mo 是面向 Web、移动端和桌面应用的 AI QA Agent，由 GPT‑6.2 Sol 规划测试用例，GPT‑6 Luna 执行操作。；系统区分产品缺陷、预期界面变化和第三方服务故障等失败原因，仅在确认是预期变化时自动更新测试。；在 Momentic 自建的公开基准 QA Bench 中，Mo 在四款开源应用上找到的人工标注缺陷数为 Claude Code 最佳配置的 4.6 倍。；据文中披露，2026 年 9 至 11 月，Momentic 测试了约 120 万次代码提交，为客户运行逾 360 万次测试；超过 2,400 家组织使用 Mo 开展了逾 1.5 万次会话。
-简评：这篇客户案例的工程看点不是用 AI 生成测试，而是降低测试写好后的维护成本。自动更新的前提是区分预期变化与真实回归，否则测试可能把错误行为当成新的预期。QA Bench 的对比来自 Momentic 自建基准，且只覆盖四款应用，不能据此推断 Mo 在其他场景中也有同等优势。文章未宣布新的模型发布或开放访问。</description>
-    </item>
-    <item>
-      <title>[P0] ChatGPT 主动式 Agent dots 向全球 Plus 用户开放，Enterprise 默认启用</title>
-      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
-      <guid isPermaLink="false">ai-news-583</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>OpenAI 将 dots 纳入全球 Plus、Pro 和两档 Business 套餐，并在 Enterprise 默认启用。Enterprise 可免费试用至 2027 年 1 月 13 日，次日起计费。
-核心看点：dots 现已在全球 Plus、Pro、Business Standard 和 Business Premium 套餐开放，可用范围扩展至欧洲经济区、英国和瑞士。；dots 可通过用户授权连接的邮件、日历和文件持续跟进任务，并在发现变化时主动提醒。用户可在 ChatGPT 中查看跨渠道任务进度并删除任务。；美国 Plus 和 Pro 用户可通过 ChatGPT Wallet 授权 dots 代为结账，每笔购买均须由用户确认。；Plus、Pro 和 Business 套餐暂时享有扩展用量。dots 调用 Codex 或 ChatGPT Work 执行任务时，仍计入对应套餐额度。；OpenAI 正向 Plus、Pro 和 Business 用户推送新版移动端导航。dots 专属邮箱即将推出，会议辅助功能仍在开发。
-简评：此次更新把可在后台持续跟进任务的 Agent 纳入更多 ChatGPT 订阅权限，同时明确了两项用量和计费规则。企业工作区默认启用，试用期结束后于 2027 年 1 月 14 日开始计费。个人和 Business 用户暂享扩展用量，但委托给 Codex 或 ChatGPT Work 的任务仍消耗套餐额度。</description>
-    </item>
-    <item>
-      <title>[P1] Hugging Face 开放 ASR 榜单纳入 Voice Code Bench，评估关键字段识别</title>
-      <link>https://huggingface.co/blog/voice-code-bench</link>
-      <guid isPermaLink="false">ai-news-582</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Voice Code Bench 已加入 Hugging Face 英语短音频榜单：两款模型的词错误率均接近 10%，关键实体匹配率却相差 8.5 个百分点。
-核心看点：基准包含 300 段人工录制的英语职场音频和 1,482 个标注值，覆盖命令行参数、文件路径和电话号码等关键信息。；Whisper large-v3 和 NVIDIA Parakeet TDT 0.6B v3 的关键实体匹配率分别为 87.31% 和 78.81%。；评测使用固定版本的开放权重模型 Qwen3.8-27B 判分。只要能从转录中无歧义地还原原值，即使书写形式不同也可得分。；评审模型权重、数据集版本和评分代码均已公开，便于复现评测。
-简评：词错误率（WER）对所有词一视同仁，但对要根据转录执行操作的语音 Agent 来说，错一个账号标识和错一个普通词的后果并不相同。关键实体匹配率可以补充 WER，帮助团队判断模型能否保留工作流依赖的精确值。不过，这一结果来自英语职场短音频，选型时仍应使用自身业务中的语言、录音条件和字段类型做验证。</description>
-    </item>
-    <item>
-      <title>[P1] Anthropic 推出 Claude 的 Apple Watch 应用，免费用户也可语音对话</title>
-      <link>https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/</link>
-      <guid isPermaLink="false">ai-news-519</guid>
-      <pubDate>Tue, 01 Dec 2026 23:25:16 +0000</pubDate>
-      <description>Claude 登陆 Apple Watch，所有套餐均可使用。用户可直接在腕上与 Claude 对话，并在手表设置中管理提醒事项、位置和日历的访问权限。
-核心看点：手表屏幕会显示 Claude 正在聆听、思考还是回答。；用户可选择模型、语言和声音，并调节语速。；应用要求 Apple Watch 运行 watchOS 26，且配对的 iPhone 已安装最新版 Claude。
-简评：此前，想在 Apple Watch 上使用 Claude 的用户大多依赖第三方应用。Anthropic 这次提供了官方入口，可在腕上发起语音对话，使用时仍需配对的 iPhone。</description>
-    </item>
-    <item>
-      <title>[P1] Google 推出独立开关：保留搜索历史也能退出 AI 训练</title>
-      <link>https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</link>
-      <guid isPermaLink="false">ai-news-520</guid>
-      <pubDate>Tue, 01 Dec 2026 22:15:33 +0000</pubDate>
-      <description>Google 正逐步推出新设置，让用户保留搜索服务历史记录，同时阻止未来的活动数据被用于训练其 AI 模型。
-核心看点：此前，用户必须关闭「搜索服务历史记录」，才能阻止相关活动数据被用于 AI 训练。；此前的政策涉及 Google 搜索、地图、购物、航班、新闻、酒店和翻译等服务。；新设置针对未来的活动数据；报道未说明已用于训练的数据如何处理。
-简评：这次调整将历史记录与 AI 训练授权分开。用户不再需要为了退出训练而放弃搜索历史记录，变化的重点是数据使用权限，而非模型能力。</description>
     </item>
   </channel>
 </rss>
