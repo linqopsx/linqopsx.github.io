@@ -5,7 +5,106 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:06:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:17:02 +0000</lastBuildDate>
+    <item>
+      <title>[P0] OpenAI 与 Anthropic 在未发布模型测试中分别发现密码学弱点</title>
+      <link>https://x.com/OpenAI/status/2129265016436334731</link>
+      <guid isPermaLink="false">ai-news-683</guid>
+      <pubDate>Sat, 05 Dec 2026 17:21:54 +0000</pubDate>
+      <description>两家公司称，各自在测试未发布模型时发现了部分互联网密码技术的底层数学弱点，已向美国政府报告，并将自身系统的后量子密码迁移提前至 2027 年上半年。
+核心看点：两家实验室独立发现了部分互联网密码技术中长期存在的数学弱点。；两家公司已向美国政府报告发现，并就披露内容和时机展开磋商。；美国国家标准与技术研究院（NIST）的后量子密码标准采用不同的数学原理。；两家公司计划在 2027 年上半年完成自身系统迁移，关键系统将更早完成。；两家公司已限制发现结果的访问权限，并正在加强商业模型和内部模型的防护。
+简评：两家实验室在发布前测试中各自发现了真实密码技术的底层弱点，使这项模型能力进展具有基础设施安全意义。声明仅披露了发现的性质和应对措施，模型在研究中承担了多少工作仍有待厘清。</description>
+    </item>
+    <item>
+      <title>[P1] Anthropic 与 OpenAI 在未发布模型测试中发现密码学弱点，加快后量子迁移</title>
+      <link>https://x.com/AnthropicAI/status/2129264898932899987</link>
+      <guid isPermaLink="false">ai-news-684</guid>
+      <pubDate>Sat, 05 Dec 2026 17:21:26 +0000</pubDate>
+      <description>两家公司称，研究人员在测试未发布模型时分别发现了部分互联网密码机制的底层数学弱点，并将自有系统的后量子密码迁移提前至 2027 年上半年。
+核心看点：两家公司已向美国政府报告发现，并与政府协调披露内容和时机。；NIST 后量子密码标准采用不同的数学原理。两家公司评估，这些发现目前对公众没有构成即时威胁。；两家公司计划在 2027 年上半年完成自有系统迁移，关键系统将更早完成。；两家公司已限制研究结果的访问，并正在加强商用和内部模型的防护，以防模型协助开发针对广泛使用的密码机制的新攻击。
+简评：联合声明把未发布模型的密码学能力测试与实际防御行动联系起来。两家公司给出了后量子迁移时间表，但公开信息仅足以确认研究人员在测试期间发现了弱点，尚不足以判断模型在发现中承担的具体角色。</description>
+    </item>
+    <item>
+      <title>[P1] Odyssey CEO 谈世界模型：让机器人先预测动作后果</title>
+      <link>https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</link>
+      <guid isPermaLink="false">ai-news-686</guid>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
+      <description>Odyssey CEO Oliver Cameron 表示，世界模型可以从大量视频中学习物理场景如何变化，并在机器人执行动作前模拟其后果。
+核心看点：Cameron 确认 Odyssey 已训练三代世界模型，目前进展至 Odyssey-3。；据 Cameron 介绍，训练数据包括网络上的技能演示视频、记录人类操作过程的第一视角视频和物理仿真数据。；Cameron 以机器人拿起玻璃杯为例，说明模型可根据当前场景和拟执行的动作，模拟后续变化并预测动作能否成功。；曾任 Cruise 产品副总裁的 Cameron 认为，现有自动驾驶系统的能力集中在驾驶任务上，而通用世界模型有望将学到的物理规律迁移到不同类型的机器人。
+简评：视频训练能否转化为可靠控制，取决于模型在陌生场景和不同机器人硬件上预测动作后果的准确性。访谈给出了训练数据来源与应用设想，跨设备泛化仍有待实机评测验证。主持人也把家庭机器人的安全与对齐列为讨论议题。</description>
+    </item>
+    <item>
+      <title>[P1] DeepSeek V4.1-Flash 循环架构研究：8 轮共享末轮 KV，4 张 GB200 容纳 38 个 128K 请求</title>
+      <link>https://www.qbitai.com/2026/12/515552.html</link>
+      <guid isPermaLink="false">ai-news-687</guid>
+      <pubDate>Sat, 05 Dec 2026 09:22:59 +0000</pubDate>
+      <description>研究团队在 DeepSeek V4.1-Flash 编码器中加入循环，让各轮共享末轮 KV。8 轮推理时，每个 Token 的全局 KV 缓存占用降至逐层逐轮缓存方案的 1/36.8。
+核心看点：研究将编码器中的 18 层组成权重共享的循环块，训练时随机抽取循环轮数，推理时各轮共享末轮全局 KV。；切换到末轮缓存后，三个不同规模模型的预测损失变化均在 0.0002 BPB 以内。；在 4 张 GB200 上，逐层逐轮缓存无法容纳单个 128K 解码请求，仅跨层共享可容纳 7 个，加入末轮缓存后可容纳 38 个。；在 8K 输入、1K 输出的并发测试中，新方案的峰值吞吐达到逐层逐轮缓存基线的 3.6 倍。
+简评：跨轮共享 KV 缓解了长上下文服务的显存瓶颈，循环计算本身仍有延迟成本。在 5520 亿参数主干上，8 轮循环的单步解码耗时是未循环原版的 3.95 倍。将 Prefill 阶段减为 4 轮、解码阶段维持 8 轮，实验中保留了 99% 以上的精度收益，同时将 Prefill 耗时缩短近一半。</description>
+    </item>
+    <item>
+      <title>[P1] Anthropic 披露历代 Claude 预训练损失曲线，多数 2026 年发布模型训练算力低于 10²⁶ FLOPs</title>
+      <link>https://www.qbitai.com/2026/12/515539.html</link>
+      <guid isPermaLink="false">ai-news-688</guid>
+      <pubDate>Sat, 05 Dec 2026 09:19:34 +0000</pubDate>
+      <description>Anthropic 联合创始人 Jared Kaplan 公布含未发布模型的预训练损失数据，并以能力评测结果质疑将预训练损失或单次训练算力作为主要监管指标。
+核心看点：据报道，至少两款未公开的 Claude 模型预训练 Loss 低于 Fable 5.2，Loss 最低的一款是 Anthropic 当前内部部署的最强模型。；Kaplan 称，Anthropic 2026 年发布的绝大多数模型训练算力低于 10²⁶ FLOPs，部分远低于这一监管提案曾采用的门槛。；GPT-4o 到 o3 的预训练 Loss 仅从约 0.904 降至 0.902，AECI 综合能力评分却从 127 升至 149。；OpenAI 首席科学家 Jakub Pachocki 建议行业商定预训练指标阈值。Kaplan 担心，限制预训练可能促使实验室加码强化学习，并建议监测后训练能力和 AI 加速自身研发的程度。
+简评：同一实验室的历代模型数据表明，预训练 Loss 变化很小时，后训练和推理阶段增加算力仍可显著提高综合能力评分。跨实验室比较则受评测数据集、度量尺度和配置差异影响，难以据此判断能力差距。两位研究者都关注 AI 加速自身研发可能带来的风险，分歧在于应以预训练阈值设置约束，还是将监测扩展到最终模型能力和研发过程。</description>
+    </item>
+    <item>
+      <title>[P0] OpenAI 称内部模型证伪四维光滑庞加莱猜想，结论待独立审查</title>
+      <link>https://www.qbitai.com/2026/12/515507.html</link>
+      <guid isPermaLink="false">ai-news-690</guid>
+      <pubDate>Sat, 05 Dec 2026 09:05:18 +0000</pubDate>
+      <description>OpenAI 公开 6 篇由未具名内部模型生成的数学预印本，称通过两条路线找到反例，并发布了核心结论的 Lean 证明文件。
+核心看点：两条证伪路线分别使用 Khovanov 同调和非阿贝尔单极子计数，试图区分候选四维球面与标准四维球面的光滑结构。；论文还声称存在无穷多个两两不微分同胚的奇异四维球面。公开的 Lean 文件仅覆盖原猜想的证伪。；OpenAI 在 GitHub 的 PR 中注明，准备该 PR 时未运行 Lean 和 Comparator 验证工具。
+简评：若经独立审查成立，这将是 AI 参与原创数学研究的里程碑，因为反例将解决低维拓扑学长期悬而未决的问题。公开的 Lean 文件提供了可供机器检验的材料，核心结论仍待实际运行验证和数学家审查。文章称，OpenAI 的数学仓库已积累 376 组研究成果，约 42% 的核心结论有对应的形式化证明，显示出批量产出研究结果后面临的验证压力。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI 与 Anthropic 在未发布模型测试中发现密码学弱点，加速后量子迁移</title>
+      <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
+      <guid isPermaLink="false">ai-news-691</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+      <description>两家公司称，各自的研究人员在测试未发布模型时发现了部分互联网密码机制的底层数学弱点，并计划在 2027 年上半年完成自身系统的后量子迁移，关键系统将更早完成。
+核心看点：两家公司已向美国政府报告发现，美国政府在 12 月 2 日的公告中提及相关结果。；联合声明称，NIST 后量子密码标准采用不同的数学原理，现有发现对公众的短期风险有限。；两家公司限制了研究结果的访问范围，收紧了能力最强模型的安全管控，并加强商用和内部模型的防护，以防模型被用于开发针对广泛使用的密码机制的新攻击。
+简评：两家公司将原定数年后完成的迁移提前到 2027 年上半年，体现了发布前安全评估对基础设施决策的影响。声明披露的信息主要涉及报告流程和防御措施，对模型在发现中的具体贡献及其密码学能力边界仍难以判断。</description>
+    </item>
+    <item>
+      <title>[P0] 面壁智能开放 MiniCPM5-15B-A2.5B 权重，端侧模型达到 IMO 和 CMO 金牌水平</title>
+      <link>https://www.qbitai.com/2026/12/515458.html</link>
+      <guid isPermaLink="false">ai-news-692</guid>
+      <pubDate>Sat, 05 Dec 2026 07:43:14 +0000</pubDate>
+      <description>面壁智能发布面向手机和 PC 的端侧 MoE 模型，总参数量 15B，每个 Token 激活约 2.5B。据量子位报道，模型在 IMO 和 CMO 赛题中均达到金牌水平。
+核心看点：模型在 CMO 无人干预作答中获 123/126 分，在 IMO 赛题评测中获 32/42 分，高出当届金牌线 3 分。；面壁智能采用前瞻专家调度（LES），在当前层计算时预加载下一层可能用到的专家权重，以减少读取等待。；据面壁智能测试，模型在 iPhone 18 Pro Max 上占用约 3GB 内存时可生成约 30 Token/s，放宽内存限制后可达 52 Token/s。；量子位在配备 24GB 内存的 M4 Pro MacBook Pro 上用 llama.cpp 离线运行 4-bit 量化版，并通过 OpenCode 完成跨夜排班 Bug 修复和退款对账。
+简评：开放权重让开发者能在自己的设备上验证推理速度和离线 Agent 表现。IMO 成绩使用了测试时扩展，模型会多轮检查和修正推导。手机生成速率和竞赛解题耗时应分别看待。量子位的断网实测也显示了稳定性的边界，模型修复了排班 Bug，却在一道概率题中算出了通往最优策略的分支概率，最终仍选错策略。</description>
+    </item>
+    <item>
+      <title>[P1] 逐际动力发布机器人技能开发平台与商城，提出机器人净值指标 RNV</title>
+      <link>https://www.qbitai.com/2026/12/515122.html</link>
+      <guid isPermaLink="false">ai-news-695</guid>
+      <pubDate>Sat, 05 Dec 2026 05:13:53 +0000</pubDate>
+      <description>逐际动力发布 LimX Skill Studio 和 LimX Skill Store，现场演示从视频生成动作、部署现成技能，并提出用岗位产出扣除人工陪护成本衡量机器人净值。
+核心看点：LimX Skill Studio 提供全链路开发和零代码工具，现场展示 ShowMe 从一段真人舞蹈视频生成机器人动作。；LimX Skill Store 支持部署现成技能，发布会现场演示了安装递水技能后执行任务，无需现场采集数据或重新训练。；逐际动力称，借助视频、仿真、异构数据和自动标注，运动类技能生产周期由约一个月缩短至 20 分钟，VLA 类技能生产效率提升近 100 倍。；COSA 0.5 采用认知、技能和运控三层架构，分别负责任务决策、技能调用和全身协调。；RNV 用各岗位的工作时长乘以相应时薪，再扣除人工陪护成本，衡量机器人执行任务带来的净值。
+简评：技能商城的现场演示呈现了一条可复用的部署路径。同一硬件可以按岗位配置技能，运行中产生的数据也可用于迭代技能。规模化能否成立，还要看新技能在真实岗位的成功率、人工接管频率和有效工时。文中 RNV 公式仅扣除人工陪护成本，评估部署回报还需计入采购、折旧和运维。</description>
+    </item>
+    <item>
+      <title>[P1] 克雷数学研究所评估 Claude 参与的黎曼猜想证明，百万美元奖金归属待定</title>
+      <link>https://www.qbitai.com/2026/12/515109.html</link>
+      <guid isPermaLink="false">ai-news-696</guid>
+      <pubDate>Sat, 05 Dec 2026 02:55:22 +0000</pubDate>
+      <description>据量子位报道，Claude 参与生成的黎曼猜想 Lean 证明已通过独立机器检查，克雷数学研究所仍在评估。所长 Martin Bridson 表示，研究所将先确认难题是否解决，再讨论奖金归属。
+核心看点：据报道，黎曼猜想和纳维–斯托克斯方程难题的 AI 相关证明均已进入克雷数学研究所的重点评估阶段。；按文中援引的评奖规则，证明须在符合要求的出版物上发表，发表满两年，并获得全球数学界的普遍认可。；Bridson 指出，提出研究方向、生成与筛选证明、解释证明思路都可能涉及不同贡献者，研究所尚未确定如何认定这些贡献。；据报道，OpenAI 宣称其内部 AI 系统给出了纳维–斯托克斯方程难题的证明，并表示无意申领奖金。
+简评：本文的主要增量是 Bridson 对评审和成果归属的公开表态，两项证明仍处于评估阶段。Lean 检查为评审提供了形式化证据，数学界还需要理解证明依赖哪些方法、这些方法为何有效，以及能否推广到其他问题。研究所如何认定提出方向、筛选结果和解释证明的贡献，也将影响奖金和荣誉的分配。</description>
+    </item>
+    <item>
+      <title>[P1] EwokOS 开源 CUDA 兼容层 KUDA，边缘大模型解码实测最高快 48%</title>
+      <link>https://www.qbitai.com/2026/12/515097.html</link>
+      <guid isPermaLink="false">ai-news-697</guid>
+      <pubDate>Sat, 05 Dec 2026 02:22:46 +0000</pubDate>
+      <description>KUDA 提供 CUDA Driver API 源码级兼容，已在英伟达和高通 GPU 上跑通同一大模型。项目方在 Jetson Orin Nano Super 上测得，部分模型的解码速度比 TensorRT Edge-LLM 高 10%–48%。
+核心看点：EwokOS 仓库包含英伟达 GA10B、高通 Adreno 690 和博通 VideoCore VII 的 GPU 驱动源码，项目采用 Apache-2.0 许可证。；据报道，同一大模型在英伟达和高通 GPU 上运行时，无需修改代码或转换模型文件。；在 8 GB 版 Jetson Orin Nano Super 上，项目方使用 4 bit 量化测试 Llama-3.2-1B 和 Qwen3-4B，KUDA 的解码速度为 llama.cpp CUDA 后端的 1.46–1.53 倍。；据项目方测试，EwokOS 启动后常驻内存约 330 MB，并在同一开发板上跑通了测试中的两个 Linux 推理方案均未能运行的 Gemma4-E4B。
+简评：此次开源的是 EwokOS 的驱动源码和自研兼容层。源码级兼容有望减少同一套推理代码在不同 GPU 间的移植工作。性能数据来自项目方在单一开发板上的特定模型与量化配置，且对照方案运行在不同操作系统上，因此速度和内存差异反映的是整套软件栈的表现。文章披露的跨 GPU 大模型验证覆盖英伟达和高通。</description>
+    </item>
     <item>
       <title>[P1] Antigravity 更新远程 Agent，新增浏览器操作、定时任务和 /swarm</title>
       <link>https://x.com/_mohansolo/status/2129020812846125450</link>
@@ -176,105 +275,6 @@
       <description>Qwen 确认 Qwen4-35B-A3B 可通过 Llama 应用在本地运行；Llama 应用称双方合作，在 Qwen4 发布之初即提供支持。
 核心看点：Llama 应用为本地环境提供较小的 Qwen4 版本，用户可通过几次点击开始使用。；Qwen 官方帖明确点名了可本地运行的 Qwen4-35B-A3B。
 简评：这条消息确认了 Qwen4 的一个本地运行入口，而不是模型发布或权重开放公告。帖子未披露具体硬件要求、量化规格或运行性能。</description>
-    </item>
-    <item>
-      <title>[P1] vLLM 首日支持 Qwen4-35B-A3B，可在单张 GPU 上部署</title>
-      <link>https://x.com/Alibaba_Qwen/status/2128692155116143073</link>
-      <guid isPermaLink="false">ai-news-590</guid>
-      <pubDate>Fri, 04 Dec 2026 03:25:33 +0000</pubDate>
-      <description>Qwen 确认 vLLM 已首日支持 Qwen4-35B-A3B。这款 MoE 模型拥有 30 亿活跃参数，支持图像和视频理解、工具调用及原生 100 万 token Context Window。
-核心看点：vLLM 表示，Qwen4-35B-A3B 可在单张 GPU 上提供推理服务。；模型采用 MoE 架构，拥有 30 亿活跃参数。；模型支持图像和视频理解、工具调用，以及原生 100 万 token Context Window。
-简评：这条消息的重点是 vLLM 的首日推理适配。帖子未披露单卡部署所需的 GPU 型号、显存或精度，也未说明单卡能否跑满 100 万 token 的上下文。</description>
-    </item>
-    <item>
-      <title>[P0] Poke-Aurora 登顶 Robocurve 真机评测，RoboAPI 开放双臂操作</title>
-      <link>https://www.qbitai.com/2026/12/514914.html</link>
-      <guid isPermaLink="false">ai-news-648</guid>
-      <pubDate>Fri, 04 Dec 2026 03:23:36 +0000</pubDate>
-      <description>破壳机器人的 Poke-Aurora 在 120 次双臂真机试验中完整完成 34 次，端到端完成率以 28.3% 排名第一；RoboAPI 已开放双臂操作，非商业用户可免费使用。
-核心看点：Robocurve 使用统一的真实双臂机械臂评测六项任务，公开任务耗时与成本。；Poke-Aurora 的平均任务得分为 0.61，同样位列已测机器人模型第一；端到端完成率高于 Dream-1 的 26.7% 和 GPT-6.2 Astra 的 25.8%。；在破壳自建评测中，Poke-Aurora 的零样本平均成功率为 74.1%；在另六项复杂双臂任务中，每项用 30 条示教轨迹进行后训练后，平均成功率为 78.3%。；据破壳披露，RoboAPI 上线首月获得超过 330 万次动作调用，现支持开发者在自己的机器人上测试双臂操作。
-简评：第三方统一真机测试比演示视频更有比较价值，但第一名的端到端完成率仍不到三成，且仅领先第二名 1.6 个百分点，不能据此推断模型已能可靠处理日常任务。官方零样本评测与第三方榜单的任务和评分口径不同，成功率不能直接对比。RoboAPI 开放双臂操作，让开发者可以在不同设备和场景中独立检验模型的泛化能力。</description>
-    </item>
-    <item>
-      <title>[P1] Qwen4 35B A3B 在两项参数效率对比中位于帕累托前沿</title>
-      <link>https://x.com/Alibaba_Qwen/status/2128689745362624880</link>
-      <guid isPermaLink="false">ai-news-591</guid>
-      <pubDate>Fri, 04 Dec 2026 03:15:59 +0000</pubDate>
-      <description>Qwen 官方转引 Artificial Analysis 的基准分析：在其比较范围内，无论按总参数量还是激活参数量衡量，参数更少的模型都未取得更高的智能评分。
-核心看点：两项对比分别衡量智能评分与总参数量、智能评分与激活参数量的关系。；Qwen3.8-Flash-Next（176B 总参数、6B 激活参数）是两条前沿上的下一款模型。；引文提到 57B 总参数，与模型名称中的 35B 不一致，原文未解释。
-简评：这一结果反映的是该基准覆盖范围内的评分与参数规模权衡，不代表模型的实际推理成本、延迟或所有任务表现更优。由于引文的总参数口径存在疑点，引用具体规模时应核对原始基准图表。</description>
-    </item>
-    <item>
-      <title>[P0] Qwen4-35B-A3B 开放权重，登顶 Artificial Analysis 的 150B 参数以下模型榜单</title>
-      <link>https://x.com/Alibaba_Qwen/status/2128689014370918506</link>
-      <guid isPermaLink="false">ai-news-592</guid>
-      <pubDate>Fri, 04 Dec 2026 03:13:04 +0000</pubDate>
-      <description>Qwen4 系列首款小型开放权重模型采用 Apache 2.0 许可证发布，在 Artificial Analysis 的 Intelligence Index 上领先 Inkling 2 Mini 5 分，单任务成本相近。
-核心看点：Qwen4-35B-A3B 是 Qwen4 系列首款小型开放权重模型，采用 Apache 2.0 许可证。；据 Artificial Analysis 评测，该模型在参数量低于 150B 的参评模型中排名第一。；其 Intelligence Index 得分比 Inkling 2 Mini 高 5 分，两者单任务成本相近。
-简评：这条消息的重点是 Qwen4 系列首次开放小型模型权重，为自部署和二次开发提供了新选项。评测结果显示，该模型以相近的单任务成本取得了更高的综合得分，但这一优势仅适用于 Artificial Analysis 的评测口径，不能直接外推到具体业务负载。</description>
-    </item>
-    <item>
-      <title>[P1] SGLang 支持 Qwen4-35B-A3B 本地推理，RTX 5090 解码达 512.1 tok/s</title>
-      <link>https://x.com/Alibaba_Qwen/status/2128684188610261276</link>
-      <guid isPermaLink="false">ai-news-593</guid>
-      <pubDate>Fri, 04 Dec 2026 02:53:54 +0000</pubDate>
-      <description>Qwen 官方转发 SGLang 的本地推理测试：并发度为 1、使用 NVFP4 + DFlash2 时，RTX 5090 和 RTX PRO 6000 的解码速度分别为 512.1 和 435.7 tok/s。
-核心看点：据 SGLang 介绍，Qwen4-35B-A3B 沿用 Qwen3.8-Flash-Next 的 QSA + HC + PLE 架构。；Qwen 官方确认 SGLang 已支持该模型本地运行。
-简评：这条消息的实质是本地推理适配和特定配置下的解码基准，未明确宣布模型首发或权重开放。单并发解码速度可供本地部署参考，但不能直接代表端到端延迟或多并发吞吐量。</description>
-    </item>
-    <item>
-      <title>[P1] TokenSpeed 首日支持 Qwen 4 35B A3B，NVIDIA 和 AMD 平台默认启用 FP4 KV Cache</title>
-      <link>https://x.com/Alibaba_Qwen/status/2128681386567725453</link>
-      <guid isPermaLink="false">ai-news-594</guid>
-      <pubDate>Fri, 04 Dec 2026 02:42:46 +0000</pubDate>
-      <description>Qwen 官方转发了 TokenSpeed 的首日适配消息：据 LightSeek 称，Qwen 4 35B A3B 仅用 Qwen 3.8 Flash Next 三分之一的模型规模即可达到同等表现。
-核心看点：TokenSpeed 宣布在首日支持 Qwen 4 35B A3B。；LightSeek 称，这是首个在 NVIDIA 和 AMD 平台默认支持 FP4 KV Cache 的模型。；原帖未披露同等表现所依据的评测任务、指标或测试条件。
-简评：这条消息的重点是推理框架的首日适配，而非模型发布公告。默认使用 FP4 KV Cache 有望降低长上下文推理的缓存显存占用，但原帖未给出显存或吞吐实测，模型表现的对比也有待评测细节佐证。</description>
-    </item>
-    <item>
-      <title>[P1] Unsloth 提供 Qwen4-35B-A3B 量化版本，称 18 GB 内存可本地运行</title>
-      <link>https://x.com/Alibaba_Qwen/status/2128679987595399413</link>
-      <guid isPermaLink="false">ai-news-595</guid>
-      <pubDate>Fri, 04 Dec 2026 02:37:12 +0000</pubDate>
-      <description>Qwen 官方转发 Unsloth 的适配公告：Dynamic GGUF 版本可在 18 GB 内存下运行，Unsloth 也已上传 MLX 量化版本。
-核心看点：Unsloth 提供了 Dynamic GGUF 下载链接和本地运行指南。；Unsloth Desktop 支持自动卸载（offloading）。
-简评：这次更新的重点是降低 Qwen4-35B-A3B 的本地部署门槛，而非发布新模型。原帖未说明 18 GB 内存对应的量化配置、Context Window 或推理速度，也未提供基准数据支持「同规模最强」的说法。</description>
-    </item>
-    <item>
-      <title>[P0] 腾讯开源具身智能系统 Apexio-1.0：长程任务成功率达 95%，慢推理输入 token 减少约 74%</title>
-      <link>https://www.qbitai.com/2026/12/514888.html</link>
-      <guid isPermaLink="false">ai-news-649</guid>
-      <pubDate>Fri, 04 Dec 2026 01:39:44 +0000</pubDate>
-      <description>腾讯发布 Hy-Embodied-Apexio-1.0 并公开代码与模型；在真机标准四轮测试中，系统与固定轮询基线同为 95% 成功率，但每分钟慢推理输入 token 少约 74%。
-核心看点：常驻 PerAction 持续感知、执行并预测动作后果，仅在预测出现偏差或子目标接近完成时按需唤醒认知层。；团队使用超过 3 万小时的跨本体真机、仿真和人类操作数据，对 PerAction 与快认知模块进行端到端联合预训练。；在三次各 30 分钟的连续运行测试中，Apexio 成功 3 次，Harness VLA 基线成功 1 次。；在 RoboTwin 2.0 的 50 项双臂任务中，Apexio 平均成功率为 79.4%，动作前向耗时为 28.1 毫秒。
-简评：这次发布的关键是把高频动作控制与低频复杂推理解耦：标准真机测试中，按需调度没有提高相对固定轮询的成功率，但在维持同等成功率的同时减少了慢推理输入。约 74% 的降幅仅指每分钟 Sys2 输入 token，不等于整机算力、费用或能耗下降 74%；更高难度测试的 3/3 也仍需更大样本验证。</description>
-    </item>
-    <item>
-      <title>[P1] 美国参议员质疑黄仁勋证词，追问 NVIDIA AI 芯片是否被转运至中国</title>
-      <link>https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/</link>
-      <guid isPermaLink="false">ai-news-596</guid>
-      <pubDate>Fri, 04 Dec 2026 00:35:52 +0000</pubDate>
-      <description>据 TechCrunch 报道，黄仁勋在美国参议院听证会上承认存在芯片走私，但否认 NVIDIA 明知客户可能转运仍向其销售，并承诺加强追踪和合规审查。
-核心看点：两党参议员追问第三国中间商和远程算力安排是否可能被用于绕开出口限制，以及 NVIDIA 何时知情、如何核查最终用户。；黄仁勋称，NVIDIA 内部调查未证实 Megaspeed 涉及芯片转运，但仍在核查近期报道。彭博此前报道称，在一处与 Megaspeed 有关联的中国设施内发现了 Blackwell 芯片。；黄仁勋表示，NVIDIA 已于 2025 年 6 月将 Megaspeed 列入停止供货名单，但未能说明公司是否或何时通知美国商务部。；NVIDIA 称将强化董事会监督和客户合规审查，并使用 Fleet Intelligence 技术追踪芯片。
-简评：听证会的核心是 AI 芯片出口管制能否覆盖下游流向和远程算力访问，而不只是核查直接买家。文中未宣布新的出口规则，也未证实 NVIDIA 明知芯片会被转运仍继续销售。后续可关注美国商务部的证词，以及 NVIDIA 的追踪措施能在多大程度上核实最终用户。</description>
-    </item>
-    <item>
-      <title>[P1] Sierra 用 Codex 在两天内完成内部 AI 平台的权限改造</title>
-      <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
-      <guid isPermaLink="false">ai-news-682</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>据 OpenAI 客户案例，Sierra 借助 Codex 在一周内跑通端到端云端 Agent，并在两天内完成基于角色的访问控制（RBAC）改造。负责工程师估计，若没有 Codex，这次改造至少需要一个季度。
-核心看点：Sierra 的内部 AI 平台 Pinecone 通过 Codex App Server 管理工具、MCP 连接、技能和任务线程。；Pinecone 上线三个月后，Sierra 超过 90% 的员工已在使用，应用场景包括内部问答、会议准备和代码审查。；工程师批准改造方案后，Codex 将任务分派给多个子 Agent 并行提交 PR，随后使用浏览器工具在开发环境中逐一验证，并汇总为测试矩阵。；此次改造覆盖 80 项权限，以及访问申请、用户管理、测试和全公司上线。
-简评：这篇客户案例展示了两种工程实践：Sierra 复用 Codex 的 Agent 运行框架，将开发资源投入内部与客户数据隔离、Agent 测试与评估等定制功能。权限改造则由工程师主导规划、实施和验证，子 Agent 并行处理代码变更。至少一个季度的工期来自负责工程师的估算，两天是案例报告的实际耗时。</description>
-    </item>
-    <item>
-      <title>[P0] 阿里发布 Qwen4-35B-A3B：开放多模态权重，原生支持 100 万 token 上下文</title>
-      <link>https://huggingface.co/blog/qwen4</link>
-      <guid isPermaLink="false">ai-news-599</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Qwen4-35B-A3B 以 Apache-2.0 许可证在 Hugging Face 发布，原生接收文本、图像和视频并输出文本，首日即有量化权重和多种推理框架支持。
-核心看点：模型采用多模态 MoE 架构，主干约 350 亿参数，每 token 激活约 38 亿参数；另有约 205 亿 PLE 参数，总计约 560 亿。；文本解码器结合 Gated DeltaNet 与 Qwen Sparse Attention（QSA），支持原生 100 万 token Context Window。；提供 BF16、FP8、oMLX 和 GGUF 权重，首日支持 Transformers、llama.cpp、vLLM 和 SGLang 等推理框架。；推理强度可设为 xhigh、high、low 或 off；博客报告，在 Apple Silicon M5 的 4-bit 测试中，启用 MTP 后生成速度提升 22%。
-简评：这次发布的看点是开放权重、原生长上下文和本地部署支持同步到位。约 38 亿激活参数不等于 38 亿参数模型的内存占用：包含 PLE 在内的总参数约为 560 亿。量化和 oMLX 支持的 PLE SSD 卸载提供了更多部署选择，但能否在目标设备上跑满 100 万 token，仍需结合实际内存占用和延迟测试判断。</description>
     </item>
   </channel>
 </rss>
