@@ -5,7 +5,43 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 22:41:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:06:08 +0000</lastBuildDate>
+    <item>
+      <title>[P1] Antigravity 更新远程 Agent，新增浏览器操作、定时任务和 /swarm</title>
+      <link>https://x.com/_mohansolo/status/2129020812846125450</link>
+      <guid isPermaLink="false">ai-news-677</guid>
+      <pubDate>Sat, 05 Dec 2026 01:11:31 +0000</pubDate>
+      <description>Varun Mohan 宣布，Antigravity 的远程 Agent 现已支持操作浏览器、按计划执行任务和使用 /swarm，缩小了与本地 Agent 的功能差距。
+核心看点：远程 Agent 可以操作浏览器。；远程 Agent 支持按计划执行任务。；远程 Agent 已支持 /swarm。
+简评：这次更新扩大了 Antigravity 远程 Agent 能处理的工作范围。涉及浏览器交互或需要在指定时间运行的工作，现在可以交给远程 Agent。</description>
+    </item>
+    <item>
+      <title>[P1] Logan Kilpatrick 称 Gemini API 的 Neon token 累计达 100 万亿</title>
+      <link>https://x.com/OfficialLoganK/status/2129011456029122582</link>
+      <guid isPermaLink="false">ai-news-678</guid>
+      <pubDate>Sat, 05 Dec 2026 00:34:20 +0000</pubDate>
+      <description>Logan Kilpatrick 在 X 上披露，Gemini API 的 Neon token 累计计数已达 100 万亿。
+核心看点：原帖披露了累计计数，Neon 的具体含义、统计起点及计数口径仍不明确。
+简评：这是一条 Gemini API 的规模指标更新。单个累计数值不足以判断近期用量增速或活跃开发者规模。</description>
+    </item>
+    <item>
+      <title>[P1] Gemini 4 Neon 上线两周 API 用量破 100 万亿 token，Antigravity 日活增长超 60%</title>
+      <link>https://x.com/_mohansolo/status/2129010838014943402</link>
+      <guid isPermaLink="false">ai-news-679</guid>
+      <pubDate>Sat, 05 Dec 2026 00:31:53 +0000</pubDate>
+      <description>Google CEO Sundar Pichai 称，Gemini 4 Neon 上线两周后 API 累计用量突破 100 万亿 token，达到这一里程碑的速度比此前任何一款 Google 模型快 50%。
+核心看点：Pichai 表示，Antigravity 日活跃用户数增长超过 60%，且仍在增长。；Varun Mohan 转引了这组数据，并向新用户致谢。
+简评：两项数据分别反映了 Neon 的 API 使用规模和 Antigravity 的用户增长。原文未给出 Antigravity 的日活基数，关于 Google AI Ultra 付费情况的句子也被截断。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI 年化营收据报维持在约 500 亿美元，GPT-6.2 计费修复后额度消耗加快</title>
+      <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
+      <guid isPermaLink="false">ai-news-680</guid>
+      <pubDate>Sat, 05 Dec 2026 00:14:47 +0000</pubDate>
+      <description>《华尔街日报》援引消息人士称，OpenAI 截至 11 月底的年化营收约为 500 亿美元，与两个月前基本持平，季度增速低于预期。
+核心看点：OpenAI 于 11 月 17 日推出新版旗舰模型。Tibo Sottiaux 随后表示，GPT-6.2 上线时的计费错误让大多数用户获得了额外折扣。；据 Sottiaux 称，修复后，订阅用户使用 GPT-6.2 Astra 和 Sol 时，触及额度上限的速度分别加快 40% 和 25%。；OpenAI CFO Sarah Friar 表示，按“网络星期一”当天的广告收入外推，年化收入约为 30 亿美元。她预计这一水平还需要一段时间才能稳定下来。
+简评：计费修复直接影响高频订阅用户，他们可能需要购买额外点数或升级套餐。新版模型发布距 11 月底仅约两周，报道披露的公司整体营收数据不足以判断 Astra 和 Sol 的付费需求。</description>
+    </item>
     <item>
       <title>[P1] Apollo Research 研究主管称 OpenAI 限制独立安全评估的访问范围</title>
       <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
@@ -223,6 +259,15 @@
 简评：听证会的核心是 AI 芯片出口管制能否覆盖下游流向和远程算力访问，而不只是核查直接买家。文中未宣布新的出口规则，也未证实 NVIDIA 明知芯片会被转运仍继续销售。后续可关注美国商务部的证词，以及 NVIDIA 的追踪措施能在多大程度上核实最终用户。</description>
     </item>
     <item>
+      <title>[P1] Sierra 用 Codex 在两天内完成内部 AI 平台的权限改造</title>
+      <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
+      <guid isPermaLink="false">ai-news-682</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>据 OpenAI 客户案例，Sierra 借助 Codex 在一周内跑通端到端云端 Agent，并在两天内完成基于角色的访问控制（RBAC）改造。负责工程师估计，若没有 Codex，这次改造至少需要一个季度。
+核心看点：Sierra 的内部 AI 平台 Pinecone 通过 Codex App Server 管理工具、MCP 连接、技能和任务线程。；Pinecone 上线三个月后，Sierra 超过 90% 的员工已在使用，应用场景包括内部问答、会议准备和代码审查。；工程师批准改造方案后，Codex 将任务分派给多个子 Agent 并行提交 PR，随后使用浏览器工具在开发环境中逐一验证，并汇总为测试矩阵。；此次改造覆盖 80 项权限，以及访问申请、用户管理、测试和全公司上线。
+简评：这篇客户案例展示了两种工程实践：Sierra 复用 Codex 的 Agent 运行框架，将开发资源投入内部与客户数据隔离、Agent 测试与评估等定制功能。权限改造则由工程师主导规划、实施和验证，子 Agent 并行处理代码变更。至少一个季度的工期来自负责工程师的估算，两天是案例报告的实际耗时。</description>
+    </item>
+    <item>
       <title>[P0] 阿里发布 Qwen4-35B-A3B：开放多模态权重，原生支持 100 万 token 上下文</title>
       <link>https://huggingface.co/blog/qwen4</link>
       <guid isPermaLink="false">ai-news-599</guid>
@@ -230,51 +275,6 @@
       <description>Qwen4-35B-A3B 以 Apache-2.0 许可证在 Hugging Face 发布，原生接收文本、图像和视频并输出文本，首日即有量化权重和多种推理框架支持。
 核心看点：模型采用多模态 MoE 架构，主干约 350 亿参数，每 token 激活约 38 亿参数；另有约 205 亿 PLE 参数，总计约 560 亿。；文本解码器结合 Gated DeltaNet 与 Qwen Sparse Attention（QSA），支持原生 100 万 token Context Window。；提供 BF16、FP8、oMLX 和 GGUF 权重，首日支持 Transformers、llama.cpp、vLLM 和 SGLang 等推理框架。；推理强度可设为 xhigh、high、low 或 off；博客报告，在 Apple Silicon M5 的 4-bit 测试中，启用 MTP 后生成速度提升 22%。
 简评：这次发布的看点是开放权重、原生长上下文和本地部署支持同步到位。约 38 亿激活参数不等于 38 亿参数模型的内存占用：包含 PLE 在内的总参数约为 560 亿。量化和 oMLX 支持的 PLE SSD 卸载提供了更多部署选择，但能否在目标设备上跑满 100 万 token，仍需结合实际内存占用和延迟测试判断。</description>
-    </item>
-    <item>
-      <title>[P1] Antigravity 上线设置搜索，可直接跳转到对应选项</title>
-      <link>https://x.com/_mohansolo/status/2128636020346483147</link>
-      <guid isPermaLink="false">ai-news-600</guid>
-      <pubDate>Thu, 03 Dec 2026 23:42:30 +0000</pubDate>
-      <description>AI 编程工具 Antigravity 已上线设置搜索，用户无需逐个浏览标签页；Varun Mohan 预告次日还有更多消息，但未透露细节。
-核心看点：输入要查找的内容，即可跳转到对应的设置项。；Varun Mohan 表示，团队不会把设置做得复杂到只能靠搜索来使用。
-简评：这是一次降低操作成本的产品迭代，不涉及模型能力变化。搜索为已知目标提供了快捷入口，而 Mohan 的表态强调了另一点：不使用搜索时，设置也应当容易浏览。</description>
-    </item>
-    <item>
-      <title>[P1] Emergent 推出 Google Ads 投放 Agent，AI 编程平台拓展获客业务</title>
-      <link>https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/</link>
-      <guid isPermaLink="false">ai-news-602</guid>
-      <pubDate>Thu, 03 Dec 2026 22:22:38 +0000</pubDate>
-      <description>继 Replit 接入 Google Ads 后，Emergent 推出可创建、运行和优化广告活动的 Agent；自动投放也引发了对低质网站推广和广告预算浪费的担忧。
-核心看点：广告 Agent 首批面向用 Emergent 搭建网站或 Web 应用的客户，最早可能于 2027 年第一季度向平台外企业开放。；Emergent 计划收取广告活动运行费用，并从 Agent 分析投放效果和优化网站所消耗的 AI Token 中获得收入，具体定价仍在测试。；Emergent 称会在网站上线前筛查钓鱼、冒充和违规内容，但未说明如何防止广告工具推广低质网站。
-简评：Emergent 和 Replit 正把 AI 编程平台的业务从建站延伸到获客，为现有客户提供新的付费服务。但降低建站和投放门槛，也可能让低质网站更容易获得流量。报道援引广告反欺诈研究者指出，如果没有更好的质量和欺诈识别信号，自动化可能只是让预算浪费得更快。</description>
-    </item>
-    <item>
-      <title>[P1] AI 算力需求尚未亮红灯：英伟达 B200 现货租价三个月内上涨</title>
-      <link>https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/</link>
-      <guid isPermaLink="false">ai-news-605</guid>
-      <pubDate>Thu, 03 Dec 2026 19:59:55 +0000</pubDate>
-      <description>多项指数显示，先进芯片远程访问新规尚未引发 GPU 现货租价普跌；B200 租价较三个月前上涨，但 Token 降价和用量增速放缓正挤压推理服务的盈利空间。
-核心看点：Ornn 的 B200 每小时租价从 6.38 美元升至 8.92 美元，SemiAnalysis 的报价同期从 5.52 美元升至 6.62 美元。；Ornn 观察到远程访问禁令实施后，按需市场价格出现一次性小幅下跌；Silicon Data 尚未发现整体需求走弱的证据。；现货指数主要覆盖独立 GPU 云服务商，较少反映大型云厂商的长期合约价格。；OpenRouter 和 Ramp 跟踪的数据显示，Token 用量增速放缓，支出趋于停滞。
-简评：现货租价还没有发出算力需求急降的信号，但短租价格坚挺不等于整个市场供不应求。对推理服务商而言，GPU 租金上涨而 Token 售价下降，意味着需要更高的利用率或更多调用量才能维持盈利。后续应把现货租价与长约价格、GPU 利用率和 Token 支出结合起来看，判断新增算力能否被市场消化。</description>
-    </item>
-    <item>
-      <title>[P1] 黄仁勋就 AI 芯片疑似转运中国接受质询，英伟达将强制部分客户监测 GPU</title>
-      <link>https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/</link>
-      <guid isPermaLink="false">ai-news-606</guid>
-      <pubDate>Thu, 03 Dec 2026 19:52:11 +0000</pubDate>
-      <description>黄仁勋在美国参议院听证会上称，多层供应链让英伟达难以追踪受限 GPU 的最终去向；公司将要求所有非美国 neocloud 客户使用 Fleet Intelligence。
-核心看点：美国参议院银行委员会追问受出口管制的英伟达芯片如何流入中国，参议员伊丽莎白·沃伦质疑黄仁勋此前关于没有转运证据的表态。；据报道，新加坡 neocloud 服务商 Megaspeed 曾采购价值 46 亿美元的英伟达芯片，并于 2025 年被列入英伟达的禁售名单。黄仁勋称，他当时不认为该公司将芯片转运至中国。；黄仁勋称，芯片经由整机厂商和数据中心等多层渠道销售，英伟达难以继续追踪下游转售后的去向。；英伟达新增了负责安全与治理的高管岗位，并将对所有非美国 neocloud 客户强制启用开源 GPU 监测工具 Fleet Intelligence。
-简评：这不是模型或芯片发布，但涉及先进 AI 算力的出口合规。Fleet Intelligence 从已推出的开源工具变为特定客户的强制要求，意味着英伟达把合规措施延伸到了 GPU 部署后。报道尚未说明该工具能在多大程度上覆盖多级转售，也没有提供其遏制违规转运的实际成效。</description>
-    </item>
-    <item>
-      <title>[P0] Claude 个人财务功能 Beta 向美国 Pro、Max 和 Ultra 用户全面开放</title>
-      <link>https://x.com/claudeai/status/2128554320027066723</link>
-      <guid isPermaLink="false">ai-news-607</guid>
-      <pubDate>Thu, 03 Dec 2026 18:17:51 +0000</pubDate>
-      <description>美国三个付费套餐的全部用户现可试用 Claude 个人财务功能，连接自选账户后，用自然语言查询余额和交易记录。
-核心看点：Beta 已覆盖美国 100% 的 Pro、Max 和 Ultra 用户。；用户自行选择连接哪些账户，Claude 根据这些账户的余额和交易记录回答问题。；账户访问为只读，Claude 无法转移、管理或投资用户资金。
-简评：此次公告的重点是开放范围：美国三个付费套餐的用户现已全部获得试用资格。功能仍处于 Beta 阶段，Claude 可以基于账户数据回答问题，但不能代用户执行资金操作。</description>
     </item>
   </channel>
 </rss>
