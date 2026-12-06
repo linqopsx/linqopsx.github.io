@@ -5,7 +5,16 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 00:18:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:51:59 +0000</lastBuildDate>
+    <item>
+      <title>[P1] 微软亚洲研究院开源 Freehand，极简 Agent Harness 在前沿模型评测中提分降本</title>
+      <link>https://www.qbitai.com/2026/12/515599.html</link>
+      <guid isPermaLink="false">ai-news-706</guid>
+      <pubDate>Sun, 06 Dec 2026 04:13:24 +0000</pubDate>
+      <description>据团队评测，Freehand 在 11 组前沿模型对比中较官方 Harness 平均得分高 5.1%，单任务平均成本下降 49.2%。
+核心看点：微软亚洲研究院联合西安交通大学、浙江大学和复旦大学推出 Freehand，采用 MIT 协议开源并上线 PyPI。；框架只提供一个 Bash 工具，辅以约 200 词的运行说明、模型可编辑的会话记录和逐轮资源仪表盘。；评测覆盖五项基准和 GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon 三款前沿模型。同机同步复测中，Freehand 平均每题耗时 6.25 分钟。；在 Terminal-Bench 4 上，三款受测中低档模型使用 Freehand 时均落后于各自的官方 Harness，差距为 5.1 至 6.7 个百分点。；框架以本地用户权限执行命令，未内置沙箱或执行审批。
+简评：评测显示，Harness 的设计收益取决于模型能力。消融实验将前沿模型的提分主要归因于减少固定工作流提示和专用接口，长程任务的 Token 节省则主要来自模型主动裁剪会话记录。中低档模型在 Terminal-Bench 4 上仍受益于官方 Harness 的预设规则，说明同一套极简设计在不同模型档位上的效果可能相反。</description>
+    </item>
     <item>
       <title>[P0] Antigravity 周活跃用户达 500 万，宣布重置全体用户的 Gemini 额度</title>
       <link>https://x.com/_mohansolo/status/2129336314948681895</link>
@@ -266,15 +275,6 @@
       <description>面壁智能副总裁周树峰称，实现同等能力所需的模型参数越来越少；公司今年已将35B MoE多模态模型部署到旗舰手机。
 核心看点：周树峰用两条曲线解释端侧部署时机：达到给定能力所需的最小模型越来越小，而设备能承载的模型越来越大。；除手机部署外，面壁智能还为汽车座舱提供可断网运行的端侧多模态方案，据称数据无需出车。；面壁智能不自研手机等硬件，而是通过芯片和行业合作伙伴将模型部署到不同终端。
 简评：报道的实质信息是面壁智能披露了手机和座舱的端侧部署进展，而非发布新模型。文中未给出与GPT-4V对照的具体评测，也未披露手机部署的延迟、内存占用或功耗，因此不能仅凭参数规模判断能力是否相当。20至30瓦承载人脑级智能是周树峰的长期推演，并非已验证的成果。</description>
-    </item>
-    <item>
-      <title>[P1] 字节 Seed 朱文佳谈 AGI 路线：坚持自研，扩大下一代基座模型规模</title>
-      <link>https://mp.weixin.qq.com/s?__biz=MzkzMDY5MzYxNg==&amp;mid=2247494899&amp;idx=1&amp;sn=7f912ff5da63a951d097e486da25adda</link>
-      <guid isPermaLink="false">ai-news-644</guid>
-      <pubDate>Fri, 04 Dec 2026 05:52:00 +0000</pubDate>
-      <description>字节跳动大模型后训练相关负责人朱文佳称，Seed 与前沿实验室仍有差距，将集中资源扩大下一代基座模型的参数规模，并通过提升训练效率和积累高质量数据推进自研。
-核心看点：朱文佳将差距归因于前沿实验室在 Test-Time Compute、数据回流、合成数据和资源投入上的先发优势；接近 200T 的预训练数据规模是行业推测，并非已披露数字。；据 Seed 披露，MegaScale 在当时的训练任务上实现超过 55% 的 MFU；Hyper-Connections 在 MoE 模型上实现 1.8 倍收敛加速，VeRL 则已扩展至 Agent RL、多模态和 VLA。；Seed 不把蒸馏作为快速追赶的主要手段，理由是大量蒸馏数据可能掩盖预训练质量差异，使能力提升难以归因。；Seed 计划扩大下一代基座模型的参数规模，并以自建数据管线和合规采购补充高质量数据；此前 Seed-OSS 已在国产卡上完成预训练。；Seed 还回顾了用于衡量 Agent 环境学习的 EdgeBench，并介绍了基于通用基座模型训练机器人 VLA 的路线。
-简评：这次分享的新闻点是 Seed 明确了追赶路线：不以蒸馏换取短期成绩，而是保留可归因的训练反馈，把资源集中到更大规模的预训练和计算效率上。演讲未公布下一代模型的参数规模、发布时间或可横向比较的能力评测，因此这是研发路线的公开表态，不是模型发布或已证实的能力突破。</description>
     </item>
   </channel>
 </rss>
