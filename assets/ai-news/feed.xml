@@ -5,7 +5,43 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 18:17:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:18:54 +0000</lastBuildDate>
+    <item>
+      <title>[P0] Antigravity 周活跃用户达 500 万，宣布重置全体用户的 Gemini 额度</title>
+      <link>https://x.com/_mohansolo/status/2129336314948681895</link>
+      <guid isPermaLink="false">ai-news-699</guid>
+      <pubDate>Sat, 05 Dec 2026 22:05:13 +0000</pubDate>
+      <description>Varun Mohan 在 X 上宣布，AI 编程工具 Antigravity 的周活跃用户已达 500 万，并将为所有 Antigravity 用户重置 Gemini 使用额度。
+核心看点：Antigravity 周活跃用户达到 500 万。；Gemini 使用额度重置面向所有 Antigravity 用户。
+简评：对用户最直接的影响是，已用完 Gemini 额度的用户可在重置后恢复使用。公告未说明重置的具体生效时间或重置后的额度上限。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI 与 Anthropic 称新发现的密码学弱点尚未构成即时威胁</title>
+      <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
+      <guid isPermaLink="false">ai-news-701</guid>
+      <pubDate>Sat, 05 Dec 2026 20:22:40 +0000</pubDate>
+      <description>两家公司称各自发现了互联网密码机制底层数学中早已存在的弱点，已限制研究成果的访问，并支持加快迁移至后量子密码标准。
+核心看点：美国国家安全局等机构称，近期 AI 进展尚未对现有密码体系构成立即且广泛的威胁，并呼吁政企加快升级数字基础设施。；OpenAI 和 Anthropic 已加强对旗下最强模型的安全管控，并决定暂不公开研究方法和确切发现时间。；亚马逊、苹果、Cloudflare、谷歌等公司也表态支持加快向后量子密码迁移。
+简评：两家前沿 AI 实验室确认了研究发现，但公开声明仍未明确受影响的算法范围，也未证实 RSA-2048 已被破解。报道所述的加密货币抛售反映了市场担忧，实际风险仍需结合后续披露评估。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI 与 Anthropic 称在测试未发布模型时发现互联网密码学弱点</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link>
+      <guid isPermaLink="false">ai-news-702</guid>
+      <pubDate>Sat, 05 Dec 2026 19:49:32 +0000</pubDate>
+      <description>两家公司称各自在测试未发布模型时发现了现有密码系统的数学弱点，并立即向美国政府通报。
+核心看点：OpenAI 与 Anthropic 在联合声明中称，两家公司的研究人员分别取得了这些发现。；两家公司确认，它们就是美国国家安全局（NSA）12 月 2 日公告中提及的前沿 AI 公司。；NSA 在该公告中建议加快向后量子密码标准迁移。
+简评：这项披露提供了前沿模型参与密码学研究的案例。报道节选未说明受影响的算法、模型在发现过程中的具体作用或实际影响，因此现有信息不足以将其评为已证实的模型能力突破。</description>
+    </item>
+    <item>
+      <title>[P1] Anthropic 公开模型预训练损失趋势，探讨如何衡量前沿进展</title>
+      <link>https://x.com/sama/status/2129286759980941733</link>
+      <guid isPermaLink="false">ai-news-704</guid>
+      <pubDate>Sat, 05 Dec 2026 18:48:18 +0000</pubDate>
+      <description>继 OpenAI 分享自家模型的预训练损失趋势后，Anthropic 首席科学官 Jared Kaplan 也公开了自家趋势，并讨论用损失衡量前沿模型进展的利弊。
+核心看点：OpenAI 近期分享了其模型的预训练损失趋势，Anthropic 随后公开了同类信息。；Sam Altman 转发 Anthropic 的帖子并表示感谢。
+简评：预训练损失反映模型在训练目标上的表现。两家实验室公开这一指标，为观察各自的训练进展提供了参考。跨实验室解读这些趋势时，数据、分词方式和损失计算口径是否一致，会影响比较的意义。</description>
+    </item>
     <item>
       <title>[P0] OpenAI 与 Anthropic 在未发布模型测试中分别发现密码学弱点</title>
       <link>https://x.com/OpenAI/status/2129265016436334731</link>
@@ -239,42 +275,6 @@
       <description>字节跳动大模型后训练相关负责人朱文佳称，Seed 与前沿实验室仍有差距，将集中资源扩大下一代基座模型的参数规模，并通过提升训练效率和积累高质量数据推进自研。
 核心看点：朱文佳将差距归因于前沿实验室在 Test-Time Compute、数据回流、合成数据和资源投入上的先发优势；接近 200T 的预训练数据规模是行业推测，并非已披露数字。；据 Seed 披露，MegaScale 在当时的训练任务上实现超过 55% 的 MFU；Hyper-Connections 在 MoE 模型上实现 1.8 倍收敛加速，VeRL 则已扩展至 Agent RL、多模态和 VLA。；Seed 不把蒸馏作为快速追赶的主要手段，理由是大量蒸馏数据可能掩盖预训练质量差异，使能力提升难以归因。；Seed 计划扩大下一代基座模型的参数规模，并以自建数据管线和合规采购补充高质量数据；此前 Seed-OSS 已在国产卡上完成预训练。；Seed 还回顾了用于衡量 Agent 环境学习的 EdgeBench，并介绍了基于通用基座模型训练机器人 VLA 的路线。
 简评：这次分享的新闻点是 Seed 明确了追赶路线：不以蒸馏换取短期成绩，而是保留可归因的训练反馈，把资源集中到更大规模的预训练和计算效率上。演讲未公布下一代模型的参数规模、发布时间或可横向比较的能力评测，因此这是研发路线的公开表态，不是模型发布或已证实的能力突破。</description>
-    </item>
-    <item>
-      <title>[P0] Qwen4-35B-A3B 上线 Ollama，可在本地运行并接入 Claude Code</title>
-      <link>https://x.com/Alibaba_Qwen/status/2128696912304062886</link>
-      <guid isPermaLink="false">ai-news-587</guid>
-      <pubDate>Fri, 04 Dec 2026 03:44:27 +0000</pubDate>
-      <description>Ollama 已开放 Qwen4-35B-A3B 的本地运行入口，并提供与 Claude Code 和 Hermes Agent 搭配使用的启动方式。
-核心看点：可通过 `ollama run qwen4` 在本地运行模型。；Ollama 称该模型具备编程、Agent 任务处理和图像理解能力。；可通过 `ollama launch claude --model qwen4` 或 `ollama launch hermes --model qwen4` 启动对应工具。
-简评：此次更新的重点是模型可用性：开发者可以通过 Ollama 在自己的设备上运行 Qwen4-35B-A3B，并用于现有的编程或 Agent 工作流。帖文未披露硬件要求或基准成绩，也未说明权重许可。</description>
-    </item>
-    <item>
-      <title>[P0] 腾讯混元公开 Hy4 数学推理轨迹，开源多 Agent 证明系统 HyProver</title>
-      <link>https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&amp;mid=2247499190&amp;idx=1&amp;sn=3cc009161d0b3bd302aa1ede6ab58885</link>
-      <guid isPermaLink="false">ai-news-647</guid>
-      <pubDate>Fri, 04 Dec 2026 03:37:00 +0000</pubDate>
-      <description>腾讯混元公开 Hy4 在 52 道开放数学题上的成功与失败推理轨迹，并开源接入 Hy4 后额外解出 13 题的 HyProver。
-核心看点：HYM140 收录 140 道来自文献的开放数学问题，覆盖几何、分析、数论等领域；证明由评审模型打分，并辅以人类专家复核。；按混元公布的结果，Hy4 的 pass@1 为 26.4%，平均每题 API 成本为 4.81 美元；GPT-6.1 Sol 分别为 59.3% 和 1.55 美元。；在 Hy4 自称已完成证明的答案中，9.5% 被判有错误或缺口。；混元称，Hy4 在 8 次尝试中有 1 次解决了 Hammer 几何断层学问题长期悬而未决的平面情形，HyProver 随后将反例推广到高维及更一般的加权弦数据。；混元同时提供 Hy4 开放权重、原始推理轨迹和 HyProver 源码。
-简评：公开失败轨迹和成功证明同样有价值：研究者可以检查模型在哪里卡住、哪些思路值得继续，以及它何时会误判证明已完成。横向排名则应结合实验设置解读：GPT 系列使用 Codex，其余模型使用 Claude Code，结果衡量的是模型与运行框架的组合，而非严格控制变量后的模型能力。文中报告的新证明仍有待数学界独立核验。</description>
-    </item>
-    <item>
-      <title>[P1] Qwen 与 Hugging Face 合作，为 Qwen4-35B-A3B 提供多框架支持和量化版本</title>
-      <link>https://x.com/Alibaba_Qwen/status/2128694591499210952</link>
-      <guid isPermaLink="false">ai-news-588</guid>
-      <pubDate>Fri, 04 Dec 2026 03:35:14 +0000</pubDate>
-      <description>Hugging Face 宣布将 Qwen 4 集成到 Transformers、llama.cpp、Llama 和 oMLX，并提供量化版本；Qwen 团队确认合作涉及 Qwen4-35B-A3B。
-核心看点：集成覆盖 Transformers、llama.cpp、Llama 和 oMLX。；Hugging Face 同时宣布提供量化版本，但帖文未列出具体量化规格。
-简评：这条消息的重点是部署支持：开发者可在已有工具链中接入模型，并根据硬件条件评估量化版本。帖文未单独披露模型首发、权重许可或性能基准。</description>
-    </item>
-    <item>
-      <title>[P1] Llama 应用首发支持 Qwen4，Qwen4-35B-A3B 可在本地运行</title>
-      <link>https://x.com/Alibaba_Qwen/status/2128692713763799041</link>
-      <guid isPermaLink="false">ai-news-589</guid>
-      <pubDate>Fri, 04 Dec 2026 03:27:46 +0000</pubDate>
-      <description>Qwen 确认 Qwen4-35B-A3B 可通过 Llama 应用在本地运行；Llama 应用称双方合作，在 Qwen4 发布之初即提供支持。
-核心看点：Llama 应用为本地环境提供较小的 Qwen4 版本，用户可通过几次点击开始使用。；Qwen 官方帖明确点名了可本地运行的 Qwen4-35B-A3B。
-简评：这条消息确认了 Qwen4 的一个本地运行入口，而不是模型发布或权重开放公告。帖子未披露具体硬件要求、量化规格或运行性能。</description>
     </item>
   </channel>
 </rss>
