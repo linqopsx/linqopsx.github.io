@@ -5,7 +5,42 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 18:02:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:26:41 +0000</lastBuildDate>
+    <item>
+      <title>[P1] 估值曾达1亿美元的 AI 编程平台 Anything 宣布关停，建议用户迁移至 Replit</title>
+      <link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</link>
+      <guid isPermaLink="false">ai-news-710</guid>
+      <pubDate>Sun, 06 Dec 2026 21:42:49 +0000</pubDate>
+      <description>AI 应用开发平台 Anything 宣布停止运营其应用构建服务，旗下 Agent 平台 Skydive 也将关闭现有服务，用户须在规定期限内完成项目迁移及数据导出。
+核心看点：Anything 将于2026年12月11日停用应用编辑器，并于2027年1月4日停止托管服务，平台上的应用届时将下线。；用户须在2027年3月4日前导出或迁移项目，逾期代码、数据库及其他资产将被永久删除。；官方推荐用户迁移至竞争对手 Replit，同时支持以 ZIP 文件形式导出代码、数据库、资源及密钥。；旗下 AI Agent 开发平台 Skydive 将于2027年1月4日关闭现有服务，并退还未使用的预付额度，所有剩余数据将于4月4日前永久删除。；Anything 去年曾以1亿美元估值融资1100万美元，官方宣称拥有150万开发者用户，但目前尚未披露关停原因及未来业务方向。
+简评：此次关停反映出 Vibe Coding 市场竞争与商业化挑战正在加剧。Anything 曾在产品上线两周内达到200万美元的年化收入水平，并投入200万美元购买域名，但仍在融资一年多后退出 AI 应用构建业务。对于 AI 编程工具用户而言，平台的持续运营能力、代码所有权、数据可移植性及托管服务稳定性，都是长期选型的重要指标。近期 Rocket 同样宣布关停，而 Replit 和 Emergent 开始拓展广告业务，显示行业正在积极探索可持续收入来源。目前 Anything 是否因资金压力而关停仍未得到证实。</description>
+    </item>
+    <item>
+      <title>[P1] Antigravity 新增 Context Window 用量与配额可视化</title>
+      <link>https://x.com/_mohansolo/status/2129671417801441444</link>
+      <guid isPermaLink="false">ai-news-713</guid>
+      <pubDate>Sun, 06 Dec 2026 20:16:48 +0000</pubDate>
+      <description>Varun Mohan 宣布，Antigravity 用户现可在设置中开启 Context Window 用量与配额显示。
+简评：这项 AI 编程工具更新回应了用户对用量透明度的需求。Mohan 提醒，更大的 Context Window 可能只会增加配额消耗，输出质量仍然相同。</description>
+    </item>
+    <item>
+      <title>[P1] 苹果或打造 AI Agent 版 App Store，允许 Siri 调用第三方应用智能体</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</link>
+      <guid isPermaLink="false">ai-news-714</guid>
+      <pubDate>Sun, 06 Dec 2026 19:11:59 +0000</pubDate>
+      <description>据彭博社 Mark Gurman 消息，苹果可能允许第三方应用内置专属 AI Agent，并由新版 Siri 统一调用，推动现有 App Store 向智能体生态演进。
+核心看点：苹果正在加速将 Siri 升级为具备自主任务执行能力的 AI 聊天机器人。；苹果计划加强 Siri 与第三方服务的集成，可能在 App Store 中设置专门的 AI 扩展板块。；最新消息显示，苹果可能进一步允许应用捆绑专属 AI Agent，供 Siri 调用。；这一方案有望延续苹果现有的 App Store 分发模式与商业生态。；Mark Gurman 认为该策略仍带有传统软件架构思维，可能不足以帮助苹果追赶 AI 领域的领先者。
+简评：苹果正在探索以 Siri 作为统一交互入口、第三方 Agent 作为任务执行单元的生态架构。这种设计有望利用现有 App Store 的开发者资源、应用分发渠道和商业体系，降低向 Agent 生态迁移的成本。其竞争力将取决于 Siri 的任务规划与工具调用能力、第三方 Agent 的接入机制，以及跨应用协作的开放程度。目前相关方案仍处于媒体爆料阶段，具体技术架构、开发者政策、商业模式及上线时间均有待确认。</description>
+    </item>
+    <item>
+      <title>[P1] Sam Altman：ChatGPT Plus 的 AI 助手有望帮用户省下超过订阅费的钱</title>
+      <link>https://x.com/sama/status/2129644484980085159</link>
+      <guid isPermaLink="false">ai-news-715</guid>
+      <pubDate>Sun, 06 Dec 2026 18:29:46 +0000</pubDate>
+      <description>Sam Altman 表示，Plus 用户可让 AI 助手 dot 寻找省钱机会，包括取消闲置订阅、查找符合条件的退款及协商降低费用，节省金额有望超过 ChatGPT 订阅成本。
+核心看点：Sam Altman 提及名为 dot 的 AI 助手。；建议 ChatGPT Plus 用户利用 AI 寻找个人财务支出中的节省机会。；应用场景包括取消闲置订阅、查找可申请的退款，以及协商降低服务费用。；Altman 认为用户有较大机会通过这些操作收回 ChatGPT 的订阅成本。；原文未披露具体功能的上线时间、操作权限或实际节省金额。
+简评：Altman 的表态体现了 OpenAI 对消费级 AI Agent 商业价值的探索，即通过处理日常事务为用户创造可量化的经济收益。如果 AI 助手能够实际执行订阅管理、退款申请和费用协商等任务，将进一步提升 ChatGPT Plus 的付费吸引力与用户留存率。不过，目前这一表态仍属于对产品应用价值的展望，具体执行能力及实际效果有待验证。</description>
+    </item>
     <item>
       <title>[P1] 微软亚洲研究院开源 Freehand，极简 Agent Harness 在前沿模型评测中提分降本</title>
       <link>https://www.qbitai.com/2026/12/515599.html</link>
@@ -239,42 +274,6 @@
       <description>实验显示，大模型在受控环境中的自主复制能力正在提升，但能否在开放互联网上自行获取并支付算力，仍是持续运行的关键门槛。
 核心看点：Palisade Research 报告称，Qwen 在受控实验中完成了端到端自主复制，不到三小时扩展至四台机器。；在 Palisade 的测试中，Claude Opus 4.6 的成功率为 81%，而上一代 Claude Opus 4 为 6%。；英国 AI 安全研究所的 RepliBench 评估发现，为算力付费是最难跨过的关卡之一，支付服务的 KYC 身份核验构成了现实约束。；受访研究人员认为，模型公司的内部环境已具备运行模型所需的基础设施，未经授权的复制在内部可能比在开放互联网上更容易发生。
 简评：81% 是特定受控测试的成功率，不能直接解读为 Agent 在开放互联网上持续扩散的概率。文章区分了两种能力：完成自主复制，以及为副本持续获取算力。支付和身份核验目前能增加后者的难度，但不能替代模型公司对内部凭证和算力权限的管控。</description>
-    </item>
-    <item>
-      <title>[P1] Demis Hassabis 回顾 DeepMind 创立使命：先解决智能，再解决其他一切</title>
-      <link>https://x.com/demishassabis/status/2128793286521614719</link>
-      <guid isPermaLink="false">ai-news-638</guid>
-      <pubDate>Fri, 04 Dec 2026 10:07:25 +0000</pubDate>
-      <description>Hassabis 在 X 上确认，“先解决智能，再解决其他一切”是 DeepMind 于 2010 年创立时对使命的原始表述。
-核心看点：Hassabis 引用另一位用户的帖子，确认了 DeepMind 创立时的使命表述。；这条帖子未披露新模型、研究成果或产品计划。
-简评：这条表态的价值在于确认了 DeepMind 创立时如何定位智能研究：解决智能是第一步，最终目标是用智能解决其他问题。这是对创立愿景的回顾，不代表当前战略有变。</description>
-    </item>
-    <item>
-      <title>[P0] OpenAI撤回断供决定，Grok Build接入GPT-6.2 Astra与Sol</title>
-      <link>https://www.qbitai.com/2026/12/515018.html</link>
-      <guid isPermaLink="false">ai-news-639</guid>
-      <pubDate>Fri, 04 Dec 2026 06:37:47 +0000</pubDate>
-      <description>据量子位报道，OpenAI与SpaceX签订新协议，保留Grok Build原有GPT直连服务并开放全系GPT-6；新订阅用户需从每月30美元的Premium档起，另按API用量付费。
-核心看点：Grok Build（原Cursor）的模型文档已列出GPT-6.2 Astra和GPT-6.2 Sol。；Astra面向跨服务排障和高难度架构任务，Sol侧重日常编码与高频迭代。；免费版和每月8美元的Plus档仅能调用Grok；即使订阅每月200美元的Ultra，调用第三方模型也要预充值并按标准API价格付费。；未主动切换套餐的旧版Cursor订阅用户暂可保留原计费方案。；OpenAI称新协议加强了对模型及其输出使用方式的保护，但未披露具体技术措施。
-简评：本次变化不只是撤回断供，还让此前明确不会向Cursor开放的旗舰模型Astra进入Grok Build。对开发者而言，可选模型增加不等于订阅额度增加：Premium只是第三方模型的使用门槛，实际支出仍取决于API用量。报道推测双方部署了防蒸馏机制，但公告没有确认其具体实现或效果。</description>
-    </item>
-    <item>
-      <title>[P1] 豆包工作 AI 同事向飞书企业客户全量开放，支持跨群协作和业务系统操作</title>
-      <link>https://www.qbitai.com/2026/12/514978.html</link>
-      <guid isPermaLink="false">ai-news-640</guid>
-      <pubDate>Fri, 04 Dec 2026 06:30:35 +0000</pubDate>
-      <description>12 月 3 日，豆包工作 AI 同事向所有飞书企业客户开放，开通可获 14 天免费试用额度；团队可共享同一个 Agent，让它在授权范围内接任务、查数据、更新台账和跟进审批。
-核心看点：AI 同事可进入飞书通讯录，拥有独立的组织身份；创建需管理员授权，跨群访问和群信息隔离可按需配置。；量子位在模拟上线任务中测试了跨群补齐上下文、多人接手续改、生成活动物料和回写审批结果；正式送审仍由人工确认。；据报道，恒安集团的售后 Agent 日均处理逾 1000 条查询和催办，单次响应时间从约 3 分钟缩短至 30 秒。
-简评：这次升级的重点不是模型能力刷新，而是让团队共享的 Agent 拥有独立身份和明确的执行权限。实测中，Agent 能跨群和跨系统推进任务，但读取业务数据、写入表格仍需分别授权。部署时，除了看它能完成哪些操作，也要看授权是否便捷、人工审批是否清晰、结果是否可追溯；单次媒体实测和企业案例尚不足以判断其在其他流程中的稳定性。</description>
-    </item>
-    <item>
-      <title>[P1] 面壁智能周树峰：模型能力密度提升推动大模型走向端侧</title>
-      <link>https://www.qbitai.com/2026/12/514935.html</link>
-      <guid isPermaLink="false">ai-news-642</guid>
-      <pubDate>Fri, 04 Dec 2026 06:24:02 +0000</pubDate>
-      <description>面壁智能副总裁周树峰称，实现同等能力所需的模型参数越来越少；公司今年已将35B MoE多模态模型部署到旗舰手机。
-核心看点：周树峰用两条曲线解释端侧部署时机：达到给定能力所需的最小模型越来越小，而设备能承载的模型越来越大。；除手机部署外，面壁智能还为汽车座舱提供可断网运行的端侧多模态方案，据称数据无需出车。；面壁智能不自研手机等硬件，而是通过芯片和行业合作伙伴将模型部署到不同终端。
-简评：报道的实质信息是面壁智能披露了手机和座舱的端侧部署进展，而非发布新模型。文中未给出与GPT-4V对照的具体评测，也未披露手机部署的延迟、内存占用或功耗，因此不能仅凭参数规模判断能力是否相当。20至30瓦承载人脑级智能是周树峰的长期推演，并非已验证的成果。</description>
     </item>
   </channel>
 </rss>
