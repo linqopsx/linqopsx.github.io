@@ -5,7 +5,124 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:34:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:54:44 +0000</lastBuildDate>
+    <item>
+      <title>[P1] 微软总裁警告人类已失去对 AI 的集体控制，敦促美国国会尽快立法</title>
+      <link>https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</link>
+      <guid isPermaLink="false">ai-news-746</guid>
+      <pubDate>Tue, 08 Dec 2026 18:21:20 +0000</pubDate>
+      <description>微软总裁 Brad Smith 在华盛顿发表讲话，以网络攻击增多和关键服务面临的安全风险为由，呼吁美国国会加快 AI 立法。
+核心看点：Smith 称，随着国会力量格局变化，议员应尽快采取立法行动。；他表示，高校、公用事业等行业的 IT 团队已疲于应对，过去被认为只有国家级行为体才能实施的攻击，如今有技术能力的个人也能发起。；他称过去半年网络攻击发生率几乎翻倍，并警告保护银行账户和供水系统的加密机制面临威胁。
+简评：微软高层把网络安全压力作为推动 AI 立法的理由。报道节选未提供攻击增长的统计口径、AI 对这一增长的具体影响或立法条款，因此“几乎翻倍”应视为 Smith 在演讲中的说法。</description>
+    </item>
+    <item>
+      <title>[P1] Canva 在裁员和下调增长预期后推出 AI 设计助手 Cora</title>
+      <link>https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/</link>
+      <guid isPermaLink="false">ai-news-749</guid>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
+      <description>Cora 以 Canva 自研模型统一调度设计工具，本周起逐步向免费和付费用户推出。Canva 称，这一方案可将 AI 成本降低 90%。
+核心看点：Cora 可生成海报、网站、电子表格、演示文稿和图表，并支持用户口述初步构想。；助手结合 Canva 自研的图像生成、设计编辑和可编辑设计模型，通过内部工具和 API 为每项请求选择合适的功能。；Canva 表示，Cora 比此前按功能分工的多 Agent 方案更善于协调工具，也能更好地遵循设计规范。；模型选择分为 Standard、Premium 和 Ultra 三档。；发布前，Canva 已裁员 22% 并下调年度增长预期。此前一次 AI 助手升级推高了使用量和成本，导致部分 AI 功能暂停推广。
+简评：Canva 此前的升级带来了更多 AI 使用，也让成本高到需要暂停部分功能推广。Cora 将模型能力集中在可编辑设计上，再由内部 API 调度平台功能。Canva 给出的 90% 降本幅度仍需通过规模化上线验证，尤其值得关注的是多步骤设计任务的完成率和实际成本。</description>
+    </item>
+    <item>
+      <title>[P0] Antigravity 开始向所有套餐推送 Nano Banana 3</title>
+      <link>https://x.com/_mohansolo/status/2130349590910218556</link>
+      <guid isPermaLink="false">ai-news-750</guid>
+      <pubDate>Tue, 08 Dec 2026 17:11:37 +0000</pubDate>
+      <description>Varun Mohan 宣布，Antigravity 正在向所有套餐逐步开放 Nano Banana 3，用于生成图像和设计稿。
+核心看点：Varun Mohan 称图像和设计生成效果有显著提升。；此次更新还包含一个彩蛋。
+简评：此次更新将图像生成模型的访问范围扩展到 Antigravity 全部套餐。各套餐的使用额度和具体推送时间仍待公布，帖文对效果提升的描述也有待实测验证。</description>
+    </item>
+    <item>
+      <title>[P0] Google 图像模型 Nano Banana 3 开始在搜索中全球逐步上线</title>
+      <link>https://blog.google/products-and-platforms/products/search/nano-banana-3-search/</link>
+      <guid isPermaLink="false">ai-news-755</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
+      <description>Google 开始在全球搜索中推出 Nano Banana 3，用于生成和编辑图像，并改进指令遵循、角色一致性和现实世界知识，新增透明背景支持。
+核心看点：Google 将 Nano Banana 3 称为其迄今最精准的图像模型。；用户可直接在 Google 搜索中输入指令生成图像。；用户可通过搜索框或 AI Mode 的加号菜单上传图片进行编辑，也可从 Google Lens 的「创建」选项进入。
+简评：Google 把图像生成和编辑接入搜索框、AI Mode 和 Google Lens，用户可以在搜索时直接将已有图片作为编辑起点。角色一致性的改进有助于在多轮修改中保留角色特征。</description>
+    </item>
+    <item>
+      <title>[P0] Google 发布 Nano Banana 3，支持图层拆分和非破坏性编辑</title>
+      <link>https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/</link>
+      <guid isPermaLink="false">ai-news-753</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
+      <description>Google 推出图像生成模型 Nano Banana 3，支持按对象分层、多轮局部编辑和 SVG 导出，已接入 Gemini 应用和 Google 搜索。
+核心看点：可通过点击、涂画或提示词选中对象，单独修改颜色或字体，并随对象形状或位置的变化调整阴影。；支持透明背景，可将主体拆分为图标或贴纸，也可导出 SVG 以继续编辑文字。；Google 正在重做 Gemini 应用内的编辑器，加入多版本对比和可复用的自定义风格。；模型已接入 Gemini 应用、Google 搜索、Google Antigravity 和 Gemini Notebook。Google 还宣布将通过 Gemini API、Flow 及 Adobe、Figma 等第三方工具提供访问。；Google 称 Nano Banana 系列累计生成超过 500 亿张图像。Nano Banana 3 生成的图像均带有 SynthID 水印。
+简评：图层和对象选择让设计者能在同一张图上反复调整局部元素，并保留其余构图。SVG 导出则让生成后的文字可以继续编辑。图层拆分的准确率和多轮修改后的画面一致性，将决定这些功能在专业制作中的实用程度。</description>
+    </item>
+    <item>
+      <title>[P0] Google 发布 Nano Banana 3 图像模型，Gemini 支持自定义风格和单对象编辑</title>
+      <link>https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator</link>
+      <guid isPermaLink="false">ai-news-752</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
+      <description>Google 发布 Nano Banana 3 并更新 Gemini 应用的图像生成体验，支持创建自定义风格、编辑单个对象，以及通过十六进制色值和指定字体精确调整图像。
+核心看点：用户可创建自定义风格并应用到图像，Google 也与创作者合作开发了可用风格。；支持编辑图中的单个对象，可用十六进制色值修改对象颜色，也可为图中文字指定字体。；支持制作透明背景，并将图像调整为不同宽高比。；Google 称新模型改善了多轮编辑的一致性。
+简评：自定义风格便于在一组图像中复用同一种视觉风格。通过明确指定要修改的对象、色值和字体，用户可以直接在 Gemini 中完成一些原本需要到 Photoshop 或 Canva 中处理的细节调整。</description>
+    </item>
+    <item>
+      <title>[P1] 超会联在迪拜展示 400G/800G 交换机与大模型集群组网方案</title>
+      <link>https://www.qbitai.com/2026/12/516051.html</link>
+      <guid isPermaLink="false">ai-news-760</guid>
+      <pubDate>Tue, 08 Dec 2026 15:42:49 +0000</pubDate>
+      <description>超会联在 GITEX Global 2026 展示基于 NVIDIA Spectrum-4 的交换机和基于 SONiC 的网络操作系统，并披露了训练与推理混合部署、RoCE 调优和 NCCL 故障定位的工程实践。
+核心看点：两款交换机的交换容量均为 51.2 Tb/s，分别提供 128 个 400G 端口和 64 个 800G 端口。；推理方案采用 ConnectX-8 网卡，服务器通过 2×400 Gb/s RoCE 链路接入交换网络，验收关注响应时延、并发请求数和每百万 Token 成本。；混合部署隔离训练与推理流量，同时共享部分核心交换和存储资源，并通过并发压测检查推理时延与训练通信是否稳定。；Suprasophis OM 将设备遥测与 GPU 任务状态关联，调测团队对照交付基线复跑 NCCL AllReduce，定位慢节点和网络拥塞。；据超会联披露，其团队累计服务的集群覆盖逾 20 万张加速卡，项目优化使每百万 Token 成本降低 15%、部署周期缩短 65%。
+简评：同步训练中，局部拥塞或光模块劣化就可能拖慢整轮集合通信，即便集群总带宽仍有余量。将端口排队、重传等遥测数据与 NCCL 性能基线对照，有助于定位这类瓶颈。报道中的成本与交付周期改善幅度来自厂商披露，文中未给出统一的测试口径。</description>
+    </item>
+    <item>
+      <title>[P1] Roblox 在美国推出 AI 游戏创作工具 Build</title>
+      <link>https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/</link>
+      <guid isPermaLink="false">ai-news-761</guid>
+      <pubDate>Tue, 08 Dec 2026 15:41:08 +0000</pubDate>
+      <description>Roblox 在美国上线移动端 AI 工具 Build，用户无需编程即可用文字提示生成、修改和分享基础游戏。Roblox 计划于 2027 年向全球推出该功能。
+核心看点：Build 此前已在加拿大、新西兰、新加坡、塞尔维亚和泰国开放。；据 Roblox 披露，已有超过 130 万名玩家使用 Build，累计创建逾 30 万款游戏。；Roblox 计划让玩家在 3D 场景中指向物体并用语音下达编辑指令，也希望支持草图和参考图输入。；Roblox 希望未来的创作 Agent 能记住玩家的设计意图，并在创作遇到瓶颈时提出建议。
+简评：Build 降低了制作首个可玩游戏的门槛。Roblox 预告的多模态交互若落地，玩家就能在试玩时直接指出要修改的对象，减少用文字描述场景的负担。创作门槛降低也可能增加游戏供给，让作品更难在平台上被发现。</description>
+    </item>
+    <item>
+      <title>[P1] 网易有道「叭哥说」体验：用流式语音识别把口述整理成文本</title>
+      <link>https://www.qbitai.com/2026/12/516032.html</link>
+      <guid isPermaLink="false">ai-news-762</guid>
+      <pubDate>Tue, 08 Dec 2026 15:31:18 +0000</pubDate>
+      <description>量子位实测网易有道 AI 输入法「叭哥说」，约 15 秒将口述整理为带编号列表的邮件正文，并介绍其背后的开源语音识别模型 Confucius4-R2T2。
+核心看点：叭哥说支持口述润色、中英混输、专业词库和个人词典，默认整段输出，可切换为实时预览。；Confucius4-R2T2 通过最长稳定前缀（LSP）机制和显式 WAIT 行为先提交较确定的文本，待更多语音上下文补齐后再处理有歧义的部分。；据文中引用的评测，R2T2 在 13 个中英文测试集上以相同流式推理配置取得 5.76% 的综合宏平均识别错误率。低延迟配置下，中文和英文的平均回溯输出延迟分别为 0.53 秒和 0.42 秒。；产品覆盖 Windows、macOS、iOS、Android 和 HarmonyOS。网易有道称产品终身免费，默认不在云端留存输入内容，用户语音和文本也不会用于模型训练。
+简评：流式识别先把稳定文本交给下游，润色模型再处理口头禅、改口和排版。这个分工让用户可以直接口述细节和约束，再把整理后的文本交给 Agent。文中的邮件演示体现了单次操作的耗时，模型评测则衡量识别环节，两者使用不同的计时口径。</description>
+    </item>
+    <item>
+      <title>[P0] Google DeepMind 发布 Nano Banana 3，支持图像分层与可编辑 SVG</title>
+      <link>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/</link>
+      <guid isPermaLink="false">ai-news-764</guid>
+      <pubDate>Tue, 08 Dec 2026 14:20:38 +0000</pubDate>
+      <description>Nano Banana 3 开始全球推送，新增对象级编辑、透明背景和可编辑 SVG 输出，并改进多轮编辑及跨场景的角色与产品一致性。
+核心看点：支持通过点击、涂画或提示词选中单个对象，也可将平面图拆成背景、对象和文字图层，并补全被遮挡区域。；支持按十六进制色值改色、按字体名称调整文字及导出透明背景。API 和 Google Flow 可输出带可编辑文字及自适应场景效果的 SVG。；原生输出支持 1K 和 2K，可放大至 4K 或 8K，同时改进了图中文字渲染和本地化。；Gemini 应用、Google Search 和 Gemini Notebook 面向所有用户逐步开放，开发者可通过 Gemini API 付费层接入。具体功能因产品而异。；据 Google DeepMind 介绍，模型生成或编辑的每张图片都带有不可见的 SynthID 水印和 C2PA 内容凭证。
+简评：图层和可编辑文字让生成结果更容易进入设计交付流程。比如海报换标题时，设计师可以直接修改 SVG 中的文字，保留现有版式。Adobe、Figma Weave 和 Comfy 等平台正在推进集成，具体能在哪个入口完成分层、编辑和导出，取决于各产品开放的功能。</description>
+    </item>
+    <item>
+      <title>[P1] Inco AI 用 Agent 实时优化大模型推理，获 4500 万美元种子轮融资</title>
+      <link>https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/</link>
+      <guid isPermaLink="false">ai-news-769</guid>
+      <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Inco AI 基于开源框架 DFlash 加速推测解码，并用 Agent 实时定位从芯片到模型的推理瓶颈，按工作负载调整部署。
+核心看点：推测解码由较小的模型预测接下来的多个 token，再由大模型批量验证，以减少逐个生成 token 所需的解码步骤。；Inco AI 在自有服务器上运行客户负载，其 Agent 持续分析计算内核、芯片、内存和模型各层的瓶颈，并实时调整推理配置。；据 Inco AI 披露，一家机器人客户的视频处理吞吐量从每周数百小时提升至每天逾 1000 小时。公司称目前每天处理约 4 万亿 token。；4500 万美元种子轮由 B Capital、E14 和 Tectonic 领投，资金主要用于扩充算力和招聘工程师。
+简评：列为 P1 的依据是报道披露了推测解码与跨层实时调优在托管推理中的具体做法。视频吞吐量来自公司披露的单一客户案例，报道未给出硬件投入或单位成本，难以据此判断其他负载能获得多少收益。部署层面的效率提升能否转化为更高利润，还取决于平台能否在需求高峰与低谷之间维持较高的芯片利用率。</description>
+    </item>
+    <item>
+      <title>[P1] Perplexity 用 GPT-6 驱动 Computer，并以 Codex 和 Daybreak 支持开发与安全审查</title>
+      <link>https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</link>
+      <guid isPermaLink="false">ai-news-772</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Perplexity 的 Computer 调度 GPT-6 Astra 和 GPT-6 Sol 处理长程任务，工程团队用 Codex 编写和审查代码，并测试 Daybreak 以发现跨系统安全问题。
+核心看点：Computer 支持用户手动选择模型，也可按任务需求自动选用模型，处理可能持续数小时或数天的软件编写、文档创建等工作。；Perplexity 工程师主要在远程开发实例上运行 Codex，用于编写代码和测试、审查代码和评估 PR 的安全影响，也能从手机或 Slack 发起任务并生成 PR。；Perplexity 正在产品与基础设施的安全审查中测试 Cyber 模型和 Daybreak，以发现单独检查各系统时可能遗漏的问题。；文章提及 GPT-6.1 Sol 已发布，并介绍了面向金融、法律等场景的 Ultrafast 模式。
+简评：这篇 OpenAI 客户案例的实质信息在于 Codex 如何接入 Perplexity 的日常工程流程，从远程执行任务到生成 PR，再到代码和安全审查。文章提供了具体的使用方式，但未披露节省工时、模型成本或安全审查成效等量化数据。</description>
+    </item>
+    <item>
+      <title>[P1] GPT-6.3 Astra 与 Sonnet 5.6 疑似灰度测试，社区晒出 3D 生成演示</title>
+      <link>https://www.qbitai.com/2026/12/515954.html</link>
+      <guid isPermaLink="false">ai-news-774</guid>
+      <pubDate>Tue, 08 Dec 2026 05:59:40 +0000</pubDate>
+      <description>社区将多段 3D 场景演示归因于疑似灰度中的 GPT-6.3 Astra 和 Sonnet 5.6，其中一项 Sonnet 演示的 API 成本估算约为 87 美元。
+核心看点：疑似 GPT-6.3 Astra 的海难演示使用 Three.js 和自定义 GLSL Shader，视频中的模型标签仍显示 GPT-6.2 Astra Max。；一项社区单次对比使用相同提示词和参考照片，疑似 GPT-6.3 Astra 在 20 秒限时内生成了更接近参考图的埃菲尔铁塔。；开发者 Rez 公开了 3D 长镜头的源码和提示词，称场景一次生成，覆盖 8 个国家的地标，约 13 小时总耗时中大部分用于等待 GPU 空闲。
+简评：P1 反映的是核心模型迭代线索。文中两款模型的身份与灰度范围仍待官方确认，单次对比也难以据此判断模型的整体表现。87 美元是开发者按 API 定价估算的单次任务成本。</description>
+    </item>
     <item>
       <title>[P0] 阿里视频生成模型 HappyWan 在 LibTV 首发，最长可直出 45 秒</title>
       <link>https://www.qbitai.com/2026/12/515917.html</link>
@@ -158,122 +275,6 @@
       <description>Hugging Face 为 Inkling 2 Mini 训练了六种 Agent 框架适配器并公开训练方案。Pi 适配器在 Terminal-Bench 2.1 一小时限时内的三次尝试至少一次通过率从 56.2% 升至 70.8%。
 核心看点：训练冻结基础模型权重，只用异步 GRPO 更新 LoRA；评测在各适配器对应的 Agent 框架内进行。；Pi 的时限放宽至四小时后，基础模型追平通过率，但适配器完成相同任务仍少用 38% 的输出 Token 和 22% 的工具调用。；在 SWE-bench Pro 的 50 道难题中，Hermes Agent 适配器三次尝试内至少一次解出 42 道，基础模型解出 36 道。；UltraTerminal 收录约 5000 项任务。文章建议按目标模型和框架重新评估难度，优先选择多次尝试中有成功也有失败的任务。
 简评：Pi 的结果表明，一小时限时下的通过率提升不能直接等同于模型能力提升：放宽时限后，两者通过率接近，更明确的收益是适配器用更少的 Token 和工具调用完成相同任务。比较 Agent 表现时，应同时报告时限、尝试次数和资源消耗，避免把执行效率与解题能力混为一谈。</description>
-    </item>
-    <item>
-      <title>[P1] 估值曾达1亿美元的 AI 编程平台 Anything 宣布关停，建议用户迁移至 Replit</title>
-      <link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</link>
-      <guid isPermaLink="false">ai-news-710</guid>
-      <pubDate>Sun, 06 Dec 2026 21:42:49 +0000</pubDate>
-      <description>AI 应用开发平台 Anything 宣布停止运营其应用构建服务，旗下 Agent 平台 Skydive 也将关闭现有服务，用户须在规定期限内完成项目迁移及数据导出。
-核心看点：Anything 将于2026年12月11日停用应用编辑器，并于2027年1月4日停止托管服务，平台上的应用届时将下线。；用户须在2027年3月4日前导出或迁移项目，逾期代码、数据库及其他资产将被永久删除。；官方推荐用户迁移至竞争对手 Replit，同时支持以 ZIP 文件形式导出代码、数据库、资源及密钥。；旗下 AI Agent 开发平台 Skydive 将于2027年1月4日关闭现有服务，并退还未使用的预付额度，所有剩余数据将于4月4日前永久删除。；Anything 去年曾以1亿美元估值融资1100万美元，官方宣称拥有150万开发者用户，但目前尚未披露关停原因及未来业务方向。
-简评：此次关停反映出 Vibe Coding 市场竞争与商业化挑战正在加剧。Anything 曾在产品上线两周内达到200万美元的年化收入水平，并投入200万美元购买域名，但仍在融资一年多后退出 AI 应用构建业务。对于 AI 编程工具用户而言，平台的持续运营能力、代码所有权、数据可移植性及托管服务稳定性，都是长期选型的重要指标。近期 Rocket 同样宣布关停，而 Replit 和 Emergent 开始拓展广告业务，显示行业正在积极探索可持续收入来源。目前 Anything 是否因资金压力而关停仍未得到证实。</description>
-    </item>
-    <item>
-      <title>[P1] Antigravity 新增 Context Window 用量与配额可视化</title>
-      <link>https://x.com/_mohansolo/status/2129671417801441444</link>
-      <guid isPermaLink="false">ai-news-713</guid>
-      <pubDate>Sun, 06 Dec 2026 20:16:48 +0000</pubDate>
-      <description>Varun Mohan 宣布，Antigravity 用户现可在设置中开启 Context Window 用量与配额显示。
-简评：这项 AI 编程工具更新回应了用户对用量透明度的需求。Mohan 提醒，更大的 Context Window 可能只会增加配额消耗，输出质量仍然相同。</description>
-    </item>
-    <item>
-      <title>[P1] 苹果或打造 AI Agent 版 App Store，允许 Siri 调用第三方应用智能体</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</link>
-      <guid isPermaLink="false">ai-news-714</guid>
-      <pubDate>Sun, 06 Dec 2026 19:11:59 +0000</pubDate>
-      <description>据彭博社 Mark Gurman 消息，苹果可能允许第三方应用内置专属 AI Agent，并由新版 Siri 统一调用，推动现有 App Store 向智能体生态演进。
-核心看点：苹果正在加速将 Siri 升级为具备自主任务执行能力的 AI 聊天机器人。；苹果计划加强 Siri 与第三方服务的集成，可能在 App Store 中设置专门的 AI 扩展板块。；最新消息显示，苹果可能进一步允许应用捆绑专属 AI Agent，供 Siri 调用。；这一方案有望延续苹果现有的 App Store 分发模式与商业生态。；Mark Gurman 认为该策略仍带有传统软件架构思维，可能不足以帮助苹果追赶 AI 领域的领先者。
-简评：苹果正在探索以 Siri 作为统一交互入口、第三方 Agent 作为任务执行单元的生态架构。这种设计有望利用现有 App Store 的开发者资源、应用分发渠道和商业体系，降低向 Agent 生态迁移的成本。其竞争力将取决于 Siri 的任务规划与工具调用能力、第三方 Agent 的接入机制，以及跨应用协作的开放程度。目前相关方案仍处于媒体爆料阶段，具体技术架构、开发者政策、商业模式及上线时间均有待确认。</description>
-    </item>
-    <item>
-      <title>[P1] Sam Altman：ChatGPT Plus 的 AI 助手有望帮用户省下超过订阅费的钱</title>
-      <link>https://x.com/sama/status/2129644484980085159</link>
-      <guid isPermaLink="false">ai-news-715</guid>
-      <pubDate>Sun, 06 Dec 2026 18:29:46 +0000</pubDate>
-      <description>Sam Altman 表示，Plus 用户可让 AI 助手 dot 寻找省钱机会，包括取消闲置订阅、查找符合条件的退款及协商降低费用，节省金额有望超过 ChatGPT 订阅成本。
-核心看点：Sam Altman 提及名为 dot 的 AI 助手。；建议 ChatGPT Plus 用户利用 AI 寻找个人财务支出中的节省机会。；应用场景包括取消闲置订阅、查找可申请的退款，以及协商降低服务费用。；Altman 认为用户有较大机会通过这些操作收回 ChatGPT 的订阅成本。；原文未披露具体功能的上线时间、操作权限或实际节省金额。
-简评：Altman 的表态体现了 OpenAI 对消费级 AI Agent 商业价值的探索，即通过处理日常事务为用户创造可量化的经济收益。如果 AI 助手能够实际执行订阅管理、退款申请和费用协商等任务，将进一步提升 ChatGPT Plus 的付费吸引力与用户留存率。不过，目前这一表态仍属于对产品应用价值的展望，具体执行能力及实际效果有待验证。</description>
-    </item>
-    <item>
-      <title>[P1] 微软亚洲研究院开源 Freehand，极简 Agent Harness 在前沿模型评测中提分降本</title>
-      <link>https://www.qbitai.com/2026/12/515599.html</link>
-      <guid isPermaLink="false">ai-news-706</guid>
-      <pubDate>Sun, 06 Dec 2026 04:13:24 +0000</pubDate>
-      <description>据团队评测，Freehand 在 11 组前沿模型对比中较官方 Harness 平均得分高 5.1%，单任务平均成本下降 49.2%。
-核心看点：微软亚洲研究院联合西安交通大学、浙江大学和复旦大学推出 Freehand，采用 MIT 协议开源并上线 PyPI。；框架只提供一个 Bash 工具，辅以约 200 词的运行说明、模型可编辑的会话记录和逐轮资源仪表盘。；评测覆盖五项基准和 GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon 三款前沿模型。同机同步复测中，Freehand 平均每题耗时 6.25 分钟。；在 Terminal-Bench 4 上，三款受测中低档模型使用 Freehand 时均落后于各自的官方 Harness，差距为 5.1 至 6.7 个百分点。；框架以本地用户权限执行命令，未内置沙箱或执行审批。
-简评：评测显示，Harness 的设计收益取决于模型能力。消融实验将前沿模型的提分主要归因于减少固定工作流提示和专用接口，长程任务的 Token 节省则主要来自模型主动裁剪会话记录。中低档模型在 Terminal-Bench 4 上仍受益于官方 Harness 的预设规则，说明同一套极简设计在不同模型档位上的效果可能相反。</description>
-    </item>
-    <item>
-      <title>[P0] Antigravity 周活跃用户达 500 万，宣布重置全体用户的 Gemini 额度</title>
-      <link>https://x.com/_mohansolo/status/2129336314948681895</link>
-      <guid isPermaLink="false">ai-news-699</guid>
-      <pubDate>Sat, 05 Dec 2026 22:05:13 +0000</pubDate>
-      <description>Varun Mohan 在 X 上宣布，AI 编程工具 Antigravity 的周活跃用户已达 500 万，并将为所有 Antigravity 用户重置 Gemini 使用额度。
-核心看点：Antigravity 周活跃用户达到 500 万。；Gemini 使用额度重置面向所有 Antigravity 用户。
-简评：对用户最直接的影响是，已用完 Gemini 额度的用户可在重置后恢复使用。公告未说明重置的具体生效时间或重置后的额度上限。</description>
-    </item>
-    <item>
-      <title>[P1] OpenAI 与 Anthropic 称新发现的密码学弱点尚未构成即时威胁</title>
-      <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
-      <guid isPermaLink="false">ai-news-701</guid>
-      <pubDate>Sat, 05 Dec 2026 20:22:40 +0000</pubDate>
-      <description>两家公司称各自发现了互联网密码机制底层数学中早已存在的弱点，已限制研究成果的访问，并支持加快迁移至后量子密码标准。
-核心看点：美国国家安全局等机构称，近期 AI 进展尚未对现有密码体系构成立即且广泛的威胁，并呼吁政企加快升级数字基础设施。；OpenAI 和 Anthropic 已加强对旗下最强模型的安全管控，并决定暂不公开研究方法和确切发现时间。；亚马逊、苹果、Cloudflare、谷歌等公司也表态支持加快向后量子密码迁移。
-简评：两家前沿 AI 实验室确认了研究发现，但公开声明仍未明确受影响的算法范围，也未证实 RSA-2048 已被破解。报道所述的加密货币抛售反映了市场担忧，实际风险仍需结合后续披露评估。</description>
-    </item>
-    <item>
-      <title>[P1] OpenAI 与 Anthropic 称在测试未发布模型时发现互联网密码学弱点</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link>
-      <guid isPermaLink="false">ai-news-702</guid>
-      <pubDate>Sat, 05 Dec 2026 19:49:32 +0000</pubDate>
-      <description>两家公司称各自在测试未发布模型时发现了现有密码系统的数学弱点，并立即向美国政府通报。
-核心看点：OpenAI 与 Anthropic 在联合声明中称，两家公司的研究人员分别取得了这些发现。；两家公司确认，它们就是美国国家安全局（NSA）12 月 2 日公告中提及的前沿 AI 公司。；NSA 在该公告中建议加快向后量子密码标准迁移。
-简评：这项披露提供了前沿模型参与密码学研究的案例。报道节选未说明受影响的算法、模型在发现过程中的具体作用或实际影响，因此现有信息不足以将其评为已证实的模型能力突破。</description>
-    </item>
-    <item>
-      <title>[P1] Anthropic 公开模型预训练损失趋势，探讨如何衡量前沿进展</title>
-      <link>https://x.com/sama/status/2129286759980941733</link>
-      <guid isPermaLink="false">ai-news-704</guid>
-      <pubDate>Sat, 05 Dec 2026 18:48:18 +0000</pubDate>
-      <description>继 OpenAI 分享自家模型的预训练损失趋势后，Anthropic 首席科学官 Jared Kaplan 也公开了自家趋势，并讨论用损失衡量前沿模型进展的利弊。
-核心看点：OpenAI 近期分享了其模型的预训练损失趋势，Anthropic 随后公开了同类信息。；Sam Altman 转发 Anthropic 的帖子并表示感谢。
-简评：预训练损失反映模型在训练目标上的表现。两家实验室公开这一指标，为观察各自的训练进展提供了参考。跨实验室解读这些趋势时，数据、分词方式和损失计算口径是否一致，会影响比较的意义。</description>
-    </item>
-    <item>
-      <title>[P0] OpenAI 与 Anthropic 在未发布模型测试中分别发现密码学弱点</title>
-      <link>https://x.com/OpenAI/status/2129265016436334731</link>
-      <guid isPermaLink="false">ai-news-683</guid>
-      <pubDate>Sat, 05 Dec 2026 17:21:54 +0000</pubDate>
-      <description>两家公司称，各自在测试未发布模型时发现了部分互联网密码技术的底层数学弱点，已向美国政府报告，并将自身系统的后量子密码迁移提前至 2027 年上半年。
-核心看点：两家实验室独立发现了部分互联网密码技术中长期存在的数学弱点。；两家公司已向美国政府报告发现，并就披露内容和时机展开磋商。；美国国家标准与技术研究院（NIST）的后量子密码标准采用不同的数学原理。；两家公司计划在 2027 年上半年完成自身系统迁移，关键系统将更早完成。；两家公司已限制发现结果的访问权限，并正在加强商业模型和内部模型的防护。
-简评：两家实验室在发布前测试中各自发现了真实密码技术的底层弱点，使这项模型能力进展具有基础设施安全意义。声明仅披露了发现的性质和应对措施，模型在研究中承担了多少工作仍有待厘清。</description>
-    </item>
-    <item>
-      <title>[P1] Anthropic 与 OpenAI 在未发布模型测试中发现密码学弱点，加快后量子迁移</title>
-      <link>https://x.com/AnthropicAI/status/2129264898932899987</link>
-      <guid isPermaLink="false">ai-news-684</guid>
-      <pubDate>Sat, 05 Dec 2026 17:21:26 +0000</pubDate>
-      <description>两家公司称，研究人员在测试未发布模型时分别发现了部分互联网密码机制的底层数学弱点，并将自有系统的后量子密码迁移提前至 2027 年上半年。
-核心看点：两家公司已向美国政府报告发现，并与政府协调披露内容和时机。；NIST 后量子密码标准采用不同的数学原理。两家公司评估，这些发现目前对公众没有构成即时威胁。；两家公司计划在 2027 年上半年完成自有系统迁移，关键系统将更早完成。；两家公司已限制研究结果的访问，并正在加强商用和内部模型的防护，以防模型协助开发针对广泛使用的密码机制的新攻击。
-简评：联合声明把未发布模型的密码学能力测试与实际防御行动联系起来。两家公司给出了后量子迁移时间表，但公开信息仅足以确认研究人员在测试期间发现了弱点，尚不足以判断模型在发现中承担的具体角色。</description>
-    </item>
-    <item>
-      <title>[P1] Odyssey CEO 谈世界模型：让机器人先预测动作后果</title>
-      <link>https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</link>
-      <guid isPermaLink="false">ai-news-686</guid>
-      <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
-      <description>Odyssey CEO Oliver Cameron 表示，世界模型可以从大量视频中学习物理场景如何变化，并在机器人执行动作前模拟其后果。
-核心看点：Cameron 确认 Odyssey 已训练三代世界模型，目前进展至 Odyssey-3。；据 Cameron 介绍，训练数据包括网络上的技能演示视频、记录人类操作过程的第一视角视频和物理仿真数据。；Cameron 以机器人拿起玻璃杯为例，说明模型可根据当前场景和拟执行的动作，模拟后续变化并预测动作能否成功。；曾任 Cruise 产品副总裁的 Cameron 认为，现有自动驾驶系统的能力集中在驾驶任务上，而通用世界模型有望将学到的物理规律迁移到不同类型的机器人。
-简评：视频训练能否转化为可靠控制，取决于模型在陌生场景和不同机器人硬件上预测动作后果的准确性。访谈给出了训练数据来源与应用设想，跨设备泛化仍有待实机评测验证。主持人也把家庭机器人的安全与对齐列为讨论议题。</description>
-    </item>
-    <item>
-      <title>[P1] DeepSeek V4.1-Flash 循环架构研究：8 轮共享末轮 KV，4 张 GB200 容纳 38 个 128K 请求</title>
-      <link>https://www.qbitai.com/2026/12/515552.html</link>
-      <guid isPermaLink="false">ai-news-687</guid>
-      <pubDate>Sat, 05 Dec 2026 09:22:59 +0000</pubDate>
-      <description>研究团队在 DeepSeek V4.1-Flash 编码器中加入循环，让各轮共享末轮 KV。8 轮推理时，每个 Token 的全局 KV 缓存占用降至逐层逐轮缓存方案的 1/36.8。
-核心看点：研究将编码器中的 18 层组成权重共享的循环块，训练时随机抽取循环轮数，推理时各轮共享末轮全局 KV。；切换到末轮缓存后，三个不同规模模型的预测损失变化均在 0.0002 BPB 以内。；在 4 张 GB200 上，逐层逐轮缓存无法容纳单个 128K 解码请求，仅跨层共享可容纳 7 个，加入末轮缓存后可容纳 38 个。；在 8K 输入、1K 输出的并发测试中，新方案的峰值吞吐达到逐层逐轮缓存基线的 3.6 倍。
-简评：跨轮共享 KV 缓解了长上下文服务的显存瓶颈，循环计算本身仍有延迟成本。在 5520 亿参数主干上，8 轮循环的单步解码耗时是未循环原版的 3.95 倍。将 Prefill 阶段减为 4 轮、解码阶段维持 8 轮，实验中保留了 99% 以上的精度收益，同时将 Prefill 耗时缩短近一半。</description>
     </item>
   </channel>
 </rss>
