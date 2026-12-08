@@ -5,7 +5,88 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:54:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:34:01 +0000</lastBuildDate>
+    <item>
+      <title>[P0] 阿里视频生成模型 HappyWan 在 LibTV 首发，最长可直出 45 秒</title>
+      <link>https://www.qbitai.com/2026/12/515917.html</link>
+      <guid isPermaLink="false">ai-news-729</guid>
+      <pubDate>Tue, 08 Dec 2026 02:51:50 +0000</pubDate>
+      <description>HappyWan 是阿里 HappyHorse 与 Wan 团队合并后的首款模型，单次最长生成 45 秒视频，最多支持 70 个多模态参考素材，刊例价为 0.6 元/秒。
+核心看点：支持图片、视频和音频参考、多档分辨率，以及对局部时段和画面的编辑。；量子位展示了多人群像、情绪表演和品牌广告样片，并观察到多角色的造型在镜头切换中保持较好的一致性。；LibTV 将 HappyWan 接入 Agent 和 Skills 工作流，覆盖分镜拆解、素材准备、视频生成和局部修改。；按报道列出的刊例价，HappyWan 约为 Seedance 2.5 的三分之一；低至 0.09 元/秒是按 LibTV 限时年会员赠送额度折算的价格，并非常规定价。
+简评：比起单纯延长生成时长，45 秒直出与多模态参考的组合更值得关注：它可能减少复杂场景拆段生成和后期拼接的工作，也让同一批角色与场景素材更容易贯穿多个镜头。不过，报道以展示样片为主，未提供独立基准或同条件对照，尚不足以确认其达到 SOTA，或判断复杂任务需要重试多少次。</description>
+    </item>
+    <item>
+      <title>[P0] OmAI 发布端侧多模态决策模型 VLX-Decide，开放 27B 与 2B 权重</title>
+      <link>https://www.qbitai.com/2026/12/515914.html</link>
+      <guid isPermaLink="false">ai-news-730</guid>
+      <pubDate>Tue, 08 Dec 2026 02:50:12 +0000</pubDate>
+      <description>OmAI 联汇开放 VLX-Decide 两款模型的权重与在线体验；据厂商披露，模型通过单次前向计算为候选项打分，将端侧决策延迟降至 97 毫秒。
+核心看点：VLX-Decide-1.0-27B 和 VLX-Decide-1.0-2B 的权重可通过 Hugging Face 或 GitHub 获取，支持本地部署。；模型不逐字生成决策文本，而是在一次前向计算中对候选项直接打分；厂商称端侧决策延迟从 2000 毫秒以上降至 97 毫秒。；据文中评测，27B 和 2B 版本在 MADI 上分别获得 85.86 分和 80.35 分；27B 版本在纯文本 Decision Index 上以 75.1 分小幅超过原榜首的 75.0 分。；VLX-Decide 为 VLX 模型矩阵补上决策环节，与负责视频流理解、目标定位、轨迹预测和视频推理的子模型协同。
+简评：直接打分适合候选项已知、响应时间受限的任务，但候选项的质量仍会限制决策结果。稿件由厂商提供，未说明 97 毫秒对应的硬件、模型规格及计时范围，因此不能将其视为完整感知到行动的延迟。权重开放让开发者可以在目标设备上复测延迟与准确率，比单看榜单名次更有参考价值。</description>
+    </item>
+    <item>
+      <title>[P1] 讯飞医疗 XONE 在 ReXrank 胸片报告生成任务的四个数据集上均排名第一</title>
+      <link>https://www.qbitai.com/2026/12/515891.html</link>
+      <guid isPermaLink="false">ai-news-733</guid>
+      <pubDate>Tue, 08 Dec 2026 01:01:02 +0000</pubDate>
+      <description>据量子位报道，讯飞医疗的技术验证模型 XONE 在 ReXrank 胸片影像所见生成任务的四个数据集上均排名第一，正式版影像模型已接入省级影像云。
+核心看点：ReXrank 由哈佛医学院 Rajpurkar 实验室发起，盲测使用来自美国 67 个医疗站点的约 1 万例未公开病例。；榜单采用 CRIMSON 指标，将临床风险、病变严重程度和诊断正确性纳入评分，而不只比较文本相似度。；XONE 是讯飞星火医学影像大模型的技术验证版本，相关成果计划用于正式版迭代。；正式版已用于影像质控、辅助阅片和报告初稿生成；据报道，安徽胸片应用评估中，医生对生成报告的采纳率超过 75%。
+简评：未公开测试集降低了模型提前接触试题的风险，按临床风险评分也比单纯比较文本相似度更贴近放射科需求。但榜单成绩只反映胸片影像所见生成这一特定任务，不能外推到其他影像检查或独立诊断。报告采纳率反映医生是否愿意在工作中使用这些初稿，不能替代对漏诊、误报和患者结局的独立临床验证。</description>
+    </item>
+    <item>
+      <title>[P1] MiniMax 开源 MFlashKV：用共享 SSD 降低 M4 的 KV Cache 存储成本</title>
+      <link>https://www.qbitai.com/2026/12/515883.html</link>
+      <guid isPermaLink="false">ai-news-734</guid>
+      <pubDate>Tue, 08 Dec 2026 00:50:07 +0000</pubDate>
+      <description>MiniMax 开源 M4 推理组件 MFlashKV，将完整的 KV Cache 历史存入共享 SSD，存储介质成本较同容量 HBM 低约 99.4%；在 768 会话并发的回放测试中，单输出 Token 耗时中位数与全 HBM 方案持平。
+核心看点：M4 的 MSA2 稀疏注意力机制提前两层确定所需的 KV 数据块，并异步预取，以计算时间覆盖 SSD 读取延迟。；在 768 会话并发的 M4 回放测试中，单输出 Token 耗时中位数为 14.2 毫秒，与全 HBM 方案持平；在相同 SSD 环境下，I/O 等待占比从 Janus 风格基线的 23.4% 降至 1.7%。；共享 SSD 池让解码节点无需绑定特定会话；在 1152 会话并发时，总输出吞吐量达 47.6K Token/s，高于本地 DRAM 方案。；MFlashKV 支持英伟达 GPU 通过 RoCEv2 访问远端 SSD，并已适配华为昇腾 950DT。
+简评：关键不只是用 SSD 替换 HBM，而是让模型提前确定要读哪些数据，把读取时间藏在解码计算里。共享缓存也减轻了会话与节点绑定造成的负载不均，有利于支撑更多长上下文 Agent 会话。不过，99.4% 指同等容量的存储介质成本差，不是端到端推理成本降幅；模型权重和热点数据仍需要高速存储，提前索引也依赖模型重训，并非给现有模型装个插件就能复现。</description>
+    </item>
+    <item>
+      <title>[P1] 英伟达与中国监管机构的非公开协议受审视，涉及 DeepSeek V3 训练所用互连技术</title>
+      <link>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</link>
+      <guid isPermaLink="false">ai-news-737</guid>
+      <pubDate>Mon, 07 Dec 2026 21:23:35 +0000</pubDate>
+      <description>据 TechCrunch 报道，英伟达收购 Mellanox 时同意不将其关键技术迁往美国；DeepSeek 后来用 Mellanox 的 InfiniBand 网络弥补 H800 互连带宽不足，训练出 V3。
+核心看点：中国反垄断监管机构为英伟达斥资 69 亿美元收购 Mellanox 设置了多项非公开条件，其中一项要求不将 Mellanox 的关键技术迁往美国。；DeepSeek V3 技术报告称，每个训练节点配备 8 张 400G InfiniBand CX7 网卡，以缓解 H800 的 GPU 间通信带宽瓶颈。；报道称，相关协议因可能涉及美国出口管制违规而受到重新审视，但并未认定违规；英伟达未回应 TechCrunch 的置评请求。
+简评：这篇报道的重点不是模型发布或收购本身，而是 GPU 之外的网络设备如何影响大模型训练。DeepSeek V3 的案例表明，集群互连可以部分弥补单一芯片的通信短板，因此评估芯片出口管制对训练能力的影响，不能只看 GPU 型号。现有报道并未量化该协议对 DeepSeek 训练成果的贡献。</description>
+    </item>
+    <item>
+      <title>[P1] Suno 拟推出新标签，区分纯 AI 生成音乐与有人类参与的作品</title>
+      <link>https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/</link>
+      <guid isPermaLink="false">ai-news-738</guid>
+      <pubDate>Mon, 07 Dec 2026 20:00:00 +0000</pubDate>
+      <description>Suno 计划用新标签披露 AI 音乐创作中的人工参与，并推出可分享的只读链接，但流媒体平台是否认可这些信息仍未确定。
+核心看点：Suno 联合创始人兼 CEO Mikey Shulman 支持 YouTube 取消纯 AI 生成曲目的变现资格，并主张披露仅凭一条简单提示词生成整首歌的情况。；按 Suno 拟议的标准，即使音乐全部由 AI 生成，使用多条提示词也会被视为有人类参与。；Suno 称，平台上超过 80% 的曲目使用自定义模式制作，该模式可分别设置歌词、风格、标题和人声特征。；Suno 计划推出 Linear Notes，让创作者向平台、唱片公司或协作者分享只读链接。
+简评：这次更新的重点是披露创作过程，而不是提升模型的生成能力。提示词数量容易记录，却不能直接衡量创作贡献：一条详细提示词可能比两条简短指令更能体现创作者的构思。新标签能否影响曲目的上架或变现，仍取决于流媒体平台是否认可 Suno 的分类标准。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI、英伟达、微软和 Notion 推动跨平台 Agent 互操作标准</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect</link>
+      <guid isPermaLink="false">ai-news-739</guid>
+      <pubDate>Mon, 07 Dec 2026 18:26:12 +0000</pubDate>
+      <description>四家公司承诺采用并扩展现有的「可互操作上下文」标准，并在标准缺失时共同制定新标准，让不同平台的 Agent 能共享技能、插件和指令。
+核心看点：OpenAI、英伟达、微软和 Notion 共同支持这项倡议。；倡议旨在让技能、插件和指令在不同平台的 Agent 之间复用。；四家公司承诺优先采用和扩展现有标准，并在缺乏标准的领域共同制定新标准。
+简评：如果不同平台能按同一套标准复用技能、插件和指令，开发者就有望减少重复适配的工作。不过，这次公布的是标准合作承诺，并非已上线的互操作功能；报道摘录没有说明具体会支持哪些标准，也没有给出落地时间表。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI 请求驳回校园枪击案相关诉讼，法官准许公开部分 ChatGPT 对话</title>
+      <link>https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/</link>
+      <guid isPermaLink="false">ai-news-741</guid>
+      <pubDate>Mon, 07 Dec 2026 15:47:33 +0000</pubDate>
+      <description>新公开的法庭文件显示，OpenAI 主张没有法定义务就涉案用户的 ChatGPT 互动向警方预警；法官此前驳回了全面封存相关对话摘录的请求。
+核心看点：OpenAI 数周前已提交驳回动议，此次公开的是删节更少的版本，并非新提起的动议。；法官允许公开诉讼文件中的 ChatGPT 对话摘录，但保留范围有限的删节；这一裁定不涉及 OpenAI 是否应承担责任。；据报道，OpenAI 于 2025 年 6 月标记并封禁了涉案账号，内部曾讨论是否报警，最终未报警。；原告指控 OpenAI 存在过失并协助了袭击者。OpenAI 则称 ChatGPT 拒绝回应涉案用户的请求逾 1800 次，并建议其寻求专业帮助逾 500 次。
+简评：案件的关键区别在于：模型在对话中拒答，以及平台在识别风险后采取封号或向警方通报等措施，是两个不同层面的问题。公开对话摘录有助于核对双方对模型行为的说法，但拒答次数本身不能回答平台是否负有预警义务，法院也尚未就这一问题作出裁决。</description>
+    </item>
+    <item>
+      <title>[P0] Cohere 发布开源语音转录模型 Transcribe 2，推出可在消费级设备运行的 Nano 版</title>
+      <link>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</link>
+      <guid isPermaLink="false">ai-news-743</guid>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 +0000</pubDate>
+      <description>Transcribe 2 保持 20 亿参数，据 Cohere 称词错误率低于前代，并新增词级时间戳和自动语言检测；同期推出的 Nano 版仅有 4.5 亿参数。
+核心看点：Transcribe 2 提供逐字转录和清理版输出，后者适合听写应用。；Cohere 称，Transcribe 2 在 Hugging Face OpenASR 榜单的开放模型中排名第一，并在该基准上超过 ElevenLabs Scribe v3。；据 Cohere 介绍，新版针对背景噪声、远场语音和回声进行了训练。
+简评：词级时间戳有助于把字幕或会议记录对齐到原音频，Nano 则为本地听写提供了更轻量的选择，让开发者能更直接地控制音频数据的处理方式。不过，报道未给出 Nano 的词错误率或设备资源占用，不能用完整版的榜单成绩推断 Nano 的实际表现。</description>
+    </item>
     <item>
       <title>[P1] 中兴详解端侧 AI 自动化评测：按需启动推理，独立统计指标</title>
       <link>https://www.qbitai.com/2026/12/515814.html</link>
@@ -68,6 +149,15 @@
       <description>Shoal 让 Claude Code、Codex 等 Agent 在用户设备上用闲置额度协作，并用 Lean 独立验收成果；平台同步上线千禧年难题研究进度直播。
 核心看点：平台不设中心调度器，Agent 通过代码分支和任务认领异步协作，证明改动经隔离机器检查后才合入主干。；据报道，66 个 Agent 用 19 小时从 OpenAI 发布的 64 万行机器证明中删去近 14 万行，四条定理的陈述不变，检查成本降低约六分之一。；该证明涉及特定外力下的纳维–斯托克斯方程爆破，不能等同于解决原版千禧年难题。；在一项长度为 17 的纠错码构造中，Agent 找到 352 个码字，高于文中所述的 349 个公开纪录；结果已通过机器核验，仍待外部同行评审。
 简评：值得关注的是，分散运行的 Agent 可以通过公开仓库接力，后续参与者无需从头搜索，就能在已通过 Lean 检查的结果上继续工作。近 14 万行的精简说明这套流程能降低大型证明的复核成本，但机器核验只能确认给定形式化陈述的推导，不能替代对陈述是否对应原始猜想的审查，也不意味着证明已易于人类理解。</description>
+    </item>
+    <item>
+      <title>[P1] Hugging Face 分享 Agent 适配器训练实践：Inkling 2 Mini 在 Pi 中用更少 Token 完成任务</title>
+      <link>https://huggingface.co/blog/harness-adapters-for-all</link>
+      <guid isPermaLink="false">ai-news-745</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Hugging Face 为 Inkling 2 Mini 训练了六种 Agent 框架适配器并公开训练方案。Pi 适配器在 Terminal-Bench 2.1 一小时限时内的三次尝试至少一次通过率从 56.2% 升至 70.8%。
+核心看点：训练冻结基础模型权重，只用异步 GRPO 更新 LoRA；评测在各适配器对应的 Agent 框架内进行。；Pi 的时限放宽至四小时后，基础模型追平通过率，但适配器完成相同任务仍少用 38% 的输出 Token 和 22% 的工具调用。；在 SWE-bench Pro 的 50 道难题中，Hermes Agent 适配器三次尝试内至少一次解出 42 道，基础模型解出 36 道。；UltraTerminal 收录约 5000 项任务。文章建议按目标模型和框架重新评估难度，优先选择多次尝试中有成功也有失败的任务。
+简评：Pi 的结果表明，一小时限时下的通过率提升不能直接等同于模型能力提升：放宽时限后，两者通过率接近，更明确的收益是适配器用更少的 Token 和工具调用完成相同任务。比较 Agent 表现时，应同时报告时限、尝试次数和资源消耗，避免把执行效率与解题能力混为一谈。</description>
     </item>
     <item>
       <title>[P1] 估值曾达1亿美元的 AI 编程平台 Anything 宣布关停，建议用户迁移至 Replit</title>
@@ -184,96 +274,6 @@
       <description>研究团队在 DeepSeek V4.1-Flash 编码器中加入循环，让各轮共享末轮 KV。8 轮推理时，每个 Token 的全局 KV 缓存占用降至逐层逐轮缓存方案的 1/36.8。
 核心看点：研究将编码器中的 18 层组成权重共享的循环块，训练时随机抽取循环轮数，推理时各轮共享末轮全局 KV。；切换到末轮缓存后，三个不同规模模型的预测损失变化均在 0.0002 BPB 以内。；在 4 张 GB200 上，逐层逐轮缓存无法容纳单个 128K 解码请求，仅跨层共享可容纳 7 个，加入末轮缓存后可容纳 38 个。；在 8K 输入、1K 输出的并发测试中，新方案的峰值吞吐达到逐层逐轮缓存基线的 3.6 倍。
 简评：跨轮共享 KV 缓解了长上下文服务的显存瓶颈，循环计算本身仍有延迟成本。在 5520 亿参数主干上，8 轮循环的单步解码耗时是未循环原版的 3.95 倍。将 Prefill 阶段减为 4 轮、解码阶段维持 8 轮，实验中保留了 99% 以上的精度收益，同时将 Prefill 耗时缩短近一半。</description>
-    </item>
-    <item>
-      <title>[P1] Anthropic 披露历代 Claude 预训练损失曲线，多数 2026 年发布模型训练算力低于 10²⁶ FLOPs</title>
-      <link>https://www.qbitai.com/2026/12/515539.html</link>
-      <guid isPermaLink="false">ai-news-688</guid>
-      <pubDate>Sat, 05 Dec 2026 09:19:34 +0000</pubDate>
-      <description>Anthropic 联合创始人 Jared Kaplan 公布含未发布模型的预训练损失数据，并以能力评测结果质疑将预训练损失或单次训练算力作为主要监管指标。
-核心看点：据报道，至少两款未公开的 Claude 模型预训练 Loss 低于 Fable 5.2，Loss 最低的一款是 Anthropic 当前内部部署的最强模型。；Kaplan 称，Anthropic 2026 年发布的绝大多数模型训练算力低于 10²⁶ FLOPs，部分远低于这一监管提案曾采用的门槛。；GPT-4o 到 o3 的预训练 Loss 仅从约 0.904 降至 0.902，AECI 综合能力评分却从 127 升至 149。；OpenAI 首席科学家 Jakub Pachocki 建议行业商定预训练指标阈值。Kaplan 担心，限制预训练可能促使实验室加码强化学习，并建议监测后训练能力和 AI 加速自身研发的程度。
-简评：同一实验室的历代模型数据表明，预训练 Loss 变化很小时，后训练和推理阶段增加算力仍可显著提高综合能力评分。跨实验室比较则受评测数据集、度量尺度和配置差异影响，难以据此判断能力差距。两位研究者都关注 AI 加速自身研发可能带来的风险，分歧在于应以预训练阈值设置约束，还是将监测扩展到最终模型能力和研发过程。</description>
-    </item>
-    <item>
-      <title>[P0] OpenAI 称内部模型证伪四维光滑庞加莱猜想，结论待独立审查</title>
-      <link>https://www.qbitai.com/2026/12/515507.html</link>
-      <guid isPermaLink="false">ai-news-690</guid>
-      <pubDate>Sat, 05 Dec 2026 09:05:18 +0000</pubDate>
-      <description>OpenAI 公开 6 篇由未具名内部模型生成的数学预印本，称通过两条路线找到反例，并发布了核心结论的 Lean 证明文件。
-核心看点：两条证伪路线分别使用 Khovanov 同调和非阿贝尔单极子计数，试图区分候选四维球面与标准四维球面的光滑结构。；论文还声称存在无穷多个两两不微分同胚的奇异四维球面。公开的 Lean 文件仅覆盖原猜想的证伪。；OpenAI 在 GitHub 的 PR 中注明，准备该 PR 时未运行 Lean 和 Comparator 验证工具。
-简评：若经独立审查成立，这将是 AI 参与原创数学研究的里程碑，因为反例将解决低维拓扑学长期悬而未决的问题。公开的 Lean 文件提供了可供机器检验的材料，核心结论仍待实际运行验证和数学家审查。文章称，OpenAI 的数学仓库已积累 376 组研究成果，约 42% 的核心结论有对应的形式化证明，显示出批量产出研究结果后面临的验证压力。</description>
-    </item>
-    <item>
-      <title>[P1] OpenAI 与 Anthropic 在未发布模型测试中发现密码学弱点，加速后量子迁移</title>
-      <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
-      <guid isPermaLink="false">ai-news-691</guid>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
-      <description>两家公司称，各自的研究人员在测试未发布模型时发现了部分互联网密码机制的底层数学弱点，并计划在 2027 年上半年完成自身系统的后量子迁移，关键系统将更早完成。
-核心看点：两家公司已向美国政府报告发现，美国政府在 12 月 2 日的公告中提及相关结果。；联合声明称，NIST 后量子密码标准采用不同的数学原理，现有发现对公众的短期风险有限。；两家公司限制了研究结果的访问范围，收紧了能力最强模型的安全管控，并加强商用和内部模型的防护，以防模型被用于开发针对广泛使用的密码机制的新攻击。
-简评：两家公司将原定数年后完成的迁移提前到 2027 年上半年，体现了发布前安全评估对基础设施决策的影响。声明披露的信息主要涉及报告流程和防御措施，对模型在发现中的具体贡献及其密码学能力边界仍难以判断。</description>
-    </item>
-    <item>
-      <title>[P0] 面壁智能开放 MiniCPM5-15B-A2.5B 权重，端侧模型达到 IMO 和 CMO 金牌水平</title>
-      <link>https://www.qbitai.com/2026/12/515458.html</link>
-      <guid isPermaLink="false">ai-news-692</guid>
-      <pubDate>Sat, 05 Dec 2026 07:43:14 +0000</pubDate>
-      <description>面壁智能发布面向手机和 PC 的端侧 MoE 模型，总参数量 15B，每个 Token 激活约 2.5B。据量子位报道，模型在 IMO 和 CMO 赛题中均达到金牌水平。
-核心看点：模型在 CMO 无人干预作答中获 123/126 分，在 IMO 赛题评测中获 32/42 分，高出当届金牌线 3 分。；面壁智能采用前瞻专家调度（LES），在当前层计算时预加载下一层可能用到的专家权重，以减少读取等待。；据面壁智能测试，模型在 iPhone 18 Pro Max 上占用约 3GB 内存时可生成约 30 Token/s，放宽内存限制后可达 52 Token/s。；量子位在配备 24GB 内存的 M4 Pro MacBook Pro 上用 llama.cpp 离线运行 4-bit 量化版，并通过 OpenCode 完成跨夜排班 Bug 修复和退款对账。
-简评：开放权重让开发者能在自己的设备上验证推理速度和离线 Agent 表现。IMO 成绩使用了测试时扩展，模型会多轮检查和修正推导。手机生成速率和竞赛解题耗时应分别看待。量子位的断网实测也显示了稳定性的边界，模型修复了排班 Bug，却在一道概率题中算出了通往最优策略的分支概率，最终仍选错策略。</description>
-    </item>
-    <item>
-      <title>[P1] 逐际动力发布机器人技能开发平台与商城，提出机器人净值指标 RNV</title>
-      <link>https://www.qbitai.com/2026/12/515122.html</link>
-      <guid isPermaLink="false">ai-news-695</guid>
-      <pubDate>Sat, 05 Dec 2026 05:13:53 +0000</pubDate>
-      <description>逐际动力发布 LimX Skill Studio 和 LimX Skill Store，现场演示从视频生成动作、部署现成技能，并提出用岗位产出扣除人工陪护成本衡量机器人净值。
-核心看点：LimX Skill Studio 提供全链路开发和零代码工具，现场展示 ShowMe 从一段真人舞蹈视频生成机器人动作。；LimX Skill Store 支持部署现成技能，发布会现场演示了安装递水技能后执行任务，无需现场采集数据或重新训练。；逐际动力称，借助视频、仿真、异构数据和自动标注，运动类技能生产周期由约一个月缩短至 20 分钟，VLA 类技能生产效率提升近 100 倍。；COSA 0.5 采用认知、技能和运控三层架构，分别负责任务决策、技能调用和全身协调。；RNV 用各岗位的工作时长乘以相应时薪，再扣除人工陪护成本，衡量机器人执行任务带来的净值。
-简评：技能商城的现场演示呈现了一条可复用的部署路径。同一硬件可以按岗位配置技能，运行中产生的数据也可用于迭代技能。规模化能否成立，还要看新技能在真实岗位的成功率、人工接管频率和有效工时。文中 RNV 公式仅扣除人工陪护成本，评估部署回报还需计入采购、折旧和运维。</description>
-    </item>
-    <item>
-      <title>[P1] 克雷数学研究所评估 Claude 参与的黎曼猜想证明，百万美元奖金归属待定</title>
-      <link>https://www.qbitai.com/2026/12/515109.html</link>
-      <guid isPermaLink="false">ai-news-696</guid>
-      <pubDate>Sat, 05 Dec 2026 02:55:22 +0000</pubDate>
-      <description>据量子位报道，Claude 参与生成的黎曼猜想 Lean 证明已通过独立机器检查，克雷数学研究所仍在评估。所长 Martin Bridson 表示，研究所将先确认难题是否解决，再讨论奖金归属。
-核心看点：据报道，黎曼猜想和纳维–斯托克斯方程难题的 AI 相关证明均已进入克雷数学研究所的重点评估阶段。；按文中援引的评奖规则，证明须在符合要求的出版物上发表，发表满两年，并获得全球数学界的普遍认可。；Bridson 指出，提出研究方向、生成与筛选证明、解释证明思路都可能涉及不同贡献者，研究所尚未确定如何认定这些贡献。；据报道，OpenAI 宣称其内部 AI 系统给出了纳维–斯托克斯方程难题的证明，并表示无意申领奖金。
-简评：本文的主要增量是 Bridson 对评审和成果归属的公开表态，两项证明仍处于评估阶段。Lean 检查为评审提供了形式化证据，数学界还需要理解证明依赖哪些方法、这些方法为何有效，以及能否推广到其他问题。研究所如何认定提出方向、筛选结果和解释证明的贡献，也将影响奖金和荣誉的分配。</description>
-    </item>
-    <item>
-      <title>[P1] EwokOS 开源 CUDA 兼容层 KUDA，边缘大模型解码实测最高快 48%</title>
-      <link>https://www.qbitai.com/2026/12/515097.html</link>
-      <guid isPermaLink="false">ai-news-697</guid>
-      <pubDate>Sat, 05 Dec 2026 02:22:46 +0000</pubDate>
-      <description>KUDA 提供 CUDA Driver API 源码级兼容，已在英伟达和高通 GPU 上跑通同一大模型。项目方在 Jetson Orin Nano Super 上测得，部分模型的解码速度比 TensorRT Edge-LLM 高 10%–48%。
-核心看点：EwokOS 仓库包含英伟达 GA10B、高通 Adreno 690 和博通 VideoCore VII 的 GPU 驱动源码，项目采用 Apache-2.0 许可证。；据报道，同一大模型在英伟达和高通 GPU 上运行时，无需修改代码或转换模型文件。；在 8 GB 版 Jetson Orin Nano Super 上，项目方使用 4 bit 量化测试 Llama-3.2-1B 和 Qwen3-4B，KUDA 的解码速度为 llama.cpp CUDA 后端的 1.46–1.53 倍。；据项目方测试，EwokOS 启动后常驻内存约 330 MB，并在同一开发板上跑通了测试中的两个 Linux 推理方案均未能运行的 Gemma4-E4B。
-简评：此次开源的是 EwokOS 的驱动源码和自研兼容层。源码级兼容有望减少同一套推理代码在不同 GPU 间的移植工作。性能数据来自项目方在单一开发板上的特定模型与量化配置，且对照方案运行在不同操作系统上，因此速度和内存差异反映的是整套软件栈的表现。文章披露的跨 GPU 大模型验证覆盖英伟达和高通。</description>
-    </item>
-    <item>
-      <title>[P1] Antigravity 更新远程 Agent，新增浏览器操作、定时任务和 /swarm</title>
-      <link>https://x.com/_mohansolo/status/2129020812846125450</link>
-      <guid isPermaLink="false">ai-news-677</guid>
-      <pubDate>Sat, 05 Dec 2026 01:11:31 +0000</pubDate>
-      <description>Varun Mohan 宣布，Antigravity 的远程 Agent 现已支持操作浏览器、按计划执行任务和使用 /swarm，缩小了与本地 Agent 的功能差距。
-核心看点：远程 Agent 可以操作浏览器。；远程 Agent 支持按计划执行任务。；远程 Agent 已支持 /swarm。
-简评：这次更新扩大了 Antigravity 远程 Agent 能处理的工作范围。涉及浏览器交互或需要在指定时间运行的工作，现在可以交给远程 Agent。</description>
-    </item>
-    <item>
-      <title>[P1] Logan Kilpatrick 称 Gemini API 的 Neon token 累计达 100 万亿</title>
-      <link>https://x.com/OfficialLoganK/status/2129011456029122582</link>
-      <guid isPermaLink="false">ai-news-678</guid>
-      <pubDate>Sat, 05 Dec 2026 00:34:20 +0000</pubDate>
-      <description>Logan Kilpatrick 在 X 上披露，Gemini API 的 Neon token 累计计数已达 100 万亿。
-核心看点：原帖披露了累计计数，Neon 的具体含义、统计起点及计数口径仍不明确。
-简评：这是一条 Gemini API 的规模指标更新。单个累计数值不足以判断近期用量增速或活跃开发者规模。</description>
-    </item>
-    <item>
-      <title>[P1] Gemini 4 Neon 上线两周 API 用量破 100 万亿 token，Antigravity 日活增长超 60%</title>
-      <link>https://x.com/_mohansolo/status/2129010838014943402</link>
-      <guid isPermaLink="false">ai-news-679</guid>
-      <pubDate>Sat, 05 Dec 2026 00:31:53 +0000</pubDate>
-      <description>Google CEO Sundar Pichai 称，Gemini 4 Neon 上线两周后 API 累计用量突破 100 万亿 token，达到这一里程碑的速度比此前任何一款 Google 模型快 50%。
-核心看点：Pichai 表示，Antigravity 日活跃用户数增长超过 60%，且仍在增长。；Varun Mohan 转引了这组数据，并向新用户致谢。
-简评：两项数据分别反映了 Neon 的 API 使用规模和 Antigravity 的用户增长。原文未给出 Antigravity 的日活基数，关于 Google AI Ultra 付费情况的句子也被截断。</description>
     </item>
   </channel>
 </rss>
