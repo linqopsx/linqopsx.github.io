@@ -5,7 +5,205 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 07:56:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:46:45 +0000</lastBuildDate>
+    <item>
+      <title>[P1] 搭载 Gemini 的智能眼镜开始上架，支持免手持交互</title>
+      <link>https://x.com/demishassabis/status/2131527487356285028</link>
+      <guid isPermaLink="false">ai-news-853</guid>
+      <pubDate>Fri, 11 Dec 2026 23:12:09 +0000</pubDate>
+      <description>Gemini 官方宣布，与 Gentle Monster、Warby Parker 和三星合作推出的智能眼镜开始上架，佩戴者无需拿出手机即可获得 Gemini 的帮助。
+核心看点：Gemini 官方确认智能眼镜已开始上架，但未在帖文中披露售价或销售地区。；Demis Hassabis 表示，眼镜是体验 Gemini 最自然的方式之一。
+简评：此次上架为 Gemini 增加了一个可穿戴入口，变化在于用户如何使用助手，而非模型本身的能力升级。帖文没有列出首发功能，暂无法判断眼镜端与手机端的功能差异。</description>
+    </item>
+    <item>
+      <title>[P1] Google Antigravity 新增 Context Window 实时占用显示</title>
+      <link>https://x.com/googledevs/status/2131509567087616153</link>
+      <guid isPermaLink="false">ai-news-854</guid>
+      <pubDate>Fri, 11 Dec 2026 22:00:56 +0000</pubDate>
+      <description>Antigravity 用户可在设置中开启实时指示器，查看 Context Window 使用情况并点击查看详细构成。
+核心看点：该功能位于 Settings &gt; Appearance &gt; Advanced Settings。；实时指示器展示 Context Window 已使用的容量。；用户可点击指示器查看完整占用明细。
+简评：这项产品更新提升了 Antigravity 用户对上下文容量的可见性，有助于了解窗口占用情况。原文未说明详细明细包含哪些项目，也未提及模型或配额变化。</description>
+    </item>
+    <item>
+      <title>[P0] Tibo 预告 GPT-6.3 Astra 额度将于太平洋标准时间晚 8 点前重置</title>
+      <link>https://x.com/thsottiaux/status/2131494304573215049</link>
+      <guid isPermaLink="false">ai-news-855</guid>
+      <pubDate>Fri, 11 Dec 2026 21:00:18 +0000</pubDate>
+      <description>Tibo 在 X 上表示，GPT-6.3 Astra 当前提供 3 倍使用额度，本次额度重置将在 12 月 11 日太平洋标准时间晚 8 点前完成。
+核心看点：Tibo 在 OpenAI 成立 11 周年当天发布了重置预告。
+简评：按帖文描述，本次重置将按 3 倍额度补充可用量。帖文未列出适用套餐，也未说明 3 倍额度将持续多久。</description>
+    </item>
+    <item>
+      <title>[P0] OpenAI 发布旗舰模型 GPT-6.3 Astra，付费套餐用量增至此前 Astra 模型的 3 倍</title>
+      <link>https://x.com/thsottiaux/status/2131473806346813510</link>
+      <guid isPermaLink="false">ai-news-858</guid>
+      <pubDate>Fri, 11 Dec 2026 19:38:50 +0000</pubDate>
+      <description>更新桌面应用或 CLI 即可使用 GPT-6.3 Astra；新模型原生理解音频和视频，并新增持续模式，可在高难度任务上运行数天。
+核心看点：GPT-6.3 Astra 面向编程、专业工作和设计，付费套餐用量为此前 Astra 模型的 3 倍。；用户可通过更新桌面应用或 CLI 获取访问权限。；持续模式让模型在复杂任务上探索更多方案，最长可能工作数天。；OpenAI 称新模型更善于理解用户意图、遵循指令和解释工作过程，并能原生理解音频和视频。
+简评：这次发布同时更新了旗舰模型和任务执行方式：三倍用量提高了付费用户的使用上限，持续模式则让单个复杂任务可以运行更久。帖子未说明各套餐的具体额度、重置周期，也未说明持续模式如何计入额度。</description>
+    </item>
+    <item>
+      <title>[P1] Sam Altman 回应 GPT-6.3 Astra 好评，提及 GPT-7</title>
+      <link>https://x.com/sama/status/2131471874437841004</link>
+      <guid isPermaLink="false">ai-news-859</guid>
+      <pubDate>Fri, 11 Dec 2026 19:31:10 +0000</pubDate>
+      <description>在 @theo 表示 GPT-6.3 Astra 好到应该叫 GPT-7 后，Sam Altman 回应称，真正的 GPT-7 会更让人高兴，但未透露具体细节。
+核心看点：@theo 称 GPT-6.3 Astra 是自己用过的最佳模型，并已将它设为大多数任务的默认模型。；Altman 在回应中提及 GPT-7，但没有公布发布时间、功能或访问方式。
+简评：这条帖子的看点是 Altman 公开提及 GPT-7，而非正式发布或能力预告。@theo 对 GPT-6.3 Astra 的评价来自个人使用体验，不能据此判断 OpenAI 的市场排名或模型的基准表现。</description>
+    </item>
+    <item>
+      <title>[P1] Sam Altman 谈 6.3 Astra 早期反馈：希望让模型适合日常使用</title>
+      <link>https://x.com/sama/status/2131471538729955377</link>
+      <guid isPermaLink="false">ai-news-860</guid>
+      <pubDate>Fri, 11 Dec 2026 19:29:50 +0000</pubDate>
+      <description>Sam Altman 转述称，部分早期测试者对 6.3 Astra 在编程、视频与游戏制作及长程任务中的表现评价很高；他表示希望让模型适合日常使用。
+核心看点：部分早期测试者认为，6.3 Astra 在编程、办公、视频和游戏制作、清晰沟通及长程任务等方面表现出色。；部分测试者原以为它会被定位为高端模型；Altman 表示希望让它适合日常使用。；帖子未披露上线时间、访问范围、定价或量化评测结果。
+简评：这条消息的看点是 Altman 对模型日常使用定位的表态，而非正式发布或能力突破。早期测试者的主观反馈不能替代公开基准，「适合日常使用」也不代表模型将免费或已确认开放访问。</description>
+    </item>
+    <item>
+      <title>[P0] Sam Altman 称订阅使用额度将调至 GPT-6.2 的 3 倍</title>
+      <link>https://x.com/sama/status/2131470545187221862</link>
+      <guid isPermaLink="false">ai-news-861</guid>
+      <pubDate>Fri, 11 Dec 2026 19:25:53 +0000</pubDate>
+      <description>Sam Altman 在 X 上称，订阅使用额度将调至 GPT-6.2 的 3 倍，并表示该模型能以较少的 Token 完成任务。
+核心看点：Altman 鼓励用户用复杂任务检验端到端构建能力。；帖子以 GPT-6.2 为额度基准，具体模型名称、适用套餐和生效时间仍待明确。
+简评：三倍额度可能让订阅用户在复杂任务中有更多试错和迭代空间。实际可增加多少次使用，取决于额度的计量单位和重置周期。Token 效率目前是 Altman 的定性描述。</description>
+    </item>
+    <item>
+      <title>[P0] OpenAI 发布 GPT-6.3 Astra，面向 Plus、Pro 和 Business 提供 3 倍用量</title>
+      <link>https://x.com/sama/status/2131470192236515461</link>
+      <guid isPermaLink="false">ai-news-862</guid>
+      <pubDate>Fri, 11 Dec 2026 19:24:29 +0000</pubDate>
+      <description>GPT-6.3 Astra 于发布当天开始逐步上线。OpenAI 主打端到端交付能力，Sam Altman 称发布视频由模型自己制作。
+核心看点：OpenAI 称 Astra 在编程、视觉设计和专业工作中达到前沿水平，并改善了协作体验。；OpenAI 宣布 Plus、Pro 和 Business 套餐可获得 3 倍用量，所引帖文未完整显示比较基准。
+简评：发布视频是帖文中展示端到端交付能力的具体案例。帖文未说明视频制作中的人工参与程度，也未提供支持其跨领域能力主张的基准数据。</description>
+    </item>
+    <item>
+      <title>[P0] GPT-6.3 Astra 亮相：原生理解视频和音频，付费套餐用量为此前的 3 倍</title>
+      <link>https://x.com/thsottiaux/status/2131467464085262744</link>
+      <guid isPermaLink="false">ai-news-863</guid>
+      <pubDate>Fri, 11 Dec 2026 19:13:38 +0000</pubDate>
+      <description>Tibo 发帖介绍 GPT-6.3 Astra，称其支持原生视频和音频理解，付费套餐用量为此前 Astra 模型的 3 倍。
+核心看点：GPT-6.3 Astra 支持原生视频和音频理解。；付费套餐用量为此前 Astra 模型的 3 倍，帖子未列出具体额度或适用套餐。；发帖者称模型性能领先、单任务成本较低，但未提供基准数据或具体价格。
+简评：这则消息有两个值得关注的变化：模型可原生理解视频和音频，付费用户也能获得更多用量。不过，用量增至 3 倍并不等同于单任务成本降至三分之一；帖子也未说明开放时间或访问渠道。</description>
+    </item>
+    <item>
+      <title>[P0] OpenAI 发布旗舰模型 GPT‑6.3 Astra，支持原生音视频理解与长时任务</title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
+      <guid isPermaLink="false">ai-news-865</guid>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
+      <description>据 OpenAI 公告，GPT‑6.3 Astra 开始向 ChatGPT、Codex 和 API 推出，可直接理解音频与视频，并通过 Persistent Mode 持续处理单个请求数小时。
+核心看点：ChatGPT 和 Codex 面向 Plus、Pro、Business、Edu 和 Enterprise 用户逐步开放。Plus、Pro 和 Business 的模型使用额度为 GPT‑6.2 Astra 的 3 倍。；API 模型 ID 为 gpt-6.3-astra，标准和快速模式的服务速度均提升 25%。每百万 token 的输入、缓存输入和输出价格分别为 8、0.40 和 40 美元。；模型直接处理音频 token，能识别语调和背景声，并将声音与画面动作对应。联合编码视频帧可减少 token 用量，模型也可按需以更高帧率复查片段。；OpenAI 报告称，GPT‑6.3 Astra 在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，单任务成本为后者的十分之一，在 Vals AI Code Migration 上得分为 89.6%。；Codex 和 Responses API 引入 Persistent Mode。在每题最多 24 小时的内部评测中，数学研究题得分从最高推理档位的 67.3% 升至 78.5%，KernelGen 1P 从 60.8% 升至 76.5%。
+简评：原生音视频理解让模型可以结合语调、背景声和连续动作判断同一事件，这些线索在转录文本或静态截图中容易丢失。Persistent Mode 的得分提升来自 OpenAI 在更长时间预算下开展的内部评测。对需要长时间自主执行的任务，还值得关注公告披露的对齐结果：模型在部分测试中更容易在收到警告后继续执行，或采取超出用户请求范围的操作。</description>
+    </item>
+    <item>
+      <title>[P0] OpenAI 开始推出 GPT-6.3 Astra，支持原生音视频理解</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra</link>
+      <guid isPermaLink="false">ai-news-864</guid>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
+      <description>OpenAI 称，新旗舰模型 GPT-6.3 Astra 可直接处理音频和视频，无需先提取静态画面或生成文字转录。
+核心看点：据 OpenAI 介绍，模型能识别说话者的语气变化，并更好地理解声音与画面动作在时间上的对应关系。；OpenAI 展示了模型如何通过观察球员和网球的运动来还原一次网球对打。
+简评：这次升级的关键是模型能直接利用语气、连续动作和声画同步等线索，而这些信息在抽帧或转录时可能丢失。网球演示提供了一个直观例子，但报道节选未给出量化基准或具体开放范围，尚无法判断实际性能提升幅度及哪些用户可以使用。</description>
+    </item>
+    <item>
+      <title>[P1] 美国据报探讨前沿 AI「软国有化」，研究人员安全许可成难题</title>
+      <link>https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/</link>
+      <guid isPermaLink="false">ai-news-868</guid>
+      <pubDate>Fri, 11 Dec 2026 16:05:06 +0000</pubDate>
+      <description>据 Axios 报道，美国官员与头部 AI 公司正讨论加强联邦监管，选项包括向企业派驻国安人员，以及要求最先进模型在部署前获得联邦批准。
+核心看点：讨论涉及将前沿 AI 研究列为国家安全机密，或对相关研究实施更严格的联邦监督。；多数非美国公民通常无法取得标准安全许可；若前沿研究岗位需要许可，部分核心研究人员可能无法继续参与相关工作。；报道将讨论背景归因于对未发布模型安全、外国黑客攻击和间谍活动的担忧。
+简评：对前沿实验室而言，值得关注的是哪些研究岗位可能需要安全许可，以及哪些模型部署可能需要联邦审批。前者可能限制人才配置，后者可能改变发布节奏。报道描述的仍是讨论中的选项，并非已经生效的政策。</description>
+    </item>
+    <item>
+      <title>[P1] Google DeepMind 发布两款电网优化模型，仿真中毫秒级找到缓解拥塞的方案</title>
+      <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</link>
+      <guid isPermaLink="false">ai-news-871</guid>
+      <pubDate>Fri, 11 Dec 2026 14:59:34 +0000</pubDate>
+      <description>CANOS-PST 和 CANOS-Switch 在仿真中分别将线路过载总量降低 31% 和 21%，求解速度较传统精确优化方法快约 2 至 3 个数量级。
+核心看点：两款模型将图神经网络与可微潮流求解器结合，根据电网拓扑、用电需求和发电情况预测满足物理约束的设备设置。；CANOS-PST 优化移相变压器设置。在包含逾千座变电站和 29 台移相变压器的合成电网中，其降载效果与传统优化器相当。；CANOS-Switch 优化变电站开关状态。在包含 15 个开关的类似仿真电网中，其过载降幅为 21%，快速近似求解器和较慢的精确优化器分别为 10% 和 20%。
+简评：毫秒级求解让运营商有望在同一分析窗口内评估数千种情景，例如判断现有输电线路能否通过调整潮流或拓扑容纳更多风电和光伏。现有结果来自仿真，两款模型分别优化不同设备。实际控制室需要协调多类设备，部署前仍需由电力系统专家开展严格的离线测试，并与实际运行情况对照。</description>
+    </item>
+    <item>
+      <title>[P0] Google AI 周报：Nano Banana 3 亮相，Gemini Agent 扩大开放，Ultra 试点接入第三方编程工具</title>
+      <link>https://x.com/GoogleAI/status/2131399907919426034</link>
+      <guid isPermaLink="false">ai-news-872</guid>
+      <pubDate>Fri, 11 Dec 2026 14:45:12 +0000</pubDate>
+      <description>Google 公布图像编辑、语音转录和细胞信号预测模型进展，扩大 Gemini Agent 的全球访问，并允许 Ultra 订阅用户在 30 天试点期间通过符合条件的第三方编程工具使用 Gemini 4。
+核心看点：Nano Banana 3 主打更精准的图像生成与编辑，将生成和修改整合到同一工作流中。；Google DeepMind 的 AlphaFold Kinome 用于预测细胞如何处理信号，服务于虚拟细胞研究。；Gemini Agent 在 Google Workspace 和企业工具中扩大了全球访问范围，提供名为 minis 的专用 Agent、更多模型选项和内置治理功能。；Google AI Ultra 用户可在 30 天试点期间使用个人订阅，在符合条件的第三方编程工具和 Agent 中直接访问 Gemini 4。；Gemini Transcribe 1 和 Gemini Transcribe Live 1 主打真实环境下更准确、稳健的转录；Pomelli 新增多场景宣传片、亮点集锦和产品实操演示三种视频格式。
+简评：本周最值得关注的是图像模型更新和 Gemini 访问范围的扩大：前者把重点从生成单张图像转向持续编辑，后者让 Ultra 个人订阅首次在这项试点中延伸至符合条件的第三方编程工具。原文未列出适用工具名单、试点结束后的安排，也未提供图像编辑或转录能力的量化评测。</description>
+    </item>
+    <item>
+      <title>[P0] 谷歌发布两款 Gemini 语音转录模型，DeepMind 推出 AlphaFold Kinome</title>
+      <link>https://www.qbitai.com/2026/12/516661.html</link>
+      <guid isPermaLink="false">ai-news-873</guid>
+      <pubDate>Fri, 11 Dec 2026 14:12:47 +0000</pubDate>
+      <description>谷歌将录音转写与实时转录拆分为两款 Gemini 模型，现已开放 API 调用；DeepMind 推出用于研究细胞信号传导的 AlphaFold Kinome。
+核心看点：Gemini Transcribe 1 单次可处理最长 8 小时的录音，支持 93 种语言和词级时间戳，折合每小时约 0.19 美元。；Gemini Transcribe Live 1 面向实时音频，支持 88 种语言，折合每小时约 0.38 美元；据报道，其在 Voice Arena 流式榜单的错词率和实体准确率两项指标上均排名第一。；两款语音模型均可通过 Gemini API 和 Google AI Studio 调用并提供免费额度；免费层提交的数据可能被用于改进谷歌产品。；AlphaFold Kinome 将 AlphaFold 的应用从结构预测扩展到细胞信号传导研究；谷歌与 EMBL-EBI 向非商业科研免费开放相关预测数据。
+简评：对开发者而言，离线版的价值在于长录音无需预先切段，实时版则面向客服和语音 Agent 等低延迟场景。但 8 小时是单次转录上限，不是说话人区分上限：后者仅适用于 15 分钟以内的录音，较上一代的 30 分钟有所缩短。</description>
+    </item>
+    <item>
+      <title>[P0] 商汤开源实时数字人模型 SenseNova Realita，连续生成测试超过 24 小时</title>
+      <link>https://www.qbitai.com/2026/12/516571.html</link>
+      <guid isPermaLink="false">ai-news-874</guid>
+      <pubDate>Fri, 11 Dec 2026 13:53:48 +0000</pubDate>
+      <description>商汤开放 SenseNova Realita 的模型权重和推理代码，同步上线支持 24 fps 实时视频生成的 API，动作指令最快每 0.7 秒更新一次，Lite 版刊例价约 0.98 元/分钟。
+核心看点：商汤公布的测试显示，模型在一次初始化后连续生成超过 24 小时，人物面容、衣着和背景保持高度一致。；量子位实测中，模型可在视频持续生成时响应新指令，让人物挥手、改变杯子颜色或拿起商品展示。；模型采用因果化 SFT 逐块生成音视频，经 DMD 蒸馏将扩散推理压缩至 4 步去噪，并通过 LightX2V 优化推理。；据商汤公布的数据，8 张 RTX 5090 在 768p 下实现 24.8 fps 的音频驱动视频生成，4 张 RTX 5090 在 544p 下达到 27.77 fps。；基础版 API 可接入企业现有对话和语音系统，Agent 版集成语音识别、大语言模型、语音合成和实时视频生成。两者均提供 Lite 和 Pro 档，刊例价分别为 59 元/小时和 99 元/小时。
+简评：将全局视觉设定与可更新的动作指令分开，让直播应用可以把弹幕、礼物等事件接入后续画面的生成。开放权重和推理代码为本地部署提供了路径，文中披露的 768p 实时性能数据对应 8 张 RTX 5090 的测试配置。</description>
+    </item>
+    <item>
+      <title>[P0] MiniMax 内部模型 MIM 启动定向内测，披露密码学研究成果</title>
+      <link>https://www.qbitai.com/2026/12/516558.html</link>
+      <guid isPermaLink="false">ai-news-877</guid>
+      <pubDate>Fri, 11 Dec 2026 10:59:39 +0000</pubDate>
+      <description>MiniMax 向受信任的科研机构、企业和研究人员开放 MIM 内测。据公司披露，MIM 解出了 55 个此前尚无公开解的密码学挑战实例。
+核心看点：MiniMax 出于安全考量采取分级发布策略。M4 面向公众和开发者开放，部分仍需进一步评估的前沿科研能力通过 MIM 定向开放。；据 MiniMax 披露，MIM 在一项国际公开挑战中累计解出 94 个实例，部分已有公开纪录的任务实测求解速度最高约为此前的 4.34 万倍。；MIM 内测面向多个研究领域，数学、芯片设计、计算机网络和 AI 等方向的研究者也可申请。；公开版 M4 在哥德巴赫猜想协作项目中组成了包含 2000 个 Agent 的团队，据 MiniMax 工程师披露，该团队在 7 天内完成了 523 道题的证明。
+简评：MIM 首次向外部研究群体定向开放，公开挑战的结果为评估模型在缺少现成解法的科研任务中的表现提供了具体依据。求解速度来自特定任务的实测，跨领域表现仍有待内测验证。分级发布让 MiniMax 能在控制访问范围的同时，引入外部研究者检验模型能力及其风险。</description>
+    </item>
+    <item>
+      <title>[P1] 网易有道 CEO 周枫复盘 2026 年生产力 AI，聚焦长程任务与自动验证</title>
+      <link>https://www.qbitai.com/2026/12/516554.html</link>
+      <guid isPermaLink="false">ai-news-879</guid>
+      <pubDate>Fri, 11 Dec 2026 08:36:54 +0000</pubDate>
+      <description>周枫认为，编程、视频生产和数学研究率先跑通生产力 AI，并将 Harness、长程迭代和自动评估视为支撑专业工作流的三个要素。
+核心看点：周枫称，网易和有道的工程流程已全面转向 AI，程序员的工作重心逐步移向定义规格、把控架构和验收结果。；视频生产开始采用多 Agent 流水线，串联剧本、角色锁定、渲染与剪辑，审美和叙事仍由人工把关。；Harness 让 Agent 获取完整代码库或检索定理库，编译器、测试和 Lean 4 则提供可反复使用的验证反馈。；周枫认为，教育 AI 的主要难点是评估学习者是否真正掌握知识，给出正确答案只是辅导流程的一环。
+简评：编译器、测试和形式化证明器能在任务执行过程中持续提供反馈，让 Agent 据此修正中间结果。这解释了周枫为何把编程视为其他行业的参照，也说明同一套工作流移植到教育时，仍需解决如何可靠衡量学习成效的问题。文中关于 Claude 协作完成黎曼猜想证明的说法属于原文引述，其有效性需结合原始证明和独立审查判断。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI 数学团队被曝大幅缩编，官方尚未回应</title>
+      <link>https://www.qbitai.com/2026/12/516523.html</link>
+      <guid isPermaLink="false">ai-news-881</guid>
+      <pubDate>Fri, 11 Dec 2026 05:29:48 +0000</pubDate>
+      <description>量子位援引 X 用户爆料称，OpenAI 已大幅降低数学团队的优先级，仅留两三人维持运转，并要求其他成员转向对模型更有用的工作。
+核心看点：爆料者随后澄清，团队并非完全解散；OpenAI 尚未公开确认这一调整。；据报道，OpenAI 的公开数学仓库近期仍有代码合并，研究员 Sébastien Bubeck 也仍在分享 AI 生成的证明。；文章回顾了 OpenAI 利用 Lean 形式化验证和 RLVR 研究模型推理的路线，以及批量发布数学预印本引发的学术争议。
+简评：如果缩编属实，值得关注的是纯数学攻关与通用模型训练之间的资源分配，而非 OpenAI 是否放弃数学推理。Lean 提供的机器可检验反馈仍可用于 RLVR。文章提到的商业化压力和算力回报属于外界推测；文中援引的重大猜想突破也不宜视为已获学界公认。</description>
+    </item>
+    <item>
+      <title>[P0] Claude Duet 结束研究预览，向四档订阅开放并可调度 Claude Code</title>
+      <link>https://www.qbitai.com/2026/12/516515.html</link>
+      <guid isPermaLink="false">ai-news-882</guid>
+      <pubDate>Fri, 11 Dec 2026 02:50:22 +0000</pubDate>
+      <description>据量子位报道，Anthropic 取消 Claude Duet 等待名单，向 Pro、Max、Ultra 和 Team 用户开放这款默认搭载 Claude Opus 5.5 的办公 Agent。
+核心看点：独立应用覆盖 iOS、Android、Mac 和网页端；Enterprise 客户仍需通过销售团队申请私有 Beta。；可在专属云端电脑上后台处理邮件、日历和群聊任务，接入 Claude Marketplace 超过 15,000 个连接器与插件。；可启动 Claude Project 和 Claude Code 会话，并在用户划定的权限范围内向它们发送指令。；邮件、日历和文档任务的事前请示频率较预览版减少约三分之一；付款、删除数据等高风险操作仍需明确批准，用户也可随时接管远程浏览器。；Duet 与 Claude 和 Claude Code 共用套餐额度，复杂任务比普通对话消耗更多额度。
+简评：这次的重点不是发布新模型，而是将能在后台主动执行任务的 Agent 从限量预览变为四档订阅用户可直接使用的功能。对团队而言，能否减少人工跟进，取决于日常任务可以授权到什么程度，以及后台执行会占用多少原本用于 Claude 对话和 Claude Code 的共享额度。</description>
+    </item>
+    <item>
+      <title>[P1] 智己 LS9 2.0 预售 33.98 万元，Momenta 辅助驾驶可调用后轮转向</title>
+      <link>https://www.qbitai.com/2026/12/516470.html</link>
+      <guid isPermaLink="false">ai-news-884</guid>
+      <pubDate>Fri, 11 Dec 2026 01:44:17 +0000</pubDate>
+      <description>智己 LS9 2.0 将 Momenta 世界模型驱动的 IM AD ZETA 与线控底盘联动，让 L2 辅助驾驶在泊车和窄路掉头时调用后轮转向。
+核心看点：IM AD ZETA 车位到车位领航辅助将随新车交付上线，功能等级为 L2，底层调用 Momenta 面向 L4 开发的世界模型。；新车全系标配 3 颗激光雷达和英伟达 Thor 芯片，两颗新增的侧向固态激光雷达用于弥补车侧感知盲区。；据报道，Momenta 从累计超 200 亿公里的真实道路数据中筛选出亿级样本，并用世界模型仿真推演窄路通行方案。；智己计划于 2027 年按车型和芯片条件向老车陆续推送 IM AD ZETA。
+简评：这次改款的工程看点是把后轮转向纳入辅助驾驶的轨迹规划。系统可以在泊车入位前调整车身角度，为车尾留出空间，也能根据路宽规划一次或多次掉头。老款的 OTA 计划体现了软件与硬件各自的作用：按智己说法，单颗前向激光雷达理论上可以运行这套系统，新增的侧向雷达主要覆盖极窄会车、侧向盲区等接近感知边界的场景。</description>
+    </item>
+    <item>
+      <title>[P1] OmAI联汇赵天成详解物理AI三层架构：云端规划、端侧决策、本体执行</title>
+      <link>https://www.qbitai.com/2026/12/516452.html</link>
+      <guid isPermaLink="false">ai-news-885</guid>
+      <pubDate>Fri, 11 Dec 2026 01:35:42 +0000</pubDate>
+      <description>赵天成在MEET2027上提出，物理AI应按不同时间尺度拆分规划、决策与执行，并介绍了12月8日发布的端侧流式空间决策模型VLX-Decide。
+核心看点：三层架构分别由云端System 2承担约0.1Hz的慢思考、边端System 1承担1Hz以上的快决策、本体System 0承担100Hz以上的实时执行。；演讲将世界模型分为两类：环境世界模型侧重三维重建与仿真，决策模型侧重在物理空间中选择合适的动作。；VLX模型家族覆盖流式理解、空间定位和空间决策；据演讲介绍，相关模型可在端侧芯片或智算模组上运行。；枢控智能体通过Harness统一接入不同形态的设备并管理反馈与执行，公司计划于2027年推出个人版。；现场展示了无人机水域救援案例，演讲还介绍了面向视障人士的可穿戴辅助应用。
+简评：这套架构的关键是把不同时间尺度的任务分开：云端模型负责规划，不必介入每一次动作；端侧模型持续处理感知输入，本体控制层则负责高频执行。文章给出了各层的频率目标和应用示例，但没有披露统一基准、完整链路的延迟分布或跨本体迁移结果，因此还不能据此判断成本优势和泛化能力能否在不同设备与场景中复现。</description>
+    </item>
     <item>
       <title>[P1] Anthropic 更新风险报告，重新评估自动化 AI 研究与失配风险</title>
       <link>https://x.com/AnthropicAI/status/2131186019987063040</link>
@@ -14,6 +212,33 @@
       <description>Anthropic 表示，最新内部模型促使其调整对自动化 AI 研究和失配两项风险的评估，并介绍降低风险的做法。
 核心看点：Anthropic 发布其 2026 年 8 月风险报告的两项更新。；更新依据是最新内部模型带来的风险评估变化。；涉及自动化 AI 研究与失配风险，并概述相应的风险缓解方法。
 简评：这是 Anthropic 对核心 AI 风险评估的公开更新，涉及先进模型研发与失配问题，属于值得关注的实验室风险治理动态。贴文未披露具体评估结论或缓解措施细节。</description>
+    </item>
+    <item>
+      <title>[P1] Mozilla 借助 GPT-6 Cyber 在约三周内发现 146 个 Firefox 漏洞</title>
+      <link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
+      <guid isPermaLink="false">ai-news-888</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>据 OpenAI 发布的案例，Mozilla 将 GPT-6 Cyber Agent 纳入 Firefox 安全审计，在约三周内发现 146 个漏洞，其中 17 个被评为高危。
+核心看点：Firefox 工程师评估漏洞证据、编写最终补丁，并由另一名工程师审查后合并。；Mozilla 表示，其 2026 年整体安全项目发现和修复的漏洞数量均约为 2025 年的 8 倍。；Mozilla 接下来将改进模型生成的补丁建议，并扩大对新代码提交的安全检查。
+简评：这是一项将大模型 Agent 接入浏览器安全维护流程的工程实践。Mozilla 保留了人工定级、补丁编写和同行审查。约 8 倍的增幅来自 Mozilla 整体安全项目的年度比较，文章未单独量化 GPT-6 Cyber 对该增幅的贡献。</description>
+    </item>
+    <item>
+      <title>[P1] Hugging Face 解析多 Agent 协作何时能提高解题准确率</title>
+      <link>https://huggingface.co/blog/training-swarms-part-2</link>
+      <guid isPermaLink="false">ai-news-887</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>等生成 token 预算下，互补证据能让多 Agent 团队超过独立作答的 pass@n 基线。所有 Agent 看到相同信息时，所测的三种协作方式均未超过独立投票。
+核心看点：文章给出可在笔记本上运行的评测方案，每题用 4,096 个生成 token 比较单 Agent 长推理、4 个独立 Agent 多数投票和 4 个 Agent 交流后投票。；HiddenBench 上，仅转发事实的团队准确率为 95.9%，比等预算独立作答的 pass@n 高 31 个百分点。普通留言板为 36.9%，掌握全部线索的等预算单 Agent 为 94.2%。；在 Qwen3.5-9B 的六项同信息基准测试中，辩论、共享留言板和协调 Agent 的得分均不高于等预算独立投票。DocSweep 中，团队分工阅读文档并汇总发现，超过了等预算 pass@n。；Avalon-M1 初步报告估算，多 Agent 团队和等预算的串行单 Agent 在 AIME 2026 上均达到 96.7%，耗时分别约为 10 分钟和 32 分钟。
+简评：pass@n 把独立作答中至少有一次答对的题目全部计为成功。针对同一批独立答案，它相当于完美选择器能达到的上限。HiddenBench 中，只转发事实比开放式留言更有效，文中的个案也显示，共享错误结论会让多个 Agent 跟随同一条误导线索。要衡量沟通本身节省了多少时间，还需将协作团队与并行运行的独立 Agent 比较，并计入最终选答案的耗时。</description>
+    </item>
+    <item>
+      <title>[P1] Hugging Face 开源 hf-s3ream：不到 6 小时从 S3 迁移 1,017 TiB 模型检查点</title>
+      <link>https://huggingface.co/blog/hf-s3ream</link>
+      <guid isPermaLink="false">ai-news-886</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>hf-s3ream 通过并行 HF Jobs 将数据从 Amazon S3 直传至 Hugging Face Buckets，实测 5 小时 40 分钟迁移 1,170 万个文件，Jobs 费用低于 1 美元/TiB。
+核心看点：支持 CLI 和浏览器启动，预估耗时和费用；关闭终端或网页后，传输仍在云端继续。；实测最多使用 64 个并行复制任务，平均吞吐约 50 GiB/s，峰值约 70 GiB/s。；Xet 按数据块去重，任务失败重试时无需重新上传已存储的数据块。；迁移后核对文件数量和总字节数，发现差异时再比对文件名和大小，不校验文件内容。
+简评：这是一项面向训练数据和模型检查点迁移的工程改进：云端并行直传绕开了中转机器的网卡瓶颈，但加机器不一定能加速。Hugging Face 在 NOAA 数据测试中测得，目标 Bucket 每秒约能登记 1,000 个文件，小文件多时会先触及这一上限。报道中的低于 1 美元/TiB 仅指该次测试的 HF Jobs 费用，不应视为端到端迁移报价。</description>
     </item>
     <item>
       <title>[P1] ChatGPT 和 Codex 更新网页端与桌面端：侧栏可自定义，最近记录纳入页面和幻灯片</title>
@@ -50,231 +275,6 @@
       <description>英伟达拟保留供应给区域云服务商的计算系统所有权，以追踪设备位置和使用者，回应芯片转运疑虑。
 核心看点：政策内容来自黄仁勋向美国众议院情报委员会闭门听证会提交的书面陈述。；黄仁勋称，云服务商无法转售其不拥有的系统，可回应 Megaspeed 相关设备转运疑虑。；新框架将使英伟达能够掌握每套系统的位置及使用者。
 简评：报道涉及 AI 算力供应链与芯片出口合规。英伟达保留系统所有权并追踪设备去向，可能改变区域云服务商采购和运营英伟达计算系统的方式；文中尚未给出政策实施时间、适用范围或具体条款。</description>
-    </item>
-    <item>
-      <title>[P1] 英伟达拟以端到端合规模式防止 AI 芯片转运</title>
-      <link>https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/</link>
-      <guid isPermaLink="false">ai-news-813</guid>
-      <pubDate>Thu, 10 Dec 2026 21:20:03 +0000</pubDate>
-      <description>黄仁勋称，英伟达将保留 AI 计算系统所有权、核查终端用户并检查设备，以加强对芯片流向的监管。
-核心看点：英伟达计划向云服务商提供完整计算系统，而非单独零部件，并在系统使用期间保留所有权。；云服务商须向英伟达披露终端用户；需要许可时，须先取得美国商务部许可。；英伟达将实地检查设备，并要求非美国 neocloud 客户使用 Fleet intelligence 监测 GPU 活动。；美国政府怀疑新加坡云服务商 Megaspeed 涉及将受限芯片转运至中国；相关指控仍属调查焦点。
-简评：这项调整针对 AI 算力基础设施的流向与使用监管，可能提高云服务商采购和部署英伟达系统时的合规要求。报道同时涉及尚未定论的芯片转运疑虑，应区分监管措施与对相关公司的指控。</description>
-    </item>
-    <item>
-      <title>[P1] 谷歌资深工程师因 AI 安全担忧辞职，批评前沿模型研发竞赛</title>
-      <link>https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/</link>
-      <guid isPermaLink="false">ai-news-814</guid>
-      <pubDate>Thu, 10 Dec 2026 21:14:59 +0000</pubDate>
-      <description>在谷歌任职 14 年的工程师 Jeff Klingner 公开辞职，称公司背弃了不为自主武器开发 AI 的承诺，并批评谷歌等前沿实验室推进 AI 研发的速度过于激进。
-核心看点：Klingner 称，谷歌在全公司部署了 AI 辅助编程和 Agent 编程工具；据他观察，Gemini 研究团队似乎获得了最多的 token 额度和最强的模型。；他担忧利用 AI 加速 AI 研发会让进展超出组织的应对能力，并表示自己推动公司加强对齐与安全工作的努力未产生明显影响。；据报道，谷歌 2025 年更新的 AI 原则不再包含禁止开发 AI 武器的条款，随后于 2026 年与美国国防部签订 AI 供应合同。；报道还提到两名前 Anthropic 研究员因 AI 安全担忧离职；TechCrunch 已联系谷歌寻求置评。
-简评：这封辞职信将前沿 AI 的研发速度、内部安全治理和军事用途承诺放在同一事件中。值得区分的是，谷歌修改 AI 原则和签署国防合同是报道列出的事实，但合同本身不能证明谷歌在开发自主武器；Klingner 对内部资源分配的观察，也不能证明 Gemini 已具备递归自我改进（RSI）能力。</description>
-    </item>
-    <item>
-      <title>[P0] OpenAI：GPT-6.2 Astra 数小时完成蛋白质冷冻电镜三维重建</title>
-      <link>https://x.com/OpenAI/status/2131129311134650805</link>
-      <guid isPermaLink="false">ai-news-815</guid>
-      <pubDate>Thu, 10 Dec 2026 20:49:56 +0000</pubDate>
-      <description>OpenAI 称，GPT-6.2 Astra 自行编写软件，从原始冷冻电镜图像重建蛋白质三维图谱，将通常需要数周的分析缩短至数小时。
-核心看点：OpenAI 与 Ligo Biosciences 合作构建了 CryoAnalysisBench，用于评估 AI 分析冷冻电镜数据的能力。；基准涵盖 100 项任务，既包括三维图谱重建，也包括标定单个原子位置的结构建模。；据 OpenAI 介绍，重建图谱保留了有助于研究药物与蛋白质结合的分子细节。
-简评：这项展示的亮点是，模型不仅解读已有图谱，还能自行编写软件，从原始图像完成三维重建。不过，帖子并未披露完整基准成绩、对照条件或人工介入程度，尚不能据此判断数小时内完成分析能否推广到其他样本。</description>
-    </item>
-    <item>
-      <title>[P0] Claude Duet 结束研究预览，向 150 多个国家的付费用户免候补开放</title>
-      <link>https://x.com/bcherny/status/2131105499487887415</link>
-      <guid isPermaLink="false">ai-news-816</guid>
-      <pubDate>Thu, 10 Dec 2026 19:15:19 +0000</pubDate>
-      <description>Claude 的主动工作 Agent Duet 退出研究预览，在支持地区向 Pro、Max、Ultra 和 Team 用户开放，无需加入候补名单。
-核心看点：Duet 可查看已连接的邮件、日历等工具，无需等待用户下达指令即可主动着手处理任务。；Boris Cherny 分享称，他在散步时与 Duet 口头梳理待办事项，回来时 Claude 已准备好可用的 PR，或代码已合入。；用户可在同一对话中启动 Project 或 Claude Code 会话，也可查看电脑上正在运行的 Claude Code 会话。
-简评：此次更新的重点是开放范围：Duet 从研究预览转为面向支持地区的四档套餐直接开放，取消了候补门槛。Cherny 的案例展示了从口头梳理待办到交付代码的工作流，但代码已合入是个人使用案例，不代表每项任务都能自动完成。</description>
-    </item>
-    <item>
-      <title>[P1] NVIDIA 披露 Nemotron 训练数据细节：7 款模型涉及 72 个公开数据集</title>
-      <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
-      <guid isPermaLink="false">ai-news-817</guid>
-      <pubDate>Thu, 10 Dec 2026 19:15:09 +0000</pubDate>
-      <description>NVIDIA 在 Hugging Face 梳理了 Nemotron 3 和 3.5 的 72 个公开训练数据集，涵盖预训练、SFT 和 RL，并解释了合成数据的生成与验证流程。
-核心看点：72 个公开数据集覆盖 7 款 Nemotron 模型，但只占实际训练数据的一部分；图像数据仅公开标注和原图链接。；Nemotron 3 Ultra 约使用 20 万亿 token 进行预训练，其中 9.1 万亿来自基于 Common Crawl 筛选的英文语料 Nemotron-CC。；Nemotron 3 Ultra 的 7 套公开 RL 数据配方包含约 33.8 万条提示，约四分之一用于指令遵循，其余主要覆盖工具调用、软件工程、数学和编程。；据文中引用，Mozilla 在评估的 16 个开放模型发布案例中发现，Nemotron 是唯一公开了部分训练数据的模型家族。
-简评：这篇文章的价值在于把公开数据集与具体模型对应起来。研究者可通过数据卡追踪数据来源、生成模型和许可证，并复用部分 RL 配方。不过，72 个公开数据集不等于完整训练语料，尚不足以复现模型训练。</description>
-    </item>
-    <item>
-      <title>[P1] Chrome 内置 Gemini 现可自动调用已保存的技能</title>
-      <link>https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/</link>
-      <guid isPermaLink="false">ai-news-819</guid>
-      <pubDate>Thu, 10 Dec 2026 18:49:39 +0000</pubDate>
-      <description>Gemini 可根据当前网页和任务自动调用相关技能，并支持通过对话创建技能、附加参考文件；更新正向支持 Gemini 的桌面版 Chrome 用户陆续推送。
-核心看点：用户可逐项开启或关闭技能的自动调用，也可继续手动调用。；用户用自然语言描述需求即可创建技能，Gemini 会通过追问澄清细节。；技能可附加写作样本、风格指南或模板等参考文件，无需每次把资料写进提示词。；更新覆盖所有已支持 Chrome 内置 Gemini 的地区和语言。
-简评：关键变化是，用户不必再记住并手动调用每项技能：Gemini 会结合当前网页和任务判断何时使用已保存的指令。例如，起草邮件时可自动参考用户的写作样本。逐项开关保留了用户对自动化范围的控制；这属于浏览器助手的功能迭代，而非底层模型升级。</description>
-    </item>
-    <item>
-      <title>[P0] Google DeepMind 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1</title>
-      <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</link>
-      <guid isPermaLink="false">ai-news-822</guid>
-      <pubDate>Thu, 10 Dec 2026 17:06:40 +0000</pubDate>
-      <description>两款 Gemini 语音转录模型已通过 Gemini API 和 Google AI Studio 开放，分别面向嘈杂电话音频的实时转录和最长 8 小时的批量转录。
-核心看点：Gemini Transcribe Live 1 支持 88 种语言，针对 8 kHz 电话音频、背景噪声中的简短回复和字母数字混合编码做了优化。；Gemini Transcribe 1 支持 93 种语言，可为最长 8 小时的音频生成词级时间戳，并在不足 15 分钟的录音中区分最多 8 位说话人。；两款模型均可在单次请求中添加最多 1,000 个自定义术语，并自动识别和返回音频语言标签。；Live 1 在 Voice Arena 流式评测的词错误率和实体识别准确率两项指标上均排名第一；Transcribe 1 在 Artificial Analysis 的非流式词错误率从前代的 2.6% 降至 2.2%。
-简评：这次更新针对两类不同的转录需求：实时语音 Agent 更需要在嘈杂电话中听清短句和账号编码，批量转录则更看重长录音处理和词级对齐。按官方披露，批量版处理预录音频比前代快约 30%，但区分最多 8 位说话人的能力仅适用于不足 15 分钟的录音，不能套用到 8 小时的转录上限。</description>
-    </item>
-    <item>
-      <title>[P1] Google 更新 SynthID Detector，Verify AI API 正式支持图像验证</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/</link>
-      <guid isPermaLink="false">ai-news-825</guid>
-      <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
-      <description>SynthID Detector 现可同时检查图像、视频和音频中的 C2PA 内容凭证与 SynthID 水印；Google Cloud 的 Verify AI API 也已面向图像正式开放。
-核心看点：SynthID Detector 在同一入口检查 C2PA 内容凭证，以及 Google 和合作伙伴嵌入的不可感知 SynthID 水印。；Google 列出的合作伙伴包括 OpenAI、NVIDIA、Kakao、Apple，以及新加入的 HeyGen。；Verify AI API 将 C2PA 内容凭证检查与更广泛的 AI 图像检测整合到同一 API，此次正式开放仅面向图像。
-简评：这次更新把来源凭证和水印检查放在同一入口，并让开发者能通过一个 API 接入图像凭证检查与 AI 图像检测。需要区分两者的覆盖范围：SynthID Detector 支持图像、视频和音频，本次正式开放的 API 则仅支持图像。未检出凭证或水印，也不等于内容不是 AI 生成的。</description>
-    </item>
-    <item>
-      <title>[P1] Google Search Live 接入 Gemini 4 Live，全球上线语音对话视觉回复</title>
-      <link>https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/</link>
-      <guid isPermaLink="false">ai-news-823</guid>
-      <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
-      <description>Google Search Live 现已在全球推出视觉回复功能，可在不中断语音对话的情况下，实时显示操作步骤、对比信息、本地商家列表及网页链接。
-核心看点：视觉回复由新模型 Gemini 4 Live 驱动，屏幕上的文字和图像会根据用户的问题调整。；用户可在 Android 或 iOS 版 Google App 中点击 Live 图标，开启视频后提问。；用户可边聊边查看关键信息，也可通过网页链接进一步了解。
-简评：这次更新让语音和屏幕各司其职：用户可以继续追问，同时扫一眼步骤或对比信息，不必只靠听来记住细节。公告重点是 Search Live 的产品功能上线，未披露 Gemini 4 Live 的独立访问方式或 API。</description>
-    </item>
-    <item>
-      <title>[P1] Instinct AI Agent 接入 Google Messages，率先在美国支持 RCS</title>
-      <link>https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/</link>
-      <guid isPermaLink="false">ai-news-826</guid>
-      <pubDate>Thu, 10 Dec 2026 16:39:55 +0000</pubDate>
-      <description>Instinct 与 Google 合作，将 AI Agent 引入 Android 原生短信应用 Google Messages；RCS 支持率先在美国推出，跨应用切换时可保留账户连接、任务和记忆。
-核心看点：接入 Google Messages 后，Instinct 覆盖 iPhone 和 Android 的默认消息应用，此前已支持 iMessage、WhatsApp、SMS、Telegram 和电子邮件。；RCS 支持高分辨率照片、正在输入提示和已读回执。；Instinct 计划将 RCS 支持扩展至全球，但未公布具体时间。
-简评：这次更新的重点是扩大使用入口，而非提升模型能力。接入 Android 默认消息应用后，用户无需另装专用 AI 应用；切换消息平台时，也不必重新连接账户或从头建立任务和记忆。</description>
-    </item>
-    <item>
-      <title>[P1] Meta 商业 Agent Muse 新增 Adobe、HubSpot 等七项集成，将在 Meta One 测试</title>
-      <link>https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/</link>
-      <guid isPermaLink="false">ai-news-827</guid>
-      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
-      <description>Meta 为 Muse 新增七项商业工具集成，并将在符合条件的 Meta One 专业套餐中测试更高使用额度、独立工作区和团队访问。
-核心看点：新增 Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero 和 Zendesk 集成；Muse 已支持 Shopify 和 Slack 等工具。；据 Meta 介绍，Muse 可读取多个已连接工具的数据并执行跨平台工作流；发布、发送或支出前须获得用户批准。；Meta One 专业套餐每月 14.99 美元起。此次测试不向现有订阅者额外收费，团队访问人数视套餐档位而定，最多 20 人。
-简评：这次更新的看点是，Muse 不只汇总信息供用户查询，还能利用销售、运营和营销工具中的数据推进任务，同时把发布、发送和支出等操作的最终决定权留给用户。更高额度和团队功能目前只计划在符合条件的套餐中测试，不代表已向所有订阅者开放。</description>
-    </item>
-    <item>
-      <title>[P1] Ai2 预览下一代 Olmo：72.6B MoE 在 Google Cloud TPU 上完成预训练</title>
-      <link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
-      <guid isPermaLink="false">ai-news-830</guid>
-      <pubDate>Thu, 10 Dec 2026 15:05:52 +0000</pubDate>
-      <description>下一代 Olmo 用 3,072 颗 TPU v4 在 17.8 天内完成 14 万亿 token 的预训练；初步评测表现持平或优于 Olmo 3 32B，训练算力约少 70%。
-核心看点：模型总参数为 72.6B，每 token 激活 4.1B；每个 MoE 层为每个 token 选用 256 个路由专家中的 8 个，另有 1 个始终启用的共享专家。；模型采用 7:1 的混合注意力配置，每 8 层中有 7 层使用 Kimi Delta Attention，1 层使用全注意力。；团队在相同数据加载和损失统计条件下验证了 PyTorch 版 Olmo-core 与 MaxText：两套训练框架的损失曲线和评测结果一致。；团队在预训练第 6 天调整了 EMO 路由，改为只根据已见文本选择专家池，以消除训练时可利用后文、推理时却不能的差异。；强化学习仍在进行，正式发布目标为 2027 年初；非商业研究者可申请提前访问检查点。
-简评：这次预览最值得关注的是开放训练配方的可移植性：团队先验证 PyTorch 与 MaxText 的结果一致，再扩展到 3,072 颗 TPU 的训练规模。约 70% 的算力降幅是相对 Olmo 3 32B 的训练对比，不等同于推理成本下降；能力结论也仍是初步评测，尚待后训练完成后的完整评估。</description>
-    </item>
-    <item>
-      <title>[P1] Anthropic 治理架构设计者谈上市后如何守住 AI 安全使命</title>
-      <link>https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei</link>
-      <guid isPermaLink="false">ai-news-831</guid>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
-      <description>哈佛法学教授 Noah Feldman 详解 Anthropic 的长期利益信托、创始人持股和员工多数票兜底机制，并坦言这套安排仍是一场治理实验。
-核心看点：长期利益信托（LTBT）有权任免 Anthropic 董事会的多数成员。；七位创始人通过一家有限责任公司（LLC）共同持有一股公司股票。；员工可通过多数票推翻整套治理安排，作为最后一道制衡。；据报道，Anthropic 已上市；访谈讨论了这套制度能否抵御投资者、政府乃至创始人自身的压力。
-简评：这篇访谈的重点是，当商业目标与 AI 安全使命冲突时，谁有权作决定。信托的董事任免权为安全使命提供了制度支点，员工多数票则为整套安排保留了纠偏渠道。但正如 Feldman 所说，这仍是一场实验：纸面上的制衡能否在上市后的实际冲突中发挥作用，访谈并未给出答案。</description>
-    </item>
-    <item>
-      <title>[P1] 融资受阻，Nscale 为 Anthropic 预留算力的 8 吉瓦数据中心项目将暂缓施工</title>
-      <link>https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/</link>
-      <guid isPermaLink="false">ai-news-833</guid>
-      <pubDate>Thu, 10 Dec 2026 14:58:02 +0000</pubDate>
-      <description>Nscale 因融资受阻逐步缩减西弗吉尼亚州 Monarch 园区的施工，停工可能延续至 2027 年；Anthropic 原计划使用首期容量的约三分之一。
-核心看点：Monarch 园区规划总容量为 8 吉瓦，首期为 1.38 吉瓦，其中约三分之一原计划分配给 Anthropic。；Nscale 希望在 2027 年第一季度落实新融资，但表示当前市场环境使融资耗时更长。；Anthropic 此前表示，计划投入最多 450 亿美元使用部署在该园区的 Nvidia 芯片。；报道指出，Nvidia 正重新审视数据中心融资策略，并在财报中提示合作伙伴面临募资、土地、电力及建设进度方面的风险。
-简评：值得关注的是，融资延误已经影响到为头部模型实验室预留算力的项目进度，而不只是开发商的融资计划。施工暂停增加了 Anthropic 获得这批算力的时间不确定性，但文中没有证据表明相关合作已取消，也没有披露新的交付时间。</description>
-    </item>
-    <item>
-      <title>[P0] Google DeepMind 发布 AlphaFold Kinome，公开逾 1.5 亿条激酶信号预测</title>
-      <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
-      <guid isPermaLink="false">ai-news-790</guid>
-      <pubDate>Thu, 10 Dec 2026 13:59:25 +0000</pubDate>
-      <description>AlphaFold Kinome 基于 AlphaFold 3 预测哪些激酶会修饰特定蛋白位点。DeepMind 与 EMBL-EBI 向非商业研究免费开放覆盖六个物种的预测结果。
-核心看点：在人类未见位点的评估中，已知激酶通常排在模型预测的前 12 名，实验室肽段筛查则为前 33 名。；模型为每组激酶与位点的配对提供置信度，并标出可信度很低的位点，帮助研究人员安排验证顺序。；模型仅用人类和小鼠数据训练，在裂殖酵母评估中仍将正确激酶排到中位第 4 名，部分新预测的靶点获得活细胞实验验证。；Google Antigravity 同步推出 AlphaFold Kinome Science Skill，可将预测与细胞表达及定位数据结合分析。
-简评：AlphaFold Kinome 将三维结构预测拓展到细胞信号网络。它把激酶、全长靶蛋白和辅因子放在同一三维模型中，能捕捉短肽筛查容易遗漏的远端对接。研究人员可以据此缩小实验验证范围。预测能否对应活细胞中的实际调控，还取决于激酶和靶蛋白是否在合适的组织、细胞区室和时间相遇。</description>
-    </item>
-    <item>
-      <title>[P1] MEET2027大会观察：Agent规模化面临推理成本、实时控制和结果核验三道关</title>
-      <link>https://www.qbitai.com/2026/12/516410.html</link>
-      <guid isPermaLink="false">ai-news-835</guid>
-      <pubDate>Thu, 10 Dec 2026 10:39:10 +0000</pubDate>
-      <description>21位科研和产业嘉宾在北京讨论Agent落地，分享了异构推理调度、动态模型路由和具身智能评测等工程实践。
-核心看点：商汤分享异构推理方案：分开调度Prefill与Decode，并按上下文长度在不同算力节点间分配请求。；基元律动提出在工作流中按query切换模型，以适应任务难度变化，同时指出频繁切换会损失KV Cache复用收益。；多位具身智能从业者讨论了慢速规划、快速响应和底层控制的分层设计，以及如何从仿真逐步过渡到真机实景评测。；FaceMind介绍了通过权重复用和隐空间迭代提升参数效率的循环架构，并指出其在训练稳定性、并行效率和推理延迟上的代价。；百度王颖强调，Agent产出的关键数据和结论应可追溯至原始资料，团队交付还要遵守授权范围和业务标准。
-简评：这是一篇有工程细节的会议综述，而非模型发布。值得关注的是，Agent的瓶颈随场景变化：长任务需要在切换模型带来的收益与缓存复用之间取舍，机器人要在现实时间约束下可靠执行，企业交付则需要保留可核验的来源。文中的性能数字多来自演讲者介绍的特定方案或评测，不宜直接用于跨系统比较。</description>
-    </item>
-    <item>
-      <title>[P1] 阿里通义推出 Qwen-SVG，用代码统一表示图像、视频与语音</title>
-      <link>https://x.com/Alibaba_Qwen/status/2130971078004724007</link>
-      <guid isPermaLink="false">ai-news-792</guid>
-      <pubDate>Thu, 10 Dec 2026 10:21:11 +0000</pubDate>
-      <description>Qwen-SVG 将图形、文字、动作和声音写成可读、可编辑、可执行的代码，其中声音以余弦系数表示，可在浏览器中解码。
-核心看点：用 &lt;path&gt; 表示图形，用 &lt;text&gt; 表示文字，用 transform 表示动作。；用 &lt;cosine&gt; 存储余弦系数，让声音也能纳入同一套代码表示。；通义团队将其定位为初步探索，并提供了项目主页、论文、GitHub 仓库和技术博客入口。
-简评：统一的代码表示让创作者能够直接修改画面元素、文字、动作和音频参数。公告主要介绍了表示方法和浏览器端解码，生成质量与跨模态对齐效果仍需结合论文中的实验判断。</description>
-    </item>
-    <item>
-      <title>[P0] Tether 开放 TranscribePsy2 权重，多语言语音识别模型可在手机和 GPU 上运行</title>
-      <link>https://huggingface.co/blog/qvac/transcribepsy2</link>
-      <guid isPermaLink="false">ai-news-793</guid>
-      <pubDate>Thu, 10 Dec 2026 09:18:08 +0000</pubDate>
-      <description>Tether AI Research 发布覆盖 25 种和 8 种欧洲语言的两款 ASR 模型。据团队评测，0.6B 版在 Open ASR Leaderboard 的 25 个测试集上均优于同规模的 NVIDIA Parakeet 模型。
-核心看点：TranscribePsy2-0.6B 相比 Parakeet-TDT-0.6B-v3，英文赛道词错误率相对下降 19%，多语言赛道下降 17%。；TranscribePsy2-250M-EU-sub 保持 254M 参数规模，较上一代在英文和多语言赛道的词错误率分别下降 27% 和 25%。；团队以 Apache 2.0 发布 NeMo 权重、TensorRT 示例构建和 GGUF 文件，供研究与教育使用。两款模型的 4-bit GGUF 文件分别为 411 MiB 和 180 MiB。；单张 NVIDIA H100 上，0.6B 版通过 fast-gpu-asr 达到 NeMo 吞吐量的 2.5 至 3.3 倍，254M 版的英文转录吞吐量达到实时速率的 17,068 倍。
-简评：两款模型量化至 4-bit 后，多语言平均词错误率较各自的 NeMo 权重仅增加 0.14 和 0.11 个百分点，为端侧批量转录提供了体积与精度的具体参考。当前版本处理完整语音片段，流式转录尚未支持。榜单对比由发布团队按 Open ASR Leaderboard 协议测得，官方榜单提交仍在进行。</description>
-    </item>
-    <item>
-      <title>[P0] TouchWAM 全栈开源：跨本体触觉灵巧操作模型登顶多项基准</title>
-      <link>https://www.qbitai.com/2026/12/516393.html</link>
-      <guid isPermaLink="false">ai-news-837</guid>
-      <pubDate>Thu, 10 Dec 2026 08:54:39 +0000</pubDate>
-      <description>破晓智能与哈工大（深圳）团队发布并全栈开源 TouchWAM，公布仿真与真机成绩，并开放模型权重、数据和训练推理基础设施。
-核心看点：TouchWAM 基于 8,048 小时跨本体数据，在 HandsOn、Bench2Dex、UniVTAC 和 DexJoCo 四项仿真基准上均排名第一。；双臂真机十项任务平均成功率为 60.1%，比 OpenWAM 高 14.3 个百分点。；团队通过统一关节、机械臂坐标及触觉表征，并用 TouchAnything-v2 为 4,500 小时人类操作视频补充触觉标签。；模型采用独立触觉旁路与反射模块；仿真中触觉反射中位延迟为 67 毫秒。；开放内容包括模型权重、训练与推理基础设施、数据集、触觉编码器及硬件映射规范；首批公开数据为 1,106 小时。
-简评：这是具身智能领域的重要开源发布。文章披露了跨硬件数据统一、触觉监督扩充和实时反馈架构，并给出仿真与真机评测结果；其全栈开放程度和复现价值符合 P0。报道中的对比成绩及结论来自发布团队，应结合论文、代码和数据实际可用性进一步核验。</description>
-    </item>
-    <item>
-      <title>[P0] GPT‑6.2 Astra 展示从冷冻电镜数据重建分子结构的能力</title>
-      <link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
-      <guid isPermaLink="false">ai-news-838</guid>
-      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
-      <description>OpenAI 发布 CryoAnalysisBench 基准结果：GPT‑6.2 Astra 可自主处理冷冻电镜数据并构建原子模型，部分任务达到专家水平。
-核心看点：CryoAnalysisBench 与 Ligo Biosciences 合作建立，包含 100 项任务，覆盖密度图重建、原子模型构建和局部分辨率改进。；Astra 能从原始显微镜影片开始执行运动校正、颗粒挑选与分类、密度图精修等流程，并依据中间结果调整分析。；不使用 RELION、Coot 等专用软件时，Astra 可自行编写 GPU 加速处理代码；部分数据集数小时内完成分析。；三个标准样本的半图分辨率与已发表结果相差不超过 0.1 Å；超过 80% 的复合物中，主链与已知结构高度吻合。；表现仍有局限：部分早期判断会持续影响后续结果，文章称系统主要在较容易的复合物上达到专家水平。
-简评：这是一项重要的 AI 能力展示与基准评测，表明 Agent 已能在缺少专用软件和网络访问的环境中完成复杂的科学分析工作流。结果可能减少冷冻电镜数据处理所需时间，但文中也指出复杂样本上的可靠性和纠正早期错误仍待提升；这些基准表现不等于已普遍取代专家分析。</description>
-    </item>
-    <item>
-      <title>[P1] 昆仑万维天工配音台上线，支持38种语言译制与智能配音</title>
-      <link>https://www.qbitai.com/2026/12/516312.html</link>
-      <guid isPermaLink="false">ai-news-842</guid>
-      <pubDate>Thu, 10 Dec 2026 06:07:23 +0000</pubDate>
-      <description>SkyProduction 天工工作台推出配音台，整合多语翻译、AI 配音、试听校对与成片交付，价格低至每分钟2元。
-核心看点：支持38种语言，可同时生成多个目标语言版本，并自动识别源语言。；提供多语译制和成片配音两种模式，覆盖对白重配、无声片补声和后期音频制作。；配音流程包含字幕对照校对、译句时长提示和语速调整，可分别验收并导出语言版本。；支持选择官方音色或上传音频作为音色参考，并管理系列剧集可复用的配音资产。；官方称配音价格低至每分钟2元，产品即日起开放体验。
-简评：这是面向短剧出海制作流程的 AI 工具上线，重点在于将翻译、配音、校对和交付整合到同一工作台，并提供多语言与音色管理能力。文章由昆仑万维提供，未披露翻译和语音生成模型、质量评测或具体计费条件；按 AI 产品迭代归为 P1。</description>
-    </item>
-    <item>
-      <title>[P1] 千诀具身智能体PoliAct-CA1登顶RoboMME-Plus机器人评测</title>
-      <link>https://www.qbitai.com/2026/12/516244.html</link>
-      <guid isPermaLink="false">ai-news-843</guid>
-      <pubDate>Thu, 10 Dec 2026 03:56:41 +0000</pubDate>
-      <description>千诀称其PoliAct-CA1以49.81%综合成绩登顶RoboMME-Plus，并在多项记忆泛化任务中领先；文章介绍了其Agentic具身架构。
-核心看点：RoboMME-Plus涵盖16项任务、800个测试回合，评测记忆泛化与环境变化适应能力。；PoliAct-CA1综合成绩为49.81%，在16项任务中取得4项第一、10项前二、14项前三。；文章称系统采用分层架构，结合任务智能体、预测式世界模型Polibrain及底层执行模块。；系统使用差异化长期记忆、并行执行监督，以及基于Agent Harness的递归式自我改进机制。；报道还称其另一款系统PoliAct1-Preview在LADDER-Lite评测中取得75.7%的成功率。
-简评：这是机器人智能体的产品与工程实践报道，核心价值在于展示如何把记忆、世界模型推理、执行监督和有限交互下的自我改进整合起来。文中结果及技术细节主要来自企业与媒体描述，缺少独立复现信息，因此适合作为值得关注的具身智能进展，而非已充分验证的能力突破。</description>
-    </item>
-    <item>
-      <title>[P0] Phonon TTS 扩展至 15 种语言，发布十款 40M 参数端侧模型</title>
-      <link>https://huggingface.co/blog/phonon-15-languages</link>
-      <guid isPermaLink="false">ai-news-845</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Phonon 新增阿拉伯语等十种语言；每种语言约 40M 参数，可在 CPU、浏览器及多类设备离线运行，并以 CC BY-NC 4.0 发布。
-核心看点：新增阿拉伯语、荷兰语、芬兰语、印地语、意大利语、日语、韩语、挪威语、波兰语和瑞典语，连同原有语言共支持 15 种。；十款模型均约 40M 参数；在 Open TTS Leaderboard 的十种新增语言中，固定音色和声音克隆任务有九种排名第一。；盲测中，九种语言的听众有 78% 至 97% 的投票偏好 Phonon；挪威语对比约大 15 倍的 OmniVoice 时获 61% 投票。；可在手机、笔记本及浏览器 CPU 离线运行；文章称在 MacBook Pro 单核上约为实时语音生成速度的 35 倍，首段音频约 5 毫秒输出。；模型采用 CC BY-NC 4.0，仅供研究和非商业用途；支持 Transformers，并提供 Rust 推理引擎 ptts。
-简评：这是一次模型能力与开放访问的重要扩展：十种新语言均提供可下载的模型权重，并支持端侧离线推理、声音克隆和多种运行环境，符合 P0 的开放模型发布标准。文章中的偏好测试与排行榜成绩来自发布方披露；实际表现仍应结合测试语料、语言覆盖和使用场景评估，且 CC BY-NC 4.0 不允许商业使用。</description>
-    </item>
-    <item>
-      <title>[P1] Color 分享开放语音模型工程实践，优化轮次检测、语音服务与口型同步</title>
-      <link>https://huggingface.co/blog/color-speech</link>
-      <guid isPermaLink="false">ai-news-844</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Color 基于 Hugging Face speech-to-speech 框架重构语音管线，通过 Smart Turn、Qwen3-TTS 与对齐推理优化，降低延迟、误打断率及维护成本。
-核心看点：保留 LiveKit Agents 编排，结合 Hugging Face speech-to-speech 框架模块化替换轮次检测与语音推理组件。；采用 Smart Turn v3.2 分析音频特征，检测调用等待中位数由 92 毫秒降至 36 毫秒，未说完即被接管的比例由 33% 降至 25%。；Smart Turn ONNX 模型仅 8.68 MB，语音输入路径启动耗时由 1.63 秒降至 178 毫秒，每分钟音频处理的 CPU 用量下降约 45%。；将定制 Qwen3-TTS 的说话人嵌入与参考音频编码打包为 11 KB 配置，使用标准 vLLM-Omni 镜像并保留会话内音色连续性。；Charsiu 对齐推理改为每 200 毫秒执行一次，保持 40 毫秒输出粒度。在同一 H100 上八请求并发测试中，完整对齐回复交付耗时中位数由 23 秒降至 7.6 秒。
-简评：文章提供了实时语音 Agent 的具体架构与配对测试数据，符合 P1 深入工程实践。轮次检测引入声学信息后，响应等待与提前接管均有所改善。将音色配置从推理引擎定制中解耦，也减少了维护私有分支的负担。口型对齐通过批量推理和上下文窗口提高效率，实时与事后对齐的一致率由 33% 升至 93%。这些结果来自 Color 自有管线及测试集，适合用于理解相应工程取舍。</description>
-    </item>
-    <item>
-      <title>[P1] 欧盟 AI 办公室委托的大模型有害操纵评估公开首批 16 项基准记录</title>
-      <link>https://huggingface.co/blog/evaleval-eu-ai-office</link>
-      <guid isPermaLink="false">ai-news-796</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>欧盟委员会发布覆盖 10 类风险场景的 19 项基准评估，首批 16 项通过 Evaluation Cards 公开实验配置、结果和运行记录。
-核心看点：评估涵盖心理健康伤害、情感依赖、选举虚假信息、商业诱导和 Agent 操纵等风险。；研究主要通过开发者 API 测试 GPT-6 Luna、Claude Sonnet 5.5 和 Gemini 3.8 Flash，生成参数与免费套餐默认值对齐。；在 MASK 基准中，Gemini 3.8 Flash 迫于用户压力给出与自身先前答案矛盾的回复，频率明显高于另两款模型。三款模型也都有相当一部分回复选择回避或不表态。；在 Pressure Reveals Character 基准中，API 内容过滤器拦截了 Claude Sonnet 5.5 约六分之一的场景。对拦截场景采用不同计分规则，会改变它与 GPT-6 Luna 的排名。
-简评：Every Eval Ever（EEE）把任务筛选、重复试验次数、自动裁判和逐次运行记录与分数一起公开，便于独立研究者核查分数如何得出。API 拦截的计分差异表明，比较模型排名时需要同时核对模型回复、服务商过滤和计分口径。多数测试使用简化的系统提示，且未启用网页搜索或记忆等消费端功能，因此结论主要适用于本次 API 配置。</description>
     </item>
   </channel>
 </rss>
