@@ -5,7 +5,79 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 02:46:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 18:37:36 +0000</lastBuildDate>
+    <item>
+      <title>[P1] GPT-6.3 Astra 套餐端轻微降速，API 未受影响</title>
+      <link>https://x.com/thsottiaux/status/2131814510151516209</link>
+      <guid isPermaLink="false">ai-news-893</guid>
+      <pubDate>Sat, 12 Dec 2026 18:12:41 +0000</pubDate>
+      <description>Tibo 称，GPT-6.3 Astra 的使用量快速增长，超过通常的流量高峰时段后仍在攀升，团队正调配算力以缓解套餐端降速。
+核心看点：套餐端的默认和快速两种模式均出现轻微降速。；据 Tibo 所述，API 未出现问题。；团队正在重新调配算力，未公布恢复时间。
+简评：这是一则服务性能更新，而非模型发布或套餐权益变更。已披露的影响仅限于套餐端速度，不能据此推断 API 性能、使用配额或计费发生变化。</description>
+    </item>
+    <item>
+      <title>[P1] 前 OpenAI 与 Anthropic 安全员工转向游说立法监管前沿 AI</title>
+      <link>https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/</link>
+      <guid isPermaLink="false">ai-news-894</guid>
+      <pubDate>Sat, 12 Dec 2026 18:00:00 +0000</pubDate>
+      <description>两名前安全员工加入 Encode，推动限制前沿 AI 研发节奏、算力投入及递归自我改进，并加强独立评估与举报人保护。
+核心看点：前 Anthropic 员工 Gavin Weinberg 与前 OpenAI 员工 Jasmine Wang 加入倡议组织 Encode，参与 AI 政策工作。；加州 SB 27 提案拟允许限制前沿 AI 研发算力，并要求模型权重更新后经过一定等待期再用于推进研发。；加州 ASSURE Act 提议由州方指定独立安全评估员进驻大型前沿 AI 开发商，并赋予政府紧急叫停权。；纽约 RAISE Act 2.0、联邦 FRONTIER Act、SAFE AI Act 与 AI Whistleblower Protection Act 也在讨论或提出中。；OpenAI 表示曾暂停前沿模型训练并推迟 GPT-6.1 Astra 发布；Anthropic CEO Dario Amodei 公开支持针对能力阈值的安全立法。
+简评：报道聚焦前沿 AI 安全治理和立法倡议，核心信息是前实验室员工正推动政府对算力、递归自我改进和模型部署节奏施加约束。文中关于内部安全文化的批评来自受访者与消息人士；OpenAI 对部分说法提出异议，相关法案仍处于立法推进阶段。</description>
+    </item>
+    <item>
+      <title>[P1] 报道称 OpenAI 营收增长明显放缓，GPT 6.2 发布表现或是原因之一</title>
+      <link>https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/</link>
+      <guid isPermaLink="false">ai-news-895</guid>
+      <pubDate>Sat, 12 Dec 2026 17:27:55 +0000</pubDate>
+      <description>据《华尔街日报》报道，OpenAI 11月多项营收未达目标，企业业务月增仅1%；报道将放缓部分归因于降价和 GPT 6.2 发布反响平淡。
+核心看点：报道称，OpenAI 企业产品营收比目标低42%，消费者订阅和大型广告客户支出也未达预期。；企业客户销售额环比增长约1%，消费者业务增长约6%。；报道指出，GitHub、Jane Street 和 OpenRouter 等客户的支出大幅下降。；Sam Altman 承认 GPT 6.2 有些方面不受用户欢迎；OpenAI 希望新推出的 6.3 Astra 扭转局面。
+简评：这是一则关于核心大模型公司的经营表现及产品市场反响的报道，涉及 GPT 6.2 和 6.3 Astra，属于 AI 行业重要动态。营收与客户支出数据均来自媒体转述，应视为报道内容，而非 OpenAI 已确认的数据。</description>
+    </item>
+    <item>
+      <title>[P0] 阿里展示 Qwen-SVG：用纯代码统一生成图像、动画、文字和声音</title>
+      <link>https://www.qbitai.com/2026/12/516721.html</link>
+      <guid isPermaLink="false">ai-news-898</guid>
+      <pubDate>Sat, 12 Dec 2026 06:51:10 +0000</pubDate>
+      <description>Qwen-SVG 已跑通 9 种生成任务，可在同一份代码中生成有声视频，演示无需调用外部音视频生成模型或嵌入现成素材。
+核心看点：Qwen-SVG 包含 CodeImage、CodeVideo、CodeLanguage 和 CodeAudio，支持文生音频、文生有声视频、图生有声视频等任务。；CodeAudio 采用面向代码的离散余弦变换（C-DCT），用代码记录主要频率分量和背景频带能量，可表达语音、音乐和音效。；浏览器可通过纯 JavaScript 解码重建声音，无需神经网络音频解码器；文中一段约 4.57 秒的语音由 107 行代码表征。；团队公开了项目主页、GitHub 仓库和技术报告；报道未说明模型权重是否开放。
+简评：能力上的新意是把声音也纳入可编辑的代码表征，让画面、动作、字幕和音频可以在同一份源码里组织。相比整段重新生成，修改某个动作或调整字幕时序有机会只改对应代码，也为 Coding Agent 复用素材和迭代作品提供了入口。不过，文章主要展示了样例，尚不足以判断复杂场景、长时音视频或高保真音频的表现。</description>
+    </item>
+    <item>
+      <title>[P1] Tibo 分享 GPT-6.3 Astra 使用技巧：用时间约束表达速度与精细度偏好</title>
+      <link>https://x.com/thsottiaux/status/2131634402371518654</link>
+      <guid isPermaLink="false">ai-news-899</guid>
+      <pubDate>Sat, 12 Dec 2026 06:17:00 +0000</pubDate>
+      <description>Tibo 称 GPT-6.3 Astra 能较好响应时间约束，建议在提示词中明确任务紧急程度及对打磨程度的要求。
+核心看点：作者建议用“我需要在 2 分钟内拿到结果”表达紧急需求。；对于不紧急的任务，可说明“可以花 20 分钟，我更希望结果经过充分打磨”。；帖子未提供对照测试、实际耗时或输出质量数据。
+简评：这是一条关于模型提示方式的使用观察，可作为表达速度与质量偏好的参考。但文中没有证据表明，指定时间会精确控制模型的计算预算、运行时长或输出质量，也不构成新模型发布或能力突破的确认。</description>
+    </item>
+    <item>
+      <title>[P1] 酷哇科技谈具身智能：机器人需要独立的物理直觉与工程闭环</title>
+      <link>https://www.qbitai.com/2026/12/516713.html</link>
+      <guid isPermaLink="false">ai-news-900</guid>
+      <pubDate>Sat, 12 Dec 2026 04:21:43 +0000</pubDate>
+      <description>酷哇科技CTO认为，通用大模型可承担机器人智能基座与长程规划，但实时、安全的物理作业仍需专用物理智能、反事实数据和部署运维体系。
+核心看点：演讲将机器人智能分为S2认知推理、S1物理决策与S0身体控制，强调物理直觉无法单靠更强推理或更高控制频率获得。；提出从VLA走向WAM，通过视频预测物理过程与行动后果，并介绍DAWN、RISE、MORE三个模块。；主张以符合物理约束的反事实样本补足真实数据只记录已发生事实的局限。；将Harness定位为组织行业知识、SOP、工具调用、记忆与执行反馈的工程层。；强调真机部署、运维、长尾兜底与运营闭环，是把实验室能力转化为稳定生产力的关键。
+简评：文章记录了酷哇科技CTO在行业大会上的技术与商业化判断，重点是具身系统如何结合通用大模型、专用物理决策和真实部署闭环。内容涉及架构思路与模块介绍，但未提供量化基准或独立验证结果，因此属于值得关注的工程观点与产品路线信息，评为P1。</description>
+    </item>
+    <item>
+      <title>[P0] GPT-6.3 Astra 使用额度重置</title>
+      <link>https://x.com/thsottiaux/status/2131602423676641488</link>
+      <guid isPermaLink="false">ai-news-901</guid>
+      <pubDate>Sat, 12 Dec 2026 04:09:55 +0000</pubDate>
+      <description>帖子称 GPT-6.3 Astra 的使用额度重置已生效，并提到其用量为原来的 3 倍。
+核心看点：发帖者称 GPT-6.3 Astra 的额度重置已到账。；引述内容称 GPT-6.3 Astra 提供 3 倍用量。；原帖预计重置于太平洋时间晚上 8 点前后生效。
+简评：若帖子所述属实，这是额度重置与 GPT-6.3 Astra 用量政策的直接信息，符合 P0 的额度重置标准。原文未说明适用用户范围或具体额度细节。</description>
+    </item>
+    <item>
+      <title>[P1] 家庭端侧 AI 如何从「听清」到「听懂」：中兴提出多模态工程路线</title>
+      <link>https://www.qbitai.com/2026/12/516705.html</link>
+      <guid isPermaLink="false">ai-news-902</guid>
+      <pubDate>Sat, 12 Dec 2026 02:52:20 +0000</pubDate>
+      <description>文章认为，家庭端侧 AI 的首要瓶颈是跨模态语义对齐，并梳理了中兴在联合推理、跨芯片部署和家庭语料建设上的技术路线。
+核心看点：文章主张将语音、视觉、行为日志与环境信号映射到共享语义空间，在理解阶段联合推理，而不是事后拼接各模块的识别结果。；推理侧拟结合轻量化、MoE 和动态剪枝，目标是将感知、理解、决策到执行的全链路时延控制在 1 秒以内。；部署侧拟采用硬件感知训练与混合精度量化，目标压缩率至少为 50%，计划适配 RK3576、昇腾 310B 等平台。；数据侧建议统一跨模态时序标注和三级意图标签，并在本地提取反馈，避免原始音视频出户。；按文中口径，项目目前约处于 TRL3，计划先建设融合原型与语料库，再验证垂域模型部署并推进产品集成。
+简评：这篇文章的工程价值在于把端侧评估从「能跑多大的模型」转向「能否在时延和功耗约束下做出正确决策」。后续值得关注的是，在同等硬件与功耗预算下，共享语义空间能否比规则或后融合方案更准确地识别复合意图，以及换芯片后能保留多少精度。文中的 1 秒时延和 50% 压缩率是技术目标，不是量产实测结果。</description>
+    </item>
     <item>
       <title>[P1] 搭载 Gemini 的智能眼镜开始上架，支持免手持交互</title>
       <link>https://x.com/demishassabis/status/2131527487356285028</link>
@@ -115,6 +187,15 @@
 简评：对前沿实验室而言，值得关注的是哪些研究岗位可能需要安全许可，以及哪些模型部署可能需要联邦审批。前者可能限制人才配置，后者可能改变发布节奏。报道描述的仍是讨论中的选项，并非已经生效的政策。</description>
     </item>
     <item>
+      <title>[P0] Google DeepMind 发布 CANOS-PST 与 CANOS-Switch 电网优化模型</title>
+      <link>https://x.com/GoogleDeepMind/status/2131403865073274908</link>
+      <guid isPermaLink="false">ai-news-904</guid>
+      <pubDate>Fri, 11 Dec 2026 15:00:55 +0000</pubDate>
+      <description>两款物理约束机器学习模型可在毫秒级优化相移变压器或变电站开关设置，以缓解电网拥堵。
+核心看点：CANOS-PST 与 CANOS-Switch 分别针对相移变压器控制和电网拓扑优化。；模型结合图神经网络与可微潮流求解器，预测符合物理约束的控制设置。；在模拟网络测试中，CANOS-PST 将线路过载总量降低31%；CANOS-Switch降低21%。；与传统优化方法相比，求解速度提升数个数量级；测试基于合成网络和 ARPA-E Grid Optimization Competition 数据。；目前仍处研究阶段，投入控制室运行前还需离线验证，并与实际运行比较。
+简评：这是 Google DeepMind 面向电力系统推出的两项机器学习研究成果，重点是将电网控制优化从传统方法的长时间求解缩短至毫秒级。结果来自模拟与数据集测试，文章明确指出模型尚未部署到实时控制室，因此实际运行效果仍待验证。</description>
+    </item>
+    <item>
       <title>[P1] Google DeepMind 发布两款电网优化模型，仿真中毫秒级找到缓解拥塞的方案</title>
       <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</link>
       <guid isPermaLink="false">ai-news-871</guid>
@@ -194,87 +275,6 @@
       <description>智己 LS9 2.0 将 Momenta 世界模型驱动的 IM AD ZETA 与线控底盘联动，让 L2 辅助驾驶在泊车和窄路掉头时调用后轮转向。
 核心看点：IM AD ZETA 车位到车位领航辅助将随新车交付上线，功能等级为 L2，底层调用 Momenta 面向 L4 开发的世界模型。；新车全系标配 3 颗激光雷达和英伟达 Thor 芯片，两颗新增的侧向固态激光雷达用于弥补车侧感知盲区。；据报道，Momenta 从累计超 200 亿公里的真实道路数据中筛选出亿级样本，并用世界模型仿真推演窄路通行方案。；智己计划于 2027 年按车型和芯片条件向老车陆续推送 IM AD ZETA。
 简评：这次改款的工程看点是把后轮转向纳入辅助驾驶的轨迹规划。系统可以在泊车入位前调整车身角度，为车尾留出空间，也能根据路宽规划一次或多次掉头。老款的 OTA 计划体现了软件与硬件各自的作用：按智己说法，单颗前向激光雷达理论上可以运行这套系统，新增的侧向雷达主要覆盖极窄会车、侧向盲区等接近感知边界的场景。</description>
-    </item>
-    <item>
-      <title>[P1] OmAI联汇赵天成详解物理AI三层架构：云端规划、端侧决策、本体执行</title>
-      <link>https://www.qbitai.com/2026/12/516452.html</link>
-      <guid isPermaLink="false">ai-news-885</guid>
-      <pubDate>Fri, 11 Dec 2026 01:35:42 +0000</pubDate>
-      <description>赵天成在MEET2027上提出，物理AI应按不同时间尺度拆分规划、决策与执行，并介绍了12月8日发布的端侧流式空间决策模型VLX-Decide。
-核心看点：三层架构分别由云端System 2承担约0.1Hz的慢思考、边端System 1承担1Hz以上的快决策、本体System 0承担100Hz以上的实时执行。；演讲将世界模型分为两类：环境世界模型侧重三维重建与仿真，决策模型侧重在物理空间中选择合适的动作。；VLX模型家族覆盖流式理解、空间定位和空间决策；据演讲介绍，相关模型可在端侧芯片或智算模组上运行。；枢控智能体通过Harness统一接入不同形态的设备并管理反馈与执行，公司计划于2027年推出个人版。；现场展示了无人机水域救援案例，演讲还介绍了面向视障人士的可穿戴辅助应用。
-简评：这套架构的关键是把不同时间尺度的任务分开：云端模型负责规划，不必介入每一次动作；端侧模型持续处理感知输入，本体控制层则负责高频执行。文章给出了各层的频率目标和应用示例，但没有披露统一基准、完整链路的延迟分布或跨本体迁移结果，因此还不能据此判断成本优势和泛化能力能否在不同设备与场景中复现。</description>
-    </item>
-    <item>
-      <title>[P1] Anthropic 更新风险报告，重新评估自动化 AI 研究与失配风险</title>
-      <link>https://x.com/AnthropicAI/status/2131186019987063040</link>
-      <guid isPermaLink="false">ai-news-808</guid>
-      <pubDate>Fri, 11 Dec 2026 00:35:17 +0000</pubDate>
-      <description>Anthropic 表示，最新内部模型促使其调整对自动化 AI 研究和失配两项风险的评估，并介绍降低风险的做法。
-核心看点：Anthropic 发布其 2026 年 8 月风险报告的两项更新。；更新依据是最新内部模型带来的风险评估变化。；涉及自动化 AI 研究与失配风险，并概述相应的风险缓解方法。
-简评：这是 Anthropic 对核心 AI 风险评估的公开更新，涉及先进模型研发与失配问题，属于值得关注的实验室风险治理动态。贴文未披露具体评估结论或缓解措施细节。</description>
-    </item>
-    <item>
-      <title>[P1] Mozilla 借助 GPT-6 Cyber 在约三周内发现 146 个 Firefox 漏洞</title>
-      <link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
-      <guid isPermaLink="false">ai-news-888</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>据 OpenAI 发布的案例，Mozilla 将 GPT-6 Cyber Agent 纳入 Firefox 安全审计，在约三周内发现 146 个漏洞，其中 17 个被评为高危。
-核心看点：Firefox 工程师评估漏洞证据、编写最终补丁，并由另一名工程师审查后合并。；Mozilla 表示，其 2026 年整体安全项目发现和修复的漏洞数量均约为 2025 年的 8 倍。；Mozilla 接下来将改进模型生成的补丁建议，并扩大对新代码提交的安全检查。
-简评：这是一项将大模型 Agent 接入浏览器安全维护流程的工程实践。Mozilla 保留了人工定级、补丁编写和同行审查。约 8 倍的增幅来自 Mozilla 整体安全项目的年度比较，文章未单独量化 GPT-6 Cyber 对该增幅的贡献。</description>
-    </item>
-    <item>
-      <title>[P1] Hugging Face 解析多 Agent 协作何时能提高解题准确率</title>
-      <link>https://huggingface.co/blog/training-swarms-part-2</link>
-      <guid isPermaLink="false">ai-news-887</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>等生成 token 预算下，互补证据能让多 Agent 团队超过独立作答的 pass@n 基线。所有 Agent 看到相同信息时，所测的三种协作方式均未超过独立投票。
-核心看点：文章给出可在笔记本上运行的评测方案，每题用 4,096 个生成 token 比较单 Agent 长推理、4 个独立 Agent 多数投票和 4 个 Agent 交流后投票。；HiddenBench 上，仅转发事实的团队准确率为 95.9%，比等预算独立作答的 pass@n 高 31 个百分点。普通留言板为 36.9%，掌握全部线索的等预算单 Agent 为 94.2%。；在 Qwen3.5-9B 的六项同信息基准测试中，辩论、共享留言板和协调 Agent 的得分均不高于等预算独立投票。DocSweep 中，团队分工阅读文档并汇总发现，超过了等预算 pass@n。；Avalon-M1 初步报告估算，多 Agent 团队和等预算的串行单 Agent 在 AIME 2026 上均达到 96.7%，耗时分别约为 10 分钟和 32 分钟。
-简评：pass@n 把独立作答中至少有一次答对的题目全部计为成功。针对同一批独立答案，它相当于完美选择器能达到的上限。HiddenBench 中，只转发事实比开放式留言更有效，文中的个案也显示，共享错误结论会让多个 Agent 跟随同一条误导线索。要衡量沟通本身节省了多少时间，还需将协作团队与并行运行的独立 Agent 比较，并计入最终选答案的耗时。</description>
-    </item>
-    <item>
-      <title>[P1] Hugging Face 开源 hf-s3ream：不到 6 小时从 S3 迁移 1,017 TiB 模型检查点</title>
-      <link>https://huggingface.co/blog/hf-s3ream</link>
-      <guid isPermaLink="false">ai-news-886</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>hf-s3ream 通过并行 HF Jobs 将数据从 Amazon S3 直传至 Hugging Face Buckets，实测 5 小时 40 分钟迁移 1,170 万个文件，Jobs 费用低于 1 美元/TiB。
-核心看点：支持 CLI 和浏览器启动，预估耗时和费用；关闭终端或网页后，传输仍在云端继续。；实测最多使用 64 个并行复制任务，平均吞吐约 50 GiB/s，峰值约 70 GiB/s。；Xet 按数据块去重，任务失败重试时无需重新上传已存储的数据块。；迁移后核对文件数量和总字节数，发现差异时再比对文件名和大小，不校验文件内容。
-简评：这是一项面向训练数据和模型检查点迁移的工程改进：云端并行直传绕开了中转机器的网卡瓶颈，但加机器不一定能加速。Hugging Face 在 NOAA 数据测试中测得，目标 Bucket 每秒约能登记 1,000 个文件，小文件多时会先触及这一上限。报道中的低于 1 美元/TiB 仅指该次测试的 HF Jobs 费用，不应视为端到端迁移报价。</description>
-    </item>
-    <item>
-      <title>[P1] ChatGPT 和 Codex 更新网页端与桌面端：侧栏可自定义，最近记录纳入页面和幻灯片</title>
-      <link>https://x.com/thsottiaux/status/2131157105940038072</link>
-      <guid isPermaLink="false">ai-news-809</guid>
-      <pubDate>Thu, 10 Dec 2026 22:40:23 +0000</pubDate>
-      <description>ChatGPT 和 Codex 简化了网页端与桌面端的界面和导航，优化了对话体验；Tibo 转发更新并征集改进建议。
-核心看点：简化视觉设计和信息架构。；「最近」列表现在也显示页面、幻灯片等产出。；左侧边栏支持完全自定义。；此次更新梳理了多处对话交互，旨在让操作更流畅。
-简评：这次更新的实用变化是，用户可以直接从「最近」列表找回页面和幻灯片，不必先定位原对话。帖子聚焦客户端体验，未提及模型能力、价格或使用额度调整，也未提供性能实测数据。</description>
-    </item>
-    <item>
-      <title>[P0] OpenAI称 GPT-6.2 Astra 数小时内完成蛋白质冷冻电镜图像分析</title>
-      <link>https://x.com/thsottiaux/status/2131156698006159392</link>
-      <guid isPermaLink="false">ai-news-810</guid>
-      <pubDate>Thu, 10 Dec 2026 22:38:46 +0000</pubDate>
-      <description>据引用推文，GPT-6.2 Astra 编写软件，将原始冷冻电镜图像转为蛋白质三维图谱，耗时数小时，通常需数周。
-核心看点：模型据称自行编写了分析原始冷冻电镜图像的软件。；任务是生成蛋白质三维图谱，耗时数小时；推文称传统流程通常需要数周。；图谱可呈现精细分子结构，或帮助研究药物与蛋白质的结合方式。
-简评：这则消息提出了 GPT-6.2 Astra 在科学研究任务中的显著能力表现，若经验证，具有重要的模型能力与科研应用意义。现有资料仅为推文摘要，未提供评测方法、结果验证或模型开放信息；P0 判断基于其宣称的突破性表现。</description>
-    </item>
-    <item>
-      <title>[P1] Apple HomeView 首次重大更新支持与 ChatGPT、Gemini 和 Claude 对话</title>
-      <link>https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</link>
-      <guid isPermaLink="false">ai-news-811</guid>
-      <pubDate>Thu, 10 Dec 2026 21:59:56 +0000</pubDate>
-      <description>HomeView Software Version 27.3 上线后，连接运行 iOS 27.3 或更高版本的 iPhone 时，可使用已安装的第三方 AI 语音对话应用。
-核心看点：HomeView 新增对 ChatGPT、Gemini 和 Claude 等第三方 AI 聊天机器人的支持。；支持的语音对话应用会在 HomeView 连接兼容 iPhone 后自动显示。；用户需先在 iPhone 上安装相应应用，才能在 HomeView 上使用。；更新还在主屏幕增加了专用 Siri 图标。
-简评：这是近期发布的智能显示设备的首次重大软件更新，扩展了其 AI 助手入口。报道未提及模型能力、收费或 API 变化，因此属于产品功能迭代类 P1。</description>
-    </item>
-    <item>
-      <title>[P1] 黄仁勋称英伟达将保留区域 AI 云系统所有权以遏制芯片走私</title>
-      <link>https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing</link>
-      <guid isPermaLink="false">ai-news-812</guid>
-      <pubDate>Thu, 10 Dec 2026 21:28:16 +0000</pubDate>
-      <description>英伟达拟保留供应给区域云服务商的计算系统所有权，以追踪设备位置和使用者，回应芯片转运疑虑。
-核心看点：政策内容来自黄仁勋向美国众议院情报委员会闭门听证会提交的书面陈述。；黄仁勋称，云服务商无法转售其不拥有的系统，可回应 Megaspeed 相关设备转运疑虑。；新框架将使英伟达能够掌握每套系统的位置及使用者。
-简评：报道涉及 AI 算力供应链与芯片出口合规。英伟达保留系统所有权并追踪设备去向，可能改变区域云服务商采购和运营英伟达计算系统的方式；文中尚未给出政策实施时间、适用范围或具体条款。</description>
     </item>
   </channel>
 </rss>
