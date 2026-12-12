@@ -11,7 +11,7 @@ layout: default
   <div class="explore-dropdown" data-cat-dropdown>
     <button type="button" class="explore-dropdown-trigger" aria-haspopup="listbox" aria-expanded="false">
       <span data-cat-label>全部分类</span>
-      <svg class="explore-dropdown-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      {% include lec-icon.html name="chevron-down" size=16 class="explore-dropdown-arrow" %}
     </button>
     <div class="explore-dropdown-menu" role="listbox" aria-label="按分类筛选" hidden>
       <button type="button" role="option" data-cat-option="" aria-selected="true">

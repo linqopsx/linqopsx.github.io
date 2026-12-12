@@ -23,9 +23,7 @@ toc: false
     <p class="ainews-subtitle">聚合 OpenAI、Gemini、Claude、DeepSeek、通义千问等主流大模型的最新动态，支持按大模型分页浏览。</p>
     <div class="ainews-head-actions">
       <a class="ainews-rss-btn" data-rss-link href="#" target="_blank" rel="noopener noreferrer">
-        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/>
-        </svg>
+        {% include lec-icon.html name="rss" size=15 %}
         <span>RSS 订阅</span>
       </a>
     </div>

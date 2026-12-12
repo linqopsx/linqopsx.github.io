@@ -69,34 +69,37 @@
     </div>
 
     <div class="morning-topbar-actions">
-      <button type="button" id="search-trigger" aria-haspopup="dialog" class="btn btn-link" aria-label="搜索文章">
-        {% include lec-icon.html name="search" %}
-      </button>
-
-      <search id="search" class="align-items-center ms-3 ms-lg-0">
-        {% include lec-icon.html name="search" %}
-        <input
-          class="form-control"
-          id="search-input"
-          type="search" readonly role="button" aria-haspopup="dialog"
-          aria-label="搜索文章"
-          autocomplete="off"
-          placeholder="{{ site.data.locales[include.lang].search.hint | capitalize }}..."
-        >
-      </search>
-      <button type="button" class="btn btn-link text-decoration-none" id="search-cancel">
-        {{- site.data.locales[include.lang].search.cancel -}}
-      </button>
-      {% unless site.theme_mode == 'light' or site.theme_mode == 'dark' %}
-        <button type="button" class="morning-theme-toggle" aria-label="切换深色主题" aria-pressed="false" hidden>
-          {% include lec-icon.html name="sun" size=17 class="icon-sun" %}
-          {% include lec-icon.html name="moon" size=17 class="icon-moon" %}
+      <div class="morning-search-group">
+        <button type="button" id="search-trigger" aria-haspopup="dialog" class="btn btn-link" aria-label="搜索文章">
+          {% include lec-icon.html name="search" %}
         </button>
-      {% endunless %}
-      <a class="morning-admin" href="{{ '/admin/' | relative_url }}" aria-label="写作后台" title="进入写作后台">
-        {% include lec-icon.html name="edit" size="15" %}
-        <span class="morning-admin-label">后台</span>
-      </a>
+
+        <search id="search" class="align-items-center ms-3 ms-lg-0">
+          {% include lec-icon.html name="search" %}
+          <input
+            class="form-control"
+            id="search-input"
+            type="search" readonly role="button" aria-haspopup="dialog"
+            aria-label="搜索文章"
+            autocomplete="off"
+            placeholder="{{ site.data.locales[include.lang].search.hint | capitalize }}..."
+          >
+        </search>
+        <button type="button" class="btn btn-link text-decoration-none" id="search-cancel">
+          {{- site.data.locales[include.lang].search.cancel -}}
+        </button>
+      </div>
+      <div class="morning-utility-group">
+        {% unless site.theme_mode == 'light' or site.theme_mode == 'dark' %}
+          <button type="button" class="morning-theme-toggle" aria-label="切换深色主题" aria-pressed="false" hidden>
+            {% include lec-icon.html name="sun" size=17 class="icon-sun" %}
+            {% include lec-icon.html name="moon" size=17 class="icon-moon" %}
+          </button>
+        {% endunless %}
+        <a class="morning-admin" href="{{ '/admin/' | relative_url }}" aria-label="写作后台" title="进入写作后台">
+          {% include lec-icon.html name="edit" size=17 %}
+        </a>
+      </div>
     </div>
   </div>
 </header>

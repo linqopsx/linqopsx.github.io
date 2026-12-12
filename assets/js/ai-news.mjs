@@ -148,7 +148,7 @@ if (root) {
     return { tag: '', qFallback: model.aliases[0] || model.label, count: null };
   }
 
-  const modelButtons = MODEL_TABS.map(model => {
+  const modelButtons = MODEL_TABS.map((model, index) => {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.role = 'tab';
@@ -166,8 +166,23 @@ if (root) {
       state.tag = '';
       state.page = 1;
       renderModelTabs();
-      renderHotTags();
+      syncFilter(els.hotTags, '');
       loadArticles();
+    });
+    btn.addEventListener('keydown', event => {
+      const count = modelButtons.length;
+      let next;
+      switch (event.key) {
+        case 'ArrowLeft': next = (index + count - 1) % count; break;
+        case 'ArrowRight': next = (index + 1) % count; break;
+        case 'Home': next = 0; break;
+        case 'End': next = count - 1; break;
+        default: return;
+      }
+      event.preventDefault();
+      const target = modelButtons[next].btn;
+      target.click();
+      target.focus();
     });
     els.modelTabs.append(btn);
     return { model, btn, badge };
@@ -178,6 +193,7 @@ if (root) {
       const active = state.modelId === model.id;
       btn.classList.toggle('is-active', active);
       btn.setAttribute('aria-selected', String(active));
+      btn.tabIndex = active ? 0 : -1;
       const { count } = matchModelTag(model);
       badge.hidden = !(count > 0);
       badge.textContent = badge.hidden ? '' : String(count);
@@ -195,18 +211,20 @@ if (root) {
     for (const item of top) {
       const btn = document.createElement('button');
       btn.type = 'button';
-      btn.className = `ainews-tag-chip${state.tag.toLowerCase() === item.name.toLowerCase() ? ' is-active' : ''}`;
+      btn.className = 'ainews-tag-chip';
+      btn.dataset.val = item.name.toLowerCase();
       btn.textContent = `#${item.name} · ${item.count}`;
       btn.addEventListener('click', () => {
-        state.tag = state.tag.toLowerCase() === item.name.toLowerCase() ? '' : item.name;
+        state.tag = state.tag.toLowerCase() === btn.dataset.val ? '' : item.name;
         if (state.tag) state.modelId = 'all';
         state.page = 1;
         renderModelTabs();
-        renderHotTags();
+        syncFilter(els.hotTags, state.tag.toLowerCase());
         loadArticles();
       });
       els.hotTags.append(btn);
     }
+    syncFilter(els.hotTags, state.tag.toLowerCase());
   }
 
   function showSkeletons() {
@@ -239,7 +257,7 @@ if (root) {
     syncFilter(els.prioritySeg, '');
     segSliders.forEach(s => s?.sync());
     renderModelTabs();
-    renderHotTags();
+    syncFilter(els.hotTags, '');
     loadArticles();
     window.showLecToast?.('已清空筛选条件');
   }
@@ -312,7 +330,7 @@ if (root) {
             state.modelId = 'all';
             state.page = 1;
             renderModelTabs();
-            renderHotTags();
+            syncFilter(els.hotTags, state.tag.toLowerCase());
             loadArticles();
             const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             root.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });

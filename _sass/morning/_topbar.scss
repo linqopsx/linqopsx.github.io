@@ -72,11 +72,6 @@
   text-decoration: none;
 }
 
-.morning-brand:hover {
-  color: var(--ios-ink);
-  text-decoration: none;
-}
-
 .morning-brand-dot {
   color: var(--ios-blue);
 }
@@ -101,25 +96,28 @@
   transition: color 0.16s ease, background-color 0.16s ease;
 }
 
-.morning-navigation nav a:hover {
-  color: var(--ios-ink);
-  background-color: var(--ios-glass-active);
-}
-
 .morning-navigation nav a[aria-current="page"] {
   color: var(--ios-ink);
   background-color: var(--ios-glass-active);
   font-weight: 600;
 }
 
-/* Glass Capsule 2: Search + Theme Toggle + Admin */
+/* Independent search and icon-only utility capsules */
 .morning-topbar-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.morning-search-group,
+.morning-utility-group {
   pointer-events: auto;
   display: inline-flex;
   align-items: center;
   gap: 6px;
   height: 50px;
-  padding: 5px 7px 5px 10px;
+  padding: 5px 6px;
   border-radius: 999px;
   border: 1px solid var(--ios-glass-border);
   background: var(--lec-glass-regular);
@@ -147,7 +145,8 @@
   color: var(--ios-muted);
 }
 
-.morning-theme-toggle {
+.morning-theme-toggle,
+.morning-admin {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -159,12 +158,9 @@
   border-radius: 999px;
   background: transparent;
   color: var(--ios-ink);
+  text-decoration: none;
   cursor: pointer;
   transition: background-color 0.16s ease, transform 0.16s ease;
-}
-
-.morning-theme-toggle:hover {
-  background: var(--ios-glass-active);
 }
 
 .morning-theme-toggle .icon-sun { display: none; }
@@ -172,37 +168,33 @@
 [data-bs-theme="dark"] .morning-theme-toggle .icon-sun { display: block; }
 [data-bs-theme="dark"] .morning-theme-toggle .icon-moon { display: none; }
 
-.morning-admin {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  flex-shrink: 0;
-  height: 36px;
-  padding: 0 12px;
-  border-radius: 999px;
-  color: var(--ios-muted);
-  background: transparent;
-  font-size: 0.83rem;
-  font-weight: 500;
-  white-space: nowrap;
-  text-decoration: none;
-  transition: color 0.16s ease, background-color 0.16s ease;
-}
+@media (hover: hover) and (pointer: fine) {
+  .morning-brand:hover {
+    color: var(--ios-ink);
+    text-decoration: none;
+  }
 
-.morning-admin:hover {
-  color: var(--ios-blue);
-  background: var(--ios-blue-soft);
-  text-decoration: none;
+  .morning-navigation nav a:hover,
+  .morning-theme-toggle:hover {
+    color: var(--ios-ink);
+    background-color: var(--ios-glass-active);
+  }
+
+  .morning-admin:hover {
+    color: var(--ios-blue);
+    background: var(--ios-blue-soft);
+    text-decoration: none;
+  }
 }
 
 /* Mobile Search Open State */
 .morning-site #topbar:has(#search-cancel.d-block) .morning-navigation,
-.morning-site #topbar:has(#search-cancel.d-block) .morning-admin,
-.morning-site #topbar:has(#search-cancel.d-block) .morning-theme-toggle {
+.morning-site #topbar:has(#search-cancel.d-block) .morning-utility-group {
   display: none;
 }
 
-.morning-site #topbar:has(#search-cancel.d-block) .morning-topbar-actions {
+.morning-site #topbar:has(#search-cancel.d-block) .morning-topbar-actions,
+.morning-site #topbar:has(#search-cancel.d-block) .morning-search-group {
   flex: 1;
   width: 100%;
 }
@@ -213,15 +205,22 @@
 }
 
 .morning-home .morning-navigation,
-.morning-home .morning-topbar-actions {
-  background: var(--lec-glass-clear);
-  backdrop-filter: var(--lec-glass-clear-filter);
-  -webkit-backdrop-filter: var(--lec-glass-clear-filter);
+.morning-home .morning-search-group,
+.morning-home .morning-utility-group {
+  @media (prefers-reduced-motion: no-preference) {
+    transition: background-color 0.22s ease;
+  }
+
+  html:not([data-scroll-top="false"]) & {
+    background-color: var(--lec-glass-clear);
+    backdrop-filter: var(--lec-glass-clear-filter);
+    -webkit-backdrop-filter: var(--lec-glass-clear-filter);
+  }
 }
 
 .morning-site #sidebar,
 .morning-site #search-result-wrapper,
-.morning-site #topbar:has(#search-cancel.d-block) .morning-topbar-actions {
+.morning-site #topbar:has(#search-cancel.d-block) .morning-search-group {
   background: var(--lec-glass-tinted);
   backdrop-filter: var(--lec-glass-tinted-filter);
   -webkit-backdrop-filter: var(--lec-glass-tinted-filter);
@@ -275,7 +274,7 @@
       padding: 6px 4px;
       border-radius: 999px;
       color: var(--ios-muted);
-      font-size: 0.68rem;
+      font-size: max(11px, 0.6875rem);
       font-weight: 500;
       line-height: 1.1;
       text-decoration: none;
@@ -322,7 +321,7 @@
   }
 }
 
-.morning-navigation, .morning-utility-group {
+.morning-navigation, .morning-search-group, .morning-utility-group {
   position: relative;
   @include local-glint;
 }

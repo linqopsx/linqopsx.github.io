@@ -39,10 +39,12 @@
   transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
 
-.ainews-rss-btn:hover {
-  border-color: var(--ios-blue, #007aff);
-  background: var(--ios-blue-soft, rgba(0, 122, 255, 0.11));
-  color: var(--ios-blue, #007aff) !important;
+@media (hover: hover) and (pointer: fine) {
+  .ainews-rss-btn:hover {
+    border-color: var(--ios-blue, #007aff);
+    background: var(--ios-blue-soft, rgba(0, 122, 255, 0.11));
+    color: var(--ios-blue, #007aff) !important;
+  }
 }
 
 /* Today's Digest Card */
@@ -131,7 +133,7 @@
   height: 36px;
   padding: 0 14px;
   border: 0;
-  border-radius: 999px;
+  border-radius: 12px;
   background: transparent;
   color: var(--ios-muted, rgba(60, 60, 67, 0.72));
   font: inherit;
@@ -141,9 +143,11 @@
   transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
 }
 
-.ainews-model-tab:hover {
-  color: var(--ios-ink, #1c1c1e);
-  background: var(--ios-row-hover, rgba(120, 120, 128, 0.08));
+@media (hover: hover) and (pointer: fine) {
+  .ainews-model-tab:hover {
+    color: var(--ios-ink, #1c1c1e);
+    background: var(--ios-row-hover, rgba(120, 120, 128, 0.08));
+  }
 }
 
 .ainews-model-tab.is-active {
@@ -188,19 +192,25 @@
 }
 
 .ainews-seg {
+  --seg-radius: 18px;
+  --seg-inset: 3px;
   display: inline-flex;
   gap: 3px;
-  padding: 3px;
-  border-radius: 999px;
+  padding: var(--seg-inset);
+  border-radius: var(--seg-radius);
   background: var(--ios-surface-2, #f2f2f7);
   border: 1px solid var(--ios-sep, rgba(60, 60, 67, 0.12));
+}
+
+.ainews-seg button,
+.ainews-seg .lec-slider-thumb {
+  border-radius: max(4px, var(--seg-radius) - var(--seg-inset));
 }
 
 .ainews-seg button {
   border: 0;
   height: 30px;
   padding: 0 12px;
-  border-radius: 999px;
   background: transparent;
   color: var(--ios-muted, rgba(60, 60, 67, 0.72));
   font: inherit;
@@ -262,9 +272,11 @@
   transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
 
-.ainews-tag-chip:hover {
-  color: var(--ios-blue, #007aff);
-  background: var(--ios-blue-soft, rgba(0, 122, 255, 0.11));
+@media (hover: hover) and (pointer: fine) {
+  .ainews-tag-chip:hover {
+    color: var(--ios-blue, #007aff);
+    background: var(--ios-blue-soft, rgba(0, 122, 255, 0.11));
+  }
 }
 
 .ainews-tag-chip.is-active {
@@ -306,12 +318,6 @@
   border: 1px solid var(--ios-sep, rgba(60, 60, 67, 0.14));
   background: var(--ios-surface, #ffffff);
   transition: border-color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
-}
-
-.ainews-card:hover {
-  border-color: var(--ios-blue, #007aff);
-  transform: translateY(-1px);
-  box-shadow: 0 8px 24px -14px rgba(0, 122, 255, 0.22);
 }
 
 .ainews-card-meta {
@@ -385,8 +391,10 @@
   text-decoration: none !important;
 }
 
-.ainews-card-title a:hover {
-  color: var(--ios-blue, #007aff) !important;
+@media (hover: hover) and (pointer: fine) {
+  .ainews-card-title a:hover {
+    color: var(--ios-blue, #007aff) !important;
+  }
 }
 
 .ainews-summary {
@@ -572,6 +580,13 @@
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--ios-blue, #007aff) 18%, transparent);
 }
 
+@media (prefers-contrast: more) {
+  .ainews-search:focus {
+    outline: 2.5px solid var(--ios-blue);
+    outline-offset: 2px;
+  }
+}
+
 .ainews-card {
   border-color: var(--ios-sep);
   box-shadow: var(--ios-card-shadow);
@@ -581,15 +596,22 @@
     box-shadow 0.22s var(--lec-ease-out, ease);
 }
 
-.ainews-card:hover {
-  border-color: var(--lec-border-strong, var(--ios-blue));
-  transform: translateY(-2px);
-  box-shadow: var(--lec-card-shadow-hover, 0 14px 32px rgba(0, 0, 0, 0.09));
+@media (hover: hover) and (pointer: fine) {
+  .ainews-card:hover {
+    border-color: var(--lec-border-strong, var(--ios-blue));
+    box-shadow: var(--lec-card-shadow-hover, 0 14px 32px rgba(0, 0, 0, 0.09));
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .ainews-card:hover { transform: translateY(-2px); }
 }
 
 .ainews-model-count,
 .ainews-card-meta time,
 .ainews-digest-head time,
+.ainews-tag-chip,
+.ainews-meta-bar [data-result-summary],
 .ainews-page-info {
   font-variant-numeric: tabular-nums;
 }
@@ -614,7 +636,6 @@
     animation: none;
   }
 
-  .ainews-card:hover,
   .ainews-model-tab:active,
   .ainews-seg button:active,
   .ainews-tag-chip:active,
@@ -637,8 +658,8 @@
 
 @media (pointer: coarse), (max-width: 849px) {
   .ainews-seg {
+    --seg-radius: 25px;
     flex-wrap: wrap;
-    border-radius: 25px;
   }
 
   .ainews-model-tab,

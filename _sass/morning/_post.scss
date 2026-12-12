@@ -131,9 +131,11 @@
   transition: color 0.15s ease, background-color 0.15s ease;
 }
 
-.morning-site #panel-wrapper .post-tag:hover {
-  background: var(--ios-blue-soft);
-  color: var(--ios-blue);
+@media (hover: hover) and (pointer: fine) {
+  .morning-site #panel-wrapper .post-tag:hover {
+    background: var(--ios-blue-soft);
+    color: var(--ios-blue);
+  }
 }
 
 /* TOC Wrapping & Apple Blue Active State */
@@ -291,7 +293,13 @@ html:has(.lec-toc-drawer[open]) { overflow: hidden; }
   }
   > div { display: flex; align-items: center; justify-content: space-between; }
   button { width: 44px; height: 44px; background: transparent; border: none; color: inherit; font-size: 24px; }
-  nav { overflow-y: auto; overscroll-behavior: contain; padding: 6px; }
+  nav {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 6px;
+    border-radius: 18px;
+    background: var(--ios-surface);
+  }
   ul, ol { list-style: none; margin: 0; padding: 0; }
   li > ul, li > ol { padding-left: 16px; }
   a {
@@ -318,9 +326,16 @@ html:has(.lec-toc-drawer[open]) { overflow: hidden; }
     > button {
       border-radius: 12px;
       color: var(--ios-muted);
-      &:hover, &:focus-visible { background: var(--ios-surface-2); color: var(--ios-blue); }
-      &:not([timeout]):hover i { color: inherit; }
-      &:focus-visible { outline: 2px solid var(--ios-blue); outline-offset: -2px; }
+      @media (hover: hover) and (pointer: fine) {
+        &:hover { background: var(--ios-surface-2); color: var(--ios-blue); }
+        &:not([timeout]):hover i { color: inherit; }
+      }
+      &:focus-visible {
+        background: var(--ios-surface-2);
+        color: var(--ios-blue);
+        outline: 2px solid var(--ios-blue);
+        outline-offset: -2px;
+      }
     }
     @media (pointer: coarse), (max-width: 849px) {
       &, > button { min-height: 44px; }
@@ -424,23 +439,9 @@ html:has(.lec-toc-drawer[open]) { overflow: hidden; }
     font-size: 1rem;
   }
 
-  .morning-topbar-actions {
-    padding-inline: 6px;
-    gap: 2px;
-  }
-
   .morning-site #topbar #search-trigger {
     padding: 0;
     color: var(--ios-ink);
-  }
-
-  .morning-admin {
-    padding: 0 8px;
-    font-size: 0.78rem;
-  }
-
-  .morning-admin-label {
-    display: none;
   }
 
   .morning-site #topbar:has(#search-cancel.d-block) #search-trigger {
@@ -492,11 +493,14 @@ html:has(.lec-toc-drawer[open]) { overflow: hidden; }
 }
 
 @media (pointer: coarse), (max-width: 849px) {
-  .morning-topbar-actions {
+  .morning-search-group,
+  .morning-utility-group {
     height: auto;
-    padding-block: 2px;
+    padding: 2px;
+    gap: 2px;
   }
 
+  .morning-site #search,
   .morning-site #topbar #search-trigger,
   .morning-theme-toggle,
   .morning-admin {
@@ -575,13 +579,6 @@ html:has(.lec-toc-drawer[open]) { overflow: hidden; }
     transition: transform 0.16s ease, border-color 0.16s ease;
   }
 
-  .morning-post .post-navigation .btn:not(.disabled):hover {
-    transform: translateY(-2px);
-    border-color: var(--ios-blue) !important;
-    background: var(--ios-surface) !important;
-    color: var(--ios-blue) !important;
-  }
-
   .morning-post #related-posts .card {
     border-radius: 20px !important;
     border: 1px solid var(--ios-sep) !important;
@@ -590,8 +587,15 @@ html:has(.lec-toc-drawer[open]) { overflow: hidden; }
     transition: transform 0.16s ease, border-color 0.16s ease;
   }
 
-  .morning-post #related-posts .card:hover {
-    transform: translateY(-2px);
-    border-color: var(--ios-blue) !important;
+  @media (hover: hover) and (pointer: fine) {
+    .morning-post .post-navigation .btn:not(.disabled):hover,
+    .morning-post #related-posts .card:hover {
+      transform: translateY(-2px);
+      border-color: var(--ios-blue) !important;
+    }
+    .morning-post .post-navigation .btn:not(.disabled):hover {
+      background: var(--ios-surface) !important;
+      color: var(--ios-blue) !important;
+    }
   }
 }

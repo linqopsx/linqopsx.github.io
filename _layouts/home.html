@@ -38,9 +38,7 @@ layout: default
         <span class="poetize-cursor" aria-hidden="true"></span>
       </p>
       <a class="poetize-scroll-down" href="#home-content" aria-label="向下浏览内容">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="m6 9 6 6 6-6"/>
-        </svg>
+        {% include lec-icon.html name="chevron-down" size=20 %}
       </a>
     </div>
 
@@ -108,21 +106,21 @@ layout: default
       <div class="ios-quick-links">
         <a class="ios-quick-item" href="{{ '/ai-news/' | relative_url }}">
           <span class="ios-icon-badge ios-badge-blue" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            {% include lec-icon.html name="zap" size=15 %}
           </span>
           <span>AI 前沿资讯</span>
           <span class="ios-chevron" aria-hidden="true">›</span>
         </a>
         <a class="ios-quick-item" href="{{ '/archives/' | relative_url }}">
           <span class="ios-icon-badge ios-badge-blue" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+            {% include lec-icon.html name="book-open" size=15 %}
           </span>
           <span>全部归档</span>
           <span class="ios-chevron" aria-hidden="true">›</span>
         </a>
         <a class="ios-quick-item" href="{{ '/about/' | relative_url }}">
           <span class="ios-icon-badge ios-badge-green" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>
+            {% include lec-icon.html name="user" size=15 %}
           </span>
           <span>关于我</span>
           <span class="ios-chevron" aria-hidden="true">›</span>

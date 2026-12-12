@@ -37,10 +37,12 @@
   transition: border-color 0.18s var(--lec-ease-out), transform 0.22s var(--lec-ease-spring), box-shadow 0.22s var(--lec-ease-out);
 }
 
-.morning-site .ios-featured-card:hover {
-  border-color: var(--lec-border-strong);
-  transform: translateY(-2px);
-  box-shadow: var(--lec-card-shadow-hover);
+@media (hover: hover) and (pointer: fine) {
+  .morning-site .ios-featured-card:hover {
+    border-color: var(--lec-border-strong);
+    box-shadow: var(--lec-card-shadow-hover);
+    @media (prefers-reduced-motion: no-preference) { transform: translateY(-2px); }
+  }
 }
 
 .morning-site .ios-featured-card:active {
@@ -99,10 +101,12 @@
   box-shadow: inset 0 0.5px 0 var(--lec-surface-highlight);
 }
 
-.poetize-social-pill:hover,
-.poetize-tag-link:hover,
-.morning-site #panel-wrapper .post-tag:hover {
-  border-color: color-mix(in srgb, var(--ios-blue) 32%, var(--ios-sep));
+@media (hover: hover) and (pointer: fine) {
+  .poetize-social-pill:hover,
+  .poetize-tag-link:hover,
+  .morning-site #panel-wrapper .post-tag:hover {
+    border-color: color-mix(in srgb, var(--ios-blue) 32%, var(--ios-sep));
+  }
 }
 
 /* Tabular Numerals Across All Stats, Dates & Counters */
@@ -128,7 +132,6 @@
     transition: opacity 0.14s ease, color 0.14s ease, background-color 0.14s ease;
   }
 
-  .morning-site .ios-featured-card:hover,
   .morning-site .ios-featured-card:active,
   .morning-navigation nav a:active,
   .morning-theme-toggle:active,
@@ -200,9 +203,11 @@
   transition: filter 0.2s var(--lec-ease-out);
 }
 
-[data-bs-theme="dark"] .morning-post main .content img:hover,
-[data-bs-theme="dark"] .morning-page main .content img:hover {
-  filter: none;
+@media (hover: hover) and (pointer: fine) {
+  [data-bs-theme="dark"] .morning-post main .content img:hover,
+  [data-bs-theme="dark"] .morning-page main .content img:hover {
+    filter: none;
+  }
 }
 
 /* 4. Increased Contrast Accessibility Matrix */
@@ -370,8 +375,7 @@
   z-index: 1;
 }
 
-.morning-navigation nav.lec-slider-host a:hover,
-.morning-navigation nav.lec-slider-host a[aria-current="page"],
+.morning-navigation nav.lec-slider-host a,
 .ainews-seg.lec-slider-host button.is-active {
   background: transparent !important;
   border-color: transparent !important;
@@ -447,10 +451,12 @@
     transform 0.22s var(--lec-ease-spring);
 }
 
-.lec-tech-pill:hover {
-  border-color: var(--lec-border-strong);
-  background: var(--lec-surface-elevated);
-  transform: translateY(-1px);
+@media (hover: hover) and (pointer: fine) {
+  .lec-tech-pill:hover {
+    border-color: var(--lec-border-strong);
+    background: var(--lec-surface-elevated);
+    @media (prefers-reduced-motion: no-preference) { transform: translateY(-1px); }
+  }
 }
 
 .lec-tech-pill img {
@@ -480,9 +486,6 @@
     transition: none;
   }
 
-  .lec-tech-pill:hover {
-    transform: none;
-  }
 }
 
 /* ==========================================================================
@@ -615,6 +618,7 @@
   box-shadow: inset 0 1px 0 var(--lec-surface-highlight), 0 16px 40px rgba(0, 0, 0, .18);
   color: var(--ios-ink);
   opacity: 0;
+  visibility: hidden;
   pointer-events: none;
   transform: translate3d(-50%, 14px, 0) scale(.97);
   transition: opacity .2s var(--lec-ease-out), transform .24s var(--lec-ease-spring);
@@ -622,6 +626,7 @@
 
 .lec-dl-toast.is-open {
   opacity: 1;
+  visibility: visible;
   pointer-events: auto;
   transform: translate3d(-50%, 0, 0) scale(1);
 }
@@ -648,21 +653,13 @@
 }
 
 .lec-dl-toast[data-state="success"] .lec-dl-icon {
-  background: color-mix(in srgb, #34c759 14%, transparent);
-  color: #248a3d;
-}
-
-[data-bs-theme="dark"] .lec-dl-toast[data-state="success"] .lec-dl-icon {
-  color: #30d158;
+  background: var(--lec-success-soft);
+  color: var(--lec-success);
 }
 
 .lec-dl-toast[data-state="error"] .lec-dl-icon {
-  background: color-mix(in srgb, #ff3b30 14%, transparent);
-  color: #d70015;
-}
-
-[data-bs-theme="dark"] .lec-dl-toast[data-state="error"] .lec-dl-icon {
-  color: #ff453a;
+  background: var(--lec-danger-soft);
+  color: var(--lec-danger);
 }
 
 .lec-dl-body {
@@ -714,11 +711,6 @@
   text-decoration: none;
 }
 
-.lec-dl-retry:hover {
-  background: var(--ios-blue);
-  color: #ffffff;
-}
-
 .lec-dl-close {
   width: 30px;
   height: 30px;
@@ -727,9 +719,16 @@
   font-size: 1.05rem;
 }
 
-.lec-dl-close:hover {
-  background: var(--ios-surface-2);
-  color: var(--ios-ink);
+@media (hover: hover) and (pointer: fine) {
+  .lec-dl-retry:hover {
+    background: var(--ios-blue);
+    color: #ffffff;
+  }
+
+  .lec-dl-close:hover {
+    background: var(--ios-surface-2);
+    color: var(--ios-ink);
+  }
 }
 
 @media (max-width: 849px) {

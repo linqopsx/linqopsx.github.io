@@ -54,8 +54,8 @@
   transition: transform 0.2s ease;
 }
 
-.ios-avatar-link:hover {
-  transform: scale(1.05);
+@media (hover: hover) and (pointer: fine) {
+  .ios-avatar-link:hover { transform: scale(1.05); }
 }
 
 .ios-avatar-link img {
@@ -133,22 +133,24 @@
   color: #ffffff !important;
 }
 
-.ios-pill-primary:hover {
-  background: var(--ios-blue-hover);
-  color: #ffffff !important;
-  text-decoration: none;
-}
-
 .ios-widget .subscriber-count {
   background: var(--ios-surface-2);
   color: var(--ios-ink);
   font-weight: 500;
 }
 
-.ios-widget .subscriber-count:hover {
-  background: var(--ios-blue-soft);
-  color: var(--ios-blue);
-  text-decoration: none;
+@media (hover: hover) and (pointer: fine) {
+  .ios-pill-primary:hover {
+    background: var(--ios-blue-hover);
+    color: #ffffff !important;
+    text-decoration: none;
+  }
+
+  .ios-widget .subscriber-count:hover {
+    background: var(--ios-blue-soft);
+    color: var(--ios-blue);
+    text-decoration: none;
+  }
 }
 
 /* Summary Widget (Stats + Quick Grouped Links) */
@@ -197,10 +199,12 @@
   transition: background-color 0.15s ease;
 }
 
-.ios-quick-item:hover {
-  background: var(--ios-surface-2);
-  color: var(--ios-ink);
-  text-decoration: none;
+@media (hover: hover) and (pointer: fine) {
+  .ios-quick-item:hover {
+    background: var(--ios-surface-2);
+    color: var(--ios-ink);
+    text-decoration: none;
+  }
 }
 
 .ios-icon-badge {
@@ -262,9 +266,11 @@
   text-decoration: none;
 }
 
-.ios-section-header a:hover {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+@media (hover: hover) and (pointer: fine) {
+  .ios-section-header a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
 }
 
 .ios-grouped-list {
@@ -296,10 +302,6 @@
   right: 24px;
   height: 1px;
   background: var(--ios-sep);
-}
-
-.ios-row:hover {
-  background: var(--ios-row-hover);
 }
 
 .ios-row-main {
@@ -360,10 +362,6 @@
   inset: 0;
 }
 
-.ios-row:hover .ios-row-link {
-  color: var(--ios-blue);
-}
-
 .ios-row-excerpt {
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -409,10 +407,6 @@
   transition: transform 0.3s ease;
 }
 
-.ios-row:hover .ios-row-thumb img {
-  transform: scale(1.04);
-}
-
 .ios-row-chevron {
   color: var(--ios-faint);
   font-size: 1.45rem;
@@ -421,9 +415,13 @@
   transition: transform 0.15s ease, color 0.15s ease;
 }
 
-.ios-row:hover .ios-row-chevron {
-  color: var(--ios-blue);
-  transform: translateX(3px);
+@media (hover: hover) and (pointer: fine) {
+  .ios-row:hover {
+    background: var(--ios-row-hover);
+    .ios-row-link { color: var(--ios-blue); }
+    .ios-row-thumb img { transform: scale(1.04); }
+    .ios-row-chevron { color: var(--ios-blue); transform: translateX(3px); }
+  }
 }
 
 /* Floating Capsule Pagination */
@@ -457,9 +455,11 @@
   box-shadow: none;
 }
 
-.morning-site .pagination .page-link:hover {
-  background: var(--ios-glass-active);
-  color: var(--ios-blue);
+@media (hover: hover) and (pointer: fine) {
+  .morning-site .pagination .page-link:hover {
+    background: var(--ios-glass-active);
+    color: var(--ios-blue);
+  }
 }
 
 .morning-site .pagination .page-item.active .page-link {
@@ -512,9 +512,11 @@
     grid-template-columns: minmax(0, 1.25fr) minmax(220px, 0.85fr);
   }
 
-  .ios-featured-card:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 12px 32px -14px rgba(0, 122, 255, 0.22), var(--ios-card-shadow);
+  /* Both 26px − 26px and mobile 22px − 20px reach the 4px floor. */
+  .ios-featured-thumb,
+  .ios-featured-badge,
+  .ios-featured-footer .ios-tag-pill {
+    border-radius: 4px;
   }
 
   .ios-featured-badge {
@@ -522,7 +524,6 @@
     align-items: center;
     gap: 5px;
     padding: 3px 10px;
-    border-radius: 999px;
     background: var(--ios-blue-soft);
     color: var(--ios-blue);
     font-size: 0.74rem;
@@ -537,8 +538,8 @@
     letter-spacing: -0.025em;
   }
 
-  .ios-featured-card:hover .ios-row-link {
-    color: var(--ios-blue);
+  @media (hover: hover) and (pointer: fine) {
+    .ios-featured-card:hover .ios-row-link { color: var(--ios-blue); }
   }
 
   .ios-featured-excerpt {
@@ -572,7 +573,6 @@
   }
 
   .ios-featured-thumb {
-    border-radius: 16px;
     overflow: hidden;
     aspect-ratio: 16 / 10;
     background: var(--ios-surface-2);
@@ -737,9 +737,11 @@
     transition: background-color 0.16s ease, color 0.16s ease;
   }
 
-  .poetize-scroll-down:hover {
-    background: rgba(255, 255, 255, 0.24);
-    color: #ffffff;
+  @media (hover: hover) and (pointer: fine) {
+    .poetize-scroll-down:hover {
+      background: rgba(255, 255, 255, 0.24);
+      color: #ffffff;
+    }
   }
 
   /* Flowing Multi-Layer SVG Waves */
@@ -850,8 +852,8 @@
     transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
   }
 
-  .poetize-avatar:hover img {
-    transform: rotate(360deg);
+  @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    .poetize-avatar:hover img { transform: rotate(360deg); }
   }
 
   .poetize-author-name {
@@ -889,8 +891,8 @@
     transition: background-color 0.15s ease;
   }
 
-  .poetize-stats a:hover {
-    background: var(--ios-row-hover);
+  @media (hover: hover) and (pointer: fine) {
+    .poetize-stats a:hover { background: var(--ios-row-hover); }
   }
 
   .poetize-stats strong {
@@ -934,19 +936,9 @@
     color: #ffffff !important;
   }
 
-  .poetize-profile-actions .subscriber-count:hover {
-    background: var(--ios-blue-hover);
-    color: #ffffff !important;
-  }
-
   .poetize-social-pill {
     background: var(--ios-surface-2);
     color: var(--ios-ink);
-  }
-
-  .poetize-social-pill:hover {
-    background: var(--ios-blue-soft);
-    color: var(--ios-blue);
   }
 
   .poetize-side-card {
@@ -1001,9 +993,17 @@
     font-size: 0.7rem;
   }
 
-  .poetize-tag-link:hover {
-    background: var(--ios-blue-soft);
-    color: var(--ios-blue);
+  @media (hover: hover) and (pointer: fine) {
+    .poetize-profile-actions .subscriber-count:hover {
+      background: var(--ios-blue-hover);
+      color: #ffffff !important;
+    }
+
+    .poetize-social-pill:hover,
+    .poetize-tag-link:hover {
+      background: var(--ios-blue-soft);
+      color: var(--ios-blue);
+    }
   }
 
   .poetize-feed {
@@ -1063,8 +1063,8 @@
     text-decoration: none;
   }
 
-  .poetize-footer-inner a:hover {
-    color: var(--ios-blue);
+  @media (hover: hover) and (pointer: fine) {
+    .poetize-footer-inner a:hover { color: var(--ios-blue); }
   }
 
   .poetize-footer-sep {

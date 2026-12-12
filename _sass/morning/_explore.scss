@@ -30,7 +30,9 @@
       border-radius: 999px;
       transition: color .16s ease, background-color .16s ease, border-color .16s ease, box-shadow .16s ease, transform .2s var(--lec-ease-spring);
     }
-    a:hover, button:hover { color: var(--ios-blue); }
+    @media (hover: hover) and (pointer: fine) {
+      a:hover, button:hover { color: var(--ios-blue); }
+    }
     button, select { padding-inline: 15px; cursor: pointer; }
     h1, h2 { margin: 0; color: inherit; font-weight: 700; }
     h1 { font-size: clamp(1.55rem, 3vw, 2rem); letter-spacing: -.03em; }
@@ -88,8 +90,10 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       a { color: var(--ios-muted); font-weight: 500; }
-      .is-active, a:hover { color: var(--ios-ink); font-weight: 600; }
-      .is-active { color: var(--ios-blue); }
+      @media (hover: hover) and (pointer: fine) {
+        a:hover { color: var(--ios-ink); font-weight: 600; }
+      }
+      .is-active { color: var(--ios-blue); font-weight: 600; }
       .lec-slider-thumb {
         background: var(--ios-surface);
         box-shadow: var(--lec-thumb-shadow);
@@ -133,9 +137,11 @@
       font-size: .88rem;
       font-weight: 550;
       box-shadow: inset 0 1px 0 var(--lec-surface-highlight), 0 1px 2px rgba(0, 0, 0, .04);
-      &:hover {
-        border-color: var(--lec-border-strong);
-        background: var(--lec-surface-elevated, var(--ios-surface));
+      @media (hover: hover) and (pointer: fine) {
+        &:hover {
+          border-color: var(--lec-border-strong);
+          background: var(--lec-surface-elevated, var(--ios-surface));
+        }
       }
       &.is-filtered {
         color: var(--ios-blue);
@@ -184,10 +190,13 @@
         color: var(--ios-ink);
         background: transparent;
         border: 0;
-        &:hover, &:focus-visible {
+        @media (hover: hover) and (pointer: fine) {
+          &:hover { background: var(--blue-soft); color: var(--ios-blue); }
+        }
+        &:focus-visible {
           background: var(--blue-soft);
           color: var(--ios-blue);
-          outline: none;
+          outline-offset: -3px;
         }
         &[aria-selected="true"] {
           background: var(--blue-soft);
@@ -206,6 +215,13 @@
     }
     @media (pointer: coarse) {
       .explore-dropdown-menu button { min-height: 44px; }
+    }
+    @media (prefers-contrast: more) {
+      .explore-search:focus-within,
+      .explore-dropdown-trigger:focus-visible,
+      .explore-dropdown-menu button:focus-visible {
+        outline: 2.5px solid var(--ios-blue);
+      }
     }
     @media (prefers-reduced-transparency: reduce) {
       .explore-dropdown-menu {
@@ -261,10 +277,12 @@
       .explore-post-title, > span { flex: 1; min-width: 0; }
       small { display: flex; gap: 10px; align-items: center; white-space: nowrap; }
     }
-    .explore-post:hover {
-      background: color-mix(in srgb, var(--ios-blue) 4.5%, transparent);
-      .explore-post-title { color: var(--ios-blue); }
-      .explore-chevron { color: var(--ios-blue); transform: translateX(2px); }
+    @media (hover: hover) and (pointer: fine) {
+      .explore-post:hover {
+        background: color-mix(in srgb, var(--ios-blue) 4.5%, transparent);
+        .explore-post-title { color: var(--ios-blue); }
+        .explore-chevron { color: var(--ios-blue); transform: translateX(2px); }
+      }
     }
     .explore-chevron {
       color: var(--ios-muted);
@@ -315,7 +333,9 @@
     .explore-grid .explore-pills a {
       padding-inline: 14px;
       font-size: .85rem;
-      &:hover { background: var(--blue-soft); color: var(--ios-blue); }
+      @media (hover: hover) and (pointer: fine) {
+        &:hover { background: var(--blue-soft); color: var(--ios-blue); }
+      }
     }
     .explore-pills > [data-tag] {
       gap: 7px;
@@ -328,10 +348,12 @@
         padding: 2px 7px;
         font-size: .75rem;
       }
-      &:hover {
-        background: var(--blue-soft);
-        border-color: color-mix(in srgb, var(--ios-blue) 28%, transparent);
-        color: var(--ios-blue);
+      @media (hover: hover) and (pointer: fine) {
+        &:hover {
+          background: var(--blue-soft);
+          border-color: color-mix(in srgb, var(--ios-blue) 28%, transparent);
+          color: var(--ios-blue);
+        }
       }
     }
     .explore-badge { color: var(--ios-muted); }
@@ -346,7 +368,6 @@
         background: rgba(255, 255, 255, .22);
         color: #ffffff;
       }
-      &:hover { color: #ffffff; }
     }
 
     .explore-results {
@@ -367,7 +388,7 @@
     }
     .explore-empty { text-align: center; padding: 40px 0; }
 
-    @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
       .explore-grid .explore-card:hover {
         transform: translateY(-2px);
         border-color: var(--lec-border-strong);
@@ -375,6 +396,8 @@
       }
     }
     @media (prefers-reduced-motion: reduce) {
+      .explore-dropdown-menu { animation: none; }
+      .explore-dropdown-arrow { transition: none; }
       .lec-slider-thumb, .explore-chevron, .explore-grid .explore-card { transition: none !important; }
     }
     @media (max-width: 720px) {

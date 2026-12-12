@@ -10,6 +10,8 @@
 }
 
 #lec-command {
+  --command-radius: 26px;
+  --command-inset: 8px;
   width: min(620px, calc(100vw - 32px));
   max-width: none;
   max-height: min(680px, 82dvh);
@@ -22,7 +24,7 @@
   -webkit-backdrop-filter: saturate(135%) blur(14px);
   backdrop-filter: saturate(135%) blur(14px);
   border: 1px solid var(--lec-border-strong);
-  border-radius: 26px;
+  border-radius: var(--command-radius);
   box-shadow: inset 0 1px var(--lec-surface-highlight), 0 18px 48px rgba(0, 0, 0, .20);
 
   &[open] {
@@ -30,7 +32,7 @@
     flex-direction: column;
     animation: lec-cmd-in 150ms var(--lec-ease-out, ease-out) both;
   }
-  &::backdrop { background: rgba(10, 14, 24, .28); }
+  &::backdrop { background: var(--lec-scrim); }
   svg { flex: none; }
 
   .command-head, a {
@@ -57,15 +59,22 @@
 
   input { flex: 1; min-width: 0; font-size: 17px; outline: none; }
   button { width: 44px; border-radius: 50%; }
-  #command-list { position: relative; overflow-y: auto; overscroll-behavior: contain; padding: 8px; }
+  #command-list {
+    position: relative;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: var(--command-inset);
+    background: var(--ios-surface);
+  }
+  .command-highlight, a {
+    border-radius: max(4px, var(--command-radius) - var(--command-inset));
+  }
   .command-highlight {
     position: absolute;
     top: 0;
-    left: 8px;
-    right: 8px;
+    inset-inline: var(--command-inset);
     z-index: 0;
     pointer-events: none;
-    border-radius: 14px;
     background: var(--ios-glass-active);
     opacity: 0;
     will-change: transform;
@@ -80,7 +89,6 @@
     color: inherit;
     border: 0;
     text-decoration: none;
-    border-radius: 14px;
     overflow-wrap: anywhere;
     svg { color: var(--ios-blue); }
   }
@@ -99,11 +107,21 @@
   img { display: block; margin: 28px auto 0; }
   img + .command-label { text-align: center; padding-bottom: 32px; }
 
+  @media (prefers-contrast: more) {
+    input:focus,
+    [role="option"]:focus-visible,
+    [role="option"][aria-selected="true"] {
+      outline: 2.5px solid var(--ios-blue);
+      outline-offset: -3px;
+    }
+  }
+
   @media (max-width: 849px) {
+    --command-radius: 22px;
     width: 100%;
     margin: 0;
     padding-top: env(safe-area-inset-top);
-    border-radius: 0 0 22px 22px;
+    border-radius: 0 0 var(--command-radius) var(--command-radius);
     .command-hints span { display: none; }
   }
   @media (prefers-reduced-motion: reduce) {

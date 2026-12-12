@@ -250,6 +250,15 @@
     }
 
     function openCommand() {
+      if (dialog.open) return;
+      document.querySelector('#lec-toc-drawer[open]')?.close();
+      const menu = document.querySelector('.explore-dropdown-menu:not([hidden])');
+      if (menu) {
+        const trigger = menu.closest('.explore-dropdown')?.querySelector('.explore-dropdown-trigger');
+        trigger?.setAttribute('aria-expanded', 'false');
+        if (menu.contains(document.activeElement)) trigger?.focus({ preventScroll: true });
+        menu.hidden = true;
+      }
       previouslyFocused = document.activeElement;
       const topSearch = document.getElementById('search-input');
       if (topSearch) topSearch.value = '';
@@ -275,11 +284,12 @@
       if (e.target === dialog || e.target.closest('a')) dialog.close();
     });
     dialog.addEventListener('close', () => {
+      if (dialog.open) return;
       window.removeEventListener('wheel', blockOutsideWheel);
       const topSearch = document.getElementById('search-input');
       if (topSearch) topSearch.value = '';
-      if (!dialog.open && previouslyFocused && typeof previouslyFocused.focus === 'function') {
-        previouslyFocused.focus({ preventScroll: true });
+      if (!document.querySelector('#lec-toc-drawer[open]')) {
+        previouslyFocused?.focus?.({ preventScroll: true });
       }
     });
     const searchHoverHost = document.getElementById('search');
@@ -507,14 +517,16 @@
       nav = drawer.querySelector('nav');
       document.body.append(fab, drawer);
       fab.onclick = () => {
+        if (dialog?.open) dialog.close();
         mirror();
         drawer.showModal();
         fab.setAttribute('aria-expanded', 'true');
         nav.querySelector('[aria-current]')?.scrollIntoView({ block: 'center', behavior: 'instant' });
       };
       drawer.onclose = () => {
+        if (drawer.open) return;
         fab.setAttribute('aria-expanded', 'false');
-        if (!fab.hidden) fab.focus({ preventScroll: true });
+        if (!fab.hidden && !dialog?.open) fab.focus({ preventScroll: true });
       };
       drawer.onclick = event => {
         if (event.target.closest('button')) drawer.close();
@@ -592,7 +604,6 @@
     schedule();
   }
 
-  document.querySelector('.morning-topbar-actions')?.classList.add('morning-utility-group');
   document.getElementById('lec-command')?.classList.add('lec-cmd-dialog');
   const fine = matchMedia('(hover: hover) and (pointer: fine)');
   const reducedGlass = matchMedia('(prefers-reduced-transparency: reduce)');
@@ -602,7 +613,7 @@
     if (!fine.matches || reducedMotion.matches || reducedGlass.matches) return;
     lighting = new AbortController();
     const { signal } = lighting;
-    for (const shell of document.querySelectorAll('.morning-navigation, .morning-utility-group')) {
+    for (const shell of document.querySelectorAll('.morning-navigation, .morning-search-group, .morning-utility-group')) {
       let frame, x, y;
       function clear() {
         cancelAnimationFrame(frame);
@@ -792,10 +803,18 @@
   let dlHovering = false;
   let dlSeq = 0;
 
+  function hideDownloadToast() {
+    clearTimeout(dlTimer);
+    dlHovering = false;
+    dlToast.inert = true;
+    dlToast.classList.remove('is-open');
+  }
+
   function ensureDownloadToast() {
     if (dlToast) return dlToast;
     dlToast = document.createElement('div');
     dlToast.className = 'lec-dl-toast';
+    dlToast.inert = true;
     dlToast.setAttribute('role', 'status');
     dlToast.setAttribute('aria-live', 'polite');
     dlToast.innerHTML =
@@ -805,15 +824,12 @@
         '<a class="lec-dl-retry" target="_blank" rel="noopener noreferrer" hidden>重试</a>' +
         '<button type="button" class="lec-dl-close" aria-label="关闭下载提示">×</button>' +
       '</div>';
-    dlToast.querySelector('.lec-dl-close').addEventListener('click', () => {
-      clearTimeout(dlTimer);
-      dlToast.classList.remove('is-open');
-    });
+    dlToast.querySelector('.lec-dl-close').addEventListener('click', hideDownloadToast);
     dlToast.addEventListener('pointerenter', () => { dlHovering = true; clearTimeout(dlTimer); });
     dlToast.addEventListener('pointerleave', () => {
       dlHovering = false;
-      if (dlToast.dataset.state !== 'loading') {
-        dlTimer = setTimeout(() => dlToast.classList.remove('is-open'), 3200);
+      if (!dlToast.inert && dlToast.dataset.state !== 'loading') {
+        dlTimer = setTimeout(hideDownloadToast, 3200);
       }
     });
     document.body.append(dlToast);
@@ -841,9 +857,10 @@
     } else {
       retryBtn.hidden = true;
     }
+    el.inert = false;
     el.classList.add('is-open');
     if (autoHideMs && !dlHovering) {
-      dlTimer = setTimeout(() => { if (!dlHovering) el.classList.remove('is-open'); }, autoHideMs);
+      dlTimer = setTimeout(hideDownloadToast, autoHideMs);
     }
   }
 
