@@ -69,7 +69,7 @@ jobs:
           mkdir -p data
           ai-news-bot init-db
           ai-news-bot run
-          ai-news-bot digest || true
+          ai-news-bot digest || echo "::warning::ai-news-bot digest failed; continuing with existing digest"
 
       - name: Export static JSON and RSS to blog
         run: |
@@ -86,7 +86,7 @@ jobs:
           if [ -n "$(git status --porcelain assets/ai-news)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/ai-news/data.json assets/ai-news/feed.xml
+            git add assets/ai-news/data.json assets/ai-news/latest.json assets/ai-news/feed.xml
             git commit -m "chore: sync AI news static data"
             git push origin main
             gh workflow run pages-deploy.yml --ref main

@@ -20,7 +20,6 @@
   --ios-indigo-soft: rgba(88, 86, 214, 0.12);
   --ios-green: #34c759;
   --ios-green-soft: rgba(52, 199, 89, 0.12);
-  --ios-glass-bg: rgba(255, 255, 255, 0.78);
   --ios-glass-border: rgba(255, 255, 255, 0.85);
   --ios-glass-active: rgba(0, 0, 0, 0.065);
   --ios-glass-shadow:
@@ -80,9 +79,9 @@
   gap: 16px;
   border-radius: 999px;
   border: 1px solid var(--ios-glass-border, rgba(255, 255, 255, 0.78));
-  background: var(--ios-glass-bg, rgba(255, 255, 255, 0.74));
-  backdrop-filter: saturate(200%) blur(24px);
-  -webkit-backdrop-filter: saturate(200%) blur(24px);
+  background: var(--lec-glass-regular, #fff);
+  backdrop-filter: var(--lec-glass-regular-filter, none);
+  -webkit-backdrop-filter: var(--lec-glass-regular-filter, none);
   box-shadow: var(--ios-glass-shadow, 0 10px 30px -10px rgba(0, 0, 0, 0.12));
 }
 
@@ -589,9 +588,7 @@ a.writing-card:hover h2 {
   margin-bottom: 8px;
   border-radius: 999px;
   border: 1px solid rgba(255, 255, 255, 0.26);
-  background: rgba(255, 255, 255, 0.14);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: rgba(12, 18, 30, 0.42);
   color: rgba(255, 255, 255, 0.94);
   font-size: 0.76rem;
   font-weight: 600;
@@ -629,9 +626,7 @@ a.writing-card:hover h2 {
 
 .writing-hero .writing-secondary {
   border-color: rgba(255, 255, 255, 0.34);
-  background: rgba(255, 255, 255, 0.16);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  background: rgba(12, 18, 30, 0.42);
   color: #ffffff !important;
 }
 

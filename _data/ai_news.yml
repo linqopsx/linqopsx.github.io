@@ -1,5 +1,6 @@
 # AI 前沿资讯数据源配置
 # 方案 1（零服务器费用，默认）：直接读取由 GitHub Actions 定时导出的静态 JSON 与 RSS
+latest_data: "/assets/ai-news/latest.json"
 static_data: "/assets/ai-news/data.json"
 rss_url: "/assets/ai-news/feed.xml"
 

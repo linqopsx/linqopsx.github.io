@@ -1,0 +1,11 @@
+<a class="explore-post" href="{{ post.url | relative_url }}" data-item
+  data-categories="{{ post.categories | jsonify | escape }}" data-tags="{{ post.tags | jsonify | escape }}"
+  data-search="{{ post.title | escape }} {{ post.categories | join: ' ' | escape }} {{ post.tags | join: ' ' | escape }}">
+  <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%m/%d' }}</time>
+  <span class="explore-post-title">{{ post.title | escape }}</span>
+  <small>
+    {% if post.categories.first %}<span class="explore-badge">{{ post.categories.first | escape }}</span>{% endif %}
+    <span class="explore-readtime">{{ post.content | strip_html | number_of_words: 'auto' | divided_by: 180 | at_least: 1 }} 分钟</span>
+    <span class="explore-chevron" aria-hidden="true">›</span>
+  </small>
+</a>

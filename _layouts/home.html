@@ -31,8 +31,10 @@ layout: default
         <span>{{ site.title | escape }}</span>
       </span>
       <h1 id="morning-hero-title">记录学习，也记录生活。</h1>
-      <p class="poetize-typewriter" aria-live="polite">
-        <span data-typewriter>写下 Agent 开发、编程工具与一路学到的东西。</span>
+      {% assign hero_subtitle = '写下 Agent 开发、编程工具与一路学到的东西。' %}
+      <span class="visually-hidden">{{ hero_subtitle }}</span>
+      <p class="poetize-typewriter" aria-hidden="true">
+        <span data-typewriter>{{ hero_subtitle }}</span>
         <span class="poetize-cursor" aria-hidden="true"></span>
       </p>
       <a class="poetize-scroll-down" href="#home-content" aria-label="向下浏览内容">
@@ -102,20 +104,13 @@ layout: default
         <img class="lec-emoji-inline" src="{{ '/assets/img/lec-icons/emoji/bulb.webp' | relative_url }}" width="18" height="18" alt="" aria-hidden="true" loading="lazy" decoding="async">
         <span>站点公告与直达</span>
       </div>
-      <p class="poetize-notice-text">欢迎来到 Theodore 的个人空间。新文章与软件更新都会整理在这里，也支持通过邮箱订阅更新。</p>
+      <p class="poetize-notice-text">欢迎来到 Theodore 的个人空间。新文章与 AI 前沿资讯都会整理在这里，也支持通过邮箱订阅更新。</p>
       <div class="ios-quick-links">
         <a class="ios-quick-item" href="{{ '/ai-news/' | relative_url }}">
           <span class="ios-icon-badge ios-badge-blue" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
           </span>
           <span>AI 前沿资讯</span>
-          <span class="ios-chevron" aria-hidden="true">›</span>
-        </a>
-        <a class="ios-quick-item" href="{{ '/downloads/' | relative_url }}">
-          <span class="ios-icon-badge ios-badge-indigo" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          </span>
-          <span>软件下载</span>
           <span class="ios-chevron" aria-hidden="true">›</span>
         </a>
         <a class="ios-quick-item" href="{{ '/archives/' | relative_url }}">

@@ -1,0 +1,25 @@
+---
+layout: default
+---
+{% include explore-header.html active="tags" title="标签索引" subtitle="选择一个标签查看相关文章，再次点击取消。" placeholder="搜索标签或文章标题" %}
+<div class="explore-card explore-pills" role="group" aria-label="按标签筛选">
+  <button data-tag="" aria-pressed="true">全部标签</button>
+  {% assign tags = site.tags | sort %}
+  {% for tag in tags %}
+    {% assign slug = tag[0] | slugify | url_encode %}
+    <button
+      data-tag="{{ tag[0] | escape }}"
+      data-archive-url="{{ '/tags/' | append: slug | append: '/' | relative_url }}"
+      aria-pressed="false"
+    >{{ tag[0] | escape }} <span class="explore-badge">{{ tag[1].size }}</span></button>
+  {% endfor %}
+</div>
+<div class="explore-line explore-results">
+  <output aria-live="polite">全部标签 · {{ site.posts.size }} 篇</output>
+  <a data-archive href="{{ '/tags/' | relative_url }}" hidden>查看独立标签页 ›</a>
+  <button data-reset hidden>清空</button>
+</div>
+<div class="explore-list">
+  {% for post in site.posts %}{% include explore-post.html %}{% endfor %}
+</div>
+{% include explore-empty.html %}

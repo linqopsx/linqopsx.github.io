@@ -7,7 +7,7 @@ const origin = 'https://author.example';
 const sessionName = '__Host-blog_author';
 const oauthName = '__Host-blog_oauth';
 
-function fixture({ id = 240416179, fail = false } = {}) {
+function fixture({ id = 240416179, fail = false, contentFetch } = {}) {
   let time = 100000;
   const upstream = [];
   const assets = [];
@@ -25,6 +25,7 @@ function fixture({ id = 240416179, fail = false } = {}) {
     if (fail) throw new Error('test network failure');
     if (String(url) === 'https://github.com/login/oauth/access_token') return Response.json({ access_token: 'test-oauth-token' });
     if (String(url) === 'https://api.github.com/user') return Response.json({ id, login: 'linqopsx' });
+    if (contentFetch) return contentFetch(String(url));
     return new Response('public stylesheet', { headers: { 'Content-Type': 'text/css' } });
   } });
   const send = (path, options) => app.fetch(new Request(origin + path, options), env);
@@ -227,4 +228,65 @@ test('stats API requires author session and returns unconfigured cleanly without
   const res = await site.send('/api/stats?days=7', { headers: { Cookie: session } });
   assert.equal(res.status, 200);
   assert.equal((await res.json()).configured, false);
+});
+
+const searchUrl = 'https://linqopsx.github.io/assets/js/data/search.json';
+const directoryUrl = 'https://api.github.com/repos/linqopsx/linqopsx.github.io/contents/_posts?ref=main';
+
+async function listFixture(count, index) {
+  const items = Array.from({ length: count }, (_, i) => {
+    const name = '2026-10-25-post-' + i + '.md';
+    return { type: 'file', name, path: '_posts/' + name, sha: 'sha-' + i, size: 50 };
+  });
+  const site = fixture({ contentFetch(url) {
+    if (url === searchUrl) return index();
+    if (url === directoryUrl) return Response.json(items);
+    const item = items.find(f => url.endsWith('/' + f.path + '?ref=main'));
+    const content = Buffer.from('---\ntitle: "文章 ' + item.sha + '"\n---').toString('base64');
+    return Response.json({ content, sha: item.sha });
+  } });
+  site.env.GITHUB_CONTENT_TOKEN = 'test-content-pat';
+  const session = getCookie(await finishLogin(site, await startLogin(site)), sessionName);
+  async function list() {
+    site.upstream.length = 0;
+    const response = await site.send('/api/list?collection=posts', { headers: { Cookie: session } });
+    assert.equal(response.status, 200);
+    return (await response.json()).files;
+  }
+  return { items, list, calls: site.upstream };
+}
+
+test('indexed posts need only one directory request and one public index request', async () => {
+  const { list, calls } = await listFixture(60, () => Response.json(
+    Array.from({ length: 60 }, (_, i) => ({ url: '/posts/post-' + i + '/', title: 'Title ' + i }))
+  ));
+  const files = await list();
+  assert.equal(files.length, 60);
+  for (const file of files) assert.equal(file.title, 'Title ' + file.sha.slice(4));
+  assert.deepEqual(calls.map(c => c.url).sort(), [directoryUrl, searchUrl].sort());
+  const { init } = calls.find(c => c.url === searchUrl);
+  assert.equal(init.headers, undefined);
+  assert.ok(init.signal instanceof AbortSignal);
+});
+
+test('index failure limits fallback to eight reads and preserves every row', async () => {
+  const { list, calls } = await listFixture(20, () => { throw new Error('timeout'); });
+  const files = await list();
+  assert.equal(calls.length, 10);
+  assert.equal(files.length, 20);
+  for (const [i, file] of files.entries()) {
+    assert.equal(file.title, i < 8 ? '文章 ' + file.sha : '');
+  }
+});
+
+test('unindexed titles follow blob SHA across renames and refresh on edits', async () => {
+  const { items, list, calls } = await listFixture(1, () => Response.json([]));
+  assert.equal((await list())[0].title, '文章 sha-0');
+  assert.equal(calls.length, 3);
+  Object.assign(items[0], { name: 'renamed.md', path: '_posts/renamed.md' });
+  assert.equal((await list())[0].title, '文章 sha-0');
+  assert.equal(calls.length, 2);
+  items[0].sha = 'changed';
+  assert.equal((await list())[0].title, '文章 changed');
+  assert.equal(calls.length, 3);
 });

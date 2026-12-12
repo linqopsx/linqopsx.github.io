@@ -1,0 +1,29 @@
+<header class="explore-head" data-view="{{ include.active }}">
+  <div class="explore-line">
+    <div>
+      <h1>{{ include.title }}</h1>
+      <p>{{ include.subtitle }}</p>
+    </div>
+    <div class="explore-pills explore-stats">
+      <span>{{ site.posts.size }} 篇文章</span>
+      <span>{{ site.categories.size }} 个分类</span>
+      <span>{{ site.tags.size }} 个标签</span>
+    </div>
+  </div>
+  <div class="explore-tools">
+    <nav class="explore-nav lec-slider-host" aria-label="探索中心">
+      {% assign views = 'archives,categories,tags' | split: ',' %}
+      {% assign labels = '文章时间线,分类专栏,标签索引' | split: ',' %}
+      {% for view in views %}
+        <a href="{{ '/' | append: view | append: '/' | relative_url }}"
+          {% if include.active == view %}class="is-active" aria-current="page"{% endif %}>{{ labels[forloop.index0] }}</a>
+      {% endfor %}
+    </nav>
+    <div class="explore-search">
+      {% include lec-icon.html name="search" %}
+      <input type="text" inputmode="search" placeholder="{{ include.placeholder }}" aria-label="{{ include.placeholder }}">
+      <button type="button" data-clear hidden aria-label="清除关键词">{% include lec-icon.html name="x" %}</button>
+    </div>
+  </div>
+  {% unless include.active == 'tags' %}<output aria-live="polite"></output>{% endunless %}
+</header>

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN" data-bs-theme="light">
+<html lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -11,8 +11,8 @@
   <link rel="stylesheet" href="{{ '/assets/css/morning.css' | relative_url }}?v=20261126">
   <style>
     body{margin:0;min-height:100svh;display:grid;place-items:center;padding:24px;color:#1c1c1e;font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;background:#f2f2f7 url('{{ "/assets/img/morning/hero-fish.webp" | relative_url }}') center 28%/cover no-repeat fixed}
-    body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(242,242,247,.32),rgba(242,242,247,.58));backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-    main{width:min(440px,100%);padding:34px 32px;border-radius:28px;background:rgba(255,255,255,.88);border:1px solid rgba(255,255,255,.82);backdrop-filter:saturate(180%) blur(24px);-webkit-backdrop-filter:saturate(180%) blur(24px);box-shadow:0 20px 48px -18px rgba(0,0,0,.18);text-align:center}
+    body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(242,242,247,.32),rgba(242,242,247,.58));}
+    main{width:min(440px,100%);padding:34px 32px;border-radius:28px;background:var(--lec-surface-elevated,#fff);border:1px solid var(--ios-sep);box-shadow:0 20px 48px -18px rgba(0,0,0,.18);text-align:center}
     .avatar{width:64px;height:64px;margin:0 auto 12px;border-radius:50%;overflow:hidden;border:2.5px solid rgba(255,255,255,.85)}
     .avatar img{display:block;width:100%;height:100%;object-fit:cover}
     .eyebrow{display:inline-block;margin-bottom:6px;color:var(--ios-blue,#007aff);font-size:12px;font-weight:650;letter-spacing:.1em;text-transform:uppercase}
@@ -22,6 +22,17 @@
     .author-login{display:inline-flex;align-items:center;justify-content:center;width:100%;height:44px;margin:10px 0 18px;border-radius:999px;background:var(--ios-blue,#007aff);color:#fff;font-weight:600}
     .author-login:hover{background:var(--ios-blue-hover,#0066d6)}
     .back{font-size:14px;font-weight:500}
+    [data-bs-theme="dark"] body::before { background:rgba(0,0,0,.48) }
+    @media (prefers-color-scheme: dark) {
+      html:not([data-bs-theme]) body {
+        --lec-surface-elevated:#20232b;
+        --ios-ink:#f5f5f7;
+        --ios-muted:#bec3cd;
+        --ios-sep:rgba(255,255,255,.14);
+        --ios-blue:#409cff;
+      }
+      html:not([data-bs-theme]) body::before { background:rgba(0,0,0,.48) }
+    }
   </style>
 </head>
 <body class="morning-site">

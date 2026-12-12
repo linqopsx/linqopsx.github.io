@@ -1,0 +1,597 @@
+/* ==========================================================================
+   Post & Subpages — Solid iOS Sheet + Inset Sidebar Widgets
+   ========================================================================== */
+
+.morning-post #main-wrapper > .container > .row,
+.morning-page #main-wrapper > .container > .row {
+  width: min(1060px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.morning-post main,
+.morning-page main,
+.morning-post #tail-wrapper,
+.morning-page #tail-wrapper {
+  padding-inline: 0 !important;
+}
+
+.morning-post main > article,
+.morning-page main > article {
+  padding: clamp(24px, 4vw, 42px) !important;
+  margin-top: 18px;
+  border: none;
+  border-radius: 28px;
+  background: var(--ios-surface);
+  box-shadow: var(--ios-card-shadow);
+  min-width: 0;
+}
+
+.morning-post main > article > header {
+  padding-bottom: 20px;
+  margin-bottom: 26px;
+  border-bottom: 1px solid var(--ios-sep);
+}
+
+.morning-post main > article > header h1,
+.morning-page main > article > h1 {
+  margin-top: 0;
+  color: var(--ios-ink);
+  font-family: var(--ios-sans);
+  font-size: clamp(1.7rem, 3.3vw, 2.3rem);
+  font-weight: 750;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  overflow-wrap: anywhere;
+}
+
+.morning-post main .post-desc {
+  color: var(--ios-muted);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.morning-post main > article > .content,
+.morning-page main > article > .content {
+  font-size: 1rem;
+  line-height: 1.82;
+  color: var(--ios-text);
+}
+
+.morning-post main .content h2,
+.morning-page main .content h2 {
+  margin-top: 2em;
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid var(--ios-sep);
+  font-family: var(--ios-sans);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.morning-post main .content :is(h3, h4),
+.morning-page main .content :is(h3, h4) {
+  font-family: var(--ios-sans);
+  font-weight: 650;
+  letter-spacing: -0.015em;
+}
+
+.morning-site .content code.highlighter-rouge {
+  padding: 2px 7px;
+  border-radius: 7px;
+  background: var(--ios-surface-2);
+  color: var(--ios-ink);
+  font-family: var(--ios-mono);
+  font-size: 0.87em;
+}
+
+.morning-site div.highlighter-rouge {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--ios-sep);
+}
+
+.morning-site blockquote {
+  border-left: 3px solid var(--ios-blue);
+  background: var(--ios-blue-soft);
+  padding: 14px 18px;
+  border-radius: 0 16px 16px 0;
+  color: var(--ios-text);
+}
+
+/* Right Panel — iOS Solid Sidebar Widgets */
+.morning-post #panel-wrapper,
+.morning-page #panel-wrapper {
+  padding-top: 18px;
+  padding-left: 20px !important;
+}
+
+.morning-site #panel-wrapper section {
+  padding: 18px 20px;
+  margin-bottom: 16px;
+  border-radius: 24px;
+  background: var(--ios-surface);
+  box-shadow: var(--ios-card-shadow);
+  border-left: none !important;
+}
+
+.morning-site #panel-wrapper .panel-heading {
+  font-family: var(--ios-sans);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ios-ink);
+  margin-bottom: 10px;
+}
+
+.morning-site #panel-wrapper .post-tag {
+  border-radius: 999px;
+  border: none;
+  background: var(--ios-surface-2);
+  color: var(--ios-muted);
+  font-size: 0.78rem;
+  padding: 4px 11px;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.morning-site #panel-wrapper .post-tag:hover {
+  background: var(--ios-blue-soft);
+  color: var(--ios-blue);
+}
+
+/* TOC Wrapping & Apple Blue Active State */
+.morning-site #toc-wrapper {
+  top: 80px;
+  overflow: visible;
+  max-height: none;
+
+  #toc {
+    position: relative;
+    max-height: calc(100vh - 160px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: var(--ios-sep) transparent;
+    padding-block: 12px;
+    mask-image: linear-gradient(transparent, black 12px, black calc(100% - 12px), transparent);
+    &::-webkit-scrollbar { width: 5px; }
+    &::-webkit-scrollbar-thumb { background: var(--ios-sep); border-radius: 5px; }
+    &:has(.lec-toc-indicator) .toc-link::before { display: none; }
+  }
+}
+
+.lec-toc-indicator {
+  position: absolute;
+  inset: 0 auto auto 1px;
+  width: 3px;
+  border-radius: 3px;
+  background: var(--ios-blue);
+  pointer-events: none;
+  @media (prefers-reduced-motion: no-preference) {
+    transition: transform .24s ease-out, height .2s ease;
+  }
+}
+
+.morning-site #toc-wrapper .toc-border-cover,
+.morning-site #toc-wrapper::before,
+.morning-site #toc-wrapper::after {
+  display: none !important;
+}
+
+.morning-site #toc-wrapper .toc-link {
+  white-space: normal;
+  line-height: 1.45;
+  padding-block: 3px;
+  font-size: 0.84rem;
+  color: var(--ios-muted);
+}
+
+.morning-site #toc-wrapper .is-active-link {
+  color: var(--ios-blue) !important;
+  font-weight: 600;
+}
+
+.morning-site #toc-wrapper .is-active-link::before {
+  background-color: var(--ios-blue) !important;
+}
+
+/* Subpages */
+.morning-page h1.dynamic-title {
+  display: block;
+}
+
+.morning-page h1.dynamic-title ~ .content {
+  margin-top: 1.4rem;
+}
+
+.morning-page #archives li:nth-child(odd) {
+  background: var(--ios-surface-2);
+}
+
+.morning-page #archives {
+  --timeline-color: var(--ios-sep);
+  --timeline-node-bg: var(--ios-surface);
+  --timeline-year-dot-color: var(--ios-blue);
+}
+
+/* Footer & Floating Back-to-Top Glass Pill */
+.morning-site footer {
+  border-top: 1px solid var(--ios-sep);
+  color: var(--ios-muted);
+  font-size: 0.83rem;
+}
+
+.morning-site #back-to-top,
+.morning-site .lec-toc-fab {
+  position: fixed;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 50%;
+  z-index: 10;
+  background: var(--lec-glass-regular) !important;
+  border: 1px solid var(--ios-sep) !important;
+  backdrop-filter: var(--lec-glass-regular-filter);
+  -webkit-backdrop-filter: var(--lec-glass-regular-filter);
+  box-shadow: var(--ios-glass-shadow) !important;
+  color: var(--ios-ink) !important;
+}
+
+#back-to-top > i { display: none; }
+#back-to-top .lec-progress-ring {
+  position: absolute;
+  inset: -1px;
+  width: 44px;
+  height: 44px;
+  transform: rotate(-90deg);
+  fill: none;
+  stroke: var(--ios-blue);
+  stroke-width: 2;
+  pointer-events: none;
+}
+
+@media (width < 1200px) {
+  .morning-site {
+    --lec-float-bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+    @media (max-width: 849px) {
+      --lec-float-bottom: calc(90px + env(safe-area-inset-bottom, 0px));
+    }
+    #back-to-top, .lec-toc-fab { right: calc(16px + env(safe-area-inset-right, 0px)); }
+    #back-to-top { bottom: var(--lec-float-bottom); }
+    .lec-toc-fab { bottom: calc(var(--lec-float-bottom) + 56px); }
+    &.lec-has-drawer {
+      #toc-bar, #toc-solo-trigger { display: none !important; }
+    }
+  }
+}
+
+html:has(.lec-toc-drawer[open]) { overflow: hidden; }
+.lec-toc-drawer {
+  width: min(100%, 540px);
+  max-width: 100%;
+  max-height: 76vh;
+  max-height: 76dvh;
+  margin: auto auto 0;
+  padding: 10px 16px calc(16px + env(safe-area-inset-bottom, 0px));
+  color: var(--ios-text);
+  border: 1px solid var(--ios-glass-border);
+  border-radius: 26px 26px 0 0;
+  background: var(--lec-glass-tinted);
+  -webkit-backdrop-filter: var(--lec-glass-tinted-filter);
+  backdrop-filter: var(--lec-glass-tinted-filter);
+  box-shadow: var(--ios-glass-shadow);
+  &[open] { display: flex; flex-direction: column; }
+  &::backdrop { background: rgba(10, 14, 24, .32); }
+  &::before {
+    content: '';
+    flex: 0 0 4px;
+    width: 36px;
+    margin: 0 auto 4px;
+    border-radius: 4px;
+    background: var(--ios-sep);
+  }
+  > div { display: flex; align-items: center; justify-content: space-between; }
+  button { width: 44px; height: 44px; background: transparent; border: none; color: inherit; font-size: 24px; }
+  nav { overflow-y: auto; overscroll-behavior: contain; padding: 6px; }
+  ul, ol { list-style: none; margin: 0; padding: 0; }
+  li > ul, li > ol { padding-left: 16px; }
+  a {
+    display: block;
+    padding: 10px 12px;
+    min-height: 44px;
+    border-radius: 12px;
+    color: inherit;
+    overflow-wrap: anywhere;
+    &[aria-current] { background: var(--ios-glass-active); color: var(--ios-blue); font-weight: 600; }
+  }
+}
+
+.morning-post .content {
+  :is(h2, h3, h4)[id] { scroll-margin-top: 88px; }
+  .code-header {
+    --code-header-text-color: var(--ios-muted);
+    --code-header-icon-color: var(--ios-muted);
+    margin-inline: 0;
+    padding-inline: 12px 4px;
+    background: var(--ios-surface);
+    box-shadow: inset 0 -1px var(--ios-sep);
+    > span::after { font-size: .8rem; font-weight: 600; letter-spacing: .03em; }
+    > button {
+      border-radius: 12px;
+      color: var(--ios-muted);
+      &:hover, &:focus-visible { background: var(--ios-surface-2); color: var(--ios-blue); }
+      &:not([timeout]):hover i { color: inherit; }
+      &:focus-visible { outline: 2px solid var(--ios-blue); outline-offset: -2px; }
+    }
+    @media (pointer: coarse), (max-width: 849px) {
+      &, > button { min-height: 44px; }
+      > button { min-width: 44px; }
+    }
+  }
+  .table-wrapper {
+    max-width: 100%;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: thin;
+    &.lec-fade-left { --fade-left: transparent; }
+    &.lec-fade-right { --fade-right: transparent; }
+    &.lec-fade-left, &.lec-fade-right {
+      mask-image: linear-gradient(to right, var(--fade-left, black), black 18px,
+        black calc(100% - 18px), var(--fade-right, black));
+    }
+  }
+}
+
+@media print {
+  .morning-site .lec-toc-fab, .lec-toc-drawer[open] { display: none; }
+}
+
+/* ==========================================================================
+   Responsive Breakpoints & Accessibility Fallbacks
+   ========================================================================== */
+
+@media (min-width: 1200px) {
+  .morning-post main,
+  .morning-page main,
+  .morning-post #tail-wrapper,
+  .morning-page #tail-wrapper {
+    padding-right: 12px !important;
+  }
+}
+
+@media (min-width: 850px) {
+  .morning-site #sidebar {
+    display: none !important;
+  }
+}
+
+@media (max-width: 1020px) {
+  .morning-navigation nav a {
+    padding: 0 9px;
+    font-size: 0.83rem;
+  }
+  .morning-site #search {
+    max-width: 120px;
+  }
+}
+
+@media (max-width: 849px) {
+  .morning-shell,
+  .morning-site #topbar,
+  .morning-site #search-result-wrapper,
+  .morning-home #tail-wrapper > footer,
+  .morning-post #main-wrapper > .container > .row,
+  .morning-page #main-wrapper > .container > .row {
+    width: calc(100% - 28px);
+  }
+
+  .morning-site #topbar-wrapper {
+    padding: 10px 0 6px;
+  }
+
+  .morning-site #topbar {
+    gap: 8px;
+  }
+
+  .morning-site #topbar #sidebar-trigger {
+    pointer-events: auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+    padding: 0;
+    border-radius: 999px;
+    border: 1px solid var(--ios-glass-border);
+    background: var(--lec-glass-regular);
+    backdrop-filter: var(--lec-glass-regular-filter);
+    -webkit-backdrop-filter: var(--lec-glass-regular-filter);
+    box-shadow: var(--ios-glass-shadow);
+    color: var(--ios-ink);
+  }
+
+  .morning-navigation {
+    height: 44px;
+    padding: 4px 16px;
+  }
+
+  .morning-navigation nav {
+    display: none;
+  }
+
+  .morning-brand {
+    margin: 0;
+    font-size: 1rem;
+  }
+
+  .morning-topbar-actions {
+    padding-inline: 6px;
+    gap: 2px;
+  }
+
+  .morning-site #topbar #search-trigger {
+    padding: 0;
+    color: var(--ios-ink);
+  }
+
+  .morning-admin {
+    padding: 0 8px;
+    font-size: 0.78rem;
+  }
+
+  .morning-admin-label {
+    display: none;
+  }
+
+  .morning-site #topbar:has(#search-cancel.d-block) #search-trigger {
+    display: none;
+  }
+
+  .ios-bento {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .ios-hero {
+    padding-top: 16px;
+  }
+
+  .ios-widget {
+    padding: 18px 20px;
+    border-radius: 22px;
+  }
+
+  .ios-grouped-list {
+    border-radius: 22px;
+  }
+
+  .ios-row {
+    padding: 16px 18px;
+    gap: 12px;
+  }
+
+  .ios-row + .ios-row::before {
+    left: 18px;
+    right: 18px;
+  }
+
+  .ios-row.has-cover {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .ios-row-thumb {
+    grid-column: 1 / -1;
+    order: -1;
+  }
+
+  .morning-post main > article,
+  .morning-page main > article {
+    border-radius: 22px;
+  }
+}
+
+@media (pointer: coarse), (max-width: 849px) {
+  .morning-topbar-actions {
+    height: auto;
+    padding-block: 2px;
+  }
+
+  .morning-site #topbar #search-trigger,
+  .morning-theme-toggle,
+  .morning-admin {
+    min-width: var(--lec-hit-target);
+    min-height: var(--lec-hit-target);
+    justify-content: center;
+  }
+}
+
+@media (max-width: 359px) {
+  .morning-navigation {
+    padding-inline: 6px;
+  }
+
+  .morning-brand {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .ios-avatar-link,
+  .ios-row,
+  .ios-row-thumb img,
+  .ios-row-chevron,
+  .morning-navigation nav a,
+  .morning-theme-toggle,
+  .morning-admin,
+  .ios-featured-card,
+  .ios-mobile-tabbar a {
+    transition: none;
+  }
+}
+
+@mixin reading-kit {
+  /* Post Reading Kit — iOS Callout Prompts */
+  .morning-site blockquote[class^="prompt-"] {
+    border-radius: 18px;
+    border-left-width: 4px;
+    padding: 14px 18px 14px 44px;
+  }
+
+  .morning-site blockquote.prompt-tip {
+    border-left-color: var(--ios-green);
+    background: var(--ios-green-soft);
+  }
+
+  .morning-site blockquote.prompt-info {
+    border-left-color: var(--ios-blue);
+    background: var(--ios-blue-soft);
+  }
+
+  .morning-site blockquote.prompt-warning {
+    border-left-color: var(--ios-orange);
+    background: var(--ios-orange-soft);
+  }
+
+  .morning-site blockquote.prompt-danger {
+    border-left-color: var(--ios-red);
+    background: var(--ios-red-soft);
+  }
+
+  /* Post Reading Kit — Prev/Next & Related Post Squircle Cards */
+  .morning-post .post-navigation {
+    gap: 14px;
+    padding-top: 24px;
+  }
+
+  .morning-post .post-navigation .btn {
+    border-radius: 20px !important;
+    border: 1px solid var(--ios-sep) !important;
+    background: var(--ios-surface) !important;
+    box-shadow: var(--ios-card-shadow);
+    padding: 14px 18px;
+    transition: transform 0.16s ease, border-color 0.16s ease;
+  }
+
+  .morning-post .post-navigation .btn:not(.disabled):hover {
+    transform: translateY(-2px);
+    border-color: var(--ios-blue) !important;
+    background: var(--ios-surface) !important;
+    color: var(--ios-blue) !important;
+  }
+
+  .morning-post #related-posts .card {
+    border-radius: 20px !important;
+    border: 1px solid var(--ios-sep) !important;
+    background: var(--ios-surface) !important;
+    box-shadow: var(--ios-card-shadow);
+    transition: transform 0.16s ease, border-color 0.16s ease;
+  }
+
+  .morning-post #related-posts .card:hover {
+    transform: translateY(-2px);
+    border-color: var(--ios-blue) !important;
+  }
+}

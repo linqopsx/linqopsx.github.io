@@ -41,7 +41,7 @@
     <!-- endof #breadcrumb -->
 
     <button type="button" id="sidebar-trigger" class="btn btn-link" aria-label="打开站点菜单">
-      <i class="fas fa-bars fa-fw"></i>
+      {% include lec-icon.html name="menu" %}
     </button>
 
     <div id="topbar-title">
@@ -63,25 +63,22 @@
         <a href="{{ '/' | relative_url }}">首页</a>
         <a href="{{ '/archives/' | relative_url }}">文章</a>
         <a href="{{ '/ai-news/' | relative_url }}">AI 资讯</a>
-        <a href="{{ '/categories/' | relative_url }}">分类</a>
-        <a href="{{ '/tags/' | relative_url }}">标签</a>
-        <a href="{{ '/downloads/' | relative_url }}">下载</a>
         <a href="{{ '/subscribe/' | relative_url }}">订阅</a>
         <a href="{{ '/about/' | relative_url }}">关于</a>
       </nav>
     </div>
 
     <div class="morning-topbar-actions">
-      <button type="button" id="search-trigger" class="btn btn-link" aria-label="搜索文章">
-        <i class="fas fa-search fa-fw"></i>
+      <button type="button" id="search-trigger" aria-haspopup="dialog" class="btn btn-link" aria-label="搜索文章">
+        {% include lec-icon.html name="search" %}
       </button>
 
       <search id="search" class="align-items-center ms-3 ms-lg-0">
-        <i class="fas fa-search fa-fw"></i>
+        {% include lec-icon.html name="search" %}
         <input
           class="form-control"
           id="search-input"
-          type="search"
+          type="search" readonly role="button" aria-haspopup="dialog"
           aria-label="搜索文章"
           autocomplete="off"
           placeholder="{{ site.data.locales[include.lang].search.hint | capitalize }}..."
@@ -92,20 +89,12 @@
       </button>
       {% unless site.theme_mode == 'light' or site.theme_mode == 'dark' %}
         <button type="button" class="morning-theme-toggle" aria-label="切换深色主题" aria-pressed="false" hidden>
-          <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-          </svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
+          {% include lec-icon.html name="sun" size=17 class="icon-sun" %}
+          {% include lec-icon.html name="moon" size=17 class="icon-moon" %}
         </button>
       {% endunless %}
       <a class="morning-admin" href="{{ '/admin/' | relative_url }}" aria-label="写作后台" title="进入写作后台">
-        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M12 20h9"></path>
-          <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"></path>
-        </svg>
+        {% include lec-icon.html name="edit" size="15" %}
         <span class="morning-admin-label">后台</span>
       </a>
     </div>

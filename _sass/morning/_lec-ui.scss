@@ -1,0 +1,758 @@
+/* ==========================================================================
+   LEC-UI Craft & Fluid Motion Refinement Layer
+   - Hairline borders + top specular highlights + two-part ambient shadows
+   - Tactile 85ms press compression + 220ms spring release
+   - Recessed search well with ⌘K keycap + tabular numerals
+   ========================================================================== */
+
+.morning-site #search {
+  position: relative;
+  max-width: 156px;
+  gap: 6px;
+  background: var(--lec-well);
+  border: 1px solid var(--ios-sep) !important;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.05);
+  transition: border-color 0.16s var(--lec-ease-out), background-color 0.16s var(--lec-ease-out), box-shadow 0.16s var(--lec-ease-out);
+}
+
+.morning-site #search:focus-within {
+  background: var(--lec-surface-elevated);
+  border-color: var(--ios-blue) !important;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ios-blue) 18%, transparent);
+}
+
+/* Hairline Specular Cards (Solid Non-Glass Content Layer) */
+.morning-site .ios-widget,
+.morning-site .ios-grouped-list,
+.morning-site .poetize-profile-card,
+.morning-site .poetize-side-card,
+.morning-post main > article,
+.morning-page main > article,
+.morning-site #panel-wrapper section {
+  border: 1px solid var(--ios-sep);
+  box-shadow: var(--ios-card-shadow);
+}
+
+.morning-site .ios-featured-card {
+  transition: border-color 0.18s var(--lec-ease-out), transform 0.22s var(--lec-ease-spring), box-shadow 0.22s var(--lec-ease-out);
+}
+
+.morning-site .ios-featured-card:hover {
+  border-color: var(--lec-border-strong);
+  transform: translateY(-2px);
+  box-shadow: var(--lec-card-shadow-hover);
+}
+
+.morning-site .ios-featured-card:active {
+  transform: translateY(0) scale(0.988);
+  transition-duration: 95ms;
+}
+
+/* Tactile Press & Spring Release on Interactive Controls */
+.morning-navigation nav a,
+.morning-theme-toggle,
+.morning-admin,
+.poetize-profile-actions .subscriber-count,
+.poetize-social-pill,
+.poetize-tag-link,
+.morning-site #panel-wrapper .post-tag,
+.morning-site .pagination .page-link {
+  transition:
+    color 0.16s var(--lec-ease-out),
+    background-color 0.16s var(--lec-ease-out),
+    border-color 0.16s var(--lec-ease-out),
+    box-shadow 0.16s var(--lec-ease-out),
+    transform 0.22s var(--lec-ease-spring);
+}
+
+.morning-navigation nav a:active,
+.morning-theme-toggle:active,
+.morning-admin:active,
+.poetize-profile-actions .subscriber-count:active,
+.poetize-social-pill:active,
+.poetize-tag-link:active,
+.morning-site #panel-wrapper .post-tag:active,
+.morning-site .pagination .page-link:active {
+  transform: scale(0.965);
+  transition-duration: 85ms;
+}
+
+/* Active Nav Pill — Floating Elevated Specular Thumb */
+.morning-navigation nav a[aria-current="page"] {
+  background: var(--lec-surface-elevated);
+  border: 1px solid var(--ios-sep);
+  box-shadow: var(--lec-thumb-shadow);
+}
+
+/* Primary & Secondary Pills — Hardware Specular Edge */
+.poetize-profile-actions .subscriber-count {
+  border: 1px solid color-mix(in srgb, var(--ios-blue) 85%, #000);
+  box-shadow:
+    inset 0 0.5px 0 rgba(255, 255, 255, 0.35),
+    0 1px 2px color-mix(in srgb, var(--ios-blue) 30%, transparent);
+}
+
+.poetize-social-pill,
+.poetize-tag-link,
+.morning-site #panel-wrapper .post-tag {
+  border: 1px solid var(--ios-sep);
+  box-shadow: inset 0 0.5px 0 var(--lec-surface-highlight);
+}
+
+.poetize-social-pill:hover,
+.poetize-tag-link:hover,
+.morning-site #panel-wrapper .post-tag:hover {
+  border-color: color-mix(in srgb, var(--ios-blue) 32%, var(--ios-sep));
+}
+
+/* Tabular Numerals Across All Stats, Dates & Counters */
+.poetize-stats strong,
+.poetize-tag-link small,
+.ios-row time,
+.morning-site time,
+.morning-site .pagination .page-link,
+[data-site-uptime] {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .morning-site .ios-featured-card,
+  .morning-navigation nav a,
+  .morning-theme-toggle,
+  .morning-admin,
+  .poetize-profile-actions .subscriber-count,
+  .poetize-social-pill,
+  .poetize-tag-link,
+  .morning-site #panel-wrapper .post-tag,
+  .morning-site .pagination .page-link {
+    transition: opacity 0.14s ease, color 0.14s ease, background-color 0.14s ease;
+  }
+
+  .morning-site .ios-featured-card:hover,
+  .morning-site .ios-featured-card:active,
+  .morning-navigation nav a:active,
+  .morning-theme-toggle:active,
+  .morning-admin:active,
+  .poetize-profile-actions .subscriber-count:active,
+  .poetize-social-pill:active,
+  .poetize-tag-link:active,
+  .morning-site #panel-wrapper .post-tag:active,
+  .morning-site .pagination .page-link:active {
+    transform: none;
+  }
+}
+
+/* ==========================================================================
+   LEC-UI Full HIG Audit Refinements
+   1. Scroll Edge Feathering under Floating Glass Topbar
+   2. Concentric Corner Alignment + 68ch Reading Measure + Optical Tracking
+   3. Dark Mode Image Glare Protection
+   4. Complete Increased-Contrast (@media prefers-contrast: more)
+   5. Clean Print Stylesheet (@media print)
+   ========================================================================== */
+
+/* 1. Scroll Edge Feathering (replaces hard edge under sticky floating chrome) */
+.morning-site #topbar-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 -18px 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    var(--ios-canvas) 0%,
+    color-mix(in srgb, var(--ios-canvas) 82%, transparent) 58%,
+    transparent 100%
+  );
+}
+
+/* 2. Concentric Corners & Optical Typography */
+.morning-post main > article > .content > :is(p, ul, ol, blockquote) {
+  max-width: 68ch;
+}
+
+.morning-post main > article > header h1,
+.morning-page main > article > h1 {
+  letter-spacing: -0.03em;
+}
+
+.morning-site div.highlighter-rouge {
+  border-radius: 12px;
+}
+
+.morning-site blockquote {
+  border-radius: 0 12px 12px 0;
+}
+
+.ios-row-thumb {
+  border-radius: 12px;
+}
+
+.ios-tag-pill,
+.poetize-tag-link small {
+  letter-spacing: 0.015em;
+}
+
+/* 3. Dark Mode Image Glare Softening */
+[data-bs-theme="dark"] .morning-post main .content img,
+[data-bs-theme="dark"] .morning-page main .content img {
+  filter: brightness(0.92) contrast(1.03);
+  transition: filter 0.2s var(--lec-ease-out);
+}
+
+[data-bs-theme="dark"] .morning-post main .content img:hover,
+[data-bs-theme="dark"] .morning-page main .content img:hover {
+  filter: none;
+}
+
+/* 4. Increased Contrast Accessibility Matrix */
+@media (prefers-contrast: more) {
+  .morning-site {
+    --ios-muted: #3a3a40;
+    --ios-faint: #4a4a52;
+    --ios-sep: rgba(0, 0, 0, 0.28);
+    --lec-border-strong: rgba(0, 0, 0, 0.45);
+    --ios-glass-border: rgba(0, 0, 0, 0.32);
+  }
+
+  [data-bs-theme="dark"] .morning-site {
+    --ios-muted: #c8c9d4;
+    --ios-faint: #b0b1be;
+    --ios-sep: rgba(255, 255, 255, 0.28);
+    --lec-border-strong: rgba(255, 255, 255, 0.45);
+    --ios-glass-border: rgba(255, 255, 255, 0.36);
+  }
+
+  .morning-site :focus-visible {
+    outline-width: 2.5px;
+    outline-offset: 2px;
+  }
+}
+
+/* 5. Clean Editorial Print Stylesheet */
+@media print {
+  .morning-site {
+    --ios-canvas: #ffffff;
+    --ios-surface: #ffffff;
+    --ios-ink: #000000;
+    --ios-text: #111111;
+    --ios-muted: #444444;
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+
+  .morning-site #topbar-wrapper,
+  .morning-site #panel-wrapper,
+  .morning-site .ios-mobile-tabbar,
+  .morning-site #back-to-top,
+  .morning-site #tail-wrapper,
+  .morning-site .poetize-hero-scrim,
+  .morning-site .poetize-waves,
+  .morning-site .poetize-scroll-down,
+  .morning-site .poetize-aside {
+    display: none !important;
+  }
+
+  .morning-post main > article,
+  .morning-page main > article {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .morning-site pre,
+  .morning-site blockquote,
+  .morning-site table tr,
+  .morning-site .ainews-card {
+    break-inside: avoid;
+  }
+
+  .lec-read-progress,
+  .lec-toast {
+    display: none !important;
+  }
+}
+
+/* ==========================================================================
+   Scheme 2 — Fluid Motion Sliders, Hardware Toast, Reading Progress & Icons
+   ========================================================================== */
+
+/* Reading Progress Bar (Post pages, compositor-only scaleX) */
+.lec-read-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2.5px;
+  z-index: 60;
+  background: var(--ios-blue);
+  transform-origin: left center;
+  transform: scaleX(0);
+  pointer-events: none;
+  will-change: transform;
+}
+
+/* L2 Non-Blocking Hardware Toast */
+.lec-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  z-index: 90;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: min(360px, calc(100vw - 32px));
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--lec-border-strong, rgba(0, 0, 0, 0.14));
+  background: var(--lec-surface-elevated, #ffffff);
+  color: var(--ios-ink, #0b0b0c);
+  font-size: 0.84rem;
+  font-weight: 600;
+  box-shadow:
+    inset 0 1px 0 var(--lec-surface-highlight, rgba(255, 255, 255, 0.85)),
+    0 14px 36px rgba(0, 0, 0, 0.16),
+    0 2px 8px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate3d(-50%, 14px, 0) scale(0.96);
+  transition:
+    opacity 0.18s var(--lec-ease-out, ease),
+    transform 0.26s var(--lec-ease-spring, ease);
+}
+
+@media (max-width: 849px) {
+  .lec-toast {
+    bottom: calc(var(--mobile-tabbar-offset, 78px) + env(safe-area-inset-bottom, 0px) + 12px);
+  }
+}
+
+.lec-toast svg {
+  color: var(--ios-green, #007447);
+  flex: 0 0 auto;
+}
+
+.lec-toast.is-open {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate3d(-50%, 0, 0) scale(1);
+}
+
+/* Fluid Sliding Indicator Thumb (Nav & Segmented Controls) */
+.lec-slider-host {
+  position: relative;
+}
+
+.lec-slider-thumb {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  border-radius: 999px;
+  background: var(--lec-surface-elevated, #ffffff);
+  border: 1px solid var(--ios-sep, rgba(0, 0, 0, 0.08));
+  box-shadow: var(--lec-thumb-shadow, 0 1px 3px rgba(0, 0, 0, 0.12));
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform, width;
+  transition:
+    transform 0.24s var(--lec-ease-spring),
+    width 0.24s var(--lec-ease-spring),
+    height 0.24s var(--lec-ease-spring),
+    opacity 0.16s var(--lec-ease-spring);
+}
+
+.lec-slider-host > a,
+.lec-slider-host > button {
+  position: relative;
+  z-index: 1;
+}
+
+.morning-navigation nav.lec-slider-host a:hover,
+.morning-navigation nav.lec-slider-host a[aria-current="page"],
+.ainews-seg.lec-slider-host button.is-active {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Curated @lec-space/icons 3D Emoji & Original-Color Tech Pills */
+.lec-emoji-inline {
+  display: inline-block !important;
+  margin: 0 !important;
+  vertical-align: -0.18em;
+  flex: 0 0 auto;
+  object-fit: contain;
+}
+
+.lec-about-hello {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.06rem;
+  font-weight: 600;
+  color: var(--ios-ink);
+}
+
+.lec-about-hello > a.img-link,
+.lec-tech-pill > a.img-link {
+  display: inline-flex !important;
+  align-items: center;
+  flex: 0 0 auto;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  pointer-events: none;
+  cursor: default;
+}
+
+.lec-about-hello > a.img-link::before,
+.lec-tech-pill > a.img-link::before {
+  display: none !important;
+}
+
+.lec-empty-emoji {
+  display: block !important;
+  margin: 0 auto 10px !important;
+  object-fit: contain;
+}
+
+.lec-tech-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.lec-tech-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid var(--ios-sep);
+  background: var(--ios-surface-2);
+  box-shadow: inset 0 0.5px 0 var(--lec-surface-highlight);
+  color: var(--ios-ink);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition:
+    border-color 0.16s var(--lec-ease-out),
+    background-color 0.16s var(--lec-ease-out),
+    transform 0.22s var(--lec-ease-spring);
+}
+
+.lec-tech-pill:hover {
+  border-color: var(--lec-border-strong);
+  background: var(--lec-surface-elevated);
+  transform: translateY(-1px);
+}
+
+.lec-tech-pill img {
+  display: block !important;
+  margin: 0 !important;
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+[data-bs-theme="dark"] .morning-site .content img.lec-icon-adaptive,
+[data-bs-theme="dark"] .lec-icon-adaptive {
+  filter: invert(0.92) brightness(1) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lec-toast {
+    transform: translate3d(-50%, 0, 0);
+    transition: opacity 0.15s ease;
+  }
+
+  .lec-toast.is-open {
+    transform: translate3d(-50%, 0, 0);
+  }
+
+  .lec-slider-thumb {
+    transition: none;
+  }
+
+  .lec-tech-pill:hover {
+    transform: none;
+  }
+}
+
+/* ==========================================================================
+   Cross-Document View Transitions & Navigation Loading Bar
+   ========================================================================== */
+
+@view-transition {
+  navigation: auto;
+}
+
+.morning-site #topbar-wrapper {
+  view-transition-name: lec-topbar;
+}
+
+.morning-site .ios-mobile-tabbar {
+  view-transition-name: lec-tabbar;
+}
+
+::view-transition-old(lec-topbar),
+::view-transition-new(lec-topbar),
+::view-transition-old(lec-tabbar),
+::view-transition-new(lec-tabbar) {
+  animation: none;
+}
+
+::view-transition-old(root) {
+  animation: lec-vt-out 0.14s cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+
+::view-transition-new(root) {
+  animation: lec-vt-in 0.22s cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+
+@keyframes lec-vt-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes lec-vt-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root) {
+    animation: lec-vt-out 0.12s ease both;
+  }
+  ::view-transition-new(root) {
+    animation: lec-vt-fade-in 0.12s ease both;
+  }
+}
+
+@keyframes lec-vt-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Top Navigation Progress Bar (for slow/cold network transitions) */
+.lec-nav-loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2.5px;
+  z-index: 95;
+  background: linear-gradient(90deg, var(--ios-blue), var(--ios-indigo));
+  box-shadow: 0 0 10px color-mix(in srgb, var(--ios-blue) 45%, transparent);
+  transform-origin: left center;
+  transform: scaleX(0);
+  opacity: 0;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.lec-nav-loader.is-active {
+  opacity: 1;
+  transform: scaleX(0.84);
+  transition: transform 2.4s cubic-bezier(0.12, 0.8, 0.2, 1), opacity 0.14s ease;
+}
+
+@media print {
+  .lec-nav-loader {
+    display: none !important;
+  }
+}
+
+@media (max-width: 849px) {
+  .morning-site::after {
+    content: "";
+    position: fixed;
+    inset: auto 0 0;
+    height: calc(104px + env(safe-area-inset-bottom));
+    background: linear-gradient(transparent, var(--ios-canvas));
+    z-index: 44;
+    pointer-events: none;
+    transition: opacity .22s ease;
+  }
+
+  [data-scroll-bottom="true"] .morning-site::after { opacity: 0; }
+}
+
+/* ==========================================================================
+   Article Download Status Toast (Loading / Started / Error + Retry)
+   ========================================================================== */
+@keyframes lec-dl-spin {
+  to { transform: rotate(360deg); }
+}
+
+.lec-dl-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  z-index: 120;
+  width: min(440px, calc(100vw - 28px));
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 20px;
+  background: var(--lec-glass-tinted);
+  -webkit-backdrop-filter: saturate(140%) blur(16px);
+  backdrop-filter: saturate(140%) blur(16px);
+  border: 1px solid var(--lec-border-strong);
+  box-shadow: inset 0 1px 0 var(--lec-surface-highlight), 0 16px 40px rgba(0, 0, 0, .18);
+  color: var(--ios-ink);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate3d(-50%, 14px, 0) scale(.97);
+  transition: opacity .2s var(--lec-ease-out), transform .24s var(--lec-ease-spring);
+}
+
+.lec-dl-toast.is-open {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate3d(-50%, 0, 0) scale(1);
+}
+
+.lec-dl-icon {
+  width: 34px;
+  height: 34px;
+  flex: none;
+  border-radius: 11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: color-mix(in srgb, var(--ios-blue) 12%, transparent);
+  color: var(--ios-blue);
+}
+
+.lec-dl-toast[data-state="loading"] .lec-dl-spinner {
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  border: 2px solid color-mix(in srgb, var(--ios-blue) 26%, transparent);
+  border-top-color: var(--ios-blue);
+  animation: lec-dl-spin .75s linear infinite;
+}
+
+.lec-dl-toast[data-state="success"] .lec-dl-icon {
+  background: color-mix(in srgb, #34c759 14%, transparent);
+  color: #248a3d;
+}
+
+[data-bs-theme="dark"] .lec-dl-toast[data-state="success"] .lec-dl-icon {
+  color: #30d158;
+}
+
+.lec-dl-toast[data-state="error"] .lec-dl-icon {
+  background: color-mix(in srgb, #ff3b30 14%, transparent);
+  color: #d70015;
+}
+
+[data-bs-theme="dark"] .lec-dl-toast[data-state="error"] .lec-dl-icon {
+  color: #ff453a;
+}
+
+.lec-dl-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.lec-dl-title {
+  font-size: .88rem;
+  font-weight: 650;
+  color: var(--ios-ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lec-dl-sub {
+  margin-top: 2px;
+  font-size: .78rem;
+  color: var(--ios-muted);
+  line-height: 1.35;
+}
+
+.lec-dl-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+}
+
+.lec-dl-retry,
+.lec-dl-close {
+  border: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  font-size: .78rem;
+  font-weight: 600;
+  transition: background-color .16s ease, color .16s ease;
+}
+
+.lec-dl-retry {
+  height: 32px;
+  padding: 0 11px;
+  background: color-mix(in srgb, var(--ios-blue) 13%, transparent);
+  color: var(--ios-blue);
+  text-decoration: none;
+}
+
+.lec-dl-retry:hover {
+  background: var(--ios-blue);
+  color: #ffffff;
+}
+
+.lec-dl-close {
+  width: 30px;
+  height: 30px;
+  background: transparent;
+  color: var(--ios-muted);
+  font-size: 1.05rem;
+}
+
+.lec-dl-close:hover {
+  background: var(--ios-surface-2);
+  color: var(--ios-ink);
+}
+
+@media (max-width: 849px) {
+  .lec-dl-toast {
+    bottom: calc(var(--mobile-tabbar-offset, 78px) + env(safe-area-inset-bottom, 0px) + 12px);
+  }
+  .lec-dl-retry,
+  .lec-dl-close {
+    min-height: 40px;
+    min-width: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lec-dl-toast { transition: opacity .15s ease; transform: translate3d(-50%, 0, 0); }
+  .lec-dl-toast.is-open { transform: translate3d(-50%, 0, 0); }
+  .lec-dl-toast[data-state="loading"] .lec-dl-spinner { animation: none; }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .lec-dl-toast {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background: var(--ios-surface);
+  }
+}

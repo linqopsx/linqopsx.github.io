@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Export published AI news & latest digest from ai-news-bot SQLite DB to static blog files."""
 
+import hashlib
 import json
 import sqlite3
 import sys
@@ -137,8 +138,7 @@ def export_db(db_path: Path, out_dir: Path, limit: int = 300) -> dict:
             "created_at": iso_utc(digest_row["created_at"]),
         }
 
-    bundle = {
-        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+    payload = {
         "digest": digest,
         "meta": {
             "tags": [{"name": name, "count": count} for name, count in tag_counter.most_common()],
@@ -153,14 +153,38 @@ def export_db(db_path: Path, out_dir: Path, limit: int = 300) -> dict:
         "articles": articles,
     }
 
+    canonical = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    content_hash = hashlib.sha256(canonical.encode("utf-8")).hexdigest()
+    summary = {"articles": len(articles), "has_digest": digest is not None, "tags": len(tag_counter)}
+    data = out_dir / "data.json"
+    latest = out_dir / "latest.json"
+    feed = out_dir / "feed.xml"
+    if data.is_file() and latest.is_file() and feed.is_file():
+        try:
+            previous = json.loads(data.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, UnicodeDecodeError):
+            previous = {}
+        if isinstance(previous, dict) and previous.get("content_hash") == content_hash:
+            return {**summary, "skipped": True}
+
+    bundle = {
+        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "content_hash": content_hash,
+        **payload,
+    }
+    preview = {**bundle, "total_articles": len(articles), "articles": articles[:40]}
     out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "data.json").write_text(json.dumps(bundle, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    (out_dir / "feed.xml").write_text(build_rss(articles), encoding="utf-8")
-    return {"articles": len(articles), "has_digest": digest is not None, "tags": len(tag_counter)}
+    latest.write_text(json.dumps(preview, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    feed.write_text(build_rss(articles), encoding="utf-8")
+    data.write_text(json.dumps(bundle, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return summary
 
 
 if __name__ == "__main__":
     db = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("data/news.db")
     out = Path(sys.argv[2]) if len(sys.argv) > 2 else Path("assets/ai-news")
     summary = export_db(db, out)
-    print(f"Exported {summary['articles']} articles, digest={summary['has_digest']}, tags={summary['tags']} -> {out}")
+    if summary.get("skipped"):
+        print(f"AI news unchanged, skipped -> {out}")
+    else:
+        print(f"Exported {summary['articles']} articles, digest={summary['has_digest']}, tags={summary['tags']} -> {out}")

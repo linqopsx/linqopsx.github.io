@@ -2,23 +2,29 @@ const root = document.querySelector('#ai-news-app');
 if (root) {
   const urlOverride = new URLSearchParams(location.search).get('api');
   const API_BASE = (urlOverride || root.dataset.apiBase || '').replace(/\/+$/, '');
+  const LATEST_URL = root.dataset.latestData || '/assets/ai-news/latest.json';
   const STATIC_URL = root.dataset.staticData || '/assets/ai-news/data.json';
   const STATIC_RSS = root.dataset.rssUrl || '/assets/ai-news/feed.xml';
+  const MODEL_ICON_BASE = (root.dataset.modelIcons || '/assets/img/ai-models').replace(/\/+$/, '');
   const USE_STATIC = !API_BASE;
 
-  // Dedicated LLM Model Pagination Tabs
+  // Dedicated LLM Model Pagination Tabs (official brand SVGs from @lobehub/icons-static-svg)
   const MODEL_TABS = [
     { id: 'all', label: '全部大模型', color: '#007aff', aliases: [] },
-    { id: 'openai', label: 'OpenAI / GPT', color: '#10a37f', aliases: ['OpenAI', 'GPT', 'ChatGPT', 'o1', 'o3'] },
-    { id: 'gemini', label: 'Google Gemini', color: '#4285f4', aliases: ['Gemini', 'Google', 'DeepMind', 'Gemma'] },
-    { id: 'claude', label: 'Claude', color: '#d97706', aliases: ['Claude', 'Anthropic'] },
-    { id: 'deepseek', label: 'DeepSeek', color: '#2563eb', aliases: ['DeepSeek'] },
-    { id: 'qwen', label: '通义 Qwen', color: '#6366f1', aliases: ['Qwen', '通义千问', '通义', 'Alibaba'] },
-    { id: 'seed', label: '字节 Seed', color: '#06b6d4', aliases: ['Seed', '豆包', 'ByteDance', '字节'] },
-    { id: 'zhipu', label: '智谱 GLM', color: '#8b5cf6', aliases: ['GLM', '智谱', 'Zhipu'] },
-    { id: 'kimi', label: 'Kimi', color: '#ec4899', aliases: ['Kimi', '月之暗面', 'Moonshot'] },
-    { id: 'hunyuan', label: '腾讯混元', color: '#14b8a6', aliases: ['混元', 'Hunyuan', 'Tencent', '腾讯'] }
+    { id: 'openai', label: 'OpenAI / GPT', icon: 'openai', mono: true, aliases: ['OpenAI', 'GPT', 'ChatGPT', 'o1', 'o3'] },
+    { id: 'gemini', label: 'Google Gemini', icon: 'gemini', aliases: ['Gemini', 'Google', 'DeepMind', 'Gemma'] },
+    { id: 'claude', label: 'Claude', icon: 'claude', aliases: ['Claude', 'Anthropic'] },
+    { id: 'deepseek', label: 'DeepSeek', icon: 'deepseek', aliases: ['DeepSeek'] },
+    { id: 'qwen', label: '通义 Qwen', icon: 'qwen', aliases: ['Qwen', '通义千问', '通义', 'Alibaba'] },
+    { id: 'xai', label: 'xAI / Grok', icon: 'xai', mono: true, aliases: ['xAI', 'Grok'] },
+    { id: 'meta', label: 'Meta', icon: 'meta', aliases: ['Meta', 'Llama'] },
+    { id: 'seed', label: '字节 Seed', icon: 'bytedance', aliases: ['Seed', '豆包', 'ByteDance', '字节'] },
+    { id: 'zhipu', label: '智谱 GLM', icon: 'zhipu', aliases: ['GLM', '智谱', 'Zhipu'] },
+    { id: 'kimi', label: 'Kimi', icon: 'kimi', aliases: ['Kimi', '月之暗面', 'Moonshot'] },
+    { id: 'hunyuan', label: '腾讯混元', icon: 'hunyuan', aliases: ['混元', 'Hunyuan', 'Tencent', '腾讯'] }
   ];
+
+  const ALL_ICON_SVG = '<svg class="ainews-model-icon" viewBox="0 0 24 24" style="color:var(--ios-blue)" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M10 5Q11 13 19 14Q11 15 10 23Q9 15 1 14Q9 13 10 5ZM19 2v6m-3-3h6"/></svg>';
 
   const CATEGORY_NAMES = {
     official: '官方动态',
@@ -124,8 +130,12 @@ if (root) {
     return aliases.some(alias => hay.includes(alias));
   }
 
+  let previewTotal;
+  let fullLoadPromise;
+  let fullLoaded = false;
+
   function matchModelTag(model) {
-    if (!model || model.id === 'all') return { tag: '', qFallback: '', count: USE_STATIC ? state.staticArticles.length : null };
+    if (!model || model.id === 'all') return { tag: '', qFallback: '', count: USE_STATIC ? (previewTotal ?? state.staticArticles.length) : null };
     if (USE_STATIC) {
       const count = state.staticArticles.filter(a => articleMatchesModel(a, model)).length;
       return { tag: '', qFallback: '', count };
@@ -138,27 +148,39 @@ if (root) {
     return { tag: '', qFallback: model.aliases[0] || model.label, count: null };
   }
 
+  const modelButtons = MODEL_TABS.map(model => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.role = 'tab';
+    btn.className = 'ainews-model-tab';
+    const iconHtml = model.icon
+      ? `<img class="ainews-model-icon${model.mono ? ' is-mono' : ''}" src="${MODEL_ICON_BASE}/${model.icon}.svg" width="17" height="17" alt="" aria-hidden="true" decoding="async">`
+      : ALL_ICON_SVG;
+    btn.innerHTML = `${iconHtml}<span>${esc(model.label)}</span>`;
+    const badge = document.createElement('span');
+    badge.className = 'ainews-model-count';
+    btn.append(badge);
+    btn.addEventListener('click', () => {
+      if (state.modelId === model.id) return;
+      state.modelId = model.id;
+      state.tag = '';
+      state.page = 1;
+      renderModelTabs();
+      renderHotTags();
+      loadArticles();
+    });
+    els.modelTabs.append(btn);
+    return { model, btn, badge };
+  });
+
   function renderModelTabs() {
-    els.modelTabs.replaceChildren();
-    for (const model of MODEL_TABS) {
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.role = 'tab';
-      btn.className = `ainews-model-tab${state.modelId === model.id ? ' is-active' : ''}`;
-      btn.setAttribute('aria-selected', String(state.modelId === model.id));
-      const matched = matchModelTag(model);
-      const countHtml = matched.count != null && matched.count > 0 ? `<span class="ainews-model-count">${matched.count}</span>` : '';
-      btn.innerHTML = `<span class="ainews-model-dot" style="background:${model.color}" aria-hidden="true"></span><span>${esc(model.label)}</span>${countHtml}`;
-      btn.addEventListener('click', () => {
-        if (state.modelId === model.id) return;
-        state.modelId = model.id;
-        state.tag = '';
-        state.page = 1;
-        renderModelTabs();
-        renderHotTags();
-        loadArticles();
-      });
-      els.modelTabs.append(btn);
+    for (const { model, btn, badge } of modelButtons) {
+      const active = state.modelId === model.id;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-selected', String(active));
+      const { count } = matchModelTag(model);
+      badge.hidden = !(count > 0);
+      badge.textContent = badge.hidden ? '' : String(count);
     }
   }
 
@@ -195,6 +217,14 @@ if (root) {
     return Boolean(state.modelId !== 'all' || state.source || state.region || state.priority || state.tag || state.q);
   }
 
+  function syncFilter(group, value) {
+    group?.querySelectorAll('button').forEach(button => {
+      const active = button.dataset.val === value;
+      button.classList.toggle('is-active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+  }
+
   function clearFilters() {
     state.modelId = 'all';
     state.source = '';
@@ -204,9 +234,9 @@ if (root) {
     state.q = '';
     state.page = 1;
     els.search.value = '';
-    els.sourceSeg?.querySelectorAll('button').forEach(b => b.classList.toggle('is-active', b.dataset.val === ''));
-    els.regionSeg.querySelectorAll('button').forEach(b => b.classList.toggle('is-active', b.dataset.val === ''));
-    els.prioritySeg.querySelectorAll('button').forEach(b => b.classList.toggle('is-active', b.dataset.val === ''));
+    syncFilter(els.sourceSeg, '');
+    syncFilter(els.regionSeg, '');
+    syncFilter(els.prioritySeg, '');
     segSliders.forEach(s => s?.sync());
     renderModelTabs();
     renderHotTags();
@@ -225,7 +255,7 @@ if (root) {
 
     if (!items.length) {
       els.list.innerHTML = `<div class="ainews-state-box">
-        <img class="lec-empty-emoji" src="/assets/img/lec-icons/emoji/eyes.webp" width="44" height="44" alt="" aria-hidden="true">
+        <img class="lec-empty-emoji" src="${esc(root.dataset.emptyEmoji || new URL('../img/lec-icons/emoji/eyes.webp', import.meta.url).href)}" width="44" height="44" alt="" aria-hidden="true">
         <p>当前筛选条件下暂无 AI 资讯。</p>
         ${hasActiveFilters() ? '<button type="button" class="ainews-state-btn" data-empty-clear>清空筛选</button>' : ''}
       </div>`;
@@ -284,7 +314,8 @@ if (root) {
             renderModelTabs();
             renderHotTags();
             loadArticles();
-            root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            root.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
           });
           tagWrap.append(chip);
         }
@@ -321,12 +352,14 @@ if (root) {
       return true;
     });
     const start = (state.page - 1) * state.pageSize;
-    renderArticles({ total: filtered.length, page: state.page, page_size: state.pageSize, items: filtered.slice(start, start + state.pageSize) });
+    const total = hasActiveFilters() ? filtered.length : (previewTotal ?? filtered.length);
+    renderArticles({ total, items: filtered.slice(start, start + state.pageSize) });
   }
 
   async function loadArticles() {
     if (USE_STATIC) {
-      queryStaticArticles();
+      if (fullLoaded) queryStaticArticles();
+      else loadFull();
       return;
     }
     showSkeletons();
@@ -375,7 +408,7 @@ if (root) {
     if (!btn) return;
     state.source = btn.dataset.val;
     state.page = 1;
-    els.sourceSeg.querySelectorAll('button').forEach(b => b.classList.toggle('is-active', b === btn));
+    syncFilter(els.sourceSeg, state.source);
     segSliders[0]?.sync();
     loadArticles();
   });
@@ -385,7 +418,7 @@ if (root) {
     if (!btn) return;
     state.region = btn.dataset.val;
     state.page = 1;
-    els.regionSeg.querySelectorAll('button').forEach(b => b.classList.toggle('is-active', b === btn));
+    syncFilter(els.regionSeg, state.region);
     segSliders[1]?.sync();
     loadArticles();
   });
@@ -395,13 +428,14 @@ if (root) {
     if (!btn) return;
     state.priority = btn.dataset.val;
     state.page = 1;
-    els.prioritySeg.querySelectorAll('button').forEach(b => b.classList.toggle('is-active', b === btn));
+    syncFilter(els.prioritySeg, state.priority);
     segSliders[2]?.sync();
     loadArticles();
   });
 
   let searchTimer = null;
   els.search.addEventListener('input', () => {
+    if (USE_STATIC && !fullLoaded) loadFull();
     clearTimeout(searchTimer);
     searchTimer = setTimeout(() => {
       state.q = els.search.value.trim();
@@ -414,36 +448,69 @@ if (root) {
   els.prevBtn.addEventListener('click', () => { if (state.page > 1) { state.page -= 1; loadArticles(); } });
   els.nextBtn.addEventListener('click', () => { state.page += 1; loadArticles(); });
 
-  async function initStatic() {
-    showSkeletons();
-    try {
-      const res = await fetch(STATIC_URL, { cache: 'no-cache', signal: AbortSignal.timeout(15000) });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const bundle = await res.json();
-      state.staticArticles = Array.isArray(bundle.articles) ? bundle.articles : [];
-      state.metaTags = Array.isArray(bundle.meta?.tags) ? bundle.meta.tags : [];
-      state.generatedAt = bundle.generated_at || '';
-      if (bundle.digest) {
-        els.digestDate.textContent = bundle.digest.digest_date || '';
-        els.digestTitle.textContent = bundle.digest.title || 'AI 今日焦点';
-        els.digestBody.innerHTML = renderSimpleMd(bundle.digest.overview_md || '');
-        els.digestBox.hidden = false;
+  async function fetchBundle(url) {
+    const res = await fetch(url, { cache: 'no-cache', signal: AbortSignal.timeout(15000) });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const bundle = await res.json();
+    if (!Array.isArray(bundle?.articles)) throw new Error('Invalid article list');
+    return bundle;
+  }
+
+  function applyBundle(bundle) {
+    state.staticArticles = bundle.articles;
+    els.digestBox.hidden = !bundle.digest;
+    state.metaTags = Array.isArray(bundle.meta?.tags) ? bundle.meta.tags : [];
+    state.generatedAt = bundle.generated_at || '';
+    if (bundle.digest) {
+      els.digestDate.textContent = bundle.digest.digest_date || '';
+      els.digestTitle.textContent = bundle.digest.title || 'AI 今日焦点';
+      els.digestBody.innerHTML = renderSimpleMd(bundle.digest.overview_md || '');
+    }
+    renderModelTabs();
+    renderHotTags();
+    queryStaticArticles();
+  }
+
+  function loadFull() {
+    fullLoadPromise ??= fetchBundle(STATIC_URL).then(bundle => {
+      fullLoaded = true;
+      previewTotal = undefined;
+      applyBundle(bundle);
+    }, () => {
+      fullLoadPromise = null;
+      if (state.staticArticles.length) {
+        previewTotal = undefined;
+        state.page = 1;
+        renderModelTabs();
+        queryStaticArticles();
+        return;
       }
-      renderModelTabs();
-      renderHotTags();
-      queryStaticArticles();
-    } catch {
       els.summary.textContent = '资讯数据加载失败';
       els.list.innerHTML = `<div class="ainews-state-box">
         <p>暂时无法加载静态资讯清单（<code>${esc(STATIC_URL)}</code>）。</p>
         <button type="button" class="ainews-state-btn" data-retry>重新加载</button>
       </div>`;
       els.list.querySelector('[data-retry]')?.addEventListener('click', initStatic);
+    });
+    return fullLoadPromise;
+  }
+
+  async function initStatic() {
+    showSkeletons();
+    let preview;
+    try {
+      preview = await fetchBundle(LATEST_URL);
+    } catch {
+      return loadFull();
     }
+    if (fullLoaded) return;
+    previewTotal = preview.total_articles;
+    applyBundle(preview);
+    if ('requestIdleCallback' in window) window.requestIdleCallback(loadFull, { timeout: 600 });
+    else setTimeout(loadFull, 600);
   }
 
   async function initApi() {
-    renderModelTabs();
     showSkeletons();
     const [digestRes, metaRes, articlesRes] = await Promise.allSettled([
       fetch(`${API_BASE}/digests/latest`, { signal: AbortSignal.timeout(12000) }).then(r => (r.ok ? r.json() : null)),
@@ -480,6 +547,7 @@ if (root) {
     }
   }
 
+  renderModelTabs();
   if (USE_STATIC) {
     initStatic();
   } else {

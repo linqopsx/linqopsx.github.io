@@ -1,0 +1,41 @@
+---
+layout: default
+---
+{% include explore-header.html active="categories" title="分类专栏" subtitle="按主题浏览，每个专栏展示最近三篇文章。" placeholder="搜索分类、子分类或文章标题" %}
+{% assign roots = '' | split: ',' %}
+{% for post in site.posts %}
+  {% if post.categories.first %}
+    {% assign roots = roots | push: post.categories.first | uniq %}
+  {% endif %}
+{% endfor %}
+<div class="explore-grid">
+  {% for root in roots %}
+    {% assign posts = site.categories[root] | sort: 'date' | reverse %}
+    {% assign slug = root | slugify | url_encode %}
+    {% assign url = '/categories/' | append: slug | append: '/' | relative_url %}
+    {% assign children = '' | split: ',' %}
+    {% for post in posts %}
+      {% if post.categories.first == root %}
+        {% for child in post.categories offset: 1 %}
+          {% assign children = children | push: child | uniq %}
+        {% endfor %}
+      {% endif %}
+    {% endfor %}
+    <section class="explore-card" data-item data-search="{{ root | escape }} {{ children | join: ' ' | escape }} {{ posts | map: 'title' | join: ' ' | escape }}">
+      <h2>{% include lec-icon.html name="folder" %}<a href="{{ url }}">{{ root | escape }}</a><span class="explore-badge">{{ posts.size }} 篇</span></h2>
+      {% if children.size > 0 %}
+        <div class="explore-pills">
+          {% for child in children %}
+            {% assign slug = child | slugify | url_encode %}
+            <a href="{{ '/categories/' | append: slug | append: '/' | relative_url }}">{{ child | escape }}</a>
+          {% endfor %}
+        </div>
+      {% endif %}
+      {% for post in posts limit: 3 %}
+        <a class="explore-preview" href="{{ post.url | relative_url }}"><span>{{ post.title | escape }}</span><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%m/%d' }}</time></a>
+      {% endfor %}
+      <a class="explore-more" href="{{ url }}">查看全部 {{ posts.size }} 篇 →</a>
+    </section>
+  {% endfor %}
+</div>
+{% include explore-empty.html %}

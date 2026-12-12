@@ -17,7 +17,11 @@ layout: compress
 >
   {% include head.html lang=lang %}
 
-  <body class="morning-site{% if page.layout == 'home' %} morning-home{% elsif page.layout == 'post' %} morning-post{% else %} morning-page{% endif %}">
+  {% assign explore = false %}
+  {% if page.layout == 'archives' or page.layout == 'categories' or page.layout == 'tags' %}
+    {% assign explore = true %}
+  {% endif %}
+  <body class="morning-site{% if page.layout == 'home' %} morning-home{% elsif page.layout == 'post' %} morning-post{% else %} morning-page{% endif %}{% if explore %} morning-explore{% endif %}">
     {% include sidebar.html lang=lang %}
 
     <div id="main-wrapper" class="d-flex justify-content-center">
@@ -25,15 +29,15 @@ layout: compress
         {% include topbar.html lang=lang %}
 
         <div class="row flex-grow-1">
-          <main aria-label="主要内容" class="{% if page.layout == 'home' %}col-12{% else %}col-12 col-lg-11 col-xl-9 px-md-4{% endif %}">
-            {% if layout.layout == 'default' and page.layout != 'home' %}
+          <main aria-label="主要内容" class="{% if page.layout == 'home' or explore %}col-12{% else %}col-12 col-lg-11 col-xl-9 px-md-4{% endif %}">
+            {% if layout.layout == 'default' and page.layout != 'home' and explore == false %}
               {% include refactor-content.html content=content lang=lang %}
             {% else %}
               {{ content }}
             {% endif %}
           </main>
 
-          {% unless page.layout == 'home' %}
+          {% unless page.layout == 'home' or explore %}
           <!-- panel -->
           <aside aria-label="Panel" id="panel-wrapper" class="col-xl-3 ps-2 text-muted">
             <div class="access">
@@ -51,7 +55,7 @@ layout: compress
 
         <div class="row">
           <!-- tail -->
-          <div id="tail-wrapper" class="{% if page.layout == 'home' %}col-12{% else %}col-12 col-lg-11 col-xl-9 px-md-4{% endif %}">
+          <div id="tail-wrapper" class="{% if page.layout == 'home' or explore %}col-12{% else %}col-12 col-lg-11 col-xl-9 px-md-4{% endif %}">
             {% for _include in layout.tail_includes %}
               {% assign _include_path = _include | append: '.html' %}
               {% include {{ _include_path }} lang=lang %}
@@ -61,17 +65,42 @@ layout: compress
           </div>
         </div>
 
-        {% include_cached search-results.html lang=lang %}
       </div>
 
       <aside aria-label="Scroll to Top">
         <button id="back-to-top" type="button" class="btn btn-lg btn-box-shadow">
-          <i class="fas fa-angle-up"></i>
+          {% include lec-icon.html name="arrow-up" %}
         </button>
       </aside>
     </div>
 
+    {% if explore %}
+      <script defer src="{{ '/assets/js/explore.js' | relative_url }}"></script>
+    {% endif %}
     {% include mobile-tabbar.html %}
+
+    <dialog id="lec-command" role="dialog" aria-modal="true" aria-label="站内搜索"
+      data-search-url="{{ '/assets/js/data/search.json' | relative_url }}"
+      data-empty-emoji="{{ '/assets/img/lec-icons/emoji/eyes.webp' | relative_url }}"
+      data-posts="{{ '/posts/' | relative_url }}">
+      <div class="command-head">
+        {% include lec-icon.html name="search" %}
+        <input autofocus type="text" autocomplete="off" placeholder="搜索文章、分类、标签…" aria-label="搜索文章" role="combobox" aria-expanded="true" aria-controls="command-list" aria-autocomplete="list">
+        <button type="button" aria-label="关闭搜索">{% include lec-icon.html name="x" %}</button>
+      </div>
+      <div id="command-list" role="listbox" aria-label="搜索结果"></div>
+      <div class="command-hints"><span>↑↓ 选择 · Enter 打开 · </span>Esc 关闭</div>
+      <template>
+        <a href="{{ '/' | relative_url }}">{% include lec-icon.html name="home" %}<span>首页</span></a>
+        <a href="{{ '/archives/' | relative_url }}">{% include lec-icon.html name="archive" %}<span>归档</span></a>
+        <a href="{{ '/ai-news/' | relative_url }}">{% include lec-icon.html name="sparkles" %}<span>AI 资讯</span></a>
+        <a href="{{ '/categories/' | relative_url }}">{% include lec-icon.html name="folder" %}<span>分类</span></a>
+        <a href="{{ '/tags/' | relative_url }}">{% include lec-icon.html name="tag" %}<span>标签</span></a>
+        <a href="{{ '/about/' | relative_url }}">{% include lec-icon.html name="user" %}<span>关于</span></a>
+        {% include lec-icon.html name="clock" %}
+        {% include lec-icon.html name="list" %}
+      </template>
+    </dialog>
 
     <div id="mask" class="d-none position-fixed w-100 h-100 z-1"></div>
 
@@ -85,8 +114,6 @@ layout: compress
       {% assign _include_path = _include | append: '.html' %}
       {% include {{ _include_path }} %}
     {% endfor %}
-
-    {% include_cached search-loader.html lang=lang %}
 
     <script type="speculationrules">
       {

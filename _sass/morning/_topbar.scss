@@ -1,0 +1,328 @@
+/* ==========================================================================
+   Unified Container & Floating Liquid Glass Navigation Layer
+   ========================================================================== */
+
+.morning-site #main-wrapper {
+  margin-left: 0;
+  background-color: var(--ios-canvas);
+}
+
+.morning-site #main-wrapper > .container {
+  max-width: none;
+  padding: 0 !important;
+}
+
+.morning-shell,
+.morning-site #topbar,
+.morning-site #search-result-wrapper,
+.morning-home #tail-wrapper > footer {
+  width: min(1060px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+/* Floating Navigation Layer — Content scrolls smoothly underneath */
+.morning-site #topbar-wrapper {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  height: auto;
+  padding: 14px 0 8px;
+  background: transparent !important;
+  border: none !important;
+  pointer-events: none;
+}
+
+.morning-site #topbar {
+  gap: 12px;
+  padding-inline: 0 !important;
+  height: auto !important;
+  min-height: 52px;
+  justify-content: space-between;
+}
+
+.morning-site #breadcrumb,
+.morning-site #topbar-title {
+  display: none;
+}
+
+/* Glass Capsule 1: Brand + Segmented Nav */
+.morning-navigation {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  height: 50px;
+  padding: 5px 8px 5px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--ios-glass-border);
+  background: var(--lec-glass-regular);
+  backdrop-filter: var(--lec-glass-regular-filter);
+  -webkit-backdrop-filter: var(--lec-glass-regular-filter);
+  box-shadow: var(--ios-glass-shadow);
+}
+
+.morning-brand {
+  white-space: nowrap;
+  margin-right: 6px;
+  color: var(--ios-ink);
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  text-decoration: none;
+}
+
+.morning-brand:hover {
+  color: var(--ios-ink);
+  text-decoration: none;
+}
+
+.morning-brand-dot {
+  color: var(--ios-blue);
+}
+
+.morning-navigation nav {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  white-space: nowrap;
+}
+
+.morning-navigation nav a {
+  display: inline-flex;
+  align-items: center;
+  height: 36px;
+  padding: 0 13px;
+  border-radius: 999px;
+  color: var(--ios-muted);
+  font-size: 0.87rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.16s ease, background-color 0.16s ease;
+}
+
+.morning-navigation nav a:hover {
+  color: var(--ios-ink);
+  background-color: var(--ios-glass-active);
+}
+
+.morning-navigation nav a[aria-current="page"] {
+  color: var(--ios-ink);
+  background-color: var(--ios-glass-active);
+  font-weight: 600;
+}
+
+/* Glass Capsule 2: Search + Theme Toggle + Admin */
+.morning-topbar-actions {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 50px;
+  padding: 5px 7px 5px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--ios-glass-border);
+  background: var(--lec-glass-regular);
+  backdrop-filter: var(--lec-glass-regular-filter);
+  -webkit-backdrop-filter: var(--lec-glass-regular-filter);
+  box-shadow: var(--ios-glass-shadow);
+}
+
+.morning-site #search {
+  max-width: 156px;
+  height: 36px;
+  margin: 0 !important;
+  border-radius: 999px;
+  border: none !important;
+  background: var(--ios-glass-active);
+  padding-inline: 10px;
+}
+
+.morning-site #search-input {
+  font-size: 0.84rem;
+  color: var(--ios-ink);
+}
+
+.morning-site #search-input::placeholder {
+  color: var(--ios-muted);
+}
+
+.morning-theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ios-ink);
+  cursor: pointer;
+  transition: background-color 0.16s ease, transform 0.16s ease;
+}
+
+.morning-theme-toggle:hover {
+  background: var(--ios-glass-active);
+}
+
+.morning-theme-toggle .icon-sun { display: none; }
+.morning-theme-toggle .icon-moon { display: block; }
+[data-bs-theme="dark"] .morning-theme-toggle .icon-sun { display: block; }
+[data-bs-theme="dark"] .morning-theme-toggle .icon-moon { display: none; }
+
+.morning-admin {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 999px;
+  color: var(--ios-muted);
+  background: transparent;
+  font-size: 0.83rem;
+  font-weight: 500;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: color 0.16s ease, background-color 0.16s ease;
+}
+
+.morning-admin:hover {
+  color: var(--ios-blue);
+  background: var(--ios-blue-soft);
+  text-decoration: none;
+}
+
+/* Mobile Search Open State */
+.morning-site #topbar:has(#search-cancel.d-block) .morning-navigation,
+.morning-site #topbar:has(#search-cancel.d-block) .morning-admin,
+.morning-site #topbar:has(#search-cancel.d-block) .morning-theme-toggle {
+  display: none;
+}
+
+.morning-site #topbar:has(#search-cancel.d-block) .morning-topbar-actions {
+  flex: 1;
+  width: 100%;
+}
+
+.morning-site #topbar:has(#search-cancel.d-block) #search {
+  max-width: none;
+  flex: 1;
+}
+
+.morning-home .morning-navigation,
+.morning-home .morning-topbar-actions {
+  background: var(--lec-glass-clear);
+  backdrop-filter: var(--lec-glass-clear-filter);
+  -webkit-backdrop-filter: var(--lec-glass-clear-filter);
+}
+
+.morning-site #sidebar,
+.morning-site #search-result-wrapper,
+.morning-site #topbar:has(#search-cancel.d-block) .morning-topbar-actions {
+  background: var(--lec-glass-tinted);
+  backdrop-filter: var(--lec-glass-tinted-filter);
+  -webkit-backdrop-filter: var(--lec-glass-tinted-filter);
+}
+
+.morning-site #search-result-wrapper {
+  padding-block: 24px;
+}
+
+.morning-site #search-result-wrapper > .content {
+  min-width: 0;
+}
+
+@mixin mobile-tabbar {
+  /* Mobile Floating Liquid Glass Bottom Tab Bar (iOS 26 Signature) */
+  .ios-mobile-tabbar {
+    display: none;
+  }
+
+  @media (max-width: 849px) {
+    .morning-site {
+      padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px));
+    }
+
+
+    .ios-mobile-tabbar {
+      position: fixed;
+      left: 14px;
+      right: 14px;
+      bottom: max(12px, env(safe-area-inset-bottom, 12px));
+      z-index: 45;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 2px;
+      padding: 5px;
+      border-radius: 999px;
+      border: 1px solid var(--ios-glass-border);
+      background: var(--lec-glass-regular);
+      backdrop-filter: var(--lec-glass-regular-filter);
+      -webkit-backdrop-filter: var(--lec-glass-regular-filter);
+      box-shadow: var(--ios-glass-shadow);
+    }
+
+    .ios-mobile-tabbar a {
+      min-height: var(--lec-hit-target);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      padding: 6px 4px;
+      border-radius: 999px;
+      color: var(--ios-muted);
+      font-size: 0.68rem;
+      font-weight: 500;
+      line-height: 1.1;
+      text-decoration: none;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .ios-mobile-tabbar a[aria-current="page"] {
+      color: var(--ios-blue);
+      background: var(--ios-glass-active);
+      font-weight: 650;
+    }
+  }
+}
+
+.morning-home #topbar-wrapper::before {
+  opacity: 0;
+  transition: opacity .22s ease;
+}
+
+[data-scroll-top="false"] .morning-home #topbar-wrapper::before { opacity: 1; }
+.morning-site #search, .morning-site #search-input { cursor: pointer; }
+
+@mixin local-glint {
+  @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      background: radial-gradient(140px circle at var(--lec-mx, -160px) var(--lec-my, -160px),
+        rgba(255, 255, 255, .28), transparent);
+      opacity: 0;
+      transition: opacity .22s ease;
+    }
+    [data-bs-theme="dark"] &::after {
+      background: radial-gradient(140px circle at var(--lec-mx, -160px) var(--lec-my, -160px),
+        rgba(255, 255, 255, .10), transparent);
+    }
+    &:hover::after { opacity: 1; }
+    @media (prefers-reduced-transparency: reduce) {
+      &::after { content: none; }
+    }
+  }
+}
+
+.morning-navigation, .morning-utility-group {
+  position: relative;
+  @include local-glint;
+}

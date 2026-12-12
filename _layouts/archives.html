@@ -1,0 +1,37 @@
+---
+layout: default
+---
+{% include explore-header.html active="archives" title="文章时间线" subtitle="从最近的文章开始，按年份或分类回看。" placeholder="搜索标题、分类或标签" %}
+{% assign years = site.posts | group_by_exp: 'post', 'post.date | date: "%Y"' %}
+<div class="explore-line explore-filters">
+  <div class="explore-pills" role="group" aria-label="年份">
+    <button data-year="" aria-pressed="true">全部年份</button>
+    {% for year in years %}<button data-year="{{ year.name }}" aria-pressed="false">{{ year.name }}</button>{% endfor %}
+  </div>
+  <div class="explore-dropdown" data-cat-dropdown>
+    <button type="button" class="explore-dropdown-trigger" aria-haspopup="listbox" aria-expanded="false">
+      <span data-cat-label>全部分类</span>
+      <svg class="explore-dropdown-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+    </button>
+    <div class="explore-dropdown-menu" role="listbox" aria-label="按分类筛选" hidden>
+      <button type="button" role="option" data-cat-option="" aria-selected="true">
+        <span>全部分类</span>
+        {% include lec-icon.html name="check" size=15 class="explore-dropdown-check" %}
+      </button>
+      {% assign categories = site.categories | sort %}
+      {% for category in categories %}
+        <button type="button" role="option" data-cat-option="{{ category[0] | escape }}" aria-selected="false">
+          <span>{{ category[0] | escape }}</span>
+          {% include lec-icon.html name="check" size=15 class="explore-dropdown-check" %}
+        </button>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% for year in years %}
+  <section class="explore-card" data-group="{{ year.name }}">
+    <h2>{{ year.name }} <span class="explore-badge">{{ year.items.size }} 篇</span></h2>
+    {% for post in year.items %}{% include explore-post.html %}{% endfor %}
+  </section>
+{% endfor %}
+{% include explore-empty.html %}

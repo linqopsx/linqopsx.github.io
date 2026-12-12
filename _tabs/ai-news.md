@@ -7,10 +7,13 @@ permalink: /ai-news/
 toc: false
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/ai-news.css' | relative_url }}?v=20261201">
+<link rel="stylesheet" href="{{ '/assets/css/ai-news.css' | relative_url }}?v=20261212b">
 
 <section
   id="ai-news-app"
+  data-empty-emoji="{{ '/assets/img/lec-icons/emoji/eyes.webp' | relative_url }}"
+  data-model-icons="{{ '/assets/img/ai-models' | relative_url }}"
+  data-latest-data="{{ site.data.ai_news.latest_data | default: '/assets/ai-news/latest.json' | relative_url | escape }}"
   data-static-data="{{ site.data.ai_news.static_data | default: '/assets/ai-news/data.json' | relative_url | escape }}"
   data-rss-url="{{ site.data.ai_news.rss_url | default: '/assets/ai-news/feed.xml' | relative_url | escape }}"
   data-api-base="{{ site.data.ai_news.api_base | default: '' | escape }}"
@@ -41,21 +44,21 @@ toc: false
 
   <div class="ainews-filters" aria-label="筛选与搜索">
     <div class="ainews-filter-row">
-      <div class="ainews-seg" data-filter-source role="tablist" aria-label="来源筛选">
-        <button type="button" class="is-active" data-val="">全部</button>
-        <button type="button" data-val="x">𝕏 高管与一线</button>
-        <button type="button" data-val="official">官方动态</button>
-        <button type="button" data-val="media">科技媒体</button>
+      <div class="ainews-seg" data-filter-source role="group" aria-label="来源筛选">
+        <button type="button" class="is-active" data-val="" aria-pressed="true">全部</button>
+        <button type="button" data-val="x" aria-pressed="false">𝕏 高管与一线</button>
+        <button type="button" data-val="official" aria-pressed="false">官方动态</button>
+        <button type="button" data-val="media" aria-pressed="false">科技媒体</button>
       </div>
-      <div class="ainews-seg" data-filter-region role="tablist" aria-label="地区筛选">
-        <button type="button" class="is-active" data-val="">全部地区</button>
-        <button type="button" data-val="cn">国内</button>
-        <button type="button" data-val="global">海外</button>
+      <div class="ainews-seg" data-filter-region role="group" aria-label="地区筛选">
+        <button type="button" class="is-active" data-val="" aria-pressed="true">全部地区</button>
+        <button type="button" data-val="cn" aria-pressed="false">国内</button>
+        <button type="button" data-val="global" aria-pressed="false">海外</button>
       </div>
-      <div class="ainews-seg" data-filter-priority role="tablist" aria-label="重要程度">
-        <button type="button" class="is-active" data-val="">全部分级</button>
-        <button type="button" data-val="P0">重磅 P0</button>
-        <button type="button" data-val="P1">值得看 P1</button>
+      <div class="ainews-seg" data-filter-priority role="group" aria-label="重要程度">
+        <button type="button" class="is-active" data-val="" aria-pressed="true">全部分级</button>
+        <button type="button" data-val="P0" aria-pressed="false">重磅 P0</button>
+        <button type="button" data-val="P1" aria-pressed="false">值得看 P1</button>
       </div>
       <div class="ainews-search-wrap">
         <input class="ainews-search" type="search" data-search placeholder="搜索标题或一句话结论…" aria-label="搜索 AI 资讯">
@@ -79,4 +82,4 @@ toc: false
 </section>
 
 <noscript>请启用 JavaScript 以加载 AI 前沿资讯列表。</noscript>
-<script type="module" src="{{ '/assets/js/ai-news.mjs' | relative_url }}?v=20261203"></script>
+<script type="module" src="{{ '/assets/js/ai-news.mjs' | relative_url }}?v=20261212b"></script>

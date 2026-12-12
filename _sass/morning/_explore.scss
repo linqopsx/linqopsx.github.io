@@ -1,0 +1,394 @@
+.morning-explore {
+  #panel-wrapper { display: none; }
+  #main-wrapper > .container > .row {
+    max-width: 1040px;
+    margin-inline: auto;
+  }
+
+  main, #tail-wrapper { padding-inline: 0 !important; }
+
+  main {
+    --inset: var(--ios-surface-2);
+    --edge: 1px solid var(--ios-sep);
+    --blue-soft: color-mix(in srgb, var(--ios-blue) 10%, transparent);
+    --blue-soft-strong: color-mix(in srgb, var(--ios-blue) 16%, transparent);
+    color: var(--ios-ink);
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+    padding-block: 24px 36px;
+
+    [hidden] { display: none !important; }
+    a, button, select {
+      color: var(--ios-ink);
+      text-decoration: none;
+      border: 0;
+      background: transparent;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      transition: color .16s ease, background-color .16s ease, border-color .16s ease, box-shadow .16s ease, transform .2s var(--lec-ease-spring);
+    }
+    a:hover, button:hover { color: var(--ios-blue); }
+    button, select { padding-inline: 15px; cursor: pointer; }
+    h1, h2 { margin: 0; color: inherit; font-weight: 700; }
+    h1 { font-size: clamp(1.55rem, 3vw, 2rem); letter-spacing: -.03em; }
+    h2 { display: flex; gap: 10px; align-items: center; font-size: 1.18rem; letter-spacing: -.015em; }
+    p, time, small, output { color: var(--ios-muted); }
+    p { margin: 6px 0 0; font-size: .9375rem; }
+    time, small, output { font-size: .85rem; }
+    output { display: block; }
+    time { white-space: nowrap; }
+    svg { color: var(--ios-blue); width: 20px; height: 20px; flex: none; }
+
+    /* 首页同款柔和蓝白微渐变圆角头卡 */
+    .explore-head {
+      background: linear-gradient(145deg, color-mix(in srgb, var(--ios-blue) 7%, var(--ios-surface)) 0%, var(--ios-surface) 62%);
+      border: var(--edge);
+      border-radius: 24px;
+      padding: clamp(20px, 3vw, 28px);
+      box-shadow: inset 0 1px 0 var(--lec-surface-highlight), var(--ios-card-shadow);
+    }
+
+    .explore-line, .explore-pills, .explore-tools, .explore-search {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .explore-line { justify-content: space-between; }
+    .explore-stats span, .explore-filters button, select, .explore-card, .explore-list {
+      background: var(--ios-surface);
+      border: var(--edge);
+    }
+    .explore-stats span, .explore-badge {
+      font-size: .8rem;
+      font-weight: 600;
+      border-radius: 999px;
+      padding: 5px 11px;
+      white-space: nowrap;
+    }
+    .explore-stats span {
+      background: color-mix(in srgb, var(--ios-surface) 82%, transparent);
+      color: var(--ios-ink);
+    }
+    .explore-tools { margin: 18px 0 0; gap: 14px; }
+    .explore-head > output { margin-top: 12px; }
+    .explore-nav, .explore-search {
+      background: var(--inset);
+      border: var(--edge);
+      border-radius: 999px;
+      box-shadow: inset 0 1px 2px rgba(0,0,0,.05);
+      padding: 4px;
+      font-size: .9rem;
+    }
+    .explore-nav {
+      flex: 1.35 1 360px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      a { color: var(--ios-muted); font-weight: 500; }
+      .is-active, a:hover { color: var(--ios-ink); font-weight: 600; }
+      .is-active { color: var(--ios-blue); }
+      .lec-slider-thumb {
+        background: var(--ios-surface);
+        box-shadow: var(--lec-thumb-shadow);
+      }
+    }
+    .explore-search {
+      flex: 1 1 300px;
+      flex-wrap: nowrap;
+      padding-left: 16px;
+      min-width: 0;
+      &:focus-within {
+        background: var(--ios-surface);
+        border-color: var(--ios-blue);
+        box-shadow: 0 0 0 3px color-mix(in srgb, var(--ios-blue) 16%, transparent);
+      }
+      input {
+        flex: 1;
+        min-width: 0;
+        height: 44px;
+        background: transparent;
+        border: none;
+        color: inherit;
+        outline: none;
+        font-size: 15px;
+      }
+      button { width: 44px; padding: 0; }
+    }
+    .explore-filters, .explore-results { margin-block: 16px 12px; }
+
+    /* iOS 27 Tinted Liquid Glass 分类下拉菜单 */
+    .explore-dropdown {
+      position: relative;
+      z-index: 20;
+    }
+    .explore-dropdown-trigger {
+      gap: 8px;
+      padding: 0 14px 0 16px;
+      background: var(--ios-surface);
+      border: var(--edge);
+      border-radius: 999px;
+      font-size: .88rem;
+      font-weight: 550;
+      box-shadow: inset 0 1px 0 var(--lec-surface-highlight), 0 1px 2px rgba(0, 0, 0, .04);
+      &:hover {
+        border-color: var(--lec-border-strong);
+        background: var(--lec-surface-elevated, var(--ios-surface));
+      }
+      &.is-filtered {
+        color: var(--ios-blue);
+        background: var(--blue-soft);
+        border-color: color-mix(in srgb, var(--ios-blue) 30%, transparent);
+      }
+      &[aria-expanded="true"] {
+        border-color: var(--ios-blue);
+        box-shadow: 0 0 0 3px color-mix(in srgb, var(--ios-blue) 16%, transparent);
+        .explore-dropdown-arrow { transform: rotate(180deg); color: var(--ios-blue); }
+      }
+    }
+    .explore-dropdown-arrow {
+      width: 15px;
+      height: 15px;
+      color: var(--ios-muted);
+      transition: transform .2s var(--lec-ease-spring), color .16s ease;
+    }
+    .explore-dropdown-menu {
+      position: absolute;
+      top: calc(100% + 8px);
+      right: 0;
+      min-width: 196px;
+      max-height: 300px;
+      overflow-y: auto;
+      padding: 6px;
+      border-radius: 18px;
+      background: var(--lec-glass-tinted);
+      -webkit-backdrop-filter: saturate(140%) blur(16px);
+      backdrop-filter: saturate(140%) blur(16px);
+      border: 1px solid var(--lec-border-strong);
+      box-shadow: inset 0 1px 0 var(--lec-surface-highlight), 0 14px 36px rgba(0, 0, 0, .14);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      transform-origin: top right;
+      animation: lec-cmd-in 140ms var(--lec-ease-out, ease-out) both;
+      button {
+        width: 100%;
+        min-height: 38px;
+        justify-content: space-between;
+        padding: 0 12px;
+        border-radius: 11px;
+        font-size: .88rem;
+        font-weight: 500;
+        color: var(--ios-ink);
+        background: transparent;
+        border: 0;
+        &:hover, &:focus-visible {
+          background: var(--blue-soft);
+          color: var(--ios-blue);
+          outline: none;
+        }
+        &[aria-selected="true"] {
+          background: var(--blue-soft);
+          color: var(--ios-blue);
+          font-weight: 600;
+          .explore-dropdown-check { opacity: 1; }
+        }
+      }
+    }
+    .explore-dropdown-check {
+      width: 15px;
+      height: 15px;
+      color: var(--ios-blue);
+      opacity: 0;
+      transition: opacity .12s ease;
+    }
+    @media (pointer: coarse) {
+      .explore-dropdown-menu button { min-height: 44px; }
+    }
+    @media (prefers-reduced-transparency: reduce) {
+      .explore-dropdown-menu {
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+        background: var(--ios-surface);
+      }
+    }
+
+    /* iOS 分组大白卡 */
+    .explore-card {
+      border-radius: 24px;
+      padding: 20px clamp(18px, 3vw, 28px);
+      box-shadow: inset 0 1px 0 var(--lec-surface-highlight), var(--ios-card-shadow);
+      margin-top: 16px;
+    }
+
+    /* 标签页文章列表：与首页完全一致的完整分组大白卡 */
+    .explore-list {
+      display: flex;
+      flex-direction: column;
+      border-radius: 24px;
+      box-shadow: inset 0 1px 0 var(--lec-surface-highlight), var(--ios-card-shadow);
+      overflow: hidden;
+      .explore-post {
+        padding: 15px clamp(18px, 3vw, 26px);
+        &:first-child { border-top: 0; }
+      }
+    }
+
+    [data-group] {
+      padding: 0;
+      overflow: hidden;
+      h2 {
+        font-size: 1.45rem;
+        padding: 18px clamp(18px, 3vw, 26px) 12px;
+        margin: 0;
+      }
+      .explore-post {
+        padding: 15px clamp(18px, 3vw, 26px);
+      }
+    }
+
+    .explore-post, .explore-preview {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding-block: 13px;
+      border-radius: 0;
+      border-top: var(--edge);
+      font-weight: 550;
+      .explore-post-title, > span { flex: 1; min-width: 0; }
+      small { display: flex; gap: 10px; align-items: center; white-space: nowrap; }
+    }
+    .explore-post:hover {
+      background: color-mix(in srgb, var(--ios-blue) 4.5%, transparent);
+      .explore-post-title { color: var(--ios-blue); }
+      .explore-chevron { color: var(--ios-blue); transform: translateX(2px); }
+    }
+    .explore-chevron {
+      color: var(--ios-muted);
+      font-size: 1.15rem;
+      line-height: 1;
+      opacity: .65;
+      transition: transform .18s var(--lec-ease-spring), color .16s ease;
+    }
+
+    .explore-grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      margin-top: 16px;
+      .explore-card {
+        display: flex;
+        flex-direction: column;
+        margin-top: 0;
+        transition: transform .26s var(--lec-ease-spring), border-color .18s ease, box-shadow .22s ease;
+      }
+      h2 {
+        margin-bottom: 10px;
+        svg {
+          width: 32px;
+          height: 32px;
+          padding: 7px;
+          border-radius: 10px;
+          background: var(--blue-soft);
+        }
+      }
+      .explore-badge { margin-left: auto; }
+      .explore-pills { margin-bottom: 12px; }
+      .explore-more {
+        align-self: start;
+        margin-top: auto;
+        padding-inline: 12px;
+        margin-left: -12px;
+        color: var(--ios-blue);
+        font-weight: 600;
+        font-size: .9rem;
+      }
+    }
+
+    .explore-badge, .explore-grid .explore-pills a, .explore-pills > [data-tag] {
+      background: var(--inset);
+      border-radius: 999px;
+    }
+    .explore-grid .explore-pills a {
+      padding-inline: 14px;
+      font-size: .85rem;
+      &:hover { background: var(--blue-soft); color: var(--ios-blue); }
+    }
+    .explore-pills > [data-tag] {
+      gap: 7px;
+      border: var(--edge);
+      background: var(--ios-surface-2);
+      font-size: .88rem;
+      font-weight: 550;
+      .explore-badge {
+        background: var(--ios-surface);
+        padding: 2px 7px;
+        font-size: .75rem;
+      }
+      &:hover {
+        background: var(--blue-soft);
+        border-color: color-mix(in srgb, var(--ios-blue) 28%, transparent);
+        color: var(--ios-blue);
+      }
+    }
+    .explore-badge { color: var(--ios-muted); }
+
+    /* 首页同款 iOS 主题蓝高亮胶囊 */
+    .explore-pills button[aria-pressed="true"] {
+      background: var(--ios-blue);
+      border-color: color-mix(in srgb, var(--ios-blue) 85%, #000);
+      color: #ffffff;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .24), 0 4px 12px color-mix(in srgb, var(--ios-blue) 26%, transparent);
+      .explore-badge {
+        background: rgba(255, 255, 255, .22);
+        color: #ffffff;
+      }
+      &:hover { color: #ffffff; }
+    }
+
+    .explore-results {
+      padding-inline: 6px;
+      output { margin-right: auto; font-weight: 500; }
+      a[data-archive] {
+        color: var(--ios-blue);
+        font-size: .875rem;
+        font-weight: 600;
+        padding-inline: 10px;
+      }
+      button[data-reset] {
+        font-size: .85rem;
+        color: var(--ios-muted);
+        background: var(--ios-surface);
+        border: var(--edge);
+      }
+    }
+    .explore-empty { text-align: center; padding: 40px 0; }
+
+    @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+      .explore-grid .explore-card:hover {
+        transform: translateY(-2px);
+        border-color: var(--lec-border-strong);
+        box-shadow: var(--lec-card-shadow-hover);
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .lec-slider-thumb, .explore-chevron, .explore-grid .explore-card { transition: none !important; }
+    }
+    @media (max-width: 720px) {
+      .explore-grid { grid-template-columns: minmax(0, 1fr); }
+      .explore-nav { font-size: .84rem; }
+      .explore-pills { gap: 8px; }
+      .explore-stats span { padding-inline: 9px; }
+      .explore-post {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 6px 12px;
+        align-items: baseline;
+        small { grid-column: 2; }
+      }
+    }
+  }
+}
