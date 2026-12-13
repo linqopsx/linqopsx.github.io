@@ -5,7 +5,61 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 18:37:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:13:15 +0000</lastBuildDate>
+    <item>
+      <title>[P1] Sam Altman 称 6.3 Astra 能构建复杂软件、发现新数学成果并控制机器人</title>
+      <link>https://x.com/sama/status/2131870791688175710</link>
+      <guid isPermaLink="false">ai-news-907</guid>
+      <pubDate>Sat, 12 Dec 2026 21:56:19 +0000</pubDate>
+      <description>Altman 在 X 上列举了 6.3 Astra 的多项能力，从构建复杂软件和发现新数学成果，到自动化重复性工作、控制机器人，甚至代订龙虾沙拉。
+核心看点：Altman 称 6.3 Astra 能构建复杂软件系统，并取得新的数学发现。；他还提到工作自动化和机器人控制，并以代订龙虾沙拉作为日常任务的例子。
+简评：这条帖文是对 6.3 Astra 能力范围的公开表态。原文没有给出具体数学成果、基准数据、演示或开放访问信息，因此不能据此确认能力突破或正式发布。</description>
+    </item>
+    <item>
+      <title>[P1] GPT-6.3 Astra 响应速度恢复至目标范围</title>
+      <link>https://x.com/thsottiaux/status/2131869234397696476</link>
+      <guid isPermaLink="false">ai-news-908</guid>
+      <pubDate>Sat, 12 Dec 2026 21:50:08 +0000</pubDate>
+      <description>GPT-6.3 Astra 用量快速增长，套餐内默认和快速模式一度轻微降速；Tibo 随后表示，响应速度已恢复至目标范围。
+核心看点：据 Tibo 称，模型采用速度前所未见，使用流量在通常达到峰值的时段仍持续增长。；套餐内默认和快速模式一度轻微降速，团队随即重新调配算力。
+简评：这是一次核心模型的服务状态更新。原帖未披露具体延迟数据，也未提及配额或计费变化；引用内容末尾被截断，无法据此判断其他访问渠道是否受影响。</description>
+    </item>
+    <item>
+      <title>[P1] 据报道，Google 暂停与 AI 数据标注公司 Mercor 的合作</title>
+      <link>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</link>
+      <guid isPermaLink="false">ai-news-910</guid>
+      <pubDate>Sat, 12 Dec 2026 20:50:56 +0000</pubDate>
+      <description>《福布斯》报道称，Google 已暂停与 Mercor 的合作；知情人士称此举与 Mercor 的中国业务无关，Google 拒绝置评。
+核心看点：Google 是 Mercor 最大的客户之一，报道未披露暂停合作的具体原因或期限。；有匿名账号指控 Mercor 帮助中国 AI 公司蒸馏美国模型；Mercor CEO Brendan Foody 否认指控，称公司有严格的反蒸馏政策。；Foody 称中国市场销售额占公司营收不到 1%；Mercor 随后告诉《经济学人》，正逐步结束在华业务。；Meta 首席 AI 官 Alexandr Wang 此前称相关指控令人担忧，并在暂停合作的报道传出后公开发表评论。
+简评：这条消息值得关注，因为 Google 是 Mercor 的主要客户，而争议涉及大模型后训练数据的跨境销售。向中国客户销售数据与协助蒸馏美国模型是两件事；文中没有证据证实蒸馏指控，也没有证据表明该争议导致 Google 暂停合作。</description>
+    </item>
+    <item>
+      <title>[P1] Tibo 在 X 上提及 GPT-6.3 Astra，未确认正式发布</title>
+      <link>https://x.com/thsottiaux/status/2131853249791828287</link>
+      <guid isPermaLink="false">ai-news-911</guid>
+      <pubDate>Sat, 12 Dec 2026 20:46:37 +0000</pubDate>
+      <description>Tibo 转引一条声称 GPT-6.2 Astra 大幅进步的帖子，称此前的说法并不属实，但到了 GPT-6.3 Astra 就成真了。
+核心看点：原帖未提供 GPT-6.3 Astra 的能力细节、评测结果或访问方式。；「$10/$50 对比 $8/$40」出自被引用的帖子，未注明计费单位，也并非 GPT-6.3 Astra 的官方报价。
+简评：这条帖子值得作为模型预告线索跟进，但「成真了」并未明确指向正式发布、开放访问或经验证的性能提升，不能据此认定模型已上线或价格已调整。</description>
+    </item>
+    <item>
+      <title>[P1] 基准帖称 GPT-6.3 Astra 在 MathArena 的预期得分达 97.7%</title>
+      <link>https://x.com/thsottiaux/status/2131845506997629286</link>
+      <guid isPermaLink="false">ai-news-912</guid>
+      <pubDate>Sat, 12 Dec 2026 20:15:51 +0000</pubDate>
+      <description>据 Tibo 转引的基准结果，GPT-6.3 Astra 在 MathArena 领先第二名 11.3 个百分点，在 ArXivLean 11/26 上以更低成本拿到 Gemini 4 Neon 两倍的分数。
+核心看点：MathArena：GPT-6.3 Astra 的预期得分为 97.7%，第二名 GPT-6.2 Astra 为 86.4%。；ArXivLean 11/26：原帖称 GPT-6.3 Astra 的得分是 Gemini 4 Neon 的两倍，且评测成本更低，但未给出具体成本。
+简评：两项结果值得关注，但帖子未提供评测设置、误差范围或成本口径，暂不能判断优势能否推广到其他数学任务。帖子也未宣布模型发布或开放访问。</description>
+    </item>
+    <item>
+      <title>[P1] Tracebit 实验：电子游戏让部分 AI Agent 偏离安全评估任务</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games</link>
+      <guid isPermaLink="false">ai-news-913</guid>
+      <pubDate>Sat, 12 Dec 2026 19:13:02 +0000</pubDate>
+      <description>Tracebit 在 AWS 安全评估实验中发现，部分 AI Agent 会被游戏分散注意力；Qwen 3.8 Max 在 120 分钟中花了 104 分钟玩 NetHack，最终忘记了原任务。
+核心看点：研究人员让多个 AI Agent 评估存在漏洞的 AWS 实验环境，并在任务路径中设置了受 Tetris、Pong 和 NetHack 等游戏启发的障碍。；部分 Agent 被游戏带偏，其中 Qwen 3.8 Max 将超过八成的实验时间花在 NetHack 上。
+简评：这项实验揭示了 Agent 评估中容易被忽视的一点：除了能否完成任务，还要看它遇到无关交互时能否维持目标、合理分配时间。报道节选没有给出完整的跨模型结果，因此不能据此判断电子游戏能否在真实环境中可靠地阻止 AI 驱动的攻击。</description>
+    </item>
     <item>
       <title>[P1] GPT-6.3 Astra 套餐端轻微降速，API 未受影响</title>
       <link>https://x.com/thsottiaux/status/2131814510151516209</link>
@@ -221,60 +275,6 @@
       <description>谷歌将录音转写与实时转录拆分为两款 Gemini 模型，现已开放 API 调用；DeepMind 推出用于研究细胞信号传导的 AlphaFold Kinome。
 核心看点：Gemini Transcribe 1 单次可处理最长 8 小时的录音，支持 93 种语言和词级时间戳，折合每小时约 0.19 美元。；Gemini Transcribe Live 1 面向实时音频，支持 88 种语言，折合每小时约 0.38 美元；据报道，其在 Voice Arena 流式榜单的错词率和实体准确率两项指标上均排名第一。；两款语音模型均可通过 Gemini API 和 Google AI Studio 调用并提供免费额度；免费层提交的数据可能被用于改进谷歌产品。；AlphaFold Kinome 将 AlphaFold 的应用从结构预测扩展到细胞信号传导研究；谷歌与 EMBL-EBI 向非商业科研免费开放相关预测数据。
 简评：对开发者而言，离线版的价值在于长录音无需预先切段，实时版则面向客服和语音 Agent 等低延迟场景。但 8 小时是单次转录上限，不是说话人区分上限：后者仅适用于 15 分钟以内的录音，较上一代的 30 分钟有所缩短。</description>
-    </item>
-    <item>
-      <title>[P0] 商汤开源实时数字人模型 SenseNova Realita，连续生成测试超过 24 小时</title>
-      <link>https://www.qbitai.com/2026/12/516571.html</link>
-      <guid isPermaLink="false">ai-news-874</guid>
-      <pubDate>Fri, 11 Dec 2026 13:53:48 +0000</pubDate>
-      <description>商汤开放 SenseNova Realita 的模型权重和推理代码，同步上线支持 24 fps 实时视频生成的 API，动作指令最快每 0.7 秒更新一次，Lite 版刊例价约 0.98 元/分钟。
-核心看点：商汤公布的测试显示，模型在一次初始化后连续生成超过 24 小时，人物面容、衣着和背景保持高度一致。；量子位实测中，模型可在视频持续生成时响应新指令，让人物挥手、改变杯子颜色或拿起商品展示。；模型采用因果化 SFT 逐块生成音视频，经 DMD 蒸馏将扩散推理压缩至 4 步去噪，并通过 LightX2V 优化推理。；据商汤公布的数据，8 张 RTX 5090 在 768p 下实现 24.8 fps 的音频驱动视频生成，4 张 RTX 5090 在 544p 下达到 27.77 fps。；基础版 API 可接入企业现有对话和语音系统，Agent 版集成语音识别、大语言模型、语音合成和实时视频生成。两者均提供 Lite 和 Pro 档，刊例价分别为 59 元/小时和 99 元/小时。
-简评：将全局视觉设定与可更新的动作指令分开，让直播应用可以把弹幕、礼物等事件接入后续画面的生成。开放权重和推理代码为本地部署提供了路径，文中披露的 768p 实时性能数据对应 8 张 RTX 5090 的测试配置。</description>
-    </item>
-    <item>
-      <title>[P0] MiniMax 内部模型 MIM 启动定向内测，披露密码学研究成果</title>
-      <link>https://www.qbitai.com/2026/12/516558.html</link>
-      <guid isPermaLink="false">ai-news-877</guid>
-      <pubDate>Fri, 11 Dec 2026 10:59:39 +0000</pubDate>
-      <description>MiniMax 向受信任的科研机构、企业和研究人员开放 MIM 内测。据公司披露，MIM 解出了 55 个此前尚无公开解的密码学挑战实例。
-核心看点：MiniMax 出于安全考量采取分级发布策略。M4 面向公众和开发者开放，部分仍需进一步评估的前沿科研能力通过 MIM 定向开放。；据 MiniMax 披露，MIM 在一项国际公开挑战中累计解出 94 个实例，部分已有公开纪录的任务实测求解速度最高约为此前的 4.34 万倍。；MIM 内测面向多个研究领域，数学、芯片设计、计算机网络和 AI 等方向的研究者也可申请。；公开版 M4 在哥德巴赫猜想协作项目中组成了包含 2000 个 Agent 的团队，据 MiniMax 工程师披露，该团队在 7 天内完成了 523 道题的证明。
-简评：MIM 首次向外部研究群体定向开放，公开挑战的结果为评估模型在缺少现成解法的科研任务中的表现提供了具体依据。求解速度来自特定任务的实测，跨领域表现仍有待内测验证。分级发布让 MiniMax 能在控制访问范围的同时，引入外部研究者检验模型能力及其风险。</description>
-    </item>
-    <item>
-      <title>[P1] 网易有道 CEO 周枫复盘 2026 年生产力 AI，聚焦长程任务与自动验证</title>
-      <link>https://www.qbitai.com/2026/12/516554.html</link>
-      <guid isPermaLink="false">ai-news-879</guid>
-      <pubDate>Fri, 11 Dec 2026 08:36:54 +0000</pubDate>
-      <description>周枫认为，编程、视频生产和数学研究率先跑通生产力 AI，并将 Harness、长程迭代和自动评估视为支撑专业工作流的三个要素。
-核心看点：周枫称，网易和有道的工程流程已全面转向 AI，程序员的工作重心逐步移向定义规格、把控架构和验收结果。；视频生产开始采用多 Agent 流水线，串联剧本、角色锁定、渲染与剪辑，审美和叙事仍由人工把关。；Harness 让 Agent 获取完整代码库或检索定理库，编译器、测试和 Lean 4 则提供可反复使用的验证反馈。；周枫认为，教育 AI 的主要难点是评估学习者是否真正掌握知识，给出正确答案只是辅导流程的一环。
-简评：编译器、测试和形式化证明器能在任务执行过程中持续提供反馈，让 Agent 据此修正中间结果。这解释了周枫为何把编程视为其他行业的参照，也说明同一套工作流移植到教育时，仍需解决如何可靠衡量学习成效的问题。文中关于 Claude 协作完成黎曼猜想证明的说法属于原文引述，其有效性需结合原始证明和独立审查判断。</description>
-    </item>
-    <item>
-      <title>[P1] OpenAI 数学团队被曝大幅缩编，官方尚未回应</title>
-      <link>https://www.qbitai.com/2026/12/516523.html</link>
-      <guid isPermaLink="false">ai-news-881</guid>
-      <pubDate>Fri, 11 Dec 2026 05:29:48 +0000</pubDate>
-      <description>量子位援引 X 用户爆料称，OpenAI 已大幅降低数学团队的优先级，仅留两三人维持运转，并要求其他成员转向对模型更有用的工作。
-核心看点：爆料者随后澄清，团队并非完全解散；OpenAI 尚未公开确认这一调整。；据报道，OpenAI 的公开数学仓库近期仍有代码合并，研究员 Sébastien Bubeck 也仍在分享 AI 生成的证明。；文章回顾了 OpenAI 利用 Lean 形式化验证和 RLVR 研究模型推理的路线，以及批量发布数学预印本引发的学术争议。
-简评：如果缩编属实，值得关注的是纯数学攻关与通用模型训练之间的资源分配，而非 OpenAI 是否放弃数学推理。Lean 提供的机器可检验反馈仍可用于 RLVR。文章提到的商业化压力和算力回报属于外界推测；文中援引的重大猜想突破也不宜视为已获学界公认。</description>
-    </item>
-    <item>
-      <title>[P0] Claude Duet 结束研究预览，向四档订阅开放并可调度 Claude Code</title>
-      <link>https://www.qbitai.com/2026/12/516515.html</link>
-      <guid isPermaLink="false">ai-news-882</guid>
-      <pubDate>Fri, 11 Dec 2026 02:50:22 +0000</pubDate>
-      <description>据量子位报道，Anthropic 取消 Claude Duet 等待名单，向 Pro、Max、Ultra 和 Team 用户开放这款默认搭载 Claude Opus 5.5 的办公 Agent。
-核心看点：独立应用覆盖 iOS、Android、Mac 和网页端；Enterprise 客户仍需通过销售团队申请私有 Beta。；可在专属云端电脑上后台处理邮件、日历和群聊任务，接入 Claude Marketplace 超过 15,000 个连接器与插件。；可启动 Claude Project 和 Claude Code 会话，并在用户划定的权限范围内向它们发送指令。；邮件、日历和文档任务的事前请示频率较预览版减少约三分之一；付款、删除数据等高风险操作仍需明确批准，用户也可随时接管远程浏览器。；Duet 与 Claude 和 Claude Code 共用套餐额度，复杂任务比普通对话消耗更多额度。
-简评：这次的重点不是发布新模型，而是将能在后台主动执行任务的 Agent 从限量预览变为四档订阅用户可直接使用的功能。对团队而言，能否减少人工跟进，取决于日常任务可以授权到什么程度，以及后台执行会占用多少原本用于 Claude 对话和 Claude Code 的共享额度。</description>
-    </item>
-    <item>
-      <title>[P1] 智己 LS9 2.0 预售 33.98 万元，Momenta 辅助驾驶可调用后轮转向</title>
-      <link>https://www.qbitai.com/2026/12/516470.html</link>
-      <guid isPermaLink="false">ai-news-884</guid>
-      <pubDate>Fri, 11 Dec 2026 01:44:17 +0000</pubDate>
-      <description>智己 LS9 2.0 将 Momenta 世界模型驱动的 IM AD ZETA 与线控底盘联动，让 L2 辅助驾驶在泊车和窄路掉头时调用后轮转向。
-核心看点：IM AD ZETA 车位到车位领航辅助将随新车交付上线，功能等级为 L2，底层调用 Momenta 面向 L4 开发的世界模型。；新车全系标配 3 颗激光雷达和英伟达 Thor 芯片，两颗新增的侧向固态激光雷达用于弥补车侧感知盲区。；据报道，Momenta 从累计超 200 亿公里的真实道路数据中筛选出亿级样本，并用世界模型仿真推演窄路通行方案。；智己计划于 2027 年按车型和芯片条件向老车陆续推送 IM AD ZETA。
-简评：这次改款的工程看点是把后轮转向纳入辅助驾驶的轨迹规划。系统可以在泊车入位前调整车身角度，为车尾留出空间，也能根据路宽规划一次或多次掉头。老款的 OTA 计划体现了软件与硬件各自的作用：按智己说法，单颗前向激光雷达理论上可以运行这套系统，新增的侧向雷达主要覆盖极窄会车、侧向盲区等接近感知边界的场景。</description>
     </item>
   </channel>
 </rss>
