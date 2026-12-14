@@ -75,6 +75,7 @@ jobs:
         run: |
           if [ -f ai-bot/data/news.db ]; then
             python blog/tools/export-ai-news.py ai-bot/data/news.db blog/assets/ai-news
+            (cd ai-bot && DATABASE_URL="sqlite:///./data/news.db" SOURCES_CONFIG_PATH="./config/sources.yaml" ai-news-bot reset-radar --out ../blog/assets/ai-news/reset-radar.json) || echo "::warning::reset-radar export failed; continuing"
           fi
 
       - name: Commit, push, and trigger Pages deploy
@@ -87,6 +88,7 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add assets/ai-news/data.json assets/ai-news/latest.json assets/ai-news/feed.xml
+            [ -f assets/ai-news/reset-radar.json ] && git add assets/ai-news/reset-radar.json
             git commit -m "chore: sync AI news static data"
             git push origin main
             gh workflow run pages-deploy.yml --ref main
