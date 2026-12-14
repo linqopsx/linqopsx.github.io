@@ -1,21 +1,23 @@
 {
   "schema_version": 1,
   "status": "elevated",
-  "likelihood_score": 0.4047,
+  "likelihood_score": 0.1604,
   "prediction": {
     "window_start": "2026-12-19T15:31:20.250000Z",
     "window_end": "2026-12-20T13:32:08.750000Z",
+    "prob_24h": 0.1604,
+    "prob_48h": 0.2763,
     "median_interval_days": 7.9318,
     "iqr_days": 0.9172,
-    "days_since_last_reset": 2.32,
+    "days_since_last_reset": 2.65,
     "sample_size": 3,
     "reasons_en": [
-      "Cadence +0.2047: 0.70 × elapsed days / median (7.93 days), capped at 0.70.",
-      "Codex incident in the last 48 hours (+0.20)."
+      "2.65d elapsed in a ~7.9d typical reset cycle.",
+      "Codex service incident reported within 48h."
     ],
     "reasons_zh": [
-      "历史节奏 +0.2047，按 0.70 × 已过天数 / 中位间隔（7.93 天），上限 0.70。",
-      "过去 48 小时内有 Codex 服务故障（+0.20）。"
+      "距上次重置已过 2.65 天（历史中位周期约 7.9 天）。",
+      "近 48 小时出现 Codex 服务异常。"
     ]
   },
   "last_confirmed_reset": {
@@ -171,6 +173,6 @@
     "x-openai",
     "openai-status"
   ],
-  "generated_at": "2026-12-14T11:52:54.591522Z",
-  "content_hash": "c2dd9e837c6e247b6d80befae566c83fd629db4317e296699fdbc6c3cad453b1"
+  "generated_at": "2026-12-14T19:47:09.693750Z",
+  "content_hash": "2347c7d24b9cbf7538b7d8efd2ae37e6b534b6639ef4a1528c3949676bd81e9f"
 }
