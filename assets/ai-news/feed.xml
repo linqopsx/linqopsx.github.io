@@ -5,7 +5,25 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:10:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:47:30 +0000</lastBuildDate>
+    <item>
+      <title>[P1] Tibo 称 GPT-6.3 Astra 用户比以往更常开展科学、数学和创作任务</title>
+      <link>https://x.com/thsottiaux/status/2132375249044042232</link>
+      <guid isPermaLink="false">ai-news-926</guid>
+      <pubDate>Mon, 14 Dec 2026 07:20:51 +0000</pubDate>
+      <description>Tibo 在 X 上称，与此前的模型相比，用户更多地使用 GPT-6.3 Astra 开展科学和数学任务，以及制作动画和电子游戏。
+核心看点：帖子提到两类使用增长：科学与数学任务，以及动画和电子游戏创作。；帖子未披露具体增幅、统计口径，也未指明用于比较的旧模型。
+简评：这条帖子提供了一个值得关注的使用趋势，但使用量增加不等于模型能力提升。原文也没有宣布模型发布或开放访问。</description>
+    </item>
+    <item>
+      <title>[P1] Tibo 分享 Codex 配置建议：最多并行启用 128 个子 Agent，并开启持久模式</title>
+      <link>https://x.com/thsottiaux/status/2132327938427425201</link>
+      <guid isPermaLink="false">ai-news-927</guid>
+      <pubDate>Mon, 14 Dec 2026 04:12:51 +0000</pubDate>
+      <description>Tibo 在 X 上建议调整 Codex 设置，并在 Windows 的全局 AGENTS.md 中追加指令，让 Codex 在有助于提速时主动并行调用子 Agent。
+核心看点：帖子建议将子 Agent 数量上限设为 128，并启用持久模式。；Windows 配置建议是保留全局指令文件的现有内容，再追加主动并行调用子 Agent 的指令。；128 是建议设置的上限，并非每次任务都要启动的数量。
+简评：这是一条 Codex 使用配置建议，不是正式发布或配额调整公告。帖子没有说明适用版本、套餐范围或持久模式的具体行为，也没有提供实际提速数据。</description>
+    </item>
     <item>
       <title>[P1] Anthropic 调查：更安全地开发 AI 是 Claude 用户的首要诉求</title>
       <link>https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</link>
@@ -257,24 +275,6 @@
       <description>Sam Altman 转述称，部分早期测试者对 6.3 Astra 在编程、视频与游戏制作及长程任务中的表现评价很高；他表示希望让模型适合日常使用。
 核心看点：部分早期测试者认为，6.3 Astra 在编程、办公、视频和游戏制作、清晰沟通及长程任务等方面表现出色。；部分测试者原以为它会被定位为高端模型；Altman 表示希望让它适合日常使用。；帖子未披露上线时间、访问范围、定价或量化评测结果。
 简评：这条消息的看点是 Altman 对模型日常使用定位的表态，而非正式发布或能力突破。早期测试者的主观反馈不能替代公开基准，「适合日常使用」也不代表模型将免费或已确认开放访问。</description>
-    </item>
-    <item>
-      <title>[P0] Sam Altman 称订阅使用额度将调至 GPT-6.2 的 3 倍</title>
-      <link>https://x.com/sama/status/2131470545187221862</link>
-      <guid isPermaLink="false">ai-news-861</guid>
-      <pubDate>Fri, 11 Dec 2026 19:25:53 +0000</pubDate>
-      <description>Sam Altman 在 X 上称，订阅使用额度将调至 GPT-6.2 的 3 倍，并表示该模型能以较少的 Token 完成任务。
-核心看点：Altman 鼓励用户用复杂任务检验端到端构建能力。；帖子以 GPT-6.2 为额度基准，具体模型名称、适用套餐和生效时间仍待明确。
-简评：三倍额度可能让订阅用户在复杂任务中有更多试错和迭代空间。实际可增加多少次使用，取决于额度的计量单位和重置周期。Token 效率目前是 Altman 的定性描述。</description>
-    </item>
-    <item>
-      <title>[P0] OpenAI 发布 GPT-6.3 Astra，面向 Plus、Pro 和 Business 提供 3 倍用量</title>
-      <link>https://x.com/sama/status/2131470192236515461</link>
-      <guid isPermaLink="false">ai-news-862</guid>
-      <pubDate>Fri, 11 Dec 2026 19:24:29 +0000</pubDate>
-      <description>GPT-6.3 Astra 于发布当天开始逐步上线。OpenAI 主打端到端交付能力，Sam Altman 称发布视频由模型自己制作。
-核心看点：OpenAI 称 Astra 在编程、视觉设计和专业工作中达到前沿水平，并改善了协作体验。；OpenAI 宣布 Plus、Pro 和 Business 套餐可获得 3 倍用量，所引帖文未完整显示比较基准。
-简评：发布视频是帖文中展示端到端交付能力的具体案例。帖文未说明视频制作中的人工参与程度，也未提供支持其跨领域能力主张的基准数据。</description>
     </item>
   </channel>
 </rss>
