@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "status": "elevated",
-  "likelihood_score": 0.1604,
+  "likelihood_score": 0.1756,
   "prediction": {
     "window_start": "2026-12-19T15:31:20.250000Z",
     "window_end": "2026-12-20T13:32:08.750000Z",
-    "prob_24h": 0.1604,
-    "prob_48h": 0.2763,
+    "prob_24h": 0.1756,
+    "prob_48h": 0.3023,
     "median_interval_days": 7.9318,
     "iqr_days": 0.9172,
-    "days_since_last_reset": 2.65,
+    "days_since_last_reset": 3.48,
     "sample_size": 3,
     "reasons_en": [
-      "2.65d elapsed in a ~7.9d typical reset cycle.",
+      "3.48d elapsed in a ~7.9d typical reset cycle.",
       "Codex service incident reported within 48h."
     ],
     "reasons_zh": [
-      "距上次重置已过 2.65 天（历史中位周期约 7.9 天）。",
+      "距上次重置已过 3.48 天（历史中位周期约 7.9 天）。",
       "近 48 小时出现 Codex 服务异常。"
     ]
   },
@@ -38,6 +38,22 @@
   },
   "active_announcement": null,
   "recent_signals": [
+    {
+      "event_type": "outage",
+      "scope": "unknown",
+      "effective_at": null,
+      "expected_window_start": null,
+      "expected_window_end": null,
+      "confidence": 1.0,
+      "summary_en": "ChatGPT and Codex recover from elevated error rates",
+      "summary_zh": "ChatGPT 和 Codex 错误率升高问题已解决，服务恢复正常",
+      "source_id": "openai-status",
+      "source_name": "OpenAI Status",
+      "source_url": "https://status.openai.com//incidents/01M9VJT5YX934SDTK57YZT3N62",
+      "published_at": "2026-12-15T01:43:59Z",
+      "classifier": "llm",
+      "excerpt": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Login (Operational) File uploads (Operational) Voice mode (Operational) Search (Operational) Conversations (Operational) Compliance API (Operational) Image Generation (Operational) Agent (Operational) Deep Research (Operational) Plugins (Operatio"
+    },
     {
       "event_type": "outage",
       "scope": "unknown",
@@ -149,22 +165,6 @@
       "published_at": "2026-12-07T17:38:05Z",
       "classifier": "llm",
       "excerpt": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience."
-    },
-    {
-      "event_type": "confirmed_reset",
-      "scope": "unknown",
-      "effective_at": null,
-      "expected_window_start": null,
-      "expected_window_end": null,
-      "confidence": 0.9,
-      "summary_en": "The quoted @thsottiaux message says the reset is complete but does not specify which quota was reset or exactly when.",
-      "summary_zh": "帖子引用的 @thsottiaux 消息称重置已完成，但未说明重置了哪类额度，也未给出确切时间。",
-      "source_id": "x-tibo",
-      "source_name": "X · Tibo (@thsottiaux)",
-      "source_url": "https://x.com/thsottiaux/status/2128395632465576043",
-      "published_at": "2026-12-03T07:47:17Z",
-      "classifier": "llm",
-      "excerpt": "My dot just confirmed that the reset is done"
     }
   ],
   "sources_monitored": [
@@ -173,6 +173,6 @@
     "x-openai",
     "openai-status"
   ],
-  "generated_at": "2026-12-14T19:47:09.693750Z",
-  "content_hash": "2347c7d24b9cbf7538b7d8efd2ae37e6b534b6639ef4a1528c3949676bd81e9f"
+  "generated_at": "2026-12-15T15:34:57.439263Z",
+  "content_hash": "9c3ce3b6b3be6475a6dfd7f581de78f51bdf00632e1012e57045028dfb4803e1"
 }
