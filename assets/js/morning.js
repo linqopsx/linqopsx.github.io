@@ -776,20 +776,6 @@
   window.addEventListener('pageshow', resetNavLoader);
 
   // Article Download Status Toast (Loading / Started / Error + Retry)
-  const DOWNLOAD_EXT_RE = /\.(zip|7z|rar|tar|gz|tgz|exe|msi|dmg|pkg|appimage|deb|rpm|apk|ipa|pdf|user\.js|crx|xpi)(\.\d+)?$/i;
-  function isDownloadLink(a) {
-    if (!a || !a.href) return false;
-    if (a.hasAttribute('download')) return true;
-    try {
-      const u = new URL(a.href, location.origin);
-      if (u.protocol !== 'http:' && u.protocol !== 'https:') return false;
-      if (u.pathname.includes('/releases/download/')) return true;
-      return DOWNLOAD_EXT_RE.test(u.pathname);
-    } catch {
-      return false;
-    }
-  }
-
   function extractFileName(urlStr, fallback) {
     try {
       const seg = new URL(urlStr, location.origin).pathname.split('/').filter(Boolean).pop();
@@ -800,12 +786,26 @@
 
   let dlToast = null;
   let dlTimer = null;
-  let dlHovering = false;
-  let dlSeq = 0;
+  let dlRemaining = 0;
+  let dlStarted = 0;
+  let pendingProbe = null;
+
+  function pauseDownloadTimer() {
+    if (!dlTimer) return;
+    clearTimeout(dlTimer);
+    dlTimer = null;
+    dlRemaining = Math.max(1, dlRemaining - (Date.now() - dlStarted));
+  }
+
+  function resumeDownloadTimer() {
+    if (dlTimer || !dlRemaining || dlToast.inert || dlToast.matches(':hover, :focus-within')) return;
+    dlStarted = Date.now();
+    dlTimer = setTimeout(hideDownloadToast, dlRemaining);
+  }
 
   function hideDownloadToast() {
-    clearTimeout(dlTimer);
-    dlHovering = false;
+    pauseDownloadTimer();
+    dlRemaining = 0;
     dlToast.inert = true;
     dlToast.classList.remove('is-open');
   }
@@ -825,20 +825,18 @@
         '<button type="button" class="lec-dl-close" aria-label="关闭下载提示">×</button>' +
       '</div>';
     dlToast.querySelector('.lec-dl-close').addEventListener('click', hideDownloadToast);
-    dlToast.addEventListener('pointerenter', () => { dlHovering = true; clearTimeout(dlTimer); });
-    dlToast.addEventListener('pointerleave', () => {
-      dlHovering = false;
-      if (!dlToast.inert && dlToast.dataset.state !== 'loading') {
-        dlTimer = setTimeout(hideDownloadToast, 3200);
-      }
-    });
+    dlToast.addEventListener('pointerenter', pauseDownloadTimer);
+    dlToast.addEventListener('pointerleave', resumeDownloadTimer);
+    dlToast.addEventListener('focusin', pauseDownloadTimer);
+    dlToast.addEventListener('focusout', () => queueMicrotask(resumeDownloadTimer));
     document.body.append(dlToast);
     return dlToast;
   }
 
-  function showDownloadToast(state, title, sub, retryUrl, autoHideMs) {
+  function showDownloadToast(state, title, sub, actionUrl, actionLabel, autoHideMs) {
     const el = ensureDownloadToast();
-    clearTimeout(dlTimer);
+    pauseDownloadTimer();
+    dlRemaining = autoHideMs;
     el.dataset.state = state;
     const iconBox = el.querySelector('.lec-dl-icon');
     if (state === 'loading') {
@@ -851,26 +849,159 @@
     el.querySelector('.lec-dl-title').textContent = title;
     el.querySelector('.lec-dl-sub').textContent = sub;
     const retryBtn = el.querySelector('.lec-dl-retry');
-    if (retryUrl) {
-      retryBtn.href = retryUrl;
-      retryBtn.hidden = false;
-    } else {
-      retryBtn.hidden = true;
-    }
+    retryBtn.textContent = actionLabel;
+    retryBtn.hidden = !actionUrl;
+    if (actionUrl) retryBtn.href = actionUrl;
+    else retryBtn.removeAttribute('href');
     el.inert = false;
     el.classList.add('is-open');
-    if (autoHideMs && !dlHovering) {
-      dlTimer = setTimeout(hideDownloadToast, autoHideMs);
+    resumeDownloadTimer();
+  }
+
+  const RELEASE_PROXY_BASE = 'https://theodore-blog-author.theodore-blog-newsletter.workers.dev/dl/';
+  const BLOG_RELEASE_RE = /^https:\/\/github\.com\/linqopsx\/linqopsx\.github\.io\/releases\/download\/blog-downloads\/([^/?#]+)$/i;
+
+  function parseBlogRelease(href) {
+    const match = String(href || '').match(BLOG_RELEASE_RE);
+    if (!match) return null;
+    try {
+      const fileName = decodeURIComponent(match[1]);
+      if (!/^[A-Za-z0-9._-]{1,160}$/.test(fileName) || fileName === '.' || fileName.includes('..')) return null;
+      return {
+        fileName,
+        proxyUrl: RELEASE_PROXY_BASE + encodeURIComponent(fileName),
+        originUrl: href
+      };
+    } catch {
+      return null;
     }
   }
 
-  function triggerBrowserDownload(href, downloadAttr) {
+  function describeDownloadFile(fileName) {
+    const lower = fileName.toLowerCase();
+    if (/\.user\.js$/i.test(lower)) {
+      return {
+        kind: '油猴脚本',
+        tone: 'script',
+        icon: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>'
+      };
+    }
+    if (/\.(zip|7z|rar|tar|gz|tgz)(\.\d+)?$/i.test(lower)) {
+      return {
+        kind: '压缩包',
+        tone: 'archive',
+        icon: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8"/><path d="M23 3H1v5h22V3Z"/><path d="M10 12h4"/></svg>'
+      };
+    }
+    if (/\.apk(\.\d+)?$/i.test(lower)) {
+      return {
+        kind: '安卓安装包',
+        tone: 'mobile',
+        icon: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M12 18h.01"/></svg>'
+      };
+    }
+    if (/\.(exe|msi|dmg|pkg|deb|rpm|appimage)(\.\d+)?$/i.test(lower)) {
+      return {
+        kind: '桌面安装包',
+        tone: 'app',
+        icon: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>'
+      };
+    }
+    return {
+      kind: '资源文件',
+      tone: 'file',
+      icon: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/></svg>'
+    };
+  }
+
+  function upgradeReleaseDownloadCards() {
+    // Insert after each paragraph in reverse so multiple cards keep their reading order.
+    const links = Array.from(document.querySelectorAll('.content a[href]')).reverse();
+    for (const a of links) {
+      if (a.closest('.lec-dl-card, .lec-dl-toast')) continue;
+      const info = parseBlogRelease(a.href);
+      if (!info) continue;
+
+      const meta = describeDownloadFile(info.fileName);
+      const card = document.createElement('div');
+      card.className = 'lec-dl-card';
+      card.dataset.tone = meta.tone;
+
+      const iconEl = document.createElement('div');
+      iconEl.className = 'lec-dl-card-icon';
+      iconEl.setAttribute('aria-hidden', 'true');
+      iconEl.innerHTML = meta.icon;
+
+      const bodyEl = document.createElement('div');
+      bodyEl.className = 'lec-dl-card-body';
+
+      const nameEl = document.createElement('div');
+      nameEl.className = 'lec-dl-card-name';
+      nameEl.textContent = info.fileName;
+      nameEl.title = info.fileName;
+
+      const metaEl = document.createElement('div');
+      metaEl.className = 'lec-dl-card-meta';
+      metaEl.textContent = meta.kind + ' · Cloudflare 边缘加速';
+
+      bodyEl.append(nameEl, metaEl);
+
+      const actionsEl = document.createElement('div');
+      actionsEl.className = 'lec-dl-card-actions';
+
+      const fastBtn = document.createElement('a');
+      fastBtn.className = 'lec-dl-card-primary';
+      fastBtn.href = info.proxyUrl;
+      fastBtn.setAttribute('download', info.fileName);
+      fastBtn.dataset.dlProxy = 'true';
+      fastBtn.dataset.dlFallback = info.originUrl;
+      fastBtn.dataset.dlName = info.fileName;
+      fastBtn.innerHTML = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>高速下载</span>';
+
+      const originBtn = document.createElement('a');
+      originBtn.className = 'lec-dl-card-secondary';
+      originBtn.href = info.originUrl;
+      originBtn.target = '_blank';
+      originBtn.rel = 'noopener noreferrer';
+      originBtn.dataset.dlOrigin = 'true';
+      originBtn.dataset.dlName = info.fileName;
+      originBtn.textContent = 'GitHub 原链';
+
+      actionsEl.append(fastBtn, originBtn);
+      card.append(iconEl, bodyEl, actionsEl);
+
+      const parentP = a.closest('p');
+      if (!parentP) {
+        a.replaceWith(card);
+        continue;
+      }
+      const isWhitespace = node => node.nodeType === Node.TEXT_NODE && !node.textContent.trim();
+      if (Array.from(parentP.childNodes).every(node => node === a || isWhitespace(node))) {
+        parentP.replaceWith(card);
+        continue;
+      }
+
+      parentP.after(card);
+      let before = a.previousSibling;
+      let after = a.nextSibling;
+      while (before && isWhitespace(before)) before = before.previousSibling;
+      while (after && isWhitespace(after)) after = after.nextSibling;
+      if (after?.nodeName === 'BR') after.remove();
+      else if (before?.nodeName === 'BR') before.remove();
+      a.remove();
+      if (!parentP.childElementCount && !parentP.textContent.trim()) parentP.remove();
+    }
+  }
+  upgradeReleaseDownloadCards();
+
+  function triggerBrowserDownload(href, fileName) {
     const link = document.createElement('a');
     link.href = href;
-    if (downloadAttr !== null && downloadAttr !== undefined) link.setAttribute('download', downloadAttr);
-    else link.setAttribute('download', '');
+    link.download = fileName;
+    // Cross-origin downloads can ignore download if the GET returns an error page.
+    link.target = '_blank';
     link.rel = 'noopener noreferrer';
-    link.style.display = 'none';
+    link.hidden = true;
     document.body.append(link);
     link.click();
     link.remove();
@@ -879,48 +1010,52 @@
   document.addEventListener('click', async e => {
     if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     const a = e.target.closest('.content a[href]');
-    if (!a || a.closest('.lec-dl-toast') || !isDownloadLink(a)) return;
+    if (!a || a.closest('.lec-dl-toast')) return;
+    const isProxy = a.dataset.dlProxy === 'true';
+    const isOrigin = a.dataset.dlOrigin === 'true';
+    if (!isProxy && !isOrigin && !(a.hasAttribute('download') && a.origin === location.origin)) return;
 
-    e.preventDefault();
-    const href = a.href;
-    const downloadAttr = a.getAttribute('download');
-    const fileName = extractFileName(href, a.textContent.trim());
-    const seq = ++dlSeq;
-
+    pendingProbe?.abort();
+    pendingProbe = null;
+    const fileName = a.dataset.dlName || extractFileName(a.href, a.textContent.trim());
+    const fallbackUrl = a.dataset.dlFallback || a.href;
     if (navigator.onLine === false) {
-      showDownloadToast('error', `下载失败：${fileName}`, '当前处于离线状态，请检查网络连接后重试。', href, 8000);
+      e.preventDefault();
+      showDownloadToast('error', '下载失败：' + fileName, '当前处于离线状态，请联网后重试。',
+        fallbackUrl, isProxy || isOrigin ? 'GitHub 原链' : '重试', 8000);
       return;
     }
 
-    showDownloadToast('loading', `正在准备下载 ${fileName}`, '正在连接下载源，请稍候…', null, 0);
-
-    let sameOrigin = false;
-    try { sameOrigin = new URL(href, location.origin).origin === location.origin; } catch {}
-
-    const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 8000);
-
-    try {
-      if (sameOrigin) {
-        const res = await fetch(href, { method: 'HEAD', cache: 'no-cache', signal: controller.signal });
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      } else {
-        await fetch(href, { mode: 'no-cors', cache: 'no-cache', signal: controller.signal });
-      }
-      clearTimeout(timeoutId);
-      if (seq !== dlSeq) return;
-      triggerBrowserDownload(href, downloadAttr);
-      showDownloadToast('success', `正在下载 ${fileName}`, '已唤起浏览器下载，如未开始可点击右侧重试。', href, 6000);
-    } catch (err) {
-      clearTimeout(timeoutId);
-      if (seq !== dlSeq) return;
-      const isTimeout = err?.name === 'AbortError';
-      const reason = isTimeout
-        ? '连接下载源超时，请检查网络或代理后重试。'
-        : (err?.message?.startsWith('HTTP ')
-          ? `文件不可用（${err.message}），可尝试手动打开链接。`
-          : '无法连接到下载源，请检查网络环境后重试。');
-      showDownloadToast('error', `下载失败：${fileName}`, reason, href, 9000);
+    if (isOrigin) {
+      showDownloadToast('success', '正在打开原链下载 ' + fileName, '已转由浏览器从 GitHub Releases 下载。', null, '', 4500);
+      return;
     }
+    if (!isProxy) {
+      showDownloadToast('success', '已发起下载 ' + fileName, '如未开始可点击右侧重试。', a.href, '重试', 5500);
+      return;
+    }
+
+    e.preventDefault();
+    showDownloadToast('loading', '正在连接加速节点 ' + fileName, '正在检查文件是否可用。', null, '', 0);
+    const probe = new AbortController();
+    pendingProbe = probe;
+    const timeout = setTimeout(() => probe.abort(), 3500);
+    let failure;
+    try {
+      const res = await fetch(a.href, { method: 'HEAD', mode: 'cors', cache: 'no-cache', signal: probe.signal });
+      if (!res.ok) failure = res.status === 404 ? '加速节点未找到文件（404）。' : '加速节点返回 HTTP ' + res.status + '。';
+    } catch {
+      failure = probe.signal.aborted ? '连接加速节点超时。' : '无法连接加速节点，请检查网络。';
+    } finally {
+      clearTimeout(timeout);
+    }
+    if (pendingProbe !== probe) return;
+    pendingProbe = null;
+    if (failure) {
+      showDownloadToast('error', '高速下载失败：' + fileName, failure, fallbackUrl, '改用 GitHub 原链', 8000);
+      return;
+    }
+    triggerBrowserDownload(a.href, fileName);
+    showDownloadToast('success', '已发起高速下载 ' + fileName, '如未开始，可改用 GitHub 原链。', fallbackUrl, 'GitHub 原链', 6000);
   });
 })();

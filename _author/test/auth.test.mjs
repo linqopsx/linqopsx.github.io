@@ -29,8 +29,150 @@ function fixture({ id = 240416179, fail = false, contentFetch } = {}) {
     return new Response('public stylesheet', { headers: { 'Content-Type': 'text/css' } });
   } });
   const send = (path, options) => app.fetch(new Request(origin + path, options), env);
-  return { env, send, upstream, assets, advance: seconds => { time += seconds; } };
+  return { app, env, send, upstream, assets, advance: seconds => { time += seconds; } };
 }
+
+test('downloads stream release ranges with only allowlisted headers', async () => {
+  const source = new Response('zip', { status: 206, headers: {
+    'Content-Length': '3', 'Content-Range': 'bytes 0-2/10', 'Accept-Ranges': 'bytes',
+    'Content-Type': 'application/zip', 'Set-Cookie': 'untrusted=1'
+  } });
+  const site = fixture({ contentFetch: () => source });
+  const response = await site.send('/dl/Typora_1.3.8.zip?ignored=1', { headers: {
+    Cookie: `${sessionName}=private`, Authorization: 'Bearer private', Range: 'bytes=0-2', 'If-Range': '"v1"'
+  } });
+  const { url, init } = site.upstream[0];
+  assert.equal(url, 'https://github.com/linqopsx/linqopsx.github.io/releases/download/blog-downloads/Typora_1.3.8.zip');
+  assert.equal(init.method, 'GET');
+  assert.equal(init.redirect, 'follow');
+  assert.deepEqual(Object.fromEntries(new Headers(init.headers)), {
+    range: 'bytes=0-2', 'if-range': '"v1"', 'user-agent': 'Theodore-Blog-Download-Proxy/1.0'
+  });
+  assert.equal(response.status, 206);
+  assert.equal(response.body, source.body);
+  assert.equal(await response.text(), 'zip');
+  assert.match(response.headers.get('Cache-Control'), /^(public, max-age=300, no-transform|no-store)$/);
+  assert.equal(response.headers.get('Set-Cookie'), null);
+  for (const [key, value] of Object.entries({
+    'Content-Length': '3', 'Content-Range': 'bytes 0-2/10', 'Accept-Ranges': 'bytes',
+    'Content-Disposition': 'attachment; filename="Typora_1.3.8.zip"',
+    'Content-Type': 'application/octet-stream', 'Content-Security-Policy': 'sandbox',
+    'X-Content-Type-Options': 'nosniff',
+    'Referrer-Policy': 'no-referrer', 'X-Robots-Tag': 'noindex, nofollow',
+    'Access-Control-Allow-Origin': site.env.BLOG_URL,
+    'Access-Control-Expose-Headers': 'Content-Length, Content-Range, Accept-Ranges'
+  })) assert.equal(response.headers.get(key), value, key);
+});
+
+test('invalid download paths are rejected before fetching', async () => {
+  const site = fixture();
+  // Request normalizes literal dot segments, so also exercise raw runtime URLs separately.
+  for (const path of ['/dl/../secret', '/dl/.', '/dl/..']) {
+    const request = { url: origin + path, method: 'GET', headers: new Headers() };
+    assert.equal((await site.app.fetch(request, site.env)).status, 400, path);
+  }
+  for (const path of ['/dl/', '/dl/..%2fsecret', '/dl/%2e%2e%2fsecret', '/dl/a/b.zip', '/dl/a%2Fb.zip',
+    '/dl/a%5cb.zip', '/dl/bad%20name.zip', '/dl/a..zip', '/dl/%zz', '/dl/' + 'a'.repeat(161)]) {
+    const response = await site.send(path);
+    assert.equal(response.status, 400, path);
+    assert.equal(response.headers.get('Content-Type'), 'text/plain; charset=utf-8');
+    assert.equal(await response.text(), 'Bad Request');
+  }
+  assert.equal((await site.send('/dl/a.zip', { method: 'POST' })).status, 405);
+  assert.equal(site.upstream.length, 0);
+  assert.equal(site.assets.length, 0);
+});
+
+test('downloads ignore multiple or malformed ranges and orphaned If-Range', async () => {
+  for (const range of ['bytes=0-1,3-4', 'bytes=-', 'items=0-2', '']) {
+    const site = fixture({ contentFetch: () => new Response('whole') });
+    const headers = new Headers({ 'If-Range': '"v1"', 'If-None-Match': '"v0"' });
+    if (range) headers.set('Range', range);
+    const response = await site.send('/dl/a.zip', { headers });
+    const sent = site.upstream[0].init.headers;
+    assert.equal(sent.get('Range'), null);
+    assert.equal(sent.get('If-Range'), null);
+    assert.equal(sent.get('If-None-Match'), '"v0"');
+    assert.equal(response.status, 200);
+    assert.equal(await response.text(), 'whole');
+  }
+});
+
+test('416 responses expose only valid unsatisfied ranges', async () => {
+  for (const range of ['bytes */10', 'bytes 0-2/10', 'bytes */bad']) {
+    const site = fixture({ contentFetch: () => new Response('private', {
+      status: 416, headers: { 'Content-Range': range, 'Set-Cookie': 'untrusted=1' }
+    }) });
+    const response = await site.send('/dl/a.zip', { headers: { Range: 'bytes=10-' } });
+    assert.equal(site.upstream[0].init.headers.get('Range'), 'bytes=10-');
+    assert.equal(response.status, 416);
+    assert.equal(response.headers.get('Content-Range'), range === 'bytes */10' ? range : null);
+    assert.equal(response.headers.get('Content-Security-Policy'), 'sandbox');
+    assert.equal(response.headers.get('X-Content-Type-Options'), 'nosniff');
+    assert.equal(response.headers.get('Cache-Control'), 'no-store');
+    assert.equal(response.headers.get('Access-Control-Allow-Origin'), site.env.BLOG_URL);
+    assert.match(response.headers.get('Access-Control-Expose-Headers'), /Content-Range/i);
+    assert.equal(response.headers.get('Set-Cookie'), null);
+    assert.doesNotMatch(await response.text(), /private/);
+  }
+});
+
+test('downloads reject HTML and invalid partial responses', async () => {
+  for (const [status, headers] of [
+    [200, { 'Content-Type': 'Text/HTML; charset=utf-8' }],
+    [206, { 'Content-Type': 'text/html', 'Content-Range': 'bytes 0-2/10' }],
+    [206, {}], [206, { 'Content-Range': 'bytes */10' }],
+    [206, { 'Content-Range': 'bytes 5-3/10' }], [206, { 'Content-Range': 'bytes 0-10/10' }]
+  ]) {
+    const site = fixture({ contentFetch: () => new Response('bad', { status, headers }) });
+    const response = await site.send('/dl/a.zip', { headers: { Range: 'bytes=-3' } });
+    assert.equal(site.upstream[0].init.headers.get('Range'), 'bytes=-3');
+    assert.equal(response.status, 502, JSON.stringify(headers));
+    assert.equal(await response.text(), 'Bad Gateway');
+  }
+});
+
+test('downloads hide unexpected upstream statuses and network failures', async () => {
+  for (const status of [204, 302, 404, 403, 500, null]) {
+    const site = fixture({ fail: status === null, contentFetch: () => new Response(status === 204 ? null : 'private', { status }) });
+    const response = await site.send('/dl/a.zip');
+    assert.equal(response.status, status === 404 ? 404 : 502);
+    assert.equal(response.headers.get('Content-Type'), 'text/plain; charset=utf-8');
+    assert.equal(response.headers.get('Content-Security-Policy'), 'sandbox');
+    assert.equal(await response.text(), status === 404 ? 'Not Found' : 'Bad Gateway');
+  }
+});
+
+test('anonymous downloads bypass author configuration and assets', async () => {
+  const site = fixture({ contentFetch: () => new Response('file') });
+  delete site.env.SESSION_SECRET;
+  delete site.env.BLOG_URL;
+  const response = await site.send('/dl/a.zip');
+  assert.equal(response.status, 200);
+  assert.equal(response.headers.get('Cache-Control'), 'public, max-age=3600');
+  assert.equal(await response.text(), 'file');
+  for (const key of ['Set-Cookie', 'Vary', 'Access-Control-Allow-Origin']) assert.equal(response.headers.get(key), null);
+  assert.equal(site.assets.length, 0);
+  assert.equal(site.upstream.length, 1);
+});
+
+test('HEAD and conditional downloads retain validators without a body', async () => {
+  const date = 'Wed, 21 Oct 2015 07:28:00 GMT';
+  for (const [method, status] of [['HEAD', 200], ['GET', 304]]) {
+    const headers = { ETag: '"v1"', 'Last-Modified': date, 'Content-Length': '123' };
+    const site = fixture({ contentFetch: () => new Response(null, { status, headers }) });
+    const response = await site.send('/dl/a.zip', { method, headers: { 'If-None-Match': '"v1"', 'If-Modified-Since': date } });
+    const { init } = site.upstream[0];
+    assert.equal(init.method, method);
+    assert.equal(init.headers.get('If-None-Match'), '"v1"');
+    assert.equal(init.headers.get('If-Modified-Since'), date);
+    assert.equal(response.status, status);
+    assert.equal(response.body, null);
+    if (method === 'HEAD') assert.equal(response.headers.get('Content-Length'), '123');
+    assert.equal(response.headers.get('ETag'), '"v1"');
+    assert.equal(response.headers.get('Last-Modified'), date);
+  }
+});
 
 function getCookie(response, name) {
   return response.headers.getSetCookie().find(value => value.startsWith(name + '='))?.split(';')[0];

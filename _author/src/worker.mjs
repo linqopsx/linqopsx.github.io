@@ -1,6 +1,7 @@
 import { authorPage, isAuthor, logout, renderLoginPage } from './auth.mjs';
 import { BRANCH, REPO, contentApi } from './github.mjs';
 import { stats } from './analytics.mjs';
+import { handleDownload } from './download.mjs';
 
 function secure(response) {
   const result = new Response(response.body, response);
@@ -19,8 +20,14 @@ export function createApp({ fetchImpl = fetch, now = () => Math.floor(Date.now()
 
   return {
     async fetch(request, env) {
+      // Preserve dot segments if the runtime exposes them before URL normalization.
+      const rawPath = request.url.match(/^https?:\/\/[^/?#]+(\/dl\/[^?#]*)/)?.[1];
+      const url = new URL(request.url);
+      if (rawPath || url.pathname.startsWith('/dl/')) {
+        return handleDownload(request, { pathname: rawPath ?? url.pathname }, env, fetchImpl);
+      }
       try {
-        return secure(await route(request, env));
+        return secure(await route(request, url, env));
       } catch {
         // Do not log OAuth codes, cookies, client secrets, or upstream response bodies.
         return secure(renderLoginPage(env, { status: 502, title: '登录暂时未完成', message: '连接 GitHub 时遇到问题，请重新登录。' }));
@@ -28,8 +35,7 @@ export function createApp({ fetchImpl = fetch, now = () => Math.floor(Date.now()
     }
   };
 
-  async function route(request, env) {
-    const url = new URL(request.url);
+  async function route(request, url, env) {
     const origin = new URL(env.PUBLIC_URL).origin;
     const configured = Boolean(env.GITHUB_CLIENT_ID && env.GITHUB_CLIENT_SECRET && env.SESSION_SECRET);
 
