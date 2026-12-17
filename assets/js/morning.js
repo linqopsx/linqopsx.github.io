@@ -942,7 +942,7 @@
 
       const metaEl = document.createElement('div');
       metaEl.className = 'lec-dl-card-meta';
-      metaEl.textContent = meta.kind + ' · Cloudflare 边缘加速';
+      metaEl.textContent = meta.kind;
 
       bodyEl.append(nameEl, metaEl);
 
@@ -956,18 +956,9 @@
       fastBtn.dataset.dlProxy = 'true';
       fastBtn.dataset.dlFallback = info.originUrl;
       fastBtn.dataset.dlName = info.fileName;
-      fastBtn.innerHTML = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>高速下载</span>';
+      fastBtn.innerHTML = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>下载</span>';
 
-      const originBtn = document.createElement('a');
-      originBtn.className = 'lec-dl-card-secondary';
-      originBtn.href = info.originUrl;
-      originBtn.target = '_blank';
-      originBtn.rel = 'noopener noreferrer';
-      originBtn.dataset.dlOrigin = 'true';
-      originBtn.dataset.dlName = info.fileName;
-      originBtn.textContent = 'GitHub 原链';
-
-      actionsEl.append(fastBtn, originBtn);
+      actionsEl.append(fastBtn);
       card.append(iconEl, bodyEl, actionsEl);
 
       const parentP = a.closest('p');
@@ -993,6 +984,163 @@
     }
   }
   upgradeReleaseDownloadCards();
+
+  function describeExternalLink(urlObj) {
+    const host = urlObj.hostname.replace(/^www\./i, '').toLowerCase();
+    if (/(bilibili\.com|b23\.tv|youtube\.com|youtu\.be)$/i.test(host)) {
+      return {
+        label: host.includes('bili') || host.includes('b23') ? '哔哩哔哩视频' : '视频教程',
+        host,
+        tone: 'video',
+        icon: '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"/></svg>'
+      };
+    }
+    if (/(github\.com|gitlab\.com)$/i.test(host)) {
+      return {
+        label: 'GitHub',
+        host,
+        tone: 'code',
+        icon: '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>'
+      };
+    }
+    return {
+      label: host,
+      host,
+      tone: 'web',
+      icon: '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>'
+    };
+  }
+
+  function cleanLinkTitle(raw, fallbackHost) {
+    const text = String(raw || '').replace(/\s+/g, ' ').trim();
+    if (!text || /^https?:\/\//i.test(text)) return fallbackHost;
+    return text.replace(/_哔哩哔哩_bilibili$/i, '').trim() || text;
+  }
+
+  function upgradeStandaloneExternalLinks() {
+    if (!document.body.classList.contains('morning-post')) return;
+    const links = Array.from(document.querySelectorAll('.content a[href]'));
+    const isWhitespace = node => node.nodeType === Node.TEXT_NODE && !node.textContent.trim();
+
+    for (const a of links) {
+      if (!a.isConnected || a.closest('.lec-dl-card, .lec-link-card, .lec-dl-toast, .code-header, pre, table, blockquote, h1, h2, h3, h4, h5, h6')) continue;
+      if (a.classList.contains('img-link') || a.querySelector('img')) continue;
+      let u;
+      try { u = new URL(a.href, location.origin); } catch { continue; }
+      if ((u.protocol !== 'http:' && u.protocol !== 'https:') || u.origin === location.origin) continue;
+      if (parseBlogRelease(a.href)) continue;
+
+      const parent = a.parentElement;
+      if (!parent) continue;
+
+      let mode = null; // 'replace-p' | 'after-p' | 'replace-a-in-li'
+      if (parent.tagName === 'P') {
+        const nodes = Array.from(parent.childNodes);
+        if (nodes.every(n => n === a || isWhitespace(n))) {
+          mode = 'replace-p';
+        } else {
+          // 仅当链接独立占据该行（前后有 <br> 或处于段首/段尾且不含其他同行正文句子）时升级
+          let prev = a.previousSibling;
+          let next = a.nextSibling;
+          while (prev && isWhitespace(prev)) prev = prev.previousSibling;
+          while (next && isWhitespace(next)) next = next.nextSibling;
+          const startsLine = !prev || prev.nodeName === 'BR';
+          const endsLine = !next || next.nodeName === 'BR';
+          if (startsLine && endsLine) mode = 'after-p';
+        }
+      } else if (parent.tagName === 'LI') {
+        // 如 "- typore: [教程链接]" 或独占 li 的外链
+        const siblings = Array.from(parent.childNodes).filter(n => n !== a && !isWhitespace(n));
+        const otherText = siblings.map(n => n.textContent || '').join('').trim();
+        const isShortLabelPrefix = !otherText || (otherText.length <= 24 && /[:：]$/.test(otherText));
+        if (isShortLabelPrefix) mode = 'replace-a-in-li';
+      }
+
+      if (!mode) {
+        // 嵌在正文句子中的外部链接：升级为精致的行内链接胶囊，不打断段落阅读流
+        const meta = describeExternalLink(u);
+        const rawText = a.textContent.replace(/\s+/g, ' ').trim();
+        let displayText = rawText;
+        if (/^https?:\/\//i.test(rawText)) {
+          const cleanPath = (u.pathname === '/' ? '' : u.pathname.replace(/\/$/, ''));
+          displayText = meta.host + cleanPath;
+          if (displayText.length > 44) displayText = displayText.slice(0, 41) + '…';
+        }
+        a.classList.add('lec-inline-link');
+        a.dataset.tone = meta.tone;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        if (!a.title) a.title = a.href;
+
+        const iconSpan = document.createElement('span');
+        iconSpan.className = 'lec-inline-link-icon';
+        iconSpan.setAttribute('aria-hidden', 'true');
+        iconSpan.innerHTML = meta.icon;
+
+        const labelSpan = document.createElement('span');
+        labelSpan.className = 'lec-inline-link-text';
+        labelSpan.textContent = displayText;
+
+        const arrowSpan = document.createElement('span');
+        arrowSpan.className = 'lec-inline-link-arrow';
+        arrowSpan.setAttribute('aria-hidden', 'true');
+        arrowSpan.innerHTML = '<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>';
+
+        a.replaceChildren(iconSpan, labelSpan, arrowSpan);
+        continue;
+      }
+
+      const meta = describeExternalLink(u);
+      const card = document.createElement('a');
+      card.className = 'lec-link-card';
+      card.dataset.tone = meta.tone;
+      card.href = a.href;
+      card.target = '_blank';
+      card.rel = 'noopener noreferrer';
+
+      const iconEl = document.createElement('span');
+      iconEl.className = 'lec-link-card-icon';
+      iconEl.setAttribute('aria-hidden', 'true');
+      iconEl.innerHTML = meta.icon;
+
+      const bodyEl = document.createElement('span');
+      bodyEl.className = 'lec-link-card-body';
+
+      const titleEl = document.createElement('span');
+      titleEl.className = 'lec-link-card-title';
+      titleEl.textContent = cleanLinkTitle(a.textContent, meta.host);
+
+      const subEl = document.createElement('span');
+      subEl.className = 'lec-link-card-meta';
+      subEl.textContent = meta.label === meta.host ? meta.host : (meta.label + ' · ' + meta.host);
+
+      bodyEl.append(titleEl, subEl);
+
+      const actionEl = document.createElement('span');
+      actionEl.className = 'lec-link-card-action';
+      actionEl.setAttribute('aria-hidden', 'true');
+      actionEl.innerHTML = '<span>访问</span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>';
+
+      card.append(iconEl, bodyEl, actionEl);
+
+      if (mode === 'replace-p') {
+        parent.replaceWith(card);
+      } else if (mode === 'replace-a-in-li') {
+        a.replaceWith(card);
+      } else if (mode === 'after-p') {
+        parent.after(card);
+        let prev = a.previousSibling;
+        let next = a.nextSibling;
+        while (prev && isWhitespace(prev)) prev = prev.previousSibling;
+        while (next && isWhitespace(next)) next = next.nextSibling;
+        if (next?.nodeName === 'BR') next.remove();
+        else if (prev?.nodeName === 'BR') prev.remove();
+        a.remove();
+        if (!parent.childElementCount && !parent.textContent.trim()) parent.remove();
+      }
+    }
+  }
+  upgradeStandaloneExternalLinks();
 
   function triggerBrowserDownload(href, fileName) {
     const link = document.createElement('a');
@@ -1022,7 +1170,7 @@
     if (navigator.onLine === false) {
       e.preventDefault();
       showDownloadToast('error', '下载失败：' + fileName, '当前处于离线状态，请联网后重试。',
-        fallbackUrl, isProxy || isOrigin ? 'GitHub 原链' : '重试', 8000);
+        fallbackUrl, '重试', 8000);
       return;
     }
 
@@ -1036,7 +1184,7 @@
     }
 
     e.preventDefault();
-    showDownloadToast('loading', '正在连接加速节点 ' + fileName, '正在检查文件是否可用。', null, '', 0);
+    showDownloadToast('loading', '正在准备下载 ' + fileName, '正在连接下载源，请稍候…', null, '', 0);
     const probe = new AbortController();
     pendingProbe = probe;
     const timeout = setTimeout(() => probe.abort(), 3500);
@@ -1052,10 +1200,10 @@
     if (pendingProbe !== probe) return;
     pendingProbe = null;
     if (failure) {
-      showDownloadToast('error', '高速下载失败：' + fileName, failure, fallbackUrl, '改用 GitHub 原链', 8000);
+      showDownloadToast('error', '下载失败：' + fileName, failure, fallbackUrl, '备用链接', 8000);
       return;
     }
     triggerBrowserDownload(a.href, fileName);
-    showDownloadToast('success', '已发起高速下载 ' + fileName, '如未开始，可改用 GitHub 原链。', fallbackUrl, 'GitHub 原链', 6000);
+    showDownloadToast('success', '正在下载 ' + fileName, '已唤起浏览器下载，如未开始可点击右侧重试。', fallbackUrl, '重试', 6000);
   });
 })();

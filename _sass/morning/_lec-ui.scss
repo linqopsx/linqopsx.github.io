@@ -925,3 +925,236 @@
     transition: none;
   }
 }
+
+
+/* ==========================================================================
+   Inline Standalone External Link Bookmark Card (L1 Solid Surface)
+   ========================================================================== */
+.morning-site .content a.lec-link-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 12px 0;
+  padding: 12px 14px;
+  border-radius: 20px;
+  background: var(--ios-surface-2);
+  border: 1px solid var(--ios-sep);
+  border-bottom: 1px solid var(--ios-sep) !important;
+  box-shadow: inset 0 1px 0 var(--lec-surface-highlight), 0 2px 10px rgba(0, 0, 0, .04);
+  color: var(--ios-ink) !important;
+  text-decoration: none !important;
+  transition: border-color .16s var(--lec-ease-out), box-shadow .18s var(--lec-ease-out), background-color .16s var(--lec-ease-out), transform .2s var(--lec-ease-spring);
+}
+
+.morning-site .content li > a.lec-link-card {
+  margin: 8px 0 6px;
+}
+
+.lec-link-card-icon {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: color-mix(in srgb, var(--ios-blue) 12%, transparent);
+  color: var(--ios-blue);
+}
+
+.lec-link-card[data-tone="video"] .lec-link-card-icon {
+  background: color-mix(in srgb, #fb7299 14%, transparent);
+  color: #e0527d;
+}
+
+[data-bs-theme="dark"] .lec-link-card[data-tone="video"] .lec-link-card-icon {
+  color: #ff85a8;
+}
+
+.lec-link-card[data-tone="code"] .lec-link-card-icon {
+  background: var(--lec-accent-purple-soft);
+  color: var(--lec-accent-purple);
+}
+
+.lec-link-card-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.lec-link-card-title {
+  font-size: .92rem;
+  font-weight: 600;
+  color: var(--ios-ink);
+  line-height: 1.38;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.lec-link-card-meta {
+  margin-top: 2px;
+  font-size: .78rem;
+  color: var(--ios-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lec-link-card-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 34px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: var(--ios-surface);
+  border: 1px solid var(--ios-sep);
+  color: var(--ios-muted);
+  font-size: .8rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex: none;
+  transition: color .16s var(--lec-ease-out), border-color .16s var(--lec-ease-out), background-color .16s var(--lec-ease-out);
+}
+
+.morning-site .content a.lec-link-card:active {
+  transform: scale(0.988);
+  transition-duration: 85ms;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .morning-site .content a.lec-link-card:hover {
+    color: var(--ios-ink) !important;
+    border-color: var(--lec-border-strong);
+    border-bottom-color: var(--lec-border-strong) !important;
+    background: var(--lec-surface-elevated, var(--ios-surface));
+    box-shadow: inset 0 1px 0 var(--lec-surface-highlight), var(--ios-card-shadow);
+  }
+  .morning-site .content a.lec-link-card:hover .lec-link-card-title {
+    color: var(--ios-blue);
+  }
+  .morning-site .content a.lec-link-card:hover .lec-link-card-action {
+    color: var(--ios-blue);
+    border-color: color-mix(in srgb, var(--ios-blue) 32%, transparent);
+    background: color-mix(in srgb, var(--ios-blue) 8%, var(--ios-surface));
+  }
+}
+
+@media (pointer: coarse) {
+  .lec-link-card-action {
+    min-height: var(--lec-hit-target, 44px);
+    padding: 0 14px;
+  }
+}
+
+@media (max-width: 520px) {
+  .lec-link-card-action span {
+    display: none;
+  }
+  .lec-link-card-action {
+    width: 38px;
+    padding: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .morning-site .content a.lec-link-card,
+  .morning-site .content a.lec-link-card:active {
+    transition: none;
+    transform: none;
+  }
+}
+
+
+/* ==========================================================================
+   Inline Sentence External Link Pill (All Posts · L1 Solid Surface)
+   ========================================================================== */
+.morning-site .content a.lec-inline-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  max-width: 100%;
+  margin: 0 2px;
+  padding: 2px 9px 2px 7px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ios-blue) 9%, var(--ios-surface-2));
+  border: 1px solid color-mix(in srgb, var(--ios-blue) 20%, var(--ios-sep));
+  border-bottom: 1px solid color-mix(in srgb, var(--ios-blue) 20%, var(--ios-sep)) !important;
+  color: var(--ios-blue) !important;
+  font-size: .86em;
+  font-weight: 550;
+  line-height: 1.45;
+  vertical-align: 0.04em;
+  text-decoration: none !important;
+  box-sizing: border-box;
+  transition: background-color .16s var(--lec-ease-out), border-color .16s var(--lec-ease-out), color .16s var(--lec-ease-out);
+}
+
+.lec-inline-link-icon,
+.lec-inline-link-arrow {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+}
+
+.lec-inline-link-icon svg {
+  width: 13px;
+  height: 13px;
+}
+
+.lec-inline-link-text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.lec-inline-link-arrow {
+  opacity: .68;
+}
+
+.morning-site .content a.lec-inline-link[data-tone="video"] {
+  background: color-mix(in srgb, #fb7299 11%, var(--ios-surface-2));
+  border-color: color-mix(in srgb, #fb7299 24%, var(--ios-sep));
+  border-bottom-color: color-mix(in srgb, #fb7299 24%, var(--ios-sep)) !important;
+  color: #d63f6b !important;
+}
+
+[data-bs-theme="dark"] .morning-site .content a.lec-inline-link[data-tone="video"] {
+  color: #ff85a8 !important;
+}
+
+.morning-site .content a.lec-inline-link[data-tone="code"] {
+  background: var(--lec-accent-purple-soft);
+  border-color: color-mix(in srgb, var(--lec-accent-purple) 24%, var(--ios-sep));
+  border-bottom-color: color-mix(in srgb, var(--lec-accent-purple) 24%, var(--ios-sep)) !important;
+  color: var(--lec-accent-purple) !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .morning-site .content a.lec-inline-link:hover {
+    background: color-mix(in srgb, var(--ios-blue) 16%, var(--ios-surface-2));
+    border-color: color-mix(in srgb, var(--ios-blue) 38%, transparent);
+    border-bottom-color: color-mix(in srgb, var(--ios-blue) 38%, transparent) !important;
+    color: var(--ios-blue) !important;
+  }
+  .morning-site .content a.lec-inline-link[data-tone="video"]:hover {
+    background: color-mix(in srgb, #fb7299 18%, var(--ios-surface-2));
+    border-color: color-mix(in srgb, #fb7299 42%, transparent);
+    border-bottom-color: color-mix(in srgb, #fb7299 42%, transparent) !important;
+    color: #d63f6b !important;
+  }
+  [data-bs-theme="dark"] .morning-site .content a.lec-inline-link[data-tone="video"]:hover {
+    color: #ff85a8 !important;
+  }
+  .morning-site .content a.lec-inline-link[data-tone="code"]:hover {
+    background: color-mix(in srgb, var(--lec-accent-purple) 18%, var(--ios-surface-2));
+    border-color: color-mix(in srgb, var(--lec-accent-purple) 40%, transparent);
+    border-bottom-color: color-mix(in srgb, var(--lec-accent-purple) 40%, transparent) !important;
+    color: var(--lec-accent-purple) !important;
+  }
+}
