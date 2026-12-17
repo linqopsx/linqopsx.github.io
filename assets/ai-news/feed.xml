@@ -5,7 +5,88 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:01:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:20:44 +0000</lastBuildDate>
+    <item>
+      <title>[P1] AllenAI 详解 Molmo 3 接入 vLLM：如何支持图像分割与非文本坐标定位</title>
+      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+      <guid isPermaLink="false">ai-news-1161</guid>
+      <pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
+      <description>AllenAI 分享将 Molmo 3 移植至 vLLM 的工程实践，通过扩展 Token、张量封装与跨步状态管理，让推理框架支持基于注意力的视觉定位和图像分割。
+核心看点：Molmo 3 使用基于注意力的定位头替代文本坐标生成，通过三级由粗到细的定位机制，最细可定位至 3.5×3.5 像素区域。；分割头复用多粒度视觉特征，通过聚合不同层级的注意力分数生成分割掩码。；通过扩展 Token 编码位置 ID，在不改变 vLLM 标准 Token 传递流程的情况下传输额外定位信息。；将 ViT 特征、位置映射和图像尺寸封装进扩展张量，兼容 vLLM 的多模态缓存机制，并通过 256 进制拆分解决 bf16 整数精度限制。；在 forward 阶段额外维护视觉特征缓存和跨解码步的定位状态，支持非标准视觉输出头。
+简评：这篇文章的核心价值在于揭示新型多模态架构与主流推理框架之间的适配难题。Molmo 3 的定位和分割头虽然只增加少量参数，却引入了跨阶段的数据依赖和跨解码步的状态管理需求。团队利用扩展 Token、加宽张量等方式绕过现有接口限制，为其他非标准 VLM 接入 vLLM 提供了工程参考。不过，部分方案依赖框架当前的内部实现和调用顺序，未来可能面临版本兼容与维护成本问题。文章属于已发布模型的推理适配实践，并非新模型发布，也未提供吞吐量或延迟方面的量化结果。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI 推出插件托管授权，支持为 ChatGPT、dots 和 Codex 自动连接 20 多款插件</title>
+      <link>https://x.com/thsottiaux/status/2133642033437065443</link>
+      <guid isPermaLink="false">ai-news-1162</guid>
+      <pubDate>Thu, 17 Dec 2026 19:14:36 +0000</pubDate>
+      <description>企业管理员现可通过 OpenAI 身份或 Okta Cross App Access，为团队自动连接 Slack、Notion、Figma 等 20 多款插件，后续还将支持 Microsoft Entra Agent。
+核心看点：托管授权功能覆盖 ChatGPT、dots 和 Codex 中受支持的插件。；管理员可为团队自动连接 20 多款插件，包括 Slack、Notion 和 Figma。；目前支持 OpenAI 签发的身份凭证和 Okta Cross App Access。；即将支持 Microsoft Entra Agent。
+简评：托管授权将插件连接流程集中到管理员侧，有助于减少团队成员逐一授权的操作成本，降低企业规模化部署 AI 工具的门槛。对 Codex 等 Agent 产品而言，接入企业现有身份管理体系也有助于统一管理外部工具访问权限。此次更新属于企业级产品与身份管理能力的迭代，未涉及模型能力或定价变化。</description>
+    </item>
+    <item>
+      <title>[P0] Claude Platform 扩大零数据留存权限：企业可为符合条件的客户提供 EFS ZDR，现已公测</title>
+      <link>https://x.com/claudeai/status/2133640163351777650</link>
+      <guid isPermaLink="false">ai-news-1163</guid>
+      <pubDate>Thu, 17 Dec 2026 19:07:10 +0000</pubDate>
+      <description>Anthropic 将 EFS 零数据留存（ZDR）从企业内部使用扩展至第三方产品客户，支持 Claude Fable 5.2 等前沿模型，并在不留存客户数据的情况下提供跨请求自动安全监控。
+核心看点：EFS ZDR 此前仅覆盖企业内部使用场景，现允许基于 Claude Platform 构建产品的企业向符合条件的客户提供该功能。；支持 Claude Fable 5.2 等前沿模型，通过跨请求自动安全监控识别复杂滥用行为及 Agent 越权操作。；输入和输出由企业或其客户自行存储，Anthropic 和云服务商不保留副本、不进行人工审查，也不使用这些数据训练模型或分类器。；支持 Amazon S3 和 Google Cloud Storage，新增 User Profile 机制，可针对单个客户实施滥用限制，避免影响整个组织。；公测覆盖原生 Claude Platform、Claude Platform on AWS、Amazon Bedrock 和 Claude on Google Cloud，Microsoft Foundry 支持即将推出。
+简评：此次更新的重要性在于将前沿模型的零数据留存能力从企业自用扩展至第三方商业产品，有助于降低金融、法律等高保密要求行业采用 Claude 的数据合规门槛。EFS 通过客户侧存储与跨请求自动安全监控，兼顾数据控制权和复杂滥用检测。不过，ZDR 并不意味着数据完全不落盘，而是由企业或其客户控制存储、密钥与审查权限。企业及其客户均需满足资格要求，并自行承担相关云存储费用。</description>
+    </item>
+    <item>
+      <title>[P1] GPT-6.3 Astra 被用于读唇、推测密码等监控实验，引发隐私担忧</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</link>
+      <guid isPermaLink="false">ai-news-1164</guid>
+      <pubDate>Thu, 17 Dec 2026 18:53:08 +0000</pubDate>
+      <description>GPT-6.3 Astra 发布数日后，多段热门视频声称该模型能通过模糊影像推测密码、读取唇语和还原碎纸文件，但实际能力尚待验证。
+核心看点：用户声称 GPT-6.3 Astra 能从遮挡或模糊的视频中推测 PIN 码和密码。；热门演示涉及读取唇语、还原碎纸文件及根据笔尖运动识别书写内容。；部分用户尝试利用模型解读公开场合拍摄到的私人对话。；报道对社交媒体流传的能力演示持保留态度，未提供独立验证结果。
+简评：这些演示凸显了多模态模型从有限视觉线索中推断敏感信息的潜在隐私风险。如果相关能力得到验证，传统的视频遮挡、静音等隐私保护措施可能面临新的挑战。不过，热门视频并不等同于可复现的能力评测，现有材料不足以判断模型的准确率、适用条件及误判风险，因此不宜将其视为已确认的能力突破。</description>
+    </item>
+    <item>
+      <title>[P0] Mistral 发布两款开放权重模型 Nano 和 Flash 5，称后者性能比肩 DeepSeek V4.1 Flash</title>
+      <link>https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</link>
+      <guid isPermaLink="false">ai-news-1165</guid>
+      <pubDate>Thu, 17 Dec 2026 18:29:37 +0000</pubDate>
+      <description>Mistral 发布开放权重模型 Nano 和 Flash 5，采用新架构优化长序列与 Agent 任务。Nano 可在单张 H100 上运行，422B 参数的 Flash 5 据称性能比肩 DeepSeek V4.1 Flash。
+核心看点：Mistral Nano 的规模仅为常规前沿模型的十分之一，官方称其性能与 Claude Haiku 5.5 相当，适合文档分析等高频、高 token 消耗任务。；Flash 5 拥有 422B 参数，官方称其性能与 DeepSeek V4.1 Flash 相当，虽不及 Kimi K3.1，但参数量仅为后者的约七分之一。；Artificial Analysis 评测显示，Flash 5 在智能指数上超过亚马逊 Ergo 模型。；两款模型均与英伟达合作从零预训练，重点改进注意力机制，以适应长序列和 Agent 任务。；Nano 可在单张 H100 上运行；Flash 5 可使用 8 张 H100、4 张 H200 或 2 张 B200/B300 部署。
+简评：此次发布的核心看点是开放权重模型的性能与部署效率。Nano 将推理硬件门槛降至单张 H100，有望扩大中小型实验室和研究机构的本地部署选择；Flash 5 则以相对较小的参数规模竞争前沿模型市场，主打金融、Agent 工程和网络防御。Mistral 还强调欧洲本地后训练、数据可追溯性及私有化部署，以吸引重视数据主权的企业。不过，文中多数竞品性能对比及安全性结论来自 Mistral 官方，实际推理成本、吞吐量和复杂 Agent 任务表现仍需更多独立评测验证。</description>
+    </item>
+    <item>
+      <title>[P1] Claude 桌面版推出 Quick Write 测试功能，支持跨应用语音听写与 AI 起草</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation</link>
+      <guid isPermaLink="false">ai-news-1166</guid>
+      <pubDate>Thu, 17 Dec 2026 18:12:25 +0000</pubDate>
+      <description>Claude 桌面版新增 Quick Write Beta，支持在 Windows、Mac 和 Linux 的其他应用及网站中直接语音听写或调用 AI 生成草稿，无需复制粘贴。
+核心看点：支持 Windows、Mac 和 Linux 三大桌面平台。；在 Claude 设置中启用 Quick Write 后，即可在其他应用的文本框中按住快捷键进行语音听写。；提供另一组快捷键，可直接要求 Claude 生成草稿，无需逐字口述。；Anthropic 称该功能适用于几乎所有应用和网站，但不支持终端和密码输入框。
+简评：Quick Write 将 Claude 的语音听写与 AI 写作能力从独立聊天界面扩展到跨应用输入场景，减少了用户在不同窗口之间切换和复制粘贴的操作。区分逐字听写与 AI 起草两种模式，也让 Claude 能够同时满足文本录入和内容生成需求。这是 Claude 向系统级 AI 写作助手演进的一次重要产品迭代，目前仍处于 Beta 阶段。</description>
+    </item>
+    <item>
+      <title>[P0] Lovable 全套餐开放原生 iOS 和 Android 应用开发，支持从提示词生成到应用商店上架</title>
+      <link>https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/</link>
+      <guid isPermaLink="false">ai-news-1167</guid>
+      <pubDate>Thu, 17 Dec 2026 18:09:35 +0000</pubDate>
+      <description>Lovable 将 AI 编程能力从 Web 扩展至原生移动应用，支持现有 Web 应用转换、真机测试及上架流程，年底前首次添加移动应用可免费使用最多 20 积分。
+核心看点：原生移动应用开发功能向所有订阅套餐开放，用户可通过自然语言提示词创建 iOS 和 Android 应用。；支持将现有 Web 应用转换为原生应用，也可基于 Expo 和 React Native 从零开发。；整合应用及后端生成、账号设置、真机测试和应用商店提交流程。；开发过程中自动提示应用商店审核要求，用户还可粘贴审核反馈，让 AI 修复相关问题。；移动应用开发沿用 Web 开发的常规积分计费方式，2026 年底前每个账号首次添加移动应用可享最多 20 积分免费额度。
+简评：此次更新使 Lovable 从 AI Web 应用生成工具扩展为覆盖原生移动应用开发与发布的平台。其价值不仅在于生成代码，还在于降低签名证书、隐私披露、商店提交和审核整改等环节的门槛。全套餐开放及沿用原有积分体系，有助于现有用户尝试移动端开发，同时加剧与 Replit、Rork 等平台的竞争。不过，AI 生成应用仍需通过应用商店审核，平台提供的审核辅助并不意味着应用一定能够上架。</description>
+    </item>
+    <item>
+      <title>[P0] Meta 通过 API 开放 Muse Realtime Voice 实时语音模型，支持 200 多种预设音色</title>
+      <link>https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/</link>
+      <guid isPermaLink="false">ai-news-1168</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:31 +0000</pubDate>
+      <description>Meta 将 Muse 助手背后的语音到语音模型 Muse Realtime Voice 向开发者开放，主打低成本、快速响应及个性化语音 Agent 构建。
+核心看点：Muse Realtime Voice 正式接入 Meta API，开发者可在自有应用中集成语音 Agent。；该模型此前已为 Muse 助手提供支持，并非全新训练的模型。；采用语音到语音架构，侧重快速响应和基础推理能力。；提供超过 200 种预设音色，支持自定义个性与表达风格。；主打低成本和基准测试表现，与 Google Gemini 4 Live、OpenAI GPT-Live-1 展开竞争。
+简评：此次发布的核心意义在于 Meta 将已在自家助手中使用的实时语音模型开放给第三方开发者，进一步拓展语音 Agent 应用生态。丰富的预设音色与风格定制能力有助于降低差异化语音交互产品的开发门槛。随着 OpenAI、Anthropic 等厂商持续强化语音功能，实时语音正成为模型平台的重要竞争方向。不过，报道未披露具体 API 定价、响应延迟及基准测试数据，其成本和性能优势仍有待验证。</description>
+    </item>
+    <item>
+      <title>[P0] Claude 语音模式重大升级：支持语音触发任务、撰写邮件及实时翻译</title>
+      <link>https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/</link>
+      <guid isPermaLink="false">ai-news-1169</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:08 +0000</pubDate>
+      <description>Anthropic 升级 Claude 语音模式，支持语音执行办公任务、Quick Write 智能写作及实时翻译，60 种语言听写功能向免费用户开放。
+核心看点：语音模式从对话扩展至任务执行，可制作演示文稿、撰写文档和更新电子表格，执行期间仍可继续对话。；新增 Quick Write 功能，可通过语音指令起草邮件或消息，并调整语气、风格和篇幅。；听写支持 60 种语言，向 Free、Pro、Max 和 Ultra 用户开放；语音对话支持 50 种语言。；语音触发任务面向 Pro、Max、Ultra 和 Team 用户；Live Translate 在 Android 和 iOS 上向 Pro、Max、Ultra 用户开放测试。；Anthropic 表示，Quick Write 不截屏，读取屏幕文字需要授权，且不存储音频或使用相关数据训练模型。
+简评：此次升级的核心是将语音从对话入口扩展为 Agent 任务执行入口，用户可以在 Claude 处理办公任务时继续交流。Quick Write 则让 Claude 直接进入语音输入和跨应用写作工具市场。听写功能向免费用户开放，有助于降低使用门槛，而任务执行和实时翻译仍保留在付费套餐中，体现了 Anthropic 按能力划分订阅权益的策略。</description>
+    </item>
     <item>
       <title>[P1] IBM 发布 Granite Switch 4.1.2：8B 模型路由速度超 Claude 两倍，支持通过 MCP 增强前沿模型</title>
       <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
@@ -59,6 +140,42 @@
       <description>Google 回顾 2026 年生成式 AI 创作实践，透露正将 Flow 升级为多人协作工作室，借助 Gemini 和专业 Agent 支持团队共同打磨镜头。
 核心看点：Google 正开发多人协作版 Flow，让导演、动画师和剪辑师在共享时间线上共同调整镜头。；协作工作室将结合 Gemini 的推理能力，以及 Project Genie Agent 和 Flow Music 的 Producer Agent。；专业制作团队提出角色持久记忆、多角度镜头覆盖和非破坏性编辑等需求。；Google 展示了基于艺术家手绘概念图微调定制模型、利用视频到视频技术控制动画风格的制作实践。；Google 表示将围绕 Nano Banana 3、Lyria 4、Genie 4 和 Gemini Omni 等模型，继续提升专业制作的精确控制与交互能力。
 简评：最值得关注的是 Flow 的产品方向：从以提示词为中心的生成工具，向支持多人协作的专业制作环境演进。共享时间线与专业 Agent 的结合，有望让生成式 AI 更深入地融入影视和音乐制作流程。Google 同时强调风格可控性、创作者权益及 SynthID 内容溯源。此次属于产品路线预告，尚未公布多人协作功能的上线时间、开放范围或定价，也不是文中所列模型的正式发布公告。</description>
+    </item>
+    <item>
+      <title>[P0] 擎羽科技开放36B具身模型Fi-1-Preview免费API，支持跨本体与跨任务零样本泛化</title>
+      <link>https://www.qbitai.com/2026/12/517829.html</link>
+      <guid isPermaLink="false">ai-news-1170</guid>
+      <pubDate>Thu, 17 Dec 2026 11:50:19 +0000</pubDate>
+      <description>擎羽科技开放Fi-1-Preview API，申请获批后可免费使用。该36B具身视觉语言模型在团队自测的LIBERO-Pro 2.0中取得86.5%综合得分，多会话批处理下单任务推理成本低于7分钱。
+核心看点：Fi-1-Preview API面向产业伙伴与开发者开放申请，获批后免费使用，仿真Playground可直接在线体验。；支持跨本体与跨任务零样本泛化，适配底层控制接口后，可在未见过的机械臂与夹爪组合上执行已有技能，无需补采示范或更新权重。；36B视觉语言主干联合学习二维视觉定位与三维动作预测，移除关节角和末端位姿输入，以指尖运动统一不同机器人的动作表达。；团队自测LIBERO-Pro 2.0抗扰动综合得分为86.5%，高于同期公开榜单模型；静态偏移和动态干预得分分别为82.8%和90.6%。；单张NVIDIA H20 GPU上平均每项闭环任务耗时52秒，推理成本为0.029美元，多会话批处理后降至0.010美元以下。
+简评：Fi-1-Preview的核心价值在于尝试将机器人操作智能与具体硬件解耦，通过统一指尖动作空间、视觉驱动策略和分层控制机制，减少跨设备部署时重复采集数据与微调模型的成本。免费开放API使外部团队能够直接验证其泛化能力，也有助于检验大参数具身模型的部署经济性。不过，LIBERO-Pro 2.0成绩来自厂商自行评测，每个实例仅运行一次，尚需第三方复现。低于7分钱的成本也仅指多会话批处理下的模型推理开销，并非完整部署成本。底层接口适配、安全校验及真实工况下的长期稳定性仍是规模化应用的关键挑战。</description>
+    </item>
+    <item>
+      <title>[P1] The Omega Institute 开源 AI 自主科研系统 Lean4Human，结合多 Agent 与形式化验证攻克数学及量子物理难题</title>
+      <link>https://www.qbitai.com/2026/12/517821.html</link>
+      <guid isPermaLink="false">ai-news-1171</guid>
+      <pubDate>Thu, 17 Dec 2026 11:48:44 +0000</pubDate>
+      <description>Lean4Human 正式开源，通过多 Agent 并行推理与形式化验证实现自主科研，团队称三个多月已解决超2700个开放问题，涉及数学、量子物理等领域。
+核心看点：系统基于 ChronoAI 智能体基础设施，使用通用大模型，通过任务拆解、多 Agent 并行研究和形式化验证构建科研闭环。；团队称已解决2700多个开放问题，包括1800多个正面证明和近900个反例证伪，其中127道问题悬而未决超过10年。；据团队披露，系统证明了提出26年的 Higuchi–Sudbery 猜想，并通过构造反例推翻了四量子比特 Fredkin 门纠缠上限为2的猜想。；平台通过 GitHub 公开命题、提交证明和记录贡献，固定命题条件，由机器执行形式化校验。；平台已收录6200多道数学、量子物理及理论计算机命题，其中2400多道仍待解决，用户可使用自己的 AI 和算力参与。
+简评：Lean4Human 的核心看点是将通用大模型、Agent 编排与形式化验证结合，使科研推理具备可自动检查、持续迭代和跨团队复用的能力，而非单纯依赖模型生成自然语言证明。不过，形式化验证能够保证证明符合既定形式化命题，并不自动保证命题准确对应原始学术问题，也不能替代对成果原创性和学术价值的评估。文章对已解决问题的数量存在2700多个与2800多个两种表述，相关重大成果仍需结合公开证明及独立学术审查判断。此次开源属于值得关注的科研 Agent 工程实践，尚非基础模型能力突破。</description>
+    </item>
+    <item>
+      <title>[P1] 无问芯穹开源 EvoInf 三大推理优化 Agent，适配四大国产芯片平台，端到端最高加速 4.2 倍</title>
+      <link>https://www.qbitai.com/2026/12/517805.html</link>
+      <guid isPermaLink="false">ai-news-1172</guid>
+      <pubDate>Thu, 17 Dec 2026 10:54:26 +0000</pubDate>
+      <description>无问芯穹开源 EvoKernel、EvoInfer 和 EvoEngine，利用大模型自主优化算子与推理引擎，在四大国产芯片平台实现最高 4.2 倍端到端加速，DeepSeek V4-Flash 的算子优化成本不到对照模型的一半。
+核心看点：EvoInf 首批开源三大 Agent，分别覆盖高性能算子开发、端到端推理优化和专属推理引擎构建。；首日适配昇腾、沐曦、海光、摩尔线程四大国产芯片平台，在 GLM-5.3-Flash 单并发场景下实现 2.2–4.2 倍端到端加速。；据无问芯穹披露，DeepSeek V4-Flash 配合 Harness 优化策略，在达到与国际先进模型相当的算子优化水平时，优化成本不到对照模型的 50%。；EvoKernel 在 NVIDIA SOL-ExecBench 四大赛道先后登顶，235 道任务中获得 88 项单题第一。；EvoInfer 经约 40 小时自主优化，Decode 吞吐最高提升 46%；EvoEngine 在 Jetson AGX Orin 上将 Pi0.5 推理延迟从 333.9ms 降至 190.3ms。
+简评：EvoInf 的核心价值在于将 Agent 的代码生成能力与编译、正确性验证、性能分析及真实硬件实验反馈结合，使底层算子和推理系统优化形成自动化迭代闭环。对于硬件架构多样、软件适配成本较高的国产算力生态，这种方式有望降低跨平台调优成本，扩大长尾模型和细分负载的优化覆盖范围。不过，文中加速数据主要来自企业披露，最高 4.2 倍加速限定于特定模型的单并发场景，且未明确成本对照模型及完整测试基线，实际生产环境中的高并发收益、稳定性和跨模型泛化能力仍需独立验证。</description>
+    </item>
+    <item>
+      <title>[P0] OpenAI Skydive 电脑操作速度最高提升至 26 倍，开发者演示零样本控制机械臂</title>
+      <link>https://www.qbitai.com/2026/12/517765.html</link>
+      <guid isPermaLink="false">ai-news-1175</guid>
+      <pubDate>Thu, 17 Dec 2026 09:34:39 +0000</pubDate>
+      <description>基于 GPT-6.1 Terra 的 Skydive 将电脑操作任务耗时从约 11 分钟缩短至 2 分钟，多组开发者演示其无需额外训练即可通过视觉界面控制机器人。
+核心看点：OpenAI 于 12 月 14 日发布 Skydive，支持实时语音交互、屏幕观察、电脑操作及任务中途干预，并非全新基础模型。；据 OpenAI 公布的数据，在 OSWorld 2.1 上，Skydive 与此前 Computer Use 准确率相近，任务耗时从约 11 分钟降至 2 分钟。；屏幕变化到点击响应的速度，默认档达到此前同模型的 17 倍，最快档达到 26 倍。；Tutor Intelligence 演示通过四路摄像头和网页控制按钮，首次尝试约 66 秒完成积木装盒，开发者称无需额外训练。；其他开发者演示了双臂机器人装礼盒、清理桌面、夹取物品及操作失误后的自主纠正。
+简评：Skydive 的关键进展在于显著降低视觉观察与操作之间的延迟，使通用电脑操作 Agent 有机会通过现有控制界面承担部分具身智能任务。其跨设备、零样本操作潜力可能降低机器人任务适配成本，并改变通用模型与专用 VLA 的分工。不过，现有证据主要来自开发者演示，机器人底层运动控制仍由既有系统承担，缺乏系统性的成功率、实时性、安全性及跨场景泛化评估，尚不足以证明通用 Agent 可以取代专用具身模型。文章关于宇树战略优势的判断也属于推测。</description>
     </item>
     <item>
       <title>[P1] Higgsfield如何围绕 AI 视频打造高速增长业务</title>
@@ -158,123 +275,6 @@
       <description>美国四州总检察长援引现有法律，要求法院暂停未经独立安全验证的高风险 AI 训练与发布，并强制企业将至少 10% 算力用于安全研究，模型能力研发算力占比不得超过 10%。
 核心看点：被告包括 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX，以及阿里巴巴、DeepSeek、Moonshot AI 和 Z.ai。；四州援引公共妨害、过失、异常危险活动等法律原则及《儿童在线隐私保护法》，试图在无需新增 AI 立法的情况下实施监管。；诉状指控 AI 企业在自动化 AI 研究及迈向递归自我改进（RSI）的过程中缺乏充分的人类监督，并存在安全测试不足等问题。；原告要求企业聘请法院批准的独立安全评估人员，披露安全事故及未遂事件，并对安全研究和模型能力研发实施算力比例限制。；Anthropic 支持强制独立安全评估和政府监管，但否认诉讼中的指控，强调其已有模型发布前测试和外部评估机制。
 简评：此次诉讼的核心在于尝试将前沿 AI 研发认定为法律意义上的“异常危险活动”，从而在实际灾难性损害发生前寻求司法干预。尤其值得关注的是，原告不仅要求独立安全审查，还提出限制模型能力研发算力占比的具体方案。若法院支持相关诉求，可能直接影响前沿模型的训练资源配置、研发节奏和发布流程，并推动行业从自愿安全承诺转向强制监管。不过，目前这些措施均为原告诉求，尚非法院裁决或已生效的监管规定。</description>
-    </item>
-    <item>
-      <title>[P1] Meta AI 智能眼镜在美国上线 Muse Agent 测试版，支持跨设备对话与后台任务</title>
-      <link>https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/</link>
-      <guid isPermaLink="false">ai-news-1126</guid>
-      <pubDate>Wed, 16 Dec 2026 20:38:07 +0000</pubDate>
-      <description>Meta 开始向美国智能眼镜用户推送 Muse Agent 测试版，支持个性化语音交互、跨设备对话历史同步、第三方服务连接及后台任务执行。
-核心看点：Muse 首批以 Beta 形式面向美国 Meta 智能眼镜用户开放，用户可自定义语音唤醒词。；支持读取其他设备上的对话历史，并识别已配置的第三方服务连接器，实现跨设备交互。；可调用眼镜摄像头和麦克风，在后台执行任务并于完成后主动反馈。；Meta 此前展示的应用场景包括个性化健身指导、饮食记录、预约服务和购买眼前商品。；访问敏感信息仍需用户解锁手机，智能眼镜的隐私保护及 AI 训练数据处理问题仍存在争议。
-简评：此次更新的核心并非新增语音或视觉能力，而是将具备个性化上下文、跨设备连续性和第三方服务调用能力的 Muse Agent 引入可穿戴设备。相比传统智能眼镜助手，Muse 可以结合用户历史信息和现实环境执行持续性任务，减少对手机操作的依赖。不过，敏感信息仍需手机解锁授权，说明其独立执行能力存在边界。随着 Agent 获得更直接的环境感知能力，旁观者隐私、数据处理和授权机制也将成为影响产品普及的重要因素。</description>
-    </item>
-    <item>
-      <title>[P0] Google 发布 Gemini Live 1 和 Gemini Live Duplex 1，首次实现全双工实时音视频对话</title>
-      <link>https://x.com/OfficialLoganK/status/2133292510634226066</link>
-      <guid isPermaLink="false">ai-news-1129</guid>
-      <pubDate>Wed, 16 Dec 2026 20:05:43 +0000</pubDate>
-      <description>Google 发布两款实时对话模型，Gemini Live Duplex 1 支持同时看、听、说，Gemini Live 1 支持超 70 种语言；两款模型均已开放 API，缓存输入享 95% 折扣。
-核心看点：Gemini Live Duplex 1 是 Google 首款全双工对话模型，可同时处理实时视频、用户语音和自身语音，支持主动倾听、自然插话及双向打断，主要针对英语优化。；Gemini Live Duplex 1 登顶 Artificial Analysis Speech-to-Speech Index，并在 Full-Duplex-Bench v1.5 取得 88.4% 的平均成绩；Gemini Live 1 在前者排名第三。；Gemini Live 1 面向大规模生产级语音 Agent，支持超 70 种语言和超 2000 种音色，Tau-Bench 3.0 Voice 任务完成率从 79.2% 提升至 88.0%。；两款模型均已在 Google AI Studio 和 Live Interactions API 开放，支持隐式上下文缓存，缓存命中的输入 token 享受 95% 折扣。；Google 同步推出实时音视频评测基准 LiveAV-Bench，并向 Gemini 移动端推送基于 Gemini Live 1 的更新，支持异步执行任务及通话结束后继续处理任务。
-简评：此次发布的核心突破是将实时多模态交互从轮流对话推进到连续并行感知与表达。Gemini Live Duplex 1 在输出语音时仍能持续理解用户语音和视频，为实时协作、屏幕指导等场景提供了新的交互基础。Gemini Live 1 则更强调生产部署，通过提升多语言任务完成率、改善工具调用期间的语音连贯性及降低缓存输入成本，增强语音 Agent 的实用性。值得注意的是，Duplex 1 目前主要针对英语优化，且 95% 折扣仅适用于缓存命中的输入 token，并不代表整体调用成本下降 95%。</description>
-    </item>
-    <item>
-      <title>[P0] Google 发布 Gemini Live 1 和 Gemini Live Duplex 1：首次实现全双工音视频对话，API 同步开放</title>
-      <link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</link>
-      <guid isPermaLink="false">ai-news-1130</guid>
-      <pubDate>Wed, 16 Dec 2026 20:03:38 +0000</pubDate>
-      <description>Google DeepMind 发布两款实时对话模型，Duplex 1 支持同时看、听、说，语音对话综合榜排名第一；Live 1 支持超 70 种语言，两款模型缓存输入 Token 均享 95% 折扣。
-核心看点：Gemini Live Duplex 1 是 Google 首款全双工模型，支持说话时持续理解音视频、主动插话、双向打断及实时视觉反馈，主要针对英语优化。；在 Artificial Analysis Speech-to-Speech Index 中，Duplex 1 和 Live 1 分列第一、第三；Duplex 1 在 Full-Duplex-Bench v1.5 上以 88.4% 的平均成绩领先。；Gemini Live 1 支持超过 70 种语言，两款模型均提供超过 2000 种声音；Live 1 在 Tau-Bench 3.0 Voice 上的任务完成率从 79.2% 提升至 88.0%。；两款模型均支持隐式上下文缓存，缓存输入 Token 价格降低 95%，已通过 Google AI Studio 和 Live Interactions API 开放。；Gemini Live 1 开始在移动端 Gemini App 推送，支持异步执行多项任务及通话结束后继续工作；Google 同时发布实时音视频评测基准 LiveAV-Bench。
-简评：此次发布的核心突破是将实时多模态交互从轮流对话推进到全双工协作。Duplex 1 将用户音频、实时视频与模型自身语音整合为连续信息流，使模型能够在输出过程中持续感知环境并及时调整回应。Live 1 则侧重生产级语音 Agent 的多语言任务执行、工具调用和成本优化。两款模型同步开放 API，加上缓存输入 95% 的折扣，有望降低长时间、多轮语音 Agent 的部署成本。不过，Duplex 1 目前主要针对英语优化，缓存折扣也不等同于整体推理成本下降 95%。</description>
-    </item>
-    <item>
-      <title>[P0] Google 发布 Gemini Live 1 和 Gemini Live Duplex 1，全双工模型可同时看、听、说</title>
-      <link>https://x.com/OfficialLoganK/status/2133291819282886742</link>
-      <guid isPermaLink="false">ai-news-1131</guid>
-      <pubDate>Wed, 16 Dec 2026 20:02:59 +0000</pubDate>
-      <description>Google 推出两款实时语音到语音模型，Gemini Live 1 支持 70 种语言和 2000 种音色，已可用于生产环境；Duplex 1 实现全双工多模态交互。
-核心看点：发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时语音到语音模型。；Gemini Live Duplex 1 采用全双工设计，可同时处理视觉输入、聆听语音并开口说话。；Gemini Live 1 支持 70 种语言和 2000 种音色。；Gemini Live 1 已达到生产环境可用标准。
-简评：此次发布的核心突破是全双工多模态交互，使模型能够在输出语音的同时持续感知视觉和听觉信息，有望减少传统轮次式语音对话的交互限制，为实时语音助手和多模态 Agent 提供更自然的交互方式。Gemini Live 1 则侧重规模化部署和多语言覆盖。原文尚未披露 Duplex 1 的生产可用性、API 定价及具体延迟指标。</description>
-    </item>
-    <item>
-      <title>[P1] Google 与 FTC 达成 10 亿美元和解，将允许学校关闭搜索中的 AI 功能</title>
-      <link>https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/</link>
-      <guid isPermaLink="false">ai-news-1070</guid>
-      <pubDate>Wed, 16 Dec 2026 17:39:53 +0000</pubDate>
-      <description>Google 将允许 K-12 学校独立关闭 AI Overviews、AI Mode 和 Google Lens，并向家长提供类似控制权，此前因 Gemini 涉嫌侵犯儿童隐私与 FTC 达成 10 亿美元和解。
-核心看点：K-12 学校管理员可选择不含 AI 功能的 Google Search，仅保留网页、图片、视频、新闻和图书搜索。；Google 将向家长提供类似控制功能，允许其决定子女是否可以使用 AI，相关更新将在未来几个月推出。；FTC 指控 Google 未经家长同意向 13 岁以下用户推出 Gemini，涉嫌违反《儿童在线隐私保护法》（COPPA）。；Google 同意支付 10 亿美元和解金，据报道创下 COPPA 相关案件的最高和解金额纪录。；Google 推翻此前关于 AI 与搜索深度集成、无法单独禁用 AI 的说法，保留学校使用传统搜索的权限。
-简评：此次调整意味着 Google 在教育场景中从强制集成 AI 转向允许独立关闭 AI 功能。此前 Google 曾表示限制 AI 将导致学校无法使用搜索，如今在监管和公众压力下改变策略，表明 AI 功能与基础搜索服务可以分离。对于大模型产品而言，未成年人隐私保护、家长授权和机构级权限管理正成为影响产品部署的重要因素。目前该政策主要面向学校和家庭，尚未宣布向所有普通用户开放无 AI 搜索选项。</description>
-    </item>
-    <item>
-      <title>[P0] Claude for Outlook 正式向所有付费套餐开放，Word 修订与 PowerPoint 制作能力升级</title>
-      <link>https://x.com/claudeai/status/2133249367868092649</link>
-      <guid isPermaLink="false">ai-news-1071</guid>
-      <pubDate>Wed, 16 Dec 2026 17:14:17 +0000</pubDate>
-      <description>Claude for Outlook 正式向所有付费用户开放，支持邮件风格偏好记忆与周期性会议，同时升级 Word 修订、PowerPoint 并行制作及企业安全管理能力。
-核心看点：Claude for Outlook 正式全面上线，与 Excel、PowerPoint 和 Word 插件一样覆盖所有付费套餐。；Outlook 支持汇总未读邮件、起草回复、保存用户写作风格反馈，并新增周期性会议支持。；Word 重新设计修订功能，集中展示可接受或拒绝的修改，并支持在侧边栏对照修改内容与对话，优化合同审阅体验。；PowerPoint 改进企业模板遵循与图表选择能力，支持以首张幻灯片为风格参考，并行制作多张幻灯片。；Enterprise 套餐支持 Compliance API 审计、OpenTelemetry 活动传输、客户管理密钥加密及 Microsoft Purview 敏感度标签限制。
-简评：此次更新的核心是 Claude for Outlook 正式覆盖所有付费套餐，使 Claude 在 Microsoft 365 中形成涵盖邮件、文档、表格和演示文稿的完整办公工具组合。邮件风格偏好记忆、合同修订审阅和幻灯片并行生成，体现了 Claude 从通用对话助手向深度嵌入办公流程的 AI 助手演进。企业级审计、加密和敏感数据访问控制的完善，也有助于降低大型组织部署 Claude 的合规门槛，进一步加强其与 Microsoft 365 Copilot 的直接竞争。</description>
-    </item>
-    <item>
-      <title>[P1] Gemini Windows 版更新：支持 Alt+G 悬浮聊天、窗口共享及本地文件夹连接</title>
-      <link>https://x.com/GeminiApp/status/2133248076739661946</link>
-      <guid isPermaLink="false">ai-news-1072</guid>
-      <pubDate>Wed, 16 Dec 2026 17:09:09 +0000</pubDate>
-      <description>Gemini Windows 版新增跨应用悬浮聊天、窗口共享和本地文件编辑能力，前两项面向全球用户逐步开放，本地文件夹功能暂限部分地区的成年个人用户。
-核心看点：按下 Alt+G 即可在任意应用上方调出轻量级悬浮聊天窗口（Mini Chat）。；支持向 Gemini 共享已打开的应用窗口，获取基于当前窗口内容的即时帮助。；支持连接本地文件夹，直接在 PC 上整理和编辑文件。；悬浮聊天和窗口共享正面向全球逐步推出，包括 Google Workspace 账号。；本地文件夹功能仅面向年满 18 岁的个人账号开放，暂不覆盖欧洲经济区（EEA）、英国、瑞士和尼日利亚。
-简评：此次更新进一步推动 Gemini 从独立聊天应用向系统级桌面助手演进。悬浮聊天降低了跨应用调用 AI 的门槛，窗口共享增强了上下文感知能力，而本地文件夹连接则将 AI 的能力从信息问答延伸至实际文件操作，为桌面 Agent 场景奠定基础。不过，本地文件操作仍存在账号和地区限制，官方也未披露具体的文件访问权限、安全机制及自动化操作范围。</description>
-    </item>
-    <item>
-      <title>[P1] OpenAI 核心产品负责人：2027 年 AI Agent 的重点是降低使用门槛</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview</link>
-      <guid isPermaLink="false">ai-news-1077</guid>
-      <pubDate>Wed, 16 Dec 2026 16:33:19 +0000</pubDate>
-      <description>OpenAI 核心产品与平台负责人 Thibault Sottiaux 表示，2027 年将重点简化 AI Agent 的使用体验，推动其向更广泛的用户群体普及。
-核心看点：OpenAI 将简化 Agent 使用体验视为 2027 年的重要发展方向。；Agent 技术的发展重心正从实验、部署和执行现实任务，进一步转向易用性与普及。；OpenAI 及其他 AI 实验室希望通过降低使用门槛扩大客户基础。；公众对 AI 的担忧仍是推动 Agent 普及过程中需要面对的挑战。
-简评：此次表态反映出 OpenAI 对 Agent 产品化的战略判断：在具备执行现实任务的能力之后，降低使用复杂度将成为扩大用户规模的重要环节。未来 Agent 的竞争可能进一步延伸至交互设计、任务委托体验和用户学习成本。现有文章摘录尚未披露具体功能、产品形态或上线时间，因此应视为核心高管释放的战略信号，而非正式产品发布。</description>
-    </item>
-    <item>
-      <title>[P0] Google 发布网络安全前沿模型 Gemini Titanium，通过 Fairwind Beacon 向获批合作伙伴开放</title>
-      <link>https://x.com/OfficialLoganK/status/2133237206546616463</link>
-      <guid isPermaLink="false">ai-news-1078</guid>
-      <pubDate>Wed, 16 Dec 2026 16:25:58 +0000</pubDate>
-      <description>Google 发布专用网络安全模型 Gemini Titanium，在多项安全基准上取得领先成绩，覆盖七大网络防御能力，并通过新增的 Fairwind Beacon 层级提供受限访问。
-核心看点：Gemini Titanium 覆盖七大网络安全能力，新增逆向工程、企业安全运营和 AI 红队测试三项专项训练能力。；Google 称，Titanium 在 Chromium 测试中发现的已验证漏洞数量达到同级竞争模型的5倍，包括140个此前未知的漏洞；超过97%的测试案例中，其补丁质量优于其他受测领先模型。；五位安全研究人员及研究团队在48小时早期测试中发现并报告了超过100个零日漏洞，相关发现均进入负责任披露流程。；Titanium 在 SEC-bench Pro 上取得92.2%的 pass@1 成绩，在真实客户安全告警基准上达到85.2%的准确率，运行速度超过此前最佳模型的2.3倍。；新增 Fairwind Beacon 访问层级，面向通过额外审核的关键基础设施运营商、盟国政府及授权安全研究机构，采用更严格的安全管控。
-简评：Gemini Titanium 是 Google 推动前沿模型向专业网络安全领域纵深发展的重要发布。其核心价值不仅在于基准成绩，还在于将安全分析、自动化修复和事件调查整合进实际生产流程。Chrome、Wiz 和 Mandiant 等团队的测试表明，专用模型正逐步承担复杂、长链路的安全任务。与此同时，Google 通过 Fairwind Beacon 实施分级访问，反映出高能力双用途模型的开放策略进一步趋向受控。值得注意的是，目前披露的性能数据主要来自 Google 及合作伙伴，仍需更多独立评测验证其泛化能力与实际可靠性。</description>
-    </item>
-    <item>
-      <title>[P0] Gemini Titanium 正式发布：面向网络防御的前沿 AI 模型，通过 Fairwind 计划开放访问</title>
-      <link>https://x.com/OfficialLoganK/status/2133236655821869218</link>
-      <guid isPermaLink="false">ai-news-1079</guid>
-      <pubDate>Wed, 16 Dec 2026 16:23:47 +0000</pubDate>
-      <description>Logan Kilpatrick 宣布推出 Gemini Titanium，称其为全球能力最强的网络安全 AI 模型，并通过 Fairwind 计划向网络防御人员开放。
-核心看点：推出专注于网络防御的前沿 AI 模型 Gemini Titanium。；Logan Kilpatrick 称其网络安全能力实现重大飞跃，达到全球领先水平。；通过 Fairwind 计划向网络防御人员定向开放访问。；暂未披露具体基准测试成绩、技术架构及定价信息。
-简评：Gemini Titanium 的发布表明 Gemini 正进一步拓展专业网络安全领域。通过 Fairwind 计划定向开放，而非面向所有用户普遍开放，体现了针对高能力网络安全模型的访问管理策略。不过，全球最强的说法目前仍属于发布方声明，原文未提供具体评测数据或第三方验证，其实际能力优势仍有待进一步确认。</description>
-    </item>
-    <item>
-      <title>[P0] Google DeepMind 发布网络安全大模型 Gemini Titanium，新增三大专业能力并向获批合作伙伴开放</title>
-      <link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</link>
-      <guid isPermaLink="false">ai-news-1080</guid>
-      <pubDate>Wed, 16 Dec 2026 16:00:35 +0000</pubDate>
-      <description>Gemini Titanium 在多项网络安全基准中取得领先成绩，新增逆向工程、企业安全运营和 AI 红队测试能力，通过 Fairwind Beacon 计划向严格审核的合作伙伴开放。
-核心看点：Gemini Titanium 覆盖七大网络安全能力，其中逆向工程、企业安全运营和 AI 红队测试是 Gemini 系列首次专门训练的能力。；据 Google 披露，Titanium 在 Chromium 测试中发现的已验证漏洞数量达到同类竞争模型的 5 倍，超过 97% 的测试案例中生成的补丁质量优于其他受测领先模型。；在 SEC-bench Pro 上取得 92.2% 的 pass@1 成绩，在 SRE-Bench 上取得 99.2% 的成功率。；在安全运营评测中，真实客户告警分析准确率达到 85.2%，模拟事件根因分析准确率达到 79.9%，运行速度超过此前最高分模型的 2.3 倍。；新增 Fairwind Beacon 高等级访问计划，仅向通过额外审核的关键基础设施运营商、盟国政府及授权安全研究机构等开放。
-简评：Gemini Titanium 标志着 Google 正将 Gemini 系列的专业能力从通用代码分析进一步拓展至端到端网络安全工作流。其重要性不仅在于多项基准成绩领先，还在于已进入 Chrome、Wiz 等团队的实际测试或生产部署流程，体现了专业化模型与 Agent 工具结合的应用潜力。与此同时，Google 针对其较强的双重用途能力设立独立的高门槛访问层级，反映出前沿模型能力分级与访问治理正在同步演进。目前部分成绩来自 Google 内部基准及合作伙伴测试，仍需更多独立评测验证其泛化表现，且此次发布并非面向公众的全面开放。</description>
-    </item>
-    <item>
-      <title>[P0] Google 发布网络安全前沿模型 Gemini Titanium，新增三大能力并向获批合作伙伴开放</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
-      <guid isPermaLink="false">ai-news-1081</guid>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 +0000</pubDate>
-      <description>Google 发布 Gemini Titanium，覆盖七大网络安全能力，在多项基准测试中刷新纪录，并通过新增的 Fairwind Beacon 层级向经过严格审核的合作伙伴开放。
-核心看点：Google 称，Gemini Titanium 在 Chromium 测试中发现的已验证漏洞数量达到同类竞争模型的 5 倍，超过 97% 的测试案例中生成的补丁质量优于其他领先模型。；5 名研究人员及研究团队在 48 小时早期测试期间发现并报告了超过 100 个零日漏洞，相关发现正在按负责任披露流程处理。；首次为 Gemini 系列专项训练逆向工程、企业安全运营和 AI 红队测试三项能力，在 SRE-Bench 上取得 99.2% 的成功率。；真实客户告警分析准确率达到 85.2%，模拟事件根因分析准确率达到 79.9%，运行速度超过此前最佳模型的 2.3 倍。；新增 Fairwind Beacon 访问层级，仅向通过额外审核的关键基础设施运营商、盟友政府及获授权的安全研究机构等开放，暂未面向公众提供。
-简评：Gemini Titanium 的重要性在于，Google 正将通用大模型能力拓展为覆盖漏洞发现、修复、安全运营及 AI 系统防御的专业化模型，并推动其进入生产环境。相比单项基准成绩，Chrome 团队的补丁质量评估和真实客户告警分析结果更能体现其工程应用价值。与此同时，Google 通过 Fairwind Beacon 实施更严格的准入管理，反映出前沿网络安全模型的双重用途风险正在影响模型分发策略。需要注意的是，相关性能数据主要来自 Google 及其合作伙伴，部分评测采用内部基准，仍需独立验证。</description>
-    </item>
-    <item>
-      <title>[P1] Anthropic 披露多 Agent 生物科研系统原型，探索用 Claude 将百年科学进步压缩至十年</title>
-      <link>https://x.com/AnthropicAI/status/2133219165183918547</link>
-      <guid isPermaLink="false">ai-news-1085</guid>
-      <pubDate>Wed, 16 Dec 2026 15:14:16 +0000</pubDate>
-      <description>Anthropic 生命科学团队在官方播客中介绍基于 Claude 的多 Agent 科研系统原型，希望通过大规模并行分析加速科学发现，实现 Dario Amodei 提出的“压缩版21世纪”愿景。
-核心看点：Anthropic CEO Dario Amodei 提出“压缩版21世纪”构想，设想人类科学家与强大 AI 协作，在十年内实现相当于一个世纪的科学进步。；生命科学负责人 Eric Kauderer-Abrams 预计，随着模型能力提升，AI 有望使相关科学发现的数量增加至目前的 10 至 100 倍。；Anthropic 正在开发多 Agent 科研系统原型，探索由协调型 Agent 管理多个专业 Agent 的协作模式。；团队认为，大规模并行 AI 系统有望在一个月内完成传统方式需要数十年的部分基因组分析工作。；Anthropic 已招募包括桥接重组酶发现者 Matt Durrant 和 Nick Perry 在内的生物学研究人员，并与外部科学家开展合作。
-简评：这期播客披露了 Anthropic 将 Claude 从科研辅助工具拓展为多 Agent 科研平台的研发方向。其核心价值在于利用 AI 的并行处理能力扩大科学探索的规模，并引入领域专家参与系统研发。不过，文中提及的百年进步压缩至十年、发现数量增长 10 至 100 倍等均属于愿景或预测，不能视为已验证的能力突破。所提供的正文也未完整披露具体科学发现、量化评测或产品开放计划，因此更适合归为 P1 级研究进展，而非 P0 级里程碑发布。</description>
     </item>
   </channel>
 </rss>

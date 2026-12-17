@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "status": "low",
-  "likelihood_score": 0.1254,
+  "likelihood_score": 0.1288,
   "prediction": {
     "window_start": "2026-12-19T15:31:20.250000Z",
     "window_end": "2026-12-20T13:32:08.750000Z",
-    "prob_24h": 0.1254,
-    "prob_48h": 0.2517,
+    "prob_24h": 0.1288,
+    "prob_48h": 0.2576,
     "median_interval_days": 7.9318,
     "iqr_days": 0.9172,
-    "days_since_last_reset": 5.58,
+    "days_since_last_reset": 5.76,
     "sample_size": 3,
     "reasons_en": [
-      "5.58d elapsed in a ~7.9d typical reset cycle."
+      "5.76d elapsed in a ~7.9d typical reset cycle."
     ],
     "reasons_zh": [
-      "距上次重置已过 5.58 天（历史中位周期约 7.9 天）。"
+      "距上次重置已过 5.76 天（历史中位周期约 7.9 天）。"
     ]
   },
   "last_confirmed_reset": {
@@ -171,6 +171,6 @@
     "x-openai",
     "openai-status"
   ],
-  "generated_at": "2026-12-17T18:01:23.851823Z",
-  "content_hash": "6aec301a85a8cf3ca7380393085d0d5495324f2c793ea97d41a0bbe882930f14"
+  "generated_at": "2026-12-17T22:20:45.485137Z",
+  "content_hash": "8f3ef158a7580857400373732544fdee34903a1fc11116e81395897214f1350b"
 }
