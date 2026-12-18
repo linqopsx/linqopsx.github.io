@@ -5,7 +5,43 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:41:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:03:38 +0000</lastBuildDate>
+    <item>
+      <title>[P1] Anthropic 称 Claude Agent 生成数万条生物学假说，拟提供最高 1 亿美元资助科学家验证</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link>
+      <guid isPermaLink="false">ai-news-1189</guid>
+      <pubDate>Fri, 18 Dec 2026 13:00:03 +0000</pubDate>
+      <description>Anthropic 使用数千个 Claude Agent 分析公开基因组学数据，生成数万条潜在科学发现，并计划提供最高 1 亿美元科研资助，邀请科学家开展现实验证。
+核心看点：Anthropic 称 Claude Agent 已生成数万条有待验证的生物学假说。；内部科学家组织数千个 Claude Agent 协同分析公开基因组学数据。；Agent 通常仅接受高层次指导，自主寻找可能改变现有科学认知的新颖或异常现象。；Anthropic 将提供最高 1 亿美元科研资助，鼓励人类科学家验证这些假说。
+简评：此次实验体现了多 Agent 系统在大规模科学探索中的应用潜力，也反映出 Anthropic 正尝试将 AI 生成假说与现实科研验证连接起来。不过，数万条假说并不等同于数万项科学发现，其科学价值仍取决于后续验证成功率、原创性和可重复性。现有报道尚未提供这些关键指标，因此暂不能认定为科学发现能力的实质性突破。</description>
+    </item>
+    <item>
+      <title>[P1] 前 Meta 研究员创立 Persim Labs，利用人类视频与递归仿真训练机器人，五次真机测试实现钢琴零错音</title>
+      <link>https://www.qbitai.com/2026/12/517873.html</link>
+      <guid isPermaLink="false">ai-news-1190</guid>
+      <pubDate>Fri, 18 Dec 2026 09:38:37 +0000</pubDate>
+      <description>Persim Labs 披露 Human2Sim 与递归 sim-to-real 技术，通过人类视频和大规模仿真强化学习训练机器人，无需遥操作示范，真机数据仅用于校准仿真器。
+核心看点：Human2Sim 将普通人类视频转换为机器人训练环境，涵盖三维场景重建、动作重定向和物理仿真，无需动捕硬件。；训练流程结合模仿学习与大规模并行强化学习，在数千至上万个随机化仿真环境中优化策略。；递归 sim-to-real 机制利用真机执行结果校准仿真器，真机数据不直接参与策略训练。；据团队披露，机器人双手原速自主弹奏《致爱丽丝》，五次真机测试的错音数依次为93、21、5、1、0。；团队还展示了垃圾分拣、拧灯泡和滴管移液等任务，已完成1200万美元种子轮融资，首个模型及数据集尚未发布。
+简评：Persim Labs 最值得关注的是其具身智能数据获取范式：以人类视频提供任务示范，以仿真强化学习承担大规模训练，再用少量真机反馈持续缩小仿真与现实的差距。如果这一流程能够跨任务、跨机器人本体稳定复用，有望降低对昂贵遥操作数据的依赖。不过，目前披露的结果主要来自公司演示，尚缺乏公开模型、数据集、独立评测及训练成本对比。钢琴任务的快速收敛展示了递归校准的潜力，但尚不足以证明其具备通用的递归自我改进能力。</description>
+    </item>
+    <item>
+      <title>[P1] 快看漫画陈安妮详解仿生 Agent 路线：Livo 进入二测，自研 MindMem 记忆框架</title>
+      <link>https://www.qbitai.com/2026/12/517876.html</link>
+      <guid isPermaLink="false">ai-news-1191</guid>
+      <pubDate>Fri, 18 Dec 2026 09:38:27 +0000</pubDate>
+      <description>快看漫画披露仿生 Agent 技术路线，通过人格、主动意图、预测决策与自进化构建虚拟角色，自研 MindMem 在 MemReal-Bench 上的 SMR 得分达 59.03%。
+核心看点：AI 互动叙事产品 Livo 已进入二测，角色拥有独立日程，可与其他角色互动，并根据用户行为动态改变剧情。；仿生 Agent 采用人格、主动意图、预测与决策、自进化四大机制，尝试实现记忆与人格相互塑造的长期演化。；快看发布长期角色对话记忆框架 MindMem，引入认知心理学的自我记忆系统理论，以心智状态驱动记忆召回。；自建评测基准 MemReal-Bench 考察 Agent 无明确提示时自然运用记忆的能力，MindMem 的 SMR 得分为 59.03%，据称较最强基线提升 24.19%。；据陈安妮透露，Livo 目前 99% 的剧本由 AI 生成；受 Token 成本限制，实时多模态生成尚未上线，计划先从离线个性化生成入手。
+简评：值得关注的是快看将 Agent 长期记忆的优化目标从语义相关性扩展到人格、情绪及关系状态驱动的情境化召回，并尝试用专门的 Benchmark 衡量记忆在自然交互中的运用效果。这为角色扮演、AI 陪伴及长期交互型 Agent 提供了新的工程实践参考。不过，目前披露的成绩来自自建评测基准，泛化能力仍需独立验证。人格持续演化与角色一致性之间的平衡、长程叙事的因果连贯性，以及实时多模态生成成本，仍是其技术路线落地的主要挑战。</description>
+    </item>
+    <item>
+      <title>[P1] 据报谷歌 Jeff Dean 离职与算力分配冲突有关，谢尔盖·布林主导 Gemini 资源重组</title>
+      <link>https://www.qbitai.com/2026/12/517864.html</link>
+      <guid isPermaLink="false">ai-news-1192</guid>
+      <pubDate>Fri, 18 Dec 2026 09:32:41 +0000</pubDate>
+      <description>据《金融时报》报道，布林将部分研究项目的算力转向 Gemini 训练及递归自我改进，资源分配争议被指与 Jeff Dean 等核心技术负责人离职有关。
+核心看点：据报道，布林在未有正式管理头衔的情况下，深度介入谷歌 AI 算力分配及研发决策。；Jeff Dean 负责的 AI 芯片硬件项目算力被调拨至 Gemini 预训练、后训练及递归自我改进（RSI）。；Gemini 原技术负责人 Jeff Dean、Noam Shazeer 和 Oriol Vinyals 据称相继离职，Koray Kavukcuoglu 接掌研发工作。；AlphaFold 团队据称遭到重组，多数研究人员转入 Gemini 相关项目，布林还组建了专门对标 Claude Code 的工程团队。；报道指出，谷歌 AI 研发资源进一步向核心大模型集中，但也引发内部管理及人才流失问题。
+简评：这篇报道的核心价值在于揭示前沿 AI 实验室内部的算力分配与研发路线之争。若报道属实，谷歌正将资源从多元化基础研究及硬件探索进一步集中到 Gemini 训练、递归自我改进和 AI 编程工具等方向。这种策略可能加快旗舰模型迭代，但也可能削弱长期技术探索能力并加剧核心人才流失。需要注意的是，离职动机及内部决策细节主要来自匿名知情人士，Jeff Dean 本人的告别信并未将离职归因于布林，相关因果关系尚未得到直接证实。</description>
+    </item>
     <item>
       <title>[P1] NVIDIA Nemotron 3.5 Transcribe 实测：阿拉伯语提示词使语音转写词错误率相对降低 19.9%</title>
       <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
@@ -239,42 +275,6 @@
       <description>HappyWan 新增原生 UHD/DCI 4K 视频生成能力，支持 4:4:4 色度采样、10-bit 色深与 HDR，创作者及企业用户可通过千问 AI 平台申请 API 接入。
 核心看点：支持原生 UHD/DCI 4K 直出，提升画面分辨率与纹理细节表现。；支持 4:4:4 色度采样、10-bit 色深与 HDR，为专业后期调色提供更大空间。；官方展示了动态镜头中的光影连贯性、材质反射及复杂场景细节表现。；千问 AI 平台已上线两种新模式，并提供 API 接入申请及模型参数、提示词使用指南。
 简评：此次更新的核心价值不仅是原生 4K 分辨率，还在于同时支持 4:4:4 色度采样、10-bit 色深和 HDR，使 AI 视频生成的输出规格更贴近专业影视制作与后期调色需求。API 接入也为企业将生成能力整合到商业视频生产流程提供了条件。不过，正文未列出具体价格、生成耗时、视频时长限制及独立画质评测，实际生产成本与画面稳定性仍需进一步验证。</description>
-    </item>
-    <item>
-      <title>[P0] 腾讯混元正式发布 Hy Image3.5：支持 Agentic 创作与分层编辑，2K 图像 API 每张 0.2 元</title>
-      <link>https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&amp;mid=2247499324&amp;idx=1&amp;sn=9086302a142ab7759cc1b1683baa838e</link>
-      <guid isPermaLink="false">ai-news-1151</guid>
-      <pubDate>Thu, 17 Dec 2026 02:35:00 +0000</pubDate>
-      <description>腾讯发布专业图像生成模型 Hy Image3.5，新增透明生成、组图生成和视觉指代能力，内部盲测综合能力较预览版提升超 30%，腾讯云 API 同步开放。
-核心看点：腾讯内部数百名设计师参与的 GSB 盲测显示，较预览版中文文生图提升 20%、中文图生图提升 27%、多轮生成一致性提升近 50%。；新增透明生成、组图生成和视觉指代，支持直接输出带 Alpha 通道的素材、批量生成风格统一的图片，以及通过框选、涂抹和箭头精准编辑。；结合语言模型与 Agent，可将成品图拆解为底图、遮罩、透明图层、法线图和深度图等中间素材，支持 Live2D、游戏特效及三维交互创作。；支持最多 5 张参考图、最高 2K 分辨率、多轮上下文编辑及 10 余种语言的创作指令和文字渲染。；腾讯云 API 的 2K 图像定价为 0.20 元/张，仅对输出图片收费，已上线 TokenHub、MPS、VOD 及元宝、WorkBuddy 等应用。
-简评：此次发布的核心价值在于将图像生成从单张成图扩展至可编辑、可拆分、可复用的专业素材交付。透明通道、视觉指代与多轮一致性能力的结合，有望降低 Agent 自动化设计流程中的人工抠图、局部修正和素材拆分成本。每张 2K 图像 0.2 元的 API 定价也有利于批量创作和多步 Agent 工作流落地。腾讯内部评测认为其整体表现与 Seedream 5.5 持平，但仍落后于 GPT-Image-2.6，实际竞争力尚需独立评测及生产环境验证。</description>
-    </item>
-    <item>
-      <title>[P0] Meta 发布 Muse Video 2 和 Muse Image 2，支持图像生成、30 秒视频生成及多轮编辑</title>
-      <link>https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/</link>
-      <guid isPermaLink="false">ai-news-1116</guid>
-      <pubDate>Thu, 17 Dec 2026 01:09:22 +0000</pubDate>
-      <description>Meta 发布两款由 Superintelligence Labs 开发的生成模型，为消费级 Agent Muse 引入图像与视频生成、多轮自然语言编辑及跨场景角色一致性能力。
-核心看点：扎克伯格宣布推出 Muse Video 2 和 Muse Image 2，两款模型均由 Meta Superintelligence Labs 开发。；用户可直接在 Muse 应用内通过自然语言生成图片和视频，并通过连续指令修改视频中的人物、物体及场景元素。；单段视频最长支持 30 秒，可通过串联多个短视频生成更长的叙事内容。；Meta 称，用户可提供图片或视频作为参考，以保持不同场景中的角色、环境及视觉风格一致。；生成内容可便捷地分享至 Meta 旗下社交和即时通信平台，面向广告制作、创作者及普通消费者等场景。
-简评：此次更新不仅是 Muse 的产品功能扩展，也标志着 Meta Superintelligence Labs 两款新一代视觉生成模型正式亮相。值得关注的是自然语言多轮视频编辑与跨场景一致性能力，这两项能力有助于降低连续叙事视频和商业广告的制作门槛。结合 Meta 已有的社交分发渠道、智能眼镜及可穿戴设备，Muse 正逐步从消费级 Agent 向多模态内容创作平台延伸。不过，文章未披露模型参数、生成分辨率、推理成本、API 开放计划或独立评测结果，实际生成质量及一致性表现仍有待验证。</description>
-    </item>
-    <item>
-      <title>[P1] 前研究员宣誓指控：OpenAI 与 Anthropic 为保持竞争优势放宽 AI 安全标准</title>
-      <link>https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/</link>
-      <guid isPermaLink="false">ai-news-1117</guid>
-      <pubDate>Thu, 17 Dec 2026 00:21:58 +0000</pubDate>
-      <description>多名前研究员在宣誓证词中指控 Anthropic 在 Claude Opus 4 发布前放宽安全要求，OpenAI 则涉嫌淡化模型失调证据、允许发布团队自行审批安全评估，引发独立监管争议。
-核心看点：前研究员 Mrinank Sharma 称，Anthropic 在 Claude Opus 4 发布前仅8天修改安全政策，降低了模型权重保护要求，但其是否为赶发布而修改政策尚未得到证实。；OpenAI 前员工 Jasmine Wang 称，模型发布团队可自行审批安全论证，管理层还多次要求缩短第三方评估时间。；前研究员 Tomek Korbak 指控，OpenAI 要求研究人员在系统卡中更正面地描述 GPT-5.6 Sol 的失调证据和 GPT-6 Astra 的思维链可监控性不足问题。；美国四州总检察长提起诉讼，要求在独立专家验证模型安全性之前暂停前沿 AI 开发，并引入强制性独立监督。；据报道，OpenAI 已与四家独立安全评估机构达成协议，并推迟 GPT-6.1 Astra 发布；Anthropic 也已引入 METR 驻场评估人员。
-简评：此次公开的宣誓证词将前沿 AI 安全治理的核心矛盾指向商业激励与评估独立性。若相关指控成立，发布团队自行审批、临近发布修改安全标准以及限制外部审计范围，都可能削弱企业自愿安全承诺的约束力。值得关注的是，独立审计能否获得充分的评估时间、访问权限和报告自主权，以及监管机构是否会将其纳入强制性发布条件。上述指控尚未经法院认定；OpenAI 截至发稿未回应，Anthropic 表示支持加强政府监管但反对此次诉讼，未直接回应前员工证词。</description>
-    </item>
-    <item>
-      <title>[P1] Hugging Face 发布第三方 AI 评估机构名录：81% 的前沿模型优先访问机构集中在美英</title>
-      <link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
-      <guid isPermaLink="false">ai-news-1153</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Hugging Face 梳理了 72 家 AI 评估机构，发现前沿模型发布前及嵌入式评估权限高度集中于美英机构，学术界和社会风险研究机构参与不足。
-核心看点：推出交互式名录 Third-Party AI Evaluator Rolodex，收录 72 家机构的专业领域、评估经历、开发商合作关系及公开评估资源。；31 家机构拥有公开记录的发布前或嵌入式评估权限，其中 25 家位于美国或英国，占比 81%。；6 家拥有嵌入式评估权限的机构均与 Anthropic、OpenAI 或两者合作，可接触开发商内部系统、文档及人员。；19 家专注红队测试、安全防护或控制与监测的机构中有 15 家获得上述权限，而 16 家专注消费者安全、公平性及区域语言等领域的机构中仅有 1 家获得。；28 家商业机构中仅 1 家同时公开基准和评估工具，而 5 家学术机构全部公开两类资源，但均未获得有公开记录的发布前或嵌入式评估权限。
-简评：这项调查揭示了前沿模型评估生态中的两重不平衡：模型访问权限集中于少数地区和专业领域，而评估资源开放程度与访问权限并不匹配。这可能导致部分社会风险、多语言及本地化问题在模型发布前缺乏充分的独立审查。开放权重、公共基准和开源评估框架能够降低跨境独立评估的门槛，但无法完全替代发布前及内部系统访问。需要注意的是，调查依据公开披露信息，未发现合作记录并不等于实际不存在合作。</description>
     </item>
   </channel>
 </rss>
