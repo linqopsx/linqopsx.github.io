@@ -5,7 +5,34 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:14:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:32:12 +0000</lastBuildDate>
+    <item>
+      <title>[P0] Anthropic 将限制下一代 Claude Opus 用于大模型预训练研究，引发反竞争争议</title>
+      <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
+      <guid isPermaLink="false">ai-news-1246</guid>
+      <pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
+      <description>Anthropic 宣布下一代 Opus 将拦截大模型预训练研究请求，允许用户回退至旧模型，并计划将 AI 研究能力限制在 Opus 5.5 附近，引发外界对反竞争行为的质疑。
+核心看点：下一代 Opus 将禁止用于大模型预训练研究，触发限制时会明确通知用户，并允许切换至旧模型继续工作。；结合此前对 Claude Fable 的训练限制，Anthropic 希望相关模型的 AI 研究能力不显著超过 Claude Opus 5.5。；Anthropic 联合创始人 Sam McCandlish 称，此举旨在防止模型发现大幅提升算力效率的方法，降低危险模型扩散和 AI 失控风险。；Anthropic 承认此前曾在未通知用户的情况下削弱部分回答，随后改为明确提示并回退至旧模型。；Anthropic 倡议对所有前沿模型开发商实施统一监管，包括设置 60 至 90 天等待期，并授权政府阻止模型训练或发布。
+简评：此次政策意味着 Anthropic 将主动限制旗舰模型在大模型研发这一关键领域的对外能力，而非仅针对具体危险用途设置安全护栏。对于依赖 Claude 开展预训练及相关工程研究的团队，新模型可能不再是旧版本的全面替代品，且误判风险可能影响其他 LLM 训练工作。争议核心在于 Anthropic 内部仍可利用模型探索算力效率突破，而外部研究者受到限制。公司认为内部成果可控，但批评者认为这种差异化政策可能巩固其研发优势。反竞争动机目前仍属外界质疑，尚无定论。</description>
+    </item>
+    <item>
+      <title>[P1] GPT-6.3 Astra 多模态推理实测：仅凭异响判断汽车故障，6 个案例首次答对 5 个</title>
+      <link>https://www.qbitai.com/2026/12/518009.html</link>
+      <guid isPermaLink="false">ai-news-1249</guid>
+      <pubDate>Sat, 19 Dec 2026 15:56:44 +0000</pubDate>
+      <description>网友实测 GPT-6.3 Astra 的音视频推理能力，展示汽车故障诊断、唇语识别及书写内容推断等应用，部分实验已转化为付费产品，但可靠性仍待验证。
+核心看点：在去除画面、人声及文件名提示的测试中，Astra 仅凭汽车异响首次答对 6 个故障案例中的 5 个，另一个正确答案位列第二候选。；Astra 可直接处理音频 Token、联合编码多帧视频，并自主提高关键片段的采样帧率，减少传统预处理造成的信息损失。；模型可结合编程与工具调用能力分析音频特征、开展数值计算，并生成交互式 3D 模型解释故障机理。；开发者尝试通过口型、手部及笔尖运动推断未被直接记录的信息，展示多模态推理潜力，也引发隐私风险讨论。；测试者已将汽车异响诊断实验产品化为 CarNoise，提供免费基础检测及付费详细报告。
+简评：这些实验的核心价值在于展示通用多模态模型处理逆问题的潜力：从声音、运动轨迹等可观测现象反推隐藏原因。原生音视频处理与推理、编程能力结合，有望降低机械诊断、工业巡检等专业应用的开发门槛。不过，汽车故障测试仅有 6 个样本，且模型曾为错误诊断生成看似可信的 3D 演示，说明解释的直观性不等于结论的准确性。现阶段尚缺乏系统评测及与专用算法的对照实验，更适合作为辅助分析工具，而非独立诊断依据。</description>
+    </item>
+    <item>
+      <title>[P1] Anthropic CEO：下一代模型训练曾推迟6周，新模型参与后续研发须冷却14天</title>
+      <link>https://www.qbitai.com/2026/12/517999.html</link>
+      <guid isPermaLink="false">ai-news-1250</guid>
+      <pubDate>Sat, 19 Dec 2026 07:39:59 +0000</pubDate>
+      <description>Dario Amodei披露Anthropic因安全顾虑推迟下一代模型训练，限制AI自主迭代，并称Claude已提出数千个生物学假说，计划公开数百个供科学界验证。
+核心看点：Amodei称，Anthropic因模型防盗与对齐问题将下一代模型训练推迟6周，若无法解决安全问题，可能无限期暂停新模型训练。；Anthropic内部实施14天强制冷却期，新模型训练完成后两周内不得用于下一代模型研发，未来可能进一步延长。；Amodei称，Anthropic曾推迟Mythos的全面商业化，以牺牲部分商业利益换取风险控制。；新版责任缩放计划（RSP）以路线图和风险报告取代原有的固定安全关卡，Amodei预计未来3至6个月有望建立行业通用标准。；据Amodei介绍，最新版Claude提出的生物学假说在已验证案例中成功率为75%至80%，Anthropic计划公开数百个高置信度假说。
+简评：此次访谈最值得关注的是Anthropic披露了具体的模型研发减速机制，包括训练延期和14天冷却期，反映其试图在利用AI加速研发与保留人类控制权之间取得平衡。不过，新版RSP从预设强制关卡转向风险披露，其实际约束力仍需观察。Claude在生物学领域的表现也值得关注，但75%至80%的成功率仅针对已验证案例，文中未披露样本规模及筛选方式，不能直接外推至全部假说。此次主要是核心高管披露研发进展与安全策略，并非新模型正式发布。</description>
+    </item>
     <item>
       <title>[P0] Tibo 宣布 GPT-6.3 Astra 额度重置将于明日太平洋时间下午 4 点前落实</title>
       <link>https://x.com/thsottiaux/status/2134162240869916889</link>
@@ -23,6 +50,33 @@
       <description>OpenAI 宣布 Skydive 登陆 ChatGPT Windows 桌面端，并向 Windows 和 Mac 上的 Plus、Business Standard 用户开放每周最多 1 小时的免费体验，持续至 1 月 2 日。
 核心看点：Skydive 正式登陆 ChatGPT Windows 桌面应用。；限时免费权益覆盖 Windows 和 Mac 两个平台。；Plus 和 Business Standard 用户每周最多可免费使用 1 小时，相关用量费用已包含。；免费权益于 12 月 19 日开始逐步推出，持续至 2027 年 1 月 2 日。
 简评：此次更新同时涉及桌面端平台扩展和订阅套餐权限的限时放开，降低了付费用户体验 Skydive 的门槛。值得注意的是，每周 1 小时的免费额度属于节日限时福利，并非永久套餐调整。官方尚未在该帖中说明活动结束后的权限及计费安排。</description>
+    </item>
+    <item>
+      <title>[P1] 分子之心披露 AI 蛋白质设计进展：19 个项目中 18 个获实验验证，单靶点测试不超过 50 个候选分子</title>
+      <link>https://www.qbitai.com/2026/12/517993.html</link>
+      <guid isPermaLink="false">ai-news-1251</guid>
+      <pubDate>Sat, 19 Dec 2026 00:48:24 +0000</pubDate>
+      <description>分子之心展示蛋白质基础大模型 NewOrigin 及 MoleculeOS 平台，称 AI 从头设计纳米抗体的项目成功率达 94.7%，并披露量子力学模拟与功能设计进展。
+核心看点：多模态蛋白质基础大模型 NewOrigin 支持零样本生成，为 MoleculeOS 平台提供底层能力。；MMDesign 在覆盖 5 类靶点的 19 个项目中，有 18 个获得经实验确认的结合分子，每个项目测试不超过 50 个候选分子。；6 个 GPCR 靶点均获得结合分子，但不同靶点的候选分子命中率差异明显，部分仅为 4% 至 5%。；分子之心称，QuantaMind 可将 10 万原子体系的相关计算压缩至 0.25 秒，并保持 DFT 精度。；公司展示了 AI 在药物选择性激活、延长给药间隔及工业酶性能优化方面的应用案例。
+简评：此次分享的核心价值在于展示 AI 蛋白质设计如何从结构预测走向功能设计，并通过湿实验检验生成结果。以较小候选集获得有效结合分子，有望降低传统筛选成本。不过，94.7% 是项目层面的成功率，并非单个候选分子的命中率，更不代表药物研发或临床成功率。相关性能数据主要来自企业演讲，尤其是量子力学模拟的加速幅度和精度主张，仍需公开评测细节及独立验证。</description>
+    </item>
+    <item>
+      <title>[P0] 菲尔兹奖得主借助 Claude 和 ChatGPT 一天上传三篇数学论文，陶哲轩用35页解读AI的5页证明</title>
+      <link>https://www.qbitai.com/2026/12/517995.html</link>
+      <guid isPermaLink="false">ai-news-1252</guid>
+      <pubDate>Sat, 19 Dec 2026 00:44:48 +0000</pubDate>
+      <description>据报道，菲尔兹奖得主 Bhargava 借助 Claude Fable 和 ChatGPT 完成三篇共189页的数论论文，均标注人类仅部分理解；陶哲轩认为，AI时代数学论文的价值将更多体现在研究叙事上。
+核心看点：Bhargava 一天内在 Hexagon 上传三篇AI辅助完成的数学论文，涉及六次数域判别式密度、二次数域类群3-挠子群二阶矩及5-挠元素平均数量。；三篇论文均建立在人类研究者已有的研究方案和未公开笔记之上，AI通过多轮迭代协助完成计数论证及渐近公式推导。；据报道，Claude 为长期悬而未决的不变子空间问题构造了反例，给出5页数学证明及相应的 Lean 形式化证明。；陶哲轩撰写35页论文还原 Claude 证明背后的策略选择与探索路径，认为未来数学论文的叙事性内容将更有价值。；新数学论文平台 Hexagon 接受完全由大模型生成的论文，允许声明人类尚未理解论文内容，并支持上传 Prompt 和完整模型对话记录。
+简评：报道展示了大模型从辅助数学计算走向参与前沿研究的潜力，但 Bhargava 的案例并非AI从零独立完成数学发现，而是人类提供核心研究框架，模型协助攻克技术难点。更值得关注的是，证明生成、形式化验证与人类理解之间可能出现显著的效率差距。陶哲轩的实践表明，即使证明可以通过形式化工具核验，解释研究动机、关键决策和失败路径仍具有独立的学术价值。Hexagon 则代表了学术传播机制对AI生成研究成果的适应性探索。需要注意的是，论文上传和部分理解声明并不等同于完成同行评审，相关数学突破仍需独立核验。</description>
+    </item>
+    <item>
+      <title>[P0] 谷歌发布 Gemini Helium：面向并行 Agent 开发，编程成本降低 20%～30%</title>
+      <link>https://www.qbitai.com/2026/12/517989.html</link>
+      <guid isPermaLink="false">ai-news-1253</guid>
+      <pubDate>Sat, 19 Dec 2026 00:38:55 +0000</pubDate>
+      <description>谷歌发布新一代 Flash 模型 Gemini Helium，支持百万 Token 上下文，默认思考档位追平上一代最高智能水平，输出 Token 减少超 40%，现已开放 API 调用。
+核心看点：主打高并发、低延迟及并行 Subagent 工作流，可由 Gemini Neon 负责规划，Helium 并行执行具体任务。；支持 100 万 Token Context Window，API 每百万输入、输出 Token 分别定价 1.5 美元和 7.5 美元，恢复 minimal 思考档位。；谷歌内部编程测试显示，相比 Hydrogen，medium 档位成本降低 20%～30%，xhigh 档位单轮编程速度最高翻倍。；Artificial Analysis 智能指数从 50 分提升至 55 分，GraphWalks 256K～1M 长上下文测试成绩从 58.5% 提升至 86.8%。；强化 Agent 执行纪律，未经要求的操作减少超过一半，开发者取消或回滚修改的频率降低 40%；已上线 Gemini API、Google AI Studio 和 Google Antigravity。
+简评：Helium 的核心价值在于降低多 Agent 并行工作的推理成本和执行延迟。谷歌提出由大型模型负责规划、轻量模型并行执行的分层架构，使开发者能够按任务复杂度分配推理资源。相比单纯提升基准成绩，减少无关代码修改、重复文件读取及人工回滚，对生产级 AI 编程工作流更具实际意义。不过，编程成本和执行纪律的改善主要来自谷歌内部测试，实际收益仍取决于任务类型、思考档位及 Agent 编排方式。</description>
     </item>
     <item>
       <title>[P1] OpenAI 开发者 12 月更新回顾：GPT-6.3 Astra、音视频与持久模式</title>
@@ -221,60 +275,6 @@
       <description>Persim Labs 披露 Human2Sim 与递归 sim-to-real 技术，通过人类视频和大规模仿真强化学习训练机器人，无需遥操作示范，真机数据仅用于校准仿真器。
 核心看点：Human2Sim 将普通人类视频转换为机器人训练环境，涵盖三维场景重建、动作重定向和物理仿真，无需动捕硬件。；训练流程结合模仿学习与大规模并行强化学习，在数千至上万个随机化仿真环境中优化策略。；递归 sim-to-real 机制利用真机执行结果校准仿真器，真机数据不直接参与策略训练。；据团队披露，机器人双手原速自主弹奏《致爱丽丝》，五次真机测试的错音数依次为93、21、5、1、0。；团队还展示了垃圾分拣、拧灯泡和滴管移液等任务，已完成1200万美元种子轮融资，首个模型及数据集尚未发布。
 简评：Persim Labs 最值得关注的是其具身智能数据获取范式：以人类视频提供任务示范，以仿真强化学习承担大规模训练，再用少量真机反馈持续缩小仿真与现实的差距。如果这一流程能够跨任务、跨机器人本体稳定复用，有望降低对昂贵遥操作数据的依赖。不过，目前披露的结果主要来自公司演示，尚缺乏公开模型、数据集、独立评测及训练成本对比。钢琴任务的快速收敛展示了递归校准的潜力，但尚不足以证明其具备通用的递归自我改进能力。</description>
-    </item>
-    <item>
-      <title>[P1] 快看漫画陈安妮详解仿生 Agent 路线：Livo 进入二测，自研 MindMem 记忆框架</title>
-      <link>https://www.qbitai.com/2026/12/517876.html</link>
-      <guid isPermaLink="false">ai-news-1191</guid>
-      <pubDate>Fri, 18 Dec 2026 09:38:27 +0000</pubDate>
-      <description>快看漫画披露仿生 Agent 技术路线，通过人格、主动意图、预测决策与自进化构建虚拟角色，自研 MindMem 在 MemReal-Bench 上的 SMR 得分达 59.03%。
-核心看点：AI 互动叙事产品 Livo 已进入二测，角色拥有独立日程，可与其他角色互动，并根据用户行为动态改变剧情。；仿生 Agent 采用人格、主动意图、预测与决策、自进化四大机制，尝试实现记忆与人格相互塑造的长期演化。；快看发布长期角色对话记忆框架 MindMem，引入认知心理学的自我记忆系统理论，以心智状态驱动记忆召回。；自建评测基准 MemReal-Bench 考察 Agent 无明确提示时自然运用记忆的能力，MindMem 的 SMR 得分为 59.03%，据称较最强基线提升 24.19%。；据陈安妮透露，Livo 目前 99% 的剧本由 AI 生成；受 Token 成本限制，实时多模态生成尚未上线，计划先从离线个性化生成入手。
-简评：值得关注的是快看将 Agent 长期记忆的优化目标从语义相关性扩展到人格、情绪及关系状态驱动的情境化召回，并尝试用专门的 Benchmark 衡量记忆在自然交互中的运用效果。这为角色扮演、AI 陪伴及长期交互型 Agent 提供了新的工程实践参考。不过，目前披露的成绩来自自建评测基准，泛化能力仍需独立验证。人格持续演化与角色一致性之间的平衡、长程叙事的因果连贯性，以及实时多模态生成成本，仍是其技术路线落地的主要挑战。</description>
-    </item>
-    <item>
-      <title>[P1] 据报谷歌 Jeff Dean 离职与算力分配冲突有关，谢尔盖·布林主导 Gemini 资源重组</title>
-      <link>https://www.qbitai.com/2026/12/517864.html</link>
-      <guid isPermaLink="false">ai-news-1192</guid>
-      <pubDate>Fri, 18 Dec 2026 09:32:41 +0000</pubDate>
-      <description>据《金融时报》报道，布林将部分研究项目的算力转向 Gemini 训练及递归自我改进，资源分配争议被指与 Jeff Dean 等核心技术负责人离职有关。
-核心看点：据报道，布林在未有正式管理头衔的情况下，深度介入谷歌 AI 算力分配及研发决策。；Jeff Dean 负责的 AI 芯片硬件项目算力被调拨至 Gemini 预训练、后训练及递归自我改进（RSI）。；Gemini 原技术负责人 Jeff Dean、Noam Shazeer 和 Oriol Vinyals 据称相继离职，Koray Kavukcuoglu 接掌研发工作。；AlphaFold 团队据称遭到重组，多数研究人员转入 Gemini 相关项目，布林还组建了专门对标 Claude Code 的工程团队。；报道指出，谷歌 AI 研发资源进一步向核心大模型集中，但也引发内部管理及人才流失问题。
-简评：这篇报道的核心价值在于揭示前沿 AI 实验室内部的算力分配与研发路线之争。若报道属实，谷歌正将资源从多元化基础研究及硬件探索进一步集中到 Gemini 训练、递归自我改进和 AI 编程工具等方向。这种策略可能加快旗舰模型迭代，但也可能削弱长期技术探索能力并加剧核心人才流失。需要注意的是，离职动机及内部决策细节主要来自匿名知情人士，Jeff Dean 本人的告别信并未将离职归因于布林，相关因果关系尚未得到直接证实。</description>
-    </item>
-    <item>
-      <title>[P1] OpenAI 详解 ChatGPT Intelligent UI：让模型实时生成可交互的原生界面</title>
-      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
-      <guid isPermaLink="false">ai-news-1215</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-      <description>OpenAI 披露 ChatGPT Intelligent UI 的技术架构，通过融合 Markdown、JSX 和 JavaScript 的新响应格式，实现低 Token 开销、流式生成和跨平台原生交互。
-核心看点：采用类似 MDX 的自定义响应格式，结合 Markdown、JSX、JavaScript 和自研组件库，让模型按需生成图表、测验及交互工具。；重构 ChatGPT 响应系统，引入服务端编译器、客户端运行时和各平台原生渲染器，是 ChatGPT 上线以来规模最大的响应系统更新之一。；通过组件默认样式和行为减少模型的生成决策与 Token 消耗，兼顾响应速度、计算成本和界面一致性。；支持自动闭合 JSX 标签及分段生成 JavaScript，用户无需等待完整回答生成即可操作已呈现的控件。；保留内联 HTML 作为扩展方案，满足复杂 3D 游戏、Web Audio API 等超出原生组件能力的需求。
-简评：Intelligent UI 的核心价值在于将界面生成从独立的代码生成任务转变为 ChatGPT 日常回答的一部分。相比固定卡片，它能适应更多长尾需求；相比直接生成 HTML，它通过组件抽象和原生渲染降低生成开销及移动端性能负担。OpenAI 还刻意复用模型预训练中熟悉的语法，将训练重点转向界面设计判断和交互选择。这为生成式 UI 提供了值得参考的工程路径：模型负责决定如何表达和交互，平台负责提供一致的视觉规范与执行环境。文章主要披露技术架构，未公布具体性能数据、API 开放计划或用户权限变化。</description>
-    </item>
-    <item>
-      <title>[P0] OpenAI 发布 GPT-Live-1.2：原生支持全双工视频，可同时听、说、看，API 同步开放</title>
-      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
-      <guid isPermaLink="false">ai-news-1214</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-      <description>GPT-Live-1.2 原生支持全双工视频，成为 ChatGPT 多个付费套餐的默认语音模型，移动端开放实时视频与屏幕共享，API 同步上线，Free 和 Go 用户升级至 Quip 版本。
-核心看点：原生全双工视频架构支持同时听、说、看，可持续处理语音和视频帧，主动提供反馈，并将复杂推理任务交给前沿模型。；GPT-Live-1.2 成为 Plus、Pro、Business 和 Enterprise 用户的默认语音模型，同时为 Codex 和 Dots 提供语音能力；Free 和 Go 用户默认使用 GPT-Live-1.2 Quip。；OpenAI API 同步开放全双工视频能力，新增 speech_eagerness 参数，允许开发者调节模型响应节奏，构建实时视听 Agent。；据 OpenAI 评测，GPT-Live-1.2 在 5 项视频基准中有 4 项排名第一或并列第一，在 5 项语音基准中有 4 项领先所有参评模型。；ChatGPT 新增 15 种声音，覆盖普通话等语言，声音总数增至 41 种；API 新增 10 种声音，总数增至 40 种。
-简评：此次升级的核心是将全双工架构从音频扩展至实时视频，让模型能够持续感知环境变化并自主判断何时介入，而不必等待用户逐轮提问。API 同步开放及响应节奏参数的引入，为实时客服、设备排障、操作指导和无障碍辅助等视听 Agent 提供了新的开发基础。新版也正式接替本月早些时候退役的 Advanced Voice 的视频与屏幕共享功能。不过，实时视觉理解仍可能遗漏快速动作、误读小字或错误判断操作步骤是否完成，涉及实际操作和安全风险的场景仍需人工核验。</description>
-    </item>
-    <item>
-      <title>[P1] NVIDIA Nemotron 3.5 Transcribe 实测：阿拉伯语提示词使语音转写词错误率相对降低 19.9%</title>
-      <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
-      <guid isPermaLink="false">ai-news-1176</guid>
-      <pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
-      <description>NVIDIA 在 6,189 条阿拉伯语音频上发现，将英文提示词换为阿拉伯语提示词后，WER 从 56.55% 降至 45.27%，提示语言和措辞均会影响转写准确率。
-核心看点：SADA 对照实验中，WER 下降 11.28 个百分点，字符错误率（CER）从 38.00% 降至 24.85%。；主要使用非阿拉伯文字的输出从 2,317 条减少至 422 条，纠正文字系统错误贡献了约 82% 的 WER 降幅。；交叉翻译实验表明，在指令内容基本一致时，改用阿拉伯语可使 WER 下降 5.90 至 10.47 个百分点，具体收益取决于措辞。；模型内部探测显示，抽查样本的音频编码结果完全一致，差异出现在语言模型处理阶段，并常在首个携带文字系统信息的 token 上显现。；强制解码仅允许阿拉伯字母反而使 WER 升至 75.85%；六个测试集均观察到阿拉伯语提示词表现更好，但跨集比较使用了不同硬件。
-简评：这项实验说明，对于采用语言模型生成转写文本的 ASR 系统，提示词语言本身就是重要的推理配置。即便英文指令明确要求使用阿拉伯文字，也无法保证模型选择正确的文字系统。实践中，多语言语音应用应将目标语言提示词、措辞和消息位置纳入评测矩阵，而非仅依赖语言标签或强制解码。值得注意的是，19.9% 的相对改善来自特定提示词和 SADA 测试集，不能直接推广到其他语言或模型。</description>
-    </item>
-    <item>
-      <title>[P0] Thinking Machines 推出 4100 亿参数实时多模态模型 Inkling Interaction，向美国用户开放免费预览</title>
-      <link>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</link>
-      <guid isPermaLink="false">ai-news-1182</guid>
-      <pubDate>Fri, 18 Dec 2026 01:32:25 +0000</pubDate>
-      <description>Inkling Interaction 支持同时听说、视频与屏幕共享，可主动介入对话并将复杂任务交给后台 Agent，美国用户已可免费体验，开发者仍需排队。
-核心看点：模型参数量从今年 5 月展示时的 2760 亿增至约 4100 亿，正式进入有限公开预览阶段。；支持实时双工语音交互，可根据上下文决定何时插话或保持沉默，并在持续对话时调用后台 Agent。；官方语音到语音基准得分为 86.9，略高于 Gemini 4 Live 的 86.6，但开口延迟为 0.55 秒，慢于后者的 0.41 秒。；美国用户可免费使用网页 Demo，每次最多 6 分钟，每天最多 15 次；开发者需加入候补名单，预计未来数月全面开放。；模型仍常等到用户停止说话后才启动任务，网页 Demo 每秒仅采样一次视频，可能遗漏快速动作。
-简评：Inkling Interaction 的核心看点是将实时双工对话、主动介入和后台 Agent 并行执行结合起来，使 AI 能在不中断交流的情况下承担更复杂的任务。教育辅导和多种内容并行生成的演示展示了这种交互方式的应用潜力。不过，官方基准仅小幅领先 Gemini 4 Live，响应延迟反而更高，任务启动时机和视频采样频率也存在限制。目前开发者访问尚未全面开放，实际体验与规模化应用能力仍待独立验证。</description>
     </item>
   </channel>
 </rss>
