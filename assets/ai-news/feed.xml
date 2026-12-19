@@ -5,7 +5,25 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:45:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:28:30 +0000</lastBuildDate>
+    <item>
+      <title>[P0] Tibo 宣布 GPT-6.3 Astra 额度重置将于明日太平洋时间下午 4 点前落实</title>
+      <link>https://x.com/thsottiaux/status/2134162240869916889</link>
+      <guid isPermaLink="false">ai-news-1238</guid>
+      <pubDate>Sat, 19 Dec 2026 05:41:43 +0000</pubDate>
+      <description>Tibo 回应用户对每日额度重置的期待，确认将于明日 PST 下午 4 点前进行额度重置，但未明确覆盖范围及是否恢复每日重置机制。
+核心看点：额度重置预计于明日太平洋标准时间（PST）下午 4 点前落实。；Tibo 在回应中明确提及 GPT-6.3 Astra。；此次公告未说明涉及的套餐、用户范围及具体额度。；尚未确认是否恢复常态化每日额度重置。
+简评：此次表态直接回应了高频使用 GPT-6.3 的用户对额度重置的需求，可能为受限用户带来额外使用空间。需要注意的是，原文仅确认即将进行一次重置，并未承诺恢复每日重置，也未确认所有用户均可享受此次调整。</description>
+    </item>
+    <item>
+      <title>[P0] ChatGPT 桌面端 Skydive 登陆 Windows，Plus 和 Business Standard 用户限时每周免费体验 1 小时</title>
+      <link>https://x.com/thsottiaux/status/2134161957360218387</link>
+      <guid isPermaLink="false">ai-news-1239</guid>
+      <pubDate>Sat, 19 Dec 2026 05:40:36 +0000</pubDate>
+      <description>OpenAI 宣布 Skydive 登陆 ChatGPT Windows 桌面端，并向 Windows 和 Mac 上的 Plus、Business Standard 用户开放每周最多 1 小时的免费体验，持续至 1 月 2 日。
+核心看点：Skydive 正式登陆 ChatGPT Windows 桌面应用。；限时免费权益覆盖 Windows 和 Mac 两个平台。；Plus 和 Business Standard 用户每周最多可免费使用 1 小时，相关用量费用已包含。；免费权益于 12 月 19 日开始逐步推出，持续至 2027 年 1 月 2 日。
+简评：此次更新同时涉及桌面端平台扩展和订阅套餐权限的限时放开，降低了付费用户体验 Skydive 的门槛。值得注意的是，每周 1 小时的免费额度属于节日限时福利，并非永久套餐调整。官方尚未在该帖中说明活动结束后的权限及计费安排。</description>
+    </item>
     <item>
       <title>[P1] OpenAI 开发者 12 月更新回顾：GPT-6.3 Astra、音视频与持久模式</title>
       <link>https://x.com/OpenAIDevs/status/2134062999866581381</link>
@@ -257,24 +275,6 @@
       <description>Inkling Interaction 支持同时听说、视频与屏幕共享，可主动介入对话并将复杂任务交给后台 Agent，美国用户已可免费体验，开发者仍需排队。
 核心看点：模型参数量从今年 5 月展示时的 2760 亿增至约 4100 亿，正式进入有限公开预览阶段。；支持实时双工语音交互，可根据上下文决定何时插话或保持沉默，并在持续对话时调用后台 Agent。；官方语音到语音基准得分为 86.9，略高于 Gemini 4 Live 的 86.6，但开口延迟为 0.55 秒，慢于后者的 0.41 秒。；美国用户可免费使用网页 Demo，每次最多 6 分钟，每天最多 15 次；开发者需加入候补名单，预计未来数月全面开放。；模型仍常等到用户停止说话后才启动任务，网页 Demo 每秒仅采样一次视频，可能遗漏快速动作。
 简评：Inkling Interaction 的核心看点是将实时双工对话、主动介入和后台 Agent 并行执行结合起来，使 AI 能在不中断交流的情况下承担更复杂的任务。教育辅导和多种内容并行生成的演示展示了这种交互方式的应用潜力。不过，官方基准仅小幅领先 Gemini 4 Live，响应延迟反而更高，任务启动时机和视频采样频率也存在限制。目前开发者访问尚未全面开放，实际体验与规模化应用能力仍待独立验证。</description>
-    </item>
-    <item>
-      <title>[P1] Antigravity 更新：远程模式新增实时语音，本地应用可查看远程控制会话</title>
-      <link>https://x.com/_mohansolo/status/2133729176876458262</link>
-      <guid isPermaLink="false">ai-news-1185</guid>
-      <pubDate>Fri, 18 Dec 2026 01:00:53 +0000</pubDate>
-      <description>Varun Mohan 宣布 Antigravity 发布新版本，为远程模式加入实时语音功能，并解决本地应用无法显示远程控制会话的痛点。
-核心看点：远程模式新增实时语音（Live Voice）功能。；本地应用现已支持显示远程控制会话，改善跨端使用体验。；Varun Mohan 欢迎通过 Workspace 使用 Antigravity 的团队用户。
-简评：此次更新主要改善 Antigravity 的远程交互与跨端会话管理体验。实时语音拓展了用户与 AI 编程工具的交互方式，而本地应用显示远程控制会话则提升了远程任务的可见性。原文未披露 Workspace 的具体权限、定价或配额变化，属于产品功能迭代。</description>
-    </item>
-    <item>
-      <title>[P1] Qodo 实测：GPT-5.6 代码审查速度提升至 1.5 倍，Token 用量减半，GPT-6 让问题采纳率提升 20%</title>
-      <link>https://openai.com/business/customer-stories/qodo</link>
-      <guid isPermaLink="false">ai-news-1236</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Qodo 基准测试显示，GPT-5.6 相比 GPT-5.5 审查速度提升至 1.5 倍、Token 用量减少 50%；升级至 GPT-6 后，开发者对 Bug 检出结果的采纳率相对提升 20%。
-核心看点：GPT-5.6 相比 GPT-5.5 单次代码审查 Token 用量减少约 50%，速度提升至 1.5 倍，同时提高查准率。；从 GPT-5.6 Sol 切换至 GPT-6 Sol 后，开发者对 Bug 检出结果采取行动的比例相对提升约 20%。；在 Qodo 测试中，GPT-6 Sol 的 Bug 和规则违规检出召回率最高，GPT-6 Luna 的查准率最高且成本最低。；Qodo 采用多 Agent 架构与 Context Engine，根据代码变更风险动态分配模型和推理强度，并通过独立验证层过滤重复及低置信度反馈。；Qodo for Codex 插件支持在同一编程会话中检索团队规范、审查实施计划、检查本地变更及修复 PR 问题。
-简评：这篇客户案例的价值在于披露了 GPT-6 不同版本在企业代码审查场景中的性能分工，以及从模型基准到实际开发者行为的评估方法。GPT-6 Sol 偏重召回率，Luna 兼顾查准率与成本，为多模型动态路由提供了实践参考。Qodo 还通过上下文检索、独立 Agent 调查和结果验证降低无效反馈。不过，相关数据来自 Qodo 自有基准及生产环境统计，文章未披露完整测试集、绝对指标或具体成本，不能直接推断模型在其他编程任务中的普遍表现。本文属于工程实践与模型评测案例，并非 GPT-6 的正式发布公告。</description>
     </item>
   </channel>
 </rss>

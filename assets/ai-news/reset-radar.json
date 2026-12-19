@@ -1,23 +1,21 @@
 {
   "schema_version": 1,
-  "status": "elevated",
-  "likelihood_score": 0.2347,
+  "status": "announced_upcoming",
+  "likelihood_score": 0.99,
   "prediction": {
-    "window_start": "2026-12-19T15:31:20.250000Z",
-    "window_end": "2026-12-20T13:32:08.750000Z",
-    "prob_24h": 0.2347,
-    "prob_48h": 0.3988,
+    "window_start": "2026-12-19T08:00:00Z",
+    "window_end": "2026-12-20T00:00:00Z",
+    "prob_24h": 0.99,
+    "prob_48h": 0.99,
     "median_interval_days": 7.9318,
     "iqr_days": 0.9172,
-    "days_since_last_reset": 6.86,
+    "days_since_last_reset": 7.22,
     "sample_size": 3,
     "reasons_en": [
-      "6.86d elapsed in a ~7.9d typical reset cycle.",
-      "Codex service incident reported within 48h."
+      "Upcoming reset announced by Tibo."
     ],
     "reasons_zh": [
-      "距上次重置已过 6.86 天（历史中位周期约 7.9 天）。",
-      "近 48 小时出现 Codex 服务异常。"
+      "Tibo 已预告新一轮配额重置。"
     ]
   },
   "last_confirmed_reset": {
@@ -36,8 +34,39 @@
     "classifier": "llm",
     "excerpt": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq\n\n[Quoted Tweet] @thsottiaux: Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4"
   },
-  "active_announcement": null,
+  "active_announcement": {
+    "event_type": "upcoming_reset",
+    "scope": "unknown",
+    "effective_at": null,
+    "expected_window_start": "2026-12-19T08:00:00Z",
+    "expected_window_end": "2026-12-20T00:00:00Z",
+    "confidence": 0.99,
+    "summary_en": "Codex quota reset scheduled by 4 PM PST on December 19",
+    "summary_zh": "Codex 额度将于太平洋时间12月19日下午4点前重置",
+    "source_id": "x-tibo",
+    "source_name": "X · Tibo (@thsottiaux)",
+    "source_url": "https://x.com/thsottiaux/status/2134162240869916889",
+    "published_at": "2026-12-19T05:41:43Z",
+    "classifier": "llm",
+    "excerpt": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.\n\n[Quoted Tweet] @kimmonismus: Now that 6.3 is my daily driver, is miss @thsottiaux daily resets more than ever."
+  },
   "recent_signals": [
+    {
+      "event_type": "upcoming_reset",
+      "scope": "unknown",
+      "effective_at": null,
+      "expected_window_start": "2026-12-19T08:00:00Z",
+      "expected_window_end": "2026-12-20T00:00:00Z",
+      "confidence": 0.99,
+      "summary_en": "Codex quota reset scheduled by 4 PM PST on December 19",
+      "summary_zh": "Codex 额度将于太平洋时间12月19日下午4点前重置",
+      "source_id": "x-tibo",
+      "source_name": "X · Tibo (@thsottiaux)",
+      "source_url": "https://x.com/thsottiaux/status/2134162240869916889",
+      "published_at": "2026-12-19T05:41:43Z",
+      "classifier": "llm",
+      "excerpt": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.\n\n[Quoted Tweet] @kimmonismus: Now that 6.3 is my daily driver, is miss @thsottiaux daily resets more than ever."
+    },
     {
       "event_type": "outage",
       "scope": "unknown",
@@ -149,22 +178,6 @@
       "published_at": "2026-12-10T10:40:41Z",
       "classifier": "llm",
       "excerpt": "Status: Resolved The issue affecting ChatGPT and Codex Web is resolved. Error rates have returned to normal across the affected services. We’re sorry for the disruption. Affected components Conversations (Operational) Codex on Web (Operational) ChatGPT Work (Operational) Sites (Operational) Space (Operational) Dots (Operational)"
-    },
-    {
-      "event_type": "outage",
-      "scope": "unknown",
-      "effective_at": null,
-      "expected_window_start": null,
-      "expected_window_end": null,
-      "confidence": 0.99,
-      "summary_en": "OpenAI Status marked the ChatGPT conversation errors incident as resolved and listed Codex in ChatGPT Desktop among the affected components now operational. No quota reset was reported.",
-      "summary_zh": "OpenAI 状态页显示，ChatGPT 对话错误事件已解决，受影响的组件包括现已恢复正常的 ChatGPT 桌面版中的 Codex。通报未提及配额重置。",
-      "source_id": "openai-status",
-      "source_name": "OpenAI Status",
-      "source_url": "https://status.openai.com//incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F",
-      "published_at": "2026-12-08T07:04:31Z",
-      "classifier": "llm",
-      "excerpt": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Login (Operational) File uploads (Operational) Voice mode (Operational) Search (Operational) Conversations (Operational) Compliance API (Operational) Image Generation (Operational) Agent (Operational) Deep Research (Operational) Plugins (Operatio"
     }
   ],
   "sources_monitored": [
@@ -173,6 +186,6 @@
     "x-openai",
     "openai-status"
   ],
-  "generated_at": "2026-12-19T00:45:56.177750Z",
-  "content_hash": "5f598855a5c712ab15bb533ac2b508a6169cab8e8e11c857912d66a759b60342"
+  "generated_at": "2026-12-19T09:28:31.725753Z",
+  "content_hash": "7ca06e74e43096e7a5b7a29228eaaddcc4b7b8c04fc292148e1963a5afbf624f"
 }
