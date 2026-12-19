@@ -1,21 +1,23 @@
 {
   "schema_version": 1,
-  "status": "low",
-  "likelihood_score": 0.146,
+  "status": "elevated",
+  "likelihood_score": 0.2347,
   "prediction": {
     "window_start": "2026-12-19T15:31:20.250000Z",
     "window_end": "2026-12-20T13:32:08.750000Z",
-    "prob_24h": 0.146,
-    "prob_48h": 0.2865,
+    "prob_24h": 0.2347,
+    "prob_48h": 0.3988,
     "median_interval_days": 7.9318,
     "iqr_days": 0.9172,
-    "days_since_last_reset": 6.66,
+    "days_since_last_reset": 6.86,
     "sample_size": 3,
     "reasons_en": [
-      "6.66d elapsed in a ~7.9d typical reset cycle."
+      "6.86d elapsed in a ~7.9d typical reset cycle.",
+      "Codex service incident reported within 48h."
     ],
     "reasons_zh": [
-      "距上次重置已过 6.66 天（历史中位周期约 7.9 天）。"
+      "距上次重置已过 6.86 天（历史中位周期约 7.9 天）。",
+      "近 48 小时出现 Codex 服务异常。"
     ]
   },
   "last_confirmed_reset": {
@@ -36,6 +38,22 @@
   },
   "active_announcement": null,
   "recent_signals": [
+    {
+      "event_type": "outage",
+      "scope": "unknown",
+      "effective_at": null,
+      "expected_window_start": null,
+      "expected_window_end": null,
+      "confidence": 1.0,
+      "summary_en": "Service disruption affecting Codex GitHub pull request reviews and other services resolved",
+      "summary_zh": "Codex GitHub 拉取请求审查及其他服务故障已解决",
+      "source_id": "openai-status",
+      "source_name": "OpenAI Status",
+      "source_url": "https://status.openai.com//incidents/01MA5BNV2RZZF6BR4WXDGV5ECD",
+      "published_at": "2026-12-18T20:47:26Z",
+      "classifier": "llm",
+      "excerpt": "Status: Resolved We’ve resolved the service disruption affecting Codex pull request reviews on GitHub, event-triggered ChatGPT Automations, API webhooks, Dots, mobile subscription updates, and the Compliance API. Thank you for your patience. Affected components Batch (Operational) Compliance API (Operational) Responses (Operational) Codex on Web (Operational) Dots (Operational)"
+    },
     {
       "event_type": "outage",
       "scope": "unknown",
@@ -147,22 +165,6 @@
       "published_at": "2026-12-08T07:04:31Z",
       "classifier": "llm",
       "excerpt": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Login (Operational) File uploads (Operational) Voice mode (Operational) Search (Operational) Conversations (Operational) Compliance API (Operational) Image Generation (Operational) Agent (Operational) Deep Research (Operational) Plugins (Operatio"
-    },
-    {
-      "event_type": "outage",
-      "scope": "unknown",
-      "effective_at": null,
-      "expected_window_start": null,
-      "expected_window_end": null,
-      "confidence": 1.0,
-      "summary_en": "OpenAI Status reports that intermittent errors when starting or resuming Codex Cloud tasks have been resolved. No quota reset was reported.",
-      "summary_zh": "OpenAI 状态页通报，启动或恢复 Codex Cloud 任务时出现的间歇性错误已解决。通报未提及用量配额重置。",
-      "source_id": "openai-status",
-      "source_name": "OpenAI Status",
-      "source_url": "https://status.openai.com//incidents/01M917EE0Y1DMFPWYC5PNV4KP1",
-      "published_at": "2026-12-07T17:38:05Z",
-      "classifier": "llm",
-      "excerpt": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience."
     }
   ],
   "sources_monitored": [
@@ -171,6 +173,6 @@
     "x-openai",
     "openai-status"
   ],
-  "generated_at": "2026-12-18T19:55:22.122752Z",
-  "content_hash": "c058224e6340a107d75f9883dda3a2425142ea8c20c85abe64c34c7e8539c6f7"
+  "generated_at": "2026-12-19T00:45:56.177750Z",
+  "content_hash": "5f598855a5c712ab15bb533ac2b508a6169cab8e8e11c857912d66a759b60342"
 }
