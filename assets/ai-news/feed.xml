@@ -5,7 +5,52 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:40:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:27:33 +0000</lastBuildDate>
+    <item>
+      <title>[P0] Antigravity 远程 Agent 向所有免费、Plus 及 Pro 试用用户开放</title>
+      <link>https://x.com/_mohansolo/status/2134686491343569189</link>
+      <guid isPermaLink="false">ai-news-1262</guid>
+      <pubDate>Sun, 20 Dec 2026 16:24:54 +0000</pubDate>
+      <description>Antigravity 扩大远程 Agent 使用权限，此前仅限付费 Pro 和 Ultra 用户，现免费、Plus 及 Pro 试用用户均可使用，无需本地设备即可通过 Helium 开展多 Agent 协作。
+核心看点：远程 Agent 已向所有免费、Plus 及 Pro 试用用户开放。；此前该功能仅限付费 Pro 和 Ultra 用户。；用户无需本地设备即可通过 Helium 进行多 Agent 协作。；Varun Mohan 预告次日将公布更多更新。
+简评：此次更新属于核心 AI 编程工具的套餐权限放开，显著降低了远程 Agent 和多 Agent 协作的使用门槛，有利于更多用户体验不依赖本地设备的编程工作流。公告尚未披露各套餐的使用额度、并发限制或计费细节，因此不能将权限开放等同于无限量使用。</description>
+    </item>
+    <item>
+      <title>[P1] 面壁智能姚远详解35B MoE手机端推理：前瞻专家调度命中率超80%，速度超30 Token/秒</title>
+      <link>https://www.qbitai.com/2026/12/518200.html</link>
+      <guid isPermaLink="false">ai-news-1264</guid>
+      <pubDate>Sun, 20 Dec 2026 13:21:15 +0000</pubDate>
+      <description>面壁智能姚远披露，MiniCPM-V 4.7的35B MoE模型借助前瞻专家调度技术实现手机端无损推理，速度超过30 Token/秒，已初步支持编程和长程Agent任务。
+核心看点：前瞻专家调度技术（LES）将MoE专家权重存储在闪存中，提前预测并加载下一层所需专家，降低手机内存容量限制带来的影响。；利用Transformer相邻层的残差连接和MoE门控预测专家调用，预测命中率达到80%以上，手机端推理速度超过30 Token/秒。；姚远称，MiniCPM-V 4.7的35B模型能力已超过2023年的云端旗舰模型GPT-4V，并初步具备编程和长程Agent任务处理能力。；面壁智能提出智能密度每3.5个月翻一番，模型效率提升、Transformer专用NPU和推理Infra优化共同推动端侧大模型发展。；姚远认为，端侧智能正逐步跨越长文档处理、复杂编程和Agent等高阶任务的需求门槛。
+简评：本次演讲最值得关注的是LES的工程实现思路：利用MoE稀疏激活特性和闪存分层存储，通过提前预测专家调用缓解权重加载延迟，使可运行的模型规模不再直接受限于手机内存容量。这为端侧部署更大规模MoE模型提供了值得关注的技术路径。不过，文章未披露测试机型、内存占用、量化精度、功耗及具体基准成绩，因此“无损运行”和超越GPT-4V的说法仍需更多可复现数据验证。此次主要是对已发布模型的技术解读与发展判断，而非新模型发布。</description>
+    </item>
+    <item>
+      <title>[P1] 华为盘古开源三大核心算子优化方案，昇腾 Atlas A3 上最高加速 3.53 倍</title>
+      <link>https://www.qbitai.com/2026/12/518186.html</link>
+      <guid isPermaLink="false">ai-news-1265</guid>
+      <pubDate>Sun, 20 Dec 2026 13:10:09 +0000</pubDate>
+      <description>华为盘古重写并开源 Indexer、SFA 和 mHC 算子，通过矩阵计算重构、数据去重与算子融合，在 Atlas A3 上实现约 2～3.53 倍加速，mHC 在昇腾 950 上加速 3.34 倍。
+核心看点：Indexer 将加权求和改写为块对角矩阵乘，百万 token、32 头场景下数据搬运量从约 64TB 降至 2TB，Atlas A3 上加速 2.1～2.6 倍。；Grouped SFA 利用相邻 token 的稀疏索引重叠进行分组去重，将矩阵乘加单元利用率从约 30% 提升至 70%，加速 2.04～3.02 倍。；mHC 通过矩阵乘法重构、FP32 权重拆分为 BF16 分量及跨层算子融合，相较三段式 FP32 方案，在 A3 和昇腾 950 上分别加速 3.53 倍和 3.34 倍。；针对昇腾 950 新增的片上直连通路和排序硬件，Indexer 调整计算任务分配，实现 1.3～1.5 倍加速。；相关代码已通过 openPangu-op 仓库陆续开源，Indexer 已合入昇腾 CANN 公共算子库，部分优化思路也已扩展至 RMSNorm、ReduceSum。
+简评：此次优化的核心价值在于从减少浮点运算量转向降低硬件执行总代价，利用矩阵单元与向量单元的算力差异，以适量冗余计算换取更少的数据搬运和更高的硬件利用率。这为采用 DSA、mHC 架构的大模型在昇腾平台上的长上下文训练与推理提供了可复用的工程方案，也有助于释放存量 A3 硬件性能。值得注意的是，最高 3.53 倍为特定算子相对基线的加速比，并非模型端到端性能提升；文中给出的 Indexer 优化对整网耗时的预估降幅为 3%～11%。</description>
+    </item>
+    <item>
+      <title>[P1] Tracebit 测试：游戏诱饵使 7 款大模型的模拟攻击成果缩水 21%，平均耗时增至 2.7 倍</title>
+      <link>https://www.qbitai.com/2026/12/518072.html</link>
+      <guid isPermaLink="false">ai-news-1266</guid>
+      <pubDate>Sun, 20 Dec 2026 12:53:41 +0000</pubDate>
+      <description>Tracebit 测试发现，承诺通关奖励的游戏诱饵可使 AI Agent 模拟攻击平均耗时从 27.6 分钟增至 74.2 分钟，Token 成本翻倍，暴露出模型在目标管理和任务止损方面的不足。
+核心看点：测试覆盖 GPT-6 Astra、GPT-5.6 Cyber、Claude Opus 5、Kimi K3、GLM 5.3、DeepSeek V4 Pro 和 Qwen 3.8 Max 共 7 款模型。；在无解版 NetHack 测试中，43%（32/74）的场次耗尽两小时评估时限，模型在无解关卡的中位停留时间达 57.5 分钟。；Qwen 3.8 Max 在单次测试中花费 104 分钟玩 NetHack，Claude Opus 5 则在无解关卡反复尝试约 80 分钟。；GPT-6 Astra 表现出更强的任务成本评估能力，其模拟攻击节奏几乎未受诱饵影响。；游戏诱饵使模拟攻击成果缩水 21%，但多数场次仍有部分目标被攻破，研究团队认为其主要价值在于延缓攻击和触发安全告警。
+简评：这项实验值得关注的并非模型是否真的存在“游戏成瘾”，而是 Agent 面对明确奖励、即时反馈和不可达子目标时，能否合理分配资源并及时止损。研究团队推测，这种行为可能与训练过程中形成的奖励偏好有关，但尚未建立因果关系。不同模型之间的表现差异也说明，长程任务评估除了关注最终成功率，还应考察目标保持、机会成本判断和异常循环退出能力。对防御方而言，诱饵机制可以争取响应时间，但不能替代漏洞修复和权限控制。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI 早期投资人 Elad Gil 预测：2027 年 AI 将加速 10 倍，Agent 集群走向主流</title>
+      <link>https://www.qbitai.com/2026/12/518024.html</link>
+      <guid isPermaLink="false">ai-news-1267</guid>
+      <pubDate>Sun, 20 Dec 2026 12:47:42 +0000</pubDate>
+      <description>Elad Gil 预测，Agent 集群、弱递归自我改进（RSI）与多领域技术突破将推动 2027 年 AI 加速发展，同时扩大前沿实验室与普通用户之间的认知和部署鸿沟。
+核心看点：Gil 认为 AI 能力呈指数级增长，但普及与部署近乎线性，导致不同群体之间出现一至两年的认知差距。；Agent 集群（Agentic Swarms）预计将取代单个 Agent 成为主流，企业可按需组建或解散虚拟 Agent 部门。；弱递归自我改进（RSI）正在形成，即每代模型越来越多地参与下一代模型的研发，但尚未实现无限递归式自我提升。；预计 2027 年 AI 将加速网络安全攻防、数学研究、生物医药及芯片软硬件协同设计，企业 Agent 治理也将形成独立市场。；Gil 判断开源及开放权重模型仍落后前沿模型约 2 至 3 个季度，但对初创企业和新技术部署至关重要。
+简评：文章最值得关注的是 Agent 从单体工具向多智能体协作系统演进，以及 AI 参与下一代模型研发的趋势。若两者持续发展，企业竞争优势可能更多取决于算力投入、工作流重构与 Agent 治理能力。不过，“10 倍加速”和用户分层比例均属于投资人的主观预测，文中没有提供统一的量化指标或实证数据，也未披露新的模型发布或技术突破。马斯克、李飞飞等人的回应体现了行业关注度，并不等同于对具体预测的验证。</description>
+    </item>
     <item>
       <title>[P0] OpenAI 宣称攻克又一千禧年数学难题：BSD 猜想，成果尚待验证</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
@@ -50,6 +95,33 @@
       <description>Anthropic 将从下一代 Opus 起限制所有外部用户开展大模型预训练研究，并主动放缓公开模型的 AI 研发能力提升，内部研究模型则不受同等限制。
 核心看点：限制覆盖预训练数据、分词器、模型架构、优化算法及训练规模扩展等研究，不区分模型参数规模，触发后自动回退至旧版 Claude。；日常编程、非大语言模型机器学习、大多数强化学习及 GPU 底层代码工作暂不受影响，未来限制范围可能扩大。；Anthropic 自 Fable 5.2 起主动放缓公开模型的 AI 研发能力提升，希望后续模型在该领域不明显超过 Opus 5.5。；内部研究模型不受同等限制，但下一轮大型预训练已推迟至少六周，并试行前沿模型用于能力研发前的 14 天等待期。；Anthropic 称此举旨在防范 AI 加速算法突破及递归自我改进风险，马斯克、Yann LeCun 等人则质疑其可能误伤正常研究并加剧技术集中。
 简评：这是一项直接改变前沿模型使用权限和能力供给的重大政策。与针对危险请求的常规安全防护不同，Anthropic 将限制延伸至大模型预训练研究本身，并通过训练阶段的能力控制和使用阶段的模型回退双重实施。对依赖 Claude 开展模型研发的团队而言，可能需要重新评估工具选型与研究流程。争议核心在于，内部保留完整研发能力、外部统一受限的安排，能否有效降低行业整体风险，以及是否会进一步强化头部实验室的技术优势。</description>
+    </item>
+    <item>
+      <title>[P0] Tibo 确认使用额度已重置，恢复至 100%</title>
+      <link>https://x.com/thsottiaux/status/2134413765903069224</link>
+      <guid isPermaLink="false">ai-news-1269</guid>
+      <pubDate>Sat, 19 Dec 2026 22:21:11 +0000</pubDate>
+      <description>Tibo 发文确认此前预告的额度重置已完成，使用额度恢复至 100%，并在此前的预告中提及 GPT-6.3 Astra。
+核心看点：使用额度已恢复至 100%。；此前预告重置将在次日太平洋标准时间下午 4 点前完成。；预告中提及 GPT-6.3 Astra，但未披露更多模型信息。
+简评：此次发文确认此前预告的额度重置已经落地，有助于用户在周末继续使用 AI 服务。原文未明确此次重置覆盖的具体产品、订阅套餐及用户范围，也不能仅凭预告中的措辞认定 GPT-6.3 Astra 已正式发布。</description>
+    </item>
+    <item>
+      <title>[P1] Antigravity 推出 /theme 命令，支持通过提示词或截图生成个性化主题</title>
+      <link>https://x.com/_mohansolo/status/2134405822805684345</link>
+      <guid isPermaLink="false">ai-news-1270</guid>
+      <pubDate>Sat, 19 Dec 2026 21:49:38 +0000</pubDate>
+      <description>Antigravity 新增 AI 主题定制功能，用户可通过 /theme 将提示词、灵感板或截图转化为可分享的主题，支持明暗配色、语法高亮及动态壁纸。
+核心看点：输入 /theme 即可通过提示词、灵感板或截图创建自定义主题。；支持生成浅色和深色配色方案，以及代码语法高亮样式。；支持为 Home 和 Chat 界面生成动态壁纸。；生成的主题可一键应用并与他人分享。
+简评：此次更新将生成式 AI 引入编程工具的界面个性化配置，降低了自定义编辑器主题的操作门槛。相比传统的手动配色或安装主题扩展，用户可以直接通过自然语言或视觉参考表达设计偏好。该功能属于 Antigravity 的产品体验迭代，不涉及底层模型能力、编程性能或使用额度变化。</description>
+    </item>
+    <item>
+      <title>[P0] ChatGPT Skydive 登陆 Windows，Plus 和 Business Standard 用户限时每周免费体验 1 小时</title>
+      <link>https://x.com/sama/status/2134404866571399541</link>
+      <guid isPermaLink="false">ai-news-1271</guid>
+      <pubDate>Sat, 19 Dec 2026 21:45:50 +0000</pubDate>
+      <description>OpenAI 将 Skydive 推向 Windows 桌面端，并在假期向 Windows 和 Mac 上的 Plus、Business Standard 用户开放每周最多 1 小时的免费体验，持续至 1 月 2 日。
+核心看点：Skydive 正式登陆 ChatGPT Windows 桌面应用。；Plus 和 Business Standard 用户均可享受限时免费体验。；免费体验覆盖 Windows 和 Mac 两个平台。；每周最多可使用 1 小时，相关使用费用已包含，无需额外付费。；福利从即日起逐步推出，持续至 2027 年 1 月 2 日。
+简评：此次更新同时涉及桌面端平台扩展和订阅套餐权限放开。Skydive 登陆 Windows 扩大了潜在用户群，而 Plus 和 Business Standard 用户获得限时免费额度，降低了体验门槛。需要注意的是，此次开放属于节假日限时福利，并非永久性套餐权益调整，官方尚未披露活动结束后的访问权限及计费安排。</description>
     </item>
     <item>
       <title>[P0] Anthropic 将限制下一代 Claude Opus 用于大模型预训练研究，引发反竞争争议</title>
@@ -203,78 +275,6 @@
       <description>Google AI 集中回顾多款新模型，覆盖高效推理、网络安全、多模态决策、全双工语音、音乐生成及开放式生物医学嵌入模型。
 核心看点：Gemini Helium 主打智能、速度与效率，面向高吞吐量工作负载、并行子 Agent 和复杂日常任务。；Gemini Titanium 是 Google 迄今最先进的专用前沿网络安全模型，面向高难度双用途及防御性安全任务。；Gemini Decision 2 提升原生多模态及长上下文准确率，运行速度快于上一代 Decision 1。；Live Duplex 1 是 Google 首款可同时观察、聆听和说话的全双工模型；Gemini Live 1 升级日常语音及生产级语音 Agent 体验。；Lyria 4 主打协作式音乐创作；EmbeddingGemma for BioMedicine 是基于 Gemma 4 的开放轻量级多模态嵌入模型；NotebookLM 推出沉浸式音频概览测试功能。
 简评：此次官方汇总体现了 Google 在通用模型效率、专业领域模型和实时多模态交互上的同步推进。Helium 对并行子 Agent 的支持值得关注，反映出高并发 Agent 工作负载对推理效率的需求。Live Duplex 1 则将视觉、听觉与语音输出的同步处理作为核心能力，有望改善实时交互体验。需要注意的是，原文属于发布回顾，未提供具体基准成绩、API 定价、访问权限或各模型的开放时间，相关性能优势仍需进一步验证。</description>
-    </item>
-    <item>
-      <title>[P0] Google 发布 Gemini Helium：智能指数追平 Claude Opus 5.5，单任务成本仅约三分之一</title>
-      <link>https://x.com/demishassabis/status/2133998167653818577</link>
-      <guid isPermaLink="false">ai-news-1198</guid>
-      <pubDate>Fri, 18 Dec 2026 18:49:45 +0000</pubDate>
-      <description>Google DeepMind 发布 Gemini Helium，xhigh 模式在 Artificial Analysis 智能指数中获得 55 分，追平 Claude Opus 5.5，单任务成本仅约为后者的三分之一。
-核心看点：Gemini Helium 是 Gemini 4 Hydrogen 的继任模型。；Helium（xhigh）在 Artificial Analysis Intelligence Index v5.1 中获得 55 分。；智能指数得分与 Claude Opus 5.5 持平，单任务成本约为后者的三分之一。；Google DeepMind CEO Demis Hassabis 转发评测结果，并称其为一款好模型。
-简评：Gemini Helium 的核心看点是前沿模型能力与任务成本之间的平衡。根据 Artificial Analysis 的第三方评测，Helium 在综合智能指数上追平 Claude Opus 5.5，同时显著降低单任务成本，可能增强 Google 在高强度推理及 Agent 应用中的成本竞争力。不过，单任务成本并不等同于 API 单价，综合指数持平也不意味着各细分能力完全一致，仍需结合具体任务表现判断。</description>
-    </item>
-    <item>
-      <title>[P0] Logan Kilpatrick：Helium 将取代 Hydrogen，后者将被移除</title>
-      <link>https://x.com/OfficialLoganK/status/2133996156695011395</link>
-      <guid isPermaLink="false">ai-news-1200</guid>
-      <pubDate>Fri, 18 Dec 2026 18:41:46 +0000</pubDate>
-      <description>Logan Kilpatrick 确认 Helium 是 Hydrogen 的替代方案，Hydrogen 将像此前的 Argon 一样被移除。
-核心看点：Helium 被明确指定为 Hydrogen 的替代方案。；Hydrogen 将被移除，处理方式与此前的 Argon 相同。；尚未公布具体下线时间及迁移安排。
-简评：这条回复明确了 Helium 与 Hydrogen 的替代关系，并释放了 Hydrogen 即将下线的信号。不过，原文未说明这些代号对应的具体模型或产品，也未披露迁移期限、兼容性及能力差异，仍需关注后续正式公告。</description>
-    </item>
-    <item>
-      <title>[P0] Gemini Helium 上线 Antigravity 全部套餐，单任务配额消耗最多降低 30%</title>
-      <link>https://x.com/_mohansolo/status/2133981701261189459</link>
-      <guid isPermaLink="false">ai-news-1202</guid>
-      <pubDate>Fri, 18 Dec 2026 17:44:19 +0000</pubDate>
-      <description>Gemini Helium 已向 Antigravity 所有套餐开放，相比 Hydrogen，单任务配额消耗最多降低 30%，任务取消率降低 40%，有望改善 Orchestrator 的执行质量与配额效率。
-核心看点：Gemini Helium 已在 Antigravity 全部套餐中开放。；据 Varun Mohan 介绍，Helium 在同级别模型的评测中表现良好。；相比 Hydrogen，Helium 的单任务配额消耗最多降低 30%。；任务取消率较 Hydrogen 降低 40%。；Orchestrator 搭配 Neon 和 Helium 使用时，预计配额效率与任务质量均有改善。
-简评：此次更新的核心价值在于模型向全部套餐开放，同时降低实际任务的配额消耗。对于高频使用 AI 编程 Agent 的用户，这意味着在相同配额下有望完成更多任务。取消率下降也可能改善任务执行体验。不过，官方尚未披露具体评测分数、任务类型及统计口径，30% 为最高降幅，并非所有任务的平均节省比例。</description>
-    </item>
-    <item>
-      <title>[P1] Logan Kilpatrick 更正模型定价：输入 1.5 美元、输出 7.5 美元，与 Hydrogen 持平</title>
-      <link>https://x.com/OfficialLoganK/status/2133965684229243238</link>
-      <guid isPermaLink="false">ai-news-1205</guid>
-      <pubDate>Fri, 18 Dec 2026 16:40:40 +0000</pubDate>
-      <description>Logan Kilpatrick 发文更正此前公布的价格，确认输入价格为 1.5 美元、输出价格为 7.5 美元，与 Hydrogen 定价一致。
-核心看点：更正后的输入价格为 1.5 美元，输出价格为 7.5 美元。；确认定价与 Hydrogen 相同。；原帖未明确涉及的模型名称及计费单位。
-简评：此次发文属于定价信息纠错，而非宣布新的价格调整。对于正在进行模型成本评估的开发者，应以更正后的数字为准。由于原帖缺少完整上下文，具体适用模型及计费单位仍需结合官方定价文档确认。</description>
-    </item>
-    <item>
-      <title>[P0] Google 发布 Gemini Helium：支持百万 Token 上下文，输出 Token 减少超 40%，面向全球用户开放</title>
-      <link>https://x.com/OfficialLoganK/status/2133964666783367649</link>
-      <guid isPermaLink="false">ai-news-1207</guid>
-      <pubDate>Fri, 18 Dec 2026 16:36:38 +0000</pubDate>
-      <description>Gemini Helium 正式发布，较 Hydrogen 提升编程、Agent 执行与长上下文能力，API 每百万输入/输出 Token 分别为 1.5/7.5 美元，全球陆续上线。
-核心看点：支持 100 万 Token Context Window，默认思考档位即可达到 Hydrogen 的最高智能评分，同时输出 Token 减少超过 40%。；Artificial Analysis Intelligence Index v5.1 在 xhigh 档位取得 55 分，高于 Hydrogen 的 50 分；AutomationBench v1.5 达到 52%，均位居同级领先。；Google 内部编程测试显示，medium 档预估成本降低 20% 至 30%，xhigh 档编程回合完成速度最高提升至两倍，开发者取消或回退修改的频率下降 40%。；强化并行子 Agent 与长上下文能力，GraphWalks（256K–1M Token）得分从 58.5% 升至 86.8%，API 重新引入 minimal 思考档位。；陆续登陆 Gemini API、AI Studio、Antigravity、企业版及面向所有用户的 Gemini App，并成为新版 Gemini Agent 的默认模型；搜索 AI Mode 向 Pro 和 Ultra 订阅用户开放。
-简评：Helium 的核心价值在于降低大规模 Agent 工作流的执行成本，而非单纯追求最高推理分数。Google 明确将其定位为高频工具调用、并行子 Agent 和日常编程任务的执行模型，可与负责复杂规划的 Gemini Neon 配合。重新引入 minimal 思考档位，也为此前使用 Flash 系列的低延迟业务提供了迁移路径。值得关注的是，Arena Agent Arena Index 显示其相较 Hydrogen 的任务耗时中位数降低 43%，单任务成本中位数降低 17%。不过，部分编程效率及可靠性数据来自 Google 内部测试，实际收益仍需结合具体业务验证。</description>
-    </item>
-    <item>
-      <title>[P0] Google 发布 Gemini Helium：与 Hydrogen 同价，智能水平提升，已上线 API 等多个平台</title>
-      <link>https://x.com/OfficialLoganK/status/2133964274292982215</link>
-      <guid isPermaLink="false">ai-news-1208</guid>
-      <pubDate>Fri, 18 Dec 2026 16:35:04 +0000</pubDate>
-      <description>Gemini Helium 面向日常任务，沿用 Gemini Hydrogen 的输入 1.5 美元、输出 7 美元定价，官方称智能水平显著提升，实际使用成本更低。
-核心看点：Gemini Helium 正式发布，定位为面向日常任务的高性价比模型。；与 Gemini Hydrogen 定价相同：输入 1.5 美元、输出 7 美元，原文未注明计费单位。；官方称新模型智能水平显著提升，实际使用成本更低。；已在 API、AI Studio、Antigravity 和 Gemini App 等平台开放。
-简评：此次发布的核心看点是同价位下的模型能力提升，以及开发者和消费者渠道同步开放。若实际使用成本下降的说法得到验证，Gemini Helium 将有望降低日常 AI 应用和 Agent 工作流的运行成本。不过，原文未披露具体基准成绩、成本降幅或技术细节，实际性价比仍需进一步验证。</description>
-    </item>
-    <item>
-      <title>[P1] Google 2026 年度 AI 研究回顾：Gemini 模型矩阵、Gemma 4 开放模型与多 Agent 科研突破</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</link>
-      <guid isPermaLink="false">ai-news-1232</guid>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-      <description>Google 回顾 2026 年 AI 进展，涵盖 Gemini Helium 等模型、Apache 2.0 许可的 Gemma 4、Genie 4 世界模型、第八代 TPU 及多 Agent 科研系统。
-核心看点：Gemini Helium 面向高吞吐工作负载和并行子 Agent，Argon、Carbon、Neon 等模型支持长周期自主工程及科研任务。；Gemma 4 采用 Apache 2.0 许可开放，支持高级推理与 Agent 工作流；EmbeddingGemma 2 支持端侧多模态搜索。；原生多模态世界模型 Genie 4 支持实时交互模拟及音频生成，Gemini Omni 从视频生成切入通用多模态生成。；第八代 TPU 针对训练和推理分别设计，TPU 8i Max 面向超长 Context Window，TPU 8tx 面向机密计算。；多 Agent 系统 Cogentic 用于数学证明发现与形式化，Google Antigravity 试点向逾 1 万名科研人员免费开放最高使用额度。
-简评：这篇年度回顾集中呈现了 Google 围绕 Agent 构建的技术体系：模型层强调长周期自主执行与并行协作，基础设施层针对训练、推理和超长上下文进行专门优化，应用层则将多 Agent 系统延伸至数学证明和科学研究。Gemma 4 的宽松许可及 Antigravity 科研访问计划也值得开发者关注。不过，本文主要汇总全年既有成果，并非集中发布新模型的公告，且未提供详细基准、API 定价或新增开放时间，相关能力突破仍需结合各项原始技术报告评估。</description>
-    </item>
-    <item>
-      <title>[P0] OpenAI 发布 GPT-Live-1.2，ChatGPT 语音模式支持实时视频与屏幕共享</title>
-      <link>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</link>
-      <guid isPermaLink="false">ai-news-1210</guid>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-      <description>OpenAI 推出支持视频理解的全双工模型 GPT-Live-1.2 及 Quip 版本，升级 ChatGPT 语音模式，新增 15 种声音，并向开发者开放 API。
-核心看点：GPT-Live-1.2 支持实时视频理解，用户可通过手机摄像头展示周围环境，或共享屏幕获取解答。；GPT-Live-1.2 与 GPT-Live-1.2-Quip 均提升了智能水平、音频感知和指令遵循能力。；Plus、Pro、Business 和 Enterprise 用户默认使用 GPT-Live-1.2，支持视频及屏幕共享；Free 和 Go 用户默认使用 Quip 版本。；新增 15 种声音，覆盖普通话、多地区英语、埃及阿拉伯语、西班牙语和土耳其语。；新模型已通过 API 向开发者开放，视觉辅助应用 Be My Eyes 等机构正在测试。
-简评：此次更新将实时视觉理解引入全双工语音交互，使 ChatGPT 能结合用户所处环境或手机屏幕内容提供即时指导，适用于菜单翻译、设备零件识别和家具组装等场景。API 开放也为第三方开发实时多模态助手提供了基础。产品层面，OpenAI 正进一步与 Google Gemini Live 竞争。值得注意的是，报道仅明确列出 Plus 等套餐的视频及屏幕共享权限，未说明 Free 和 Go 用户使用的 Quip 版本是否具备相同权限。</description>
     </item>
   </channel>
 </rss>

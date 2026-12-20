@@ -1,23 +1,21 @@
 {
   "schema_version": 1,
-  "status": "elevated",
-  "likelihood_score": 0.2595,
+  "status": "recently_reset",
+  "likelihood_score": 0.05,
   "prediction": {
-    "window_start": "2026-12-19T15:31:20.250000Z",
-    "window_end": "2026-12-20T13:32:08.750000Z",
-    "prob_24h": 0.2595,
-    "prob_48h": 0.4371,
-    "median_interval_days": 7.9318,
+    "window_start": null,
+    "window_end": null,
+    "prob_24h": 0.05,
+    "prob_48h": 0.1,
+    "median_interval_days": 7.7578,
     "iqr_days": 0.9172,
-    "days_since_last_reset": 8.35,
-    "sample_size": 3,
+    "days_since_last_reset": 0.88,
+    "sample_size": 4,
     "reasons_en": [
-      "8.35d elapsed in a ~7.9d typical reset cycle.",
-      "Codex service incident reported within 48h."
+      "Quota reset confirmed within the last 24h."
     ],
     "reasons_zh": [
-      "距上次重置已过 8.35 天（历史中位周期约 7.9 天）。",
-      "近 48 小时出现 Codex 服务异常。"
+      "过去 24 小时内已完成配额重置。"
     ]
   },
   "last_confirmed_reset": {
@@ -26,18 +24,34 @@
     "effective_at": null,
     "expected_window_start": null,
     "expected_window_end": null,
-    "confidence": 0.99,
-    "summary_en": "The post confirms that the GPT-6.3 Astra usage quota reset happened. The quoted announcement gave an 8 p.m. PST deadline on December 11, but neither the exact reset time nor its scope was stated.",
-    "summary_zh": "帖子确认 GPT-6.3 Astra 的用量配额已重置。引用的公告称重置最迟于太平洋标准时间 12 月 11 日晚 8 点完成，但未说明实际重置时间或适用范围。",
+    "confidence": 0.98,
+    "summary_en": "Codex usage quota reset to 100%",
+    "summary_zh": "Codex 使用额度已重置至 100%",
     "source_id": "x-tibo",
     "source_name": "X · Tibo (@thsottiaux)",
-    "source_url": "https://x.com/thsottiaux/status/2131602423676641488",
-    "published_at": "2026-12-12T04:09:55Z",
+    "source_url": "https://x.com/thsottiaux/status/2134413765903069224",
+    "published_at": "2026-12-19T22:21:11Z",
     "classifier": "llm",
-    "excerpt": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq\n\n[Quoted Tweet] @thsottiaux: Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4"
+    "excerpt": "Back to 100%. What will you do this weekend?\n\n[Quoted Tweet] @thsottiaux: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra."
   },
   "active_announcement": null,
   "recent_signals": [
+    {
+      "event_type": "confirmed_reset",
+      "scope": "unknown",
+      "effective_at": null,
+      "expected_window_start": null,
+      "expected_window_end": null,
+      "confidence": 0.98,
+      "summary_en": "Codex usage quota reset to 100%",
+      "summary_zh": "Codex 使用额度已重置至 100%",
+      "source_id": "x-tibo",
+      "source_name": "X · Tibo (@thsottiaux)",
+      "source_url": "https://x.com/thsottiaux/status/2134413765903069224",
+      "published_at": "2026-12-19T22:21:11Z",
+      "classifier": "llm",
+      "excerpt": "Back to 100%. What will you do this weekend?\n\n[Quoted Tweet] @thsottiaux: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra."
+    },
     {
       "event_type": "upcoming_reset",
       "scope": "unknown",
@@ -149,22 +163,6 @@
       "published_at": "2026-12-11T06:27:21Z",
       "classifier": "llm",
       "excerpt": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience."
-    },
-    {
-      "event_type": "outage",
-      "scope": "unknown",
-      "effective_at": null,
-      "expected_window_start": null,
-      "expected_window_end": null,
-      "confidence": 1.0,
-      "summary_en": "OpenAI Status reported that elevated error rates on ChatGPT Web and Codex Web had returned to normal. No quota reset was mentioned.",
-      "summary_zh": "OpenAI 状态页报告称，ChatGPT 网页版和 Codex 网页版的错误率已恢复正常。公告未提及用量配额重置。",
-      "source_id": "openai-status",
-      "source_name": "OpenAI Status",
-      "source_url": "https://status.openai.com//incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
-      "published_at": "2026-12-10T10:40:41Z",
-      "classifier": "llm",
-      "excerpt": "Status: Resolved The issue affecting ChatGPT and Codex Web is resolved. Error rates have returned to normal across the affected services. We’re sorry for the disruption. Affected components Conversations (Operational) Codex on Web (Operational) ChatGPT Work (Operational) Sites (Operational) Space (Operational) Dots (Operational)"
     }
   ],
   "sources_monitored": [
@@ -173,6 +171,6 @@
     "x-openai",
     "openai-status"
   ],
-  "generated_at": "2026-12-20T12:40:20.259648Z",
-  "content_hash": "4c6821abd95e02f67b1e1e28c1d1d1ea924fc35aa3c8b7eea6f9cacab5fcffb8"
+  "generated_at": "2026-12-20T19:27:34.012213Z",
+  "content_hash": "546745fb9dc0a2a2f040bc51b13c786dfe17c39183871a9f39bcd0671795ff30"
 }
