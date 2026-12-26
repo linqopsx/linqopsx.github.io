@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "status": "low",
-  "likelihood_score": 0.1361,
+  "status": "announced_upcoming",
+  "likelihood_score": 0.99,
   "prediction": {
-    "window_start": "2026-12-27T05:32:02.750000Z",
-    "window_end": "2026-12-28T03:32:51.250000Z",
-    "prob_24h": 0.1361,
-    "prob_48h": 0.2706,
+    "window_start": "2026-12-26T08:00:00Z",
+    "window_end": "2026-12-27T00:00:00Z",
+    "prob_24h": 0.99,
+    "prob_48h": 0.99,
     "median_interval_days": 7.7578,
     "iqr_days": 0.9172,
-    "days_since_last_reset": 5.85,
+    "days_since_last_reset": 6.13,
     "sample_size": 4,
     "reasons_en": [
-      "5.85d elapsed in a ~7.8d typical reset cycle."
+      "Upcoming reset announced by Tibo."
     ],
     "reasons_zh": [
-      "距上次重置已过 5.85 天（历史中位周期约 7.8 天）。"
+      "Tibo 已预告新一轮配额重置。"
     ]
   },
   "last_confirmed_reset": {
@@ -34,8 +34,55 @@
     "classifier": "llm",
     "excerpt": "Back to 100%. What will you do this weekend?\n\n[Quoted Tweet] @thsottiaux: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra."
   },
-  "active_announcement": null,
+  "active_announcement": {
+    "event_type": "upcoming_reset",
+    "scope": "unknown",
+    "effective_at": null,
+    "expected_window_start": "2026-12-26T08:00:00Z",
+    "expected_window_end": "2026-12-27T00:00:00Z",
+    "confidence": 0.99,
+    "summary_en": "First Codex reset mostly rolled out; second reset due by 4 PM PST Dec 26",
+    "summary_zh": "Codex 首次额度重置基本完成，第二次将于太平洋时间12月26日16点前完成",
+    "source_id": "x-tibo",
+    "source_name": "X · Tibo (@thsottiaux)",
+    "source_url": "https://x.com/thsottiaux/status/2136595292728484104",
+    "published_at": "2026-12-25T22:49:48Z",
+    "classifier": "llm",
+    "excerpt": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.\n\n[Quoted Tweet] @thsottiaux: Reset lands before 1pm PST today. Hope you have a fabulous day."
+  },
   "recent_signals": [
+    {
+      "event_type": "upcoming_reset",
+      "scope": "unknown",
+      "effective_at": null,
+      "expected_window_start": "2026-12-26T08:00:00Z",
+      "expected_window_end": "2026-12-27T00:00:00Z",
+      "confidence": 0.99,
+      "summary_en": "First Codex reset mostly rolled out; second reset due by 4 PM PST Dec 26",
+      "summary_zh": "Codex 首次额度重置基本完成，第二次将于太平洋时间12月26日16点前完成",
+      "source_id": "x-tibo",
+      "source_name": "X · Tibo (@thsottiaux)",
+      "source_url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "published_at": "2026-12-25T22:49:48Z",
+      "classifier": "llm",
+      "excerpt": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.\n\n[Quoted Tweet] @thsottiaux: Reset lands before 1pm PST today. Hope you have a fabulous day."
+    },
+    {
+      "event_type": "upcoming_reset",
+      "scope": "unknown",
+      "effective_at": null,
+      "expected_window_start": null,
+      "expected_window_end": "2026-12-25T21:00:00Z",
+      "confidence": 0.99,
+      "summary_en": "Codex usage limits will reset before 1 PM PST today",
+      "summary_zh": "Codex 使用额度将于今日太平洋时间下午 1 点前重置",
+      "source_id": "x-tibo-replies",
+      "source_name": "X · Tibo replies (@thsottiaux)",
+      "source_url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "published_at": "2026-12-25T19:39:35Z",
+      "classifier": "llm",
+      "excerpt": "Reset lands before 1pm PST today. Hope you have a fabulous day."
+    },
     {
       "event_type": "confirmed_reset",
       "scope": "unknown",
@@ -131,38 +178,6 @@
       "published_at": "2026-12-12T04:09:55Z",
       "classifier": "llm",
       "excerpt": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq\n\n[Quoted Tweet] @thsottiaux: Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4"
-    },
-    {
-      "event_type": "upcoming_reset",
-      "scope": "unknown",
-      "effective_at": null,
-      "expected_window_start": null,
-      "expected_window_end": "2026-12-12T04:00:00Z",
-      "confidence": 0.98,
-      "summary_en": "The post says a usage quota reset will arrive by 8 p.m. PST on December 11, without specifying which plans or quota windows are affected.",
-      "summary_zh": "帖子称用量配额将于 12 月 11 日太平洋标准时间晚上 8 点前重置，但未说明涉及哪些订阅计划或配额周期。",
-      "source_id": "x-tibo",
-      "source_name": "X · Tibo (@thsottiaux)",
-      "source_url": "https://x.com/thsottiaux/status/2131494304573215049",
-      "published_at": "2026-12-11T21:00:18Z",
-      "classifier": "llm",
-      "excerpt": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4"
-    },
-    {
-      "event_type": "outage",
-      "scope": "unknown",
-      "effective_at": null,
-      "expected_window_start": null,
-      "expected_window_end": null,
-      "confidence": 1.0,
-      "summary_en": "OpenAI Status reported that elevated errors affecting Codex and ChatGPT conversations were resolved. No quota reset was mentioned.",
-      "summary_zh": "OpenAI 状态页报告称，导致 Codex 和 ChatGPT 对话错误率升高的故障已解决，未提及用量配额重置。",
-      "source_id": "openai-status",
-      "source_name": "OpenAI Status",
-      "source_url": "https://status.openai.com//incidents/01M9HNXJMJS7GX6CTBV93TCCWH",
-      "published_at": "2026-12-11T06:27:21Z",
-      "classifier": "llm",
-      "excerpt": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience."
     }
   ],
   "sources_monitored": [
@@ -171,6 +186,6 @@
     "x-openai",
     "openai-status"
   ],
-  "generated_at": "2026-12-25T18:52:21.135547Z",
-  "content_hash": "59518f60d292897d7cfe70b9c7e479409877c3b21e0429714fbf4a279f863db4"
+  "generated_at": "2026-12-26T01:23:43.546445Z",
+  "content_hash": "ca6d073451b43aaf56e512326605a2bff82d949dc437935c346f08fd72de689c"
 }
