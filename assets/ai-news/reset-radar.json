@@ -9,7 +9,7 @@
     "prob_48h": 0.99,
     "median_interval_days": 7.7578,
     "iqr_days": 0.9172,
-    "days_since_last_reset": 6.13,
+    "days_since_last_reset": 6.5,
     "sample_size": 4,
     "reasons_en": [
       "Upcoming reset announced by Tibo."
@@ -51,6 +51,22 @@
     "excerpt": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.\n\n[Quoted Tweet] @thsottiaux: Reset lands before 1pm PST today. Hope you have a fabulous day."
   },
   "recent_signals": [
+    {
+      "event_type": "hint",
+      "scope": "unknown",
+      "effective_at": null,
+      "expected_window_start": null,
+      "expected_window_end": null,
+      "confidence": 0.93,
+      "summary_en": "Daily Codex quota resets proposed for the next few days",
+      "summary_zh": "提议未来几天每天重置 Codex 使用额度",
+      "source_id": "x-tibo-replies",
+      "source_name": "X · Tibo replies (@thsottiaux)",
+      "source_url": "https://x.com/thsottiaux/status/2136713824992731588",
+      "published_at": "2026-12-26T06:40:48Z",
+      "classifier": "llm",
+      "excerpt": "@kimmonismus How about I reset every single day for a few days. Also, merry Christmas Chubby."
+    },
     {
       "event_type": "upcoming_reset",
       "scope": "unknown",
@@ -162,22 +178,6 @@
       "published_at": "2026-12-13T21:56:13Z",
       "classifier": "llm",
       "excerpt": "Status: Monitoring We’ve applied a mitigation and are monitoring the affected services to confirm recovery. Affected components Codex on Web (Degraded performance) CLI (Degraded performance) VS Code extension (Degraded performance) Codex API (Degraded performance) ChatGPT Work (Degraded performance) Dots (Degraded performance)"
-    },
-    {
-      "event_type": "confirmed_reset",
-      "scope": "unknown",
-      "effective_at": null,
-      "expected_window_start": null,
-      "expected_window_end": null,
-      "confidence": 0.99,
-      "summary_en": "The post confirms that the GPT-6.3 Astra usage quota reset happened. The quoted announcement gave an 8 p.m. PST deadline on December 11, but neither the exact reset time nor its scope was stated.",
-      "summary_zh": "帖子确认 GPT-6.3 Astra 的用量配额已重置。引用的公告称重置最迟于太平洋标准时间 12 月 11 日晚 8 点完成，但未说明实际重置时间或适用范围。",
-      "source_id": "x-tibo",
-      "source_name": "X · Tibo (@thsottiaux)",
-      "source_url": "https://x.com/thsottiaux/status/2131602423676641488",
-      "published_at": "2026-12-12T04:09:55Z",
-      "classifier": "llm",
-      "excerpt": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq\n\n[Quoted Tweet] @thsottiaux: Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4"
     }
   ],
   "sources_monitored": [
@@ -186,6 +186,6 @@
     "x-openai",
     "openai-status"
   ],
-  "generated_at": "2026-12-26T01:23:43.546445Z",
-  "content_hash": "ca6d073451b43aaf56e512326605a2bff82d949dc437935c346f08fd72de689c"
+  "generated_at": "2026-12-26T10:22:23.809406Z",
+  "content_hash": "964b28db9243c5b98216df477496c1de73cbc44b2b76cf52c6d5204129bd10b6"
 }
