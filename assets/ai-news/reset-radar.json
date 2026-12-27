@@ -9,7 +9,7 @@
     "prob_48h": 0.1,
     "median_interval_days": 7.4416,
     "iqr_days": 0.9329,
-    "days_since_last_reset": 0.2,
+    "days_since_last_reset": 0.51,
     "sample_size": 5,
     "reasons_en": [
       "Quota reset confirmed within the last 24h."
@@ -171,6 +171,6 @@
     "x-openai",
     "openai-status"
   ],
-  "generated_at": "2026-12-27T06:03:00.716707Z",
-  "content_hash": "76cf8aff057de9401a25e056b436ac2d9c57e72fbd71bbcf38fa165cd58b7965"
+  "generated_at": "2026-12-27T13:41:46.085592Z",
+  "content_hash": "8461a40fb2990d6193d37b5858591ddacf693a768e197d39984e09367efaf703"
 }
