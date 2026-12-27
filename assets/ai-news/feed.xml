@@ -5,7 +5,25 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 17:46:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:02:59 +0000</lastBuildDate>
+    <item>
+      <title>[P0] Plus 用户额度重置已完成，明日将再迎一次节日特别重置</title>
+      <link>https://x.com/thsottiaux/status/2136995950824673692</link>
+      <guid isPermaLink="false">ai-news-1437</guid>
+      <pubDate>Sun, 27 Dec 2026 01:21:52 +0000</pubDate>
+      <description>Tibo 确认 Plus 套餐额度重置虽遇短暂延迟，但现已完成；为庆祝节日，明日还将追加一次重置，最迟于太平洋时间下午 4 点生效。
+核心看点：Plus 套餐本轮额度重置曾短暂受阻，目前已完成。；为庆祝节日，明日将额外重置一次额度。；下一次重置最迟于太平洋标准时间（PST）下午 4 点生效。
+简评：连续两次额度重置将使 Plus 用户在节日期间获得更多可用额度，尤其利好高频使用者。此次属于节日特别安排，未提及常规额度上限或长期重置周期的调整，也未明确其他套餐是否同步享受该福利。</description>
+    </item>
+    <item>
+      <title>[P1] Boris Cherny 分享大型存量代码库的 AI 编程提示词：从历史 Bug 反推 CI 检查</title>
+      <link>https://x.com/bcherny/status/2136982002243101156</link>
+      <guid isPermaLink="false">ai-news-1438</guid>
+      <pubDate>Sun, 27 Dec 2026 00:26:27 +0000</pubDate>
+      <description>Boris Cherny 建议让 AI 编程助手回顾历史 Bug 和回归问题，自动补充能够预防此类问题的 CI 检查，优先采用类型约束和 lint 规则。
+核心看点：面向大型存量代码库（brownfield codebases），利用历史缺陷记录改善代码质量。；让 AI 分析过往 Bug 和回归问题，并实现原本可以阻止这些问题的 CI 检查。；优先采用类型约束、lint 规则等简单的静态检查机制，强调修复方案的稳健性。
+简评：这一提示词将 AI 编程助手的用途从修复单个 Bug 拓展到系统性预防缺陷。其核心价值在于把历史故障经验转化为可重复执行的工程约束，减少同类问题再次出现的机会。对于积累了大量历史提交和缺陷记录的成熟项目，这是一种值得尝试的代码质量治理思路。不过，原帖未提供实际运行效果或量化数据。</description>
+    </item>
     <item>
       <title>[P1] openJiuwen AgentOS 上线轨迹诊断：自动定位 Agent 执行偏差，推动 Skill 迭代与递归自我改进</title>
       <link>https://www.qbitai.com/2026/12/519664.html</link>
@@ -257,24 +275,6 @@
       <description>前 OpenAI 算法专家姜旭创立的亮源新创发布 LightManip-0，采用统一自回归架构和强化学习，跨本体仿真任务成功率达最强对照模型的 2.2 倍，现已开放公测申请。
 核心看点：跨本体零样本泛化：同一模型在三种双臂机器人的数字孪生环境中完成6项任务，平均成功率达43.8%，为最强对照模型的2.2倍。；采用统一自回归架构，将连续动作编码为离散 Token，联合学习语言、视觉、操作规划和动作轨迹。；提出“智能沙漏”架构，通过低频规划与高频动作生成结合，在 RoboTwin 2.0 的7项任务中，详细规划使平均成功率从57.4%提升至75.1%。；引入强化学习与 Real2Sim2Real 训练流程，内部同类别仿真任务成功率从50.9%提升至67.1%，抓空后最终完成任务的比例从35%提升至70%。；从预训练到发布仅用两个多月，现已面向开发者和研究人员开放公测申请。
 简评：LightManip-0 的核心价值在于将大语言模型的自回归预训练、离散 Token 表示和强化学习对齐方法迁移至机器人操作，尝试降低跨硬件适配和重复数据采集成本。团队还观察到留出集动作 Loss 与闭环任务成功率呈线性负相关，为降低模型迭代评测成本提供了新思路。不过，跨本体和强化学习的主要量化结果均来自仿真环境，且强化学习评测覆盖的任务类别与训练一致，尚不足以证明其在陌生真实环境中的广泛泛化能力。此次开放的是公测申请，文章未披露模型权重开放计划及具体端侧推理性能。</description>
-    </item>
-    <item>
-      <title>[P1] 谷歌复盘 Gemini 重回前沿：重建后训练与评估体系，10 万名工程师参与 Agent 反馈闭环</title>
-      <link>https://www.qbitai.com/2026/12/519214.html</link>
-      <guid isPermaLink="false">ai-news-1385</guid>
-      <pubDate>Thu, 24 Dec 2026 06:45:06 +0000</pubDate>
-      <description>DeepMind 副总裁 Melvin Johnson 揭秘 Gemini 迭代策略：通过大小模型并行研发、重建后训练体系及真实工程反馈闭环，系统性提升编程能力与 Agent 行为可靠性。
-核心看点：谷歌从头重建编程及 Agent 训练数据、后训练方案和评估管线，针对性弥补 Agentic Coding 能力短板。；利用 Flash 3.5 至 3.8 小模型高频验证后训练方案，同时推进新基座预训练，再将验证成果迁移至大模型。；超过 10 万名谷歌工程师转向 Agent-first 开发模式，将真实软件工程问题转化为后续训练任务。；从意图、执行、交互和交付四个维度评估 Agent 行为。据谷歌安全报告，Neon 相较 Carbon 的服务不足损失率降低 43%，过度执行损失率降低 13%。；利用 Agent 收集、归类外部用户反馈并映射至内部评估指标，客户反馈最快可在下一周的新版本中得到体现。
-简评：此次复盘的核心价值在于揭示前沿模型研发如何将后训练、行为评估与真实用户反馈结合起来。大小模型并行研发有助于缩短技术验证周期，而大规模内部使用则提供了持续更新的真实任务来源。尤其值得关注的是，谷歌将 Agent 过早放弃、越权执行及主观写作偏好转化为可衡量的优化目标，表明 Agent 竞争正从单纯追求任务完成能力，延伸至自主性、可靠性与用户控制权之间的平衡。相关改进数据来自谷歌自身评测，仍需结合独立评测和实际使用表现判断其泛化效果。</description>
-    </item>
-    <item>
-      <title>[P0] 腾讯混元发布并开源 Hy4.1 flash：办公、前端与电脑操作能力升级，定价不变</title>
-      <link>https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&amp;mid=2247499447&amp;idx=1&amp;sn=f80569c8d661463a04f36a4466bd6d95</link>
-      <guid isPermaLink="false">ai-news-1401</guid>
-      <pubDate>Thu, 24 Dec 2026 04:31:00 +0000</pubDate>
-      <description>腾讯开源 Hy4.1 flash，OSWorld 2.1 成功率达 74.9%，沿用上代定价，API 同步上线，WorkBuddy 限免至 2027 年 1 月 31 日。
-核心看点：扩大后训练规模，将 WorkBuddy Harness 引入强化学习训练，提升 PPT、Word 和表格处理能力。；前端生成能力显著增强，在 SVG、2D 动画、Code2Img 和视觉设计等任务上超过 Hy4。；Computer Use 在 OSWorld 2.1 上取得 74.9% 的任务成功率，较上代提升 6.8 个百分点。；腾讯内部 WorkBuddy 评测显示，相比 DeepSeek V4.1 Flash（1214 版本），综合效果接近，平均任务耗时降低约 23%，单任务成本降低约 83%。；模型已在 Hugging Face 和 GitHub 开源，适配 vLLM、SGLang，API 上线腾讯云 TokenHub、OpenRouter 等平台；Hy4 同步静默更新，缓解过度思考问题。
-简评：此次发布的核心价值在于开源、维持定价与提升任务执行效率同步推进。腾讯通过将实际工作环境引入强化学习训练，重点优化办公自动化、前端生成和 Computer Use 等高频 Agent 场景。对企业开发者而言，单任务成本和完成率比单纯的 Token 定价更具参考价值。不过，与 DeepSeek 的成本对比来自腾讯内部特定场景评测，尚不能直接推广至所有工作负载，跨应用协作和精细化专业任务也仍有提升空间。</description>
     </item>
   </channel>
 </rss>
