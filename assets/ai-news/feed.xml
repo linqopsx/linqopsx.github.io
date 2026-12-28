@@ -5,7 +5,61 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:56:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:46:32 +0000</lastBuildDate>
+    <item>
+      <title>[P0] Google 再次为所有 Antigravity 用户重置 Gemini 额度，原每周刷新时间不变</title>
+      <link>https://x.com/googledevs/status/2137670038207467939</link>
+      <guid isPermaLink="false">ai-news-1472</guid>
+      <pubDate>Mon, 28 Dec 2026 22:00:27 +0000</pubDate>
+      <description>Google 宣布再次重置所有 Antigravity 用户的 Gemini 使用额度，且不影响原定的每周额度刷新时间，助力用户在年底使用 Neon 和 Helium 开发。
+核心看点：所有 Antigravity 用户均可享受此次 Gemini 额度重置。；此次额外重置不改变原有每周额度刷新时间。；官方特别提及 Neon 和 Helium，鼓励用户利用新增可用额度完成年底开发任务。
+简评：此次调整属于面向全体用户的额外额度重置，而非永久提高额度上限。由于原定每周刷新时间保持不变，用户可在下次常规刷新前获得额外使用机会。官方未披露具体额度数值，也未宣布长期配额或计费策略变化。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI 提议用困惑度限制 AI 发展速度，研究揭示后训练与推理能力盲区</title>
+      <link>https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</link>
+      <guid isPermaLink="false">ai-news-1473</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 +0000</pubDate>
+      <description>OpenAI 提议以预训练困惑度为前沿模型设定发展上限，但研究发现，即使该指标不再改善，开放权重模型的能力仍可能以原有速度的 52% 提升。
+核心看点：OpenAI 首席科学家 Jakub Pachocki 提议以困惑度（Perplexity）建立行业共同限制，OpenAI 与 Anthropic 已先后披露内部测量数据。；METR 初步分析显示，GPT-4o 与 o1 的预训练对数困惑度均约为 0.904，但两者的数学、编程和推理能力存在显著差距。；OpenAI 一款未发布模型的对数困惑度已降至约 0.73，接近 Pachocki 预计可能出现下一次能力跃升的 0.7 水平。；Aether 对 19 款开放权重推理模型的研究估算，在预训练损失保持不变时，模型能力仍以领先开放权重模型整体进步速度的 52% 提升。；Anthropic 联合创始人 Jared Kaplan 警告，限制预训练可能促使实验室转向强化学习，放大奖励机制缺陷带来的安全风险。
+简评：困惑度相比训练算力更直接地反映预训练成果，但尚不足以作为前沿 AI 能力的统一监管指标。GPT-4o 与 o1 的对比表明，后训练和推理时计算投入可以带来该指标无法捕捉的能力提升。此外，各实验室采用不同的测试数据和计量单位，数值无法直接比较，指标本身也存在被人为操纵的可能。Aether 的研究为量化这一盲区提供了初步证据，但样本较小，且无法将剩余能力提升全部归因于后训练，也不能直接外推至闭源模型。更可靠的监管框架可能需要结合预训练损失、后训练投入、推理计算预算及实际高风险能力评测。</description>
+    </item>
+    <item>
+      <title>[P0] Antigravity 再次为全体用户重置 Gemini 额度，每周刷新时间不变</title>
+      <link>https://x.com/_mohansolo/status/2137657618319728735</link>
+      <guid isPermaLink="false">ai-news-1474</guid>
+      <pubDate>Mon, 28 Dec 2026 21:11:06 +0000</pubDate>
+      <description>Varun Mohan 宣布再次为所有 Antigravity 用户重置 Gemini 使用额度，不影响原定的每周刷新时间，助力用户在年底使用 Neon 和 Helium 继续开发。
+核心看点：所有 Antigravity 用户均可享受本次 Gemini 额度重置。；原定每周额度刷新时间保持不变。；此次额外重置旨在支持用户年底使用 Neon 和 Helium 进行开发。
+简评：此次全体额度重置相当于在常规刷新周期之外额外补充一次 Gemini 使用额度，用户无需担心下一次每周刷新时间被推迟。对于近期已耗尽额度的高频用户尤其有利。公告未提及永久提高额度上限或调整长期配额政策。</description>
+    </item>
+    <item>
+      <title>[P0] Kimi K3.2 Flash 正式上线 API：支持 100 万 Token 上下文，输入每百万 Token 仅 0.30 美元</title>
+      <link>https://x.com/Kimi_Moonshot/status/2137580165806903682</link>
+      <guid isPermaLink="false">ai-news-1477</guid>
+      <pubDate>Mon, 28 Dec 2026 16:03:20 +0000</pubDate>
+      <description>Kimi K3.2 Flash 正式开放 API，主打高性价比编程、推理与 Agent 工作流，支持 100 万 Token 上下文及原生图像、视频输入。
+核心看点：Kimi K3.2 Flash 已正式上线 Kimi API，开发者可直接调用。；支持 100 万 Token Context Window，原生支持图像和视频输入。；面向高速、低成本的编程、推理及 Agent 工作流。；每百万 Token 输入价格为 0.30 美元，缓存输入为 0.006 美元，输出为 1.20 美元。；缓存输入价格仅为普通输入的 2%，成本降低 98%。
+简评：此次发布的核心看点是百万级上下文、原生多模态能力与低价 API 的组合。尤其是缓存输入价格低至每百万 Token 0.006 美元，有望显著降低长上下文复用、多轮 Agent 调用及大型代码库分析的成本。官方尚未披露具体推理速度、基准测试成绩及长上下文任务表现，实际性能与性价比仍需进一步验证。</description>
+    </item>
+    <item>
+      <title>[P1] 特朗普拒绝签署美国 AI 芯片出口管制新法案，但将允许其生效</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</link>
+      <guid isPermaLink="false">ai-news-1479</guid>
+      <pubDate>Mon, 28 Dec 2026 15:13:10 +0000</pubDate>
+      <description>美国国会一致通过《2026 年出口管制现代化法案》，禁止向中国销售英伟达最先进的 Blackwell 芯片。特朗普虽公开反对，但将允许法案生效。
+核心看点：美国国会上周一致通过《2026 年出口管制现代化法案》。；法案禁止向中国销售英伟达最先进的 Blackwell 芯片。；特朗普称该法案方向错误，将严重损害美中关系，但不会阻止其生效。；对 AI 芯片走私问题的担忧是推动立法的因素之一。
+简评：该法案将进一步收紧中国获取先进 AI 算力的渠道，可能影响英伟达在华业务及中国大模型企业的算力采购策略。特朗普的反对表态与国会一致通过法案形成鲜明对比，反映出美国行政部门与立法部门在对华 AI 芯片管制上的分歧。原文为节选，尚未披露完整管制范围及具体执行细则。</description>
+    </item>
+    <item>
+      <title>[P0] 腾讯混元发布物理智能体框架 Hypa，Hy4-Hypa 机器人仿真任务成功率从 34% 提升至 64.7%</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&amp;mid=2247499502&amp;idx=1&amp;sn=5dfa8307511b786ef8de93a3451bacbe</link>
+      <guid isPermaLink="false">ai-news-1480</guid>
+      <pubDate>Mon, 28 Dec 2026 14:19:00 +0000</pubDate>
+      <description>腾讯混元发布 Hypa，复用 Claude Code、Codex 等 Coding Agent 框架，通过五个基础接口连接机器人，结合规模化仿真与轨迹训练，使 Hy4-Hypa 任务成功率近乎翻倍，单任务成本降低约 59%。
+核心看点：Hypa 直接复用现有 Coding Agent Harness，仅通过五个基础接口实现机器人感知、控制与反馈，并隐藏仿真器特权信息。；构建 AutoRoboTask 合成数据管线，利用 Coding Agent 自动生成仿真环境、任务、判分逻辑及多轮交互轨迹。；基于 Hy4 Base，混合 30 万条通用 Agent 轨迹与 10 万条机器人 Agent 轨迹训练得到 Hy4-Hypa。；在 RoboDojo 和 RoboTwin 2.0 两项仿真基准上，平均成功率从 34.0% 升至 64.7%，Token 消耗减少约 66%，单任务成本从 1.28 美元降至 0.52 美元。；在未参与训练的 RoboCasa365 移动单臂厨房任务上，成功率从 23% 提升至 46%，展现跨机器人本体泛化能力。
+简评：Hypa 的核心看点是将 Coding Agent 的推理、规划和代码执行能力直接迁移至机器人控制，而非另建一套独立的具身智能体系。其通过极简工具接口与规模化可验证仿真环境，将数字智能体的训练方法引入物理世界。实验结果显示，专项轨迹训练不仅提升了任务成功率，也显著降低了交互成本，并展现出跨本体迁移潜力。消融实验还表明，准确的相机标定比增加高层几何工具更有价值。不过，目前主要成果仍来自仿真评测，真机泛化与大规模强化学习尚待验证，文章也未明确宣布框架或模型权重已开放下载。</description>
+    </item>
     <item>
       <title>[P1] 谷歌为 Gemini 4 Carbon 和 Neon 增设密码分析限制，部分理论数学研究也将受限</title>
       <link>https://www.qbitai.com/2026/12/519945.html</link>
@@ -221,60 +275,6 @@
       <description>据 TechCrunch 统计，至少 16 名研究员及工程师离开 OpenAI、Anthropic 等机构，多人警告 AI 发展速度超过安全研究进度，呼吁政府干预。
 核心看点：自 2026 年 2 月以来，至少 16 名研究员及工程师主动离职或被解雇，涉及 OpenAI、Anthropic 和 Google DeepMind 等机构。；多名前沿研究员担忧 AI 递归自我改进（RSI）加速，现有对齐技术和安全机制不足以控制未来系统。；Google DeepMind 可解释性研究负责人 Neel Nanda 等人转投独立安全评估机构 METR，部分前员工加入非营利组织 Encode 推动立法。；OpenAI 前研究员 Tomek Korbak 在宣誓证词中称，安全研究员经常需要为已经作出的产品发布决定事后提供依据。；据报道，Anthropic 试行新模型用于提升 AI 能力前的 14 天等待期，Sam Altman 则提议设立有权限制 AI 能力的联邦机构。
 简评：这轮离职潮值得关注的不只是人才流动，更是部分核心研究员对实验室内部安全治理机制失去信心。随着 AI increasingly 参与自身研发，递归自我改进的安全性成为争议焦点。多名研究员转向独立评估和政策倡导，反映出部分业内人士认为企业自愿约束已不足以应对潜在风险。算力上限、研发等待期和强制第三方安全测试可能成为后续监管博弈的重点。不过，离职人员的风险判断并不代表行业共识，具体风险程度仍需独立证据验证。</description>
-    </item>
-    <item>
-      <title>[P0] Tibo：首轮额度重置已基本生效，第二轮将于 12 月 26 日完成</title>
-      <link>https://x.com/thsottiaux/status/2136595292728484104</link>
-      <guid isPermaLink="false">ai-news-1428</guid>
-      <pubDate>Fri, 25 Dec 2026 22:49:48 +0000</pubDate>
-      <description>Tibo 表示，首轮额度重置已基本生效，第二轮将于太平洋标准时间 12 月 26 日下午 4 点前完成。
-核心看点：首轮重置原定于太平洋标准时间 12 月 25 日下午 1 点前生效，目前已基本完成。；第二轮重置将在北京时间 12 月 27 日上午 8 点前完成。；推文未明确具体产品、适用套餐及用户覆盖范围。
-简评：连续两轮额度重置有望缓解用户在假期期间的使用限制。不过，推文仅确认了重置进度和时间，未说明是否覆盖全部用户，也没有提及永久性配额调整。</description>
-    </item>
-    <item>
-      <title>[P0] 阿里发布音乐生成大模型 HappyShrimp 2.0：支持精准人声模仿、局部精编及10分钟长曲生成，开放 API</title>
-      <link>https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&amp;mid=2247501871&amp;idx=1&amp;sn=70d814fb83a8736a8e28e452387dee5a</link>
-      <guid isPermaLink="false">ai-news-1429</guid>
-      <pubDate>Fri, 25 Dec 2026 10:12:00 +0000</pubDate>
-      <description>阿里发布快乐虾米 2.0，支持最多三段音频多维参考、双音色对唱、歌词及旋律局部编辑和10分钟长曲生成，已上线网页端、安卓端并开放 API。
-核心看点：精准人声模仿：可捕捉音色、唱法、咬字习惯及地域口音，支持通过自然语言控制双音色对唱与和声分工。；多维音频参考：最多上传三段参考音频，分别提取并融合旋律、人声、曲风、节奏、配器等元素。；局部精细编辑：通过自然语言指定修改片段，支持歌词替换与旋律调整，同时保留原有音色、编曲及整体结构。；长曲生成：单次生成时长上限提升至10分钟，支持按秒规划段落时长、配器及人声进出节点。；正式开放 API 调用，国内同步上线 PC 网页端、安卓端及多个第三方 AI 创作平台。
-简评：此次升级的核心是提升 AI 音乐生成的可控性，从依赖反复生成筛选结果，转向多源参考、局部修改和时间轴控制相结合的创作流程。局部编辑有望降低反复生成的成本，10分钟长曲及分秒级结构控制则拓展了影视配乐、短剧和播客等应用场景。API 开放也为第三方内容创作工具集成提供了条件。不过，官方尚未披露模型架构、量化评测、API 定价及人声模仿相关授权机制，长时生成稳定性与局部编辑保真度仍待实际验证。</description>
-    </item>
-    <item>
-      <title>[P1] 腾讯云联合 MiniMax 完成 20 余项强化学习沙箱优化，启动耗时降至 60 毫秒</title>
-      <link>https://www.qbitai.com/2026/12/519501.html</link>
-      <guid isPermaLink="false">ai-news-1413</guid>
-      <pubDate>Fri, 25 Dec 2026 07:33:54 +0000</pubDate>
-      <description>腾讯云为 MiniMax 大模型后训练重构 Agent Runtime，支持每分钟创建 16 万个异构镜像沙箱，并通过快照分叉和 Harness 解耦提升强化学习效率。
-核心看点：MiniMax 从 M2.5 迭代至 M4 期间，在腾讯云单日创建沙箱的峰值已超千万个。；通过并行无锁调度、轻量化网络和弹性块存储，Agent Runtime 实现 60 毫秒启动，不同镜像场景下每分钟可创建 16 万个沙箱。；快照分叉支持从任务中间状态并行探索多种解法，避免重复执行前序步骤。；任务环境与智能体执行框架（Harness）解耦，将镜像维护数量从 M×N 降至 M+N。；腾讯云已支持 MiniMax、阶跃星辰、面壁智能等 10 多家模型厂商开展大模型后训练。
-简评：这项工程实践揭示了大规模 Agent 强化学习中容易被忽视的瓶颈：CPU 侧环境交付速度和高并发下的长尾延迟会影响 GPU 利用率。快照分叉让长程任务能够复用中间状态，Harness 解耦则降低了多环境实验的维护成本。两者都体现出后训练基础设施正从一次性沙箱向支持状态复用和并行探索的运行环境演进。不过，相关性能数据来自腾讯云，文中未披露端到端训练提速幅度、GPU 利用率变化或成本降幅。</description>
-    </item>
-    <item>
-      <title>[P1] Nous Research 联创称 Anthropic 限制员工参与开放 AI 研究，卡帕西入职后中断合作讨论</title>
-      <link>https://www.qbitai.com/2026/12/519486.html</link>
-      <guid isPermaLink="false">ai-news-1414</guid>
-      <pubDate>Fri, 25 Dec 2026 07:27:55 +0000</pubDate>
-      <description>Teknium 爆料称 Anthropic 禁止员工参与开放 AI 研究，卡帕西入职后停止预训练研究讨论，Adam 共同发明人 Kingma 也被指险遭解雇，相关内部规定尚未获官方证实。
-核心看点：Teknium 称，卡帕西加入 Anthropic 当天便停止了使用 nanoGPT 复现 Nous Research 预训练研究的讨论。；Teknium 指称，Adam 优化器共同发明人 Durk Kingma 因参与分布式训练论文 DeMo 险遭解雇，但本人及 Anthropic 均未证实。；DeMo 论文脚注明确指出，Kingma 在加入 Anthropic 前已以独立研究者身份完成相关工作。；据报道，Anthropic 将从下一代 Claude Opus 开始限制外部用户开展预训练研究，涉及训练数据、分词器、模型架构、优化器及规模扩展五个领域。；相关请求可能触发模型从 Opus 5.6 自动降级至 Opus 5.5，而 Anthropic 内部研究模型不受此限制。
-简评：此次争议反映了前沿 AI 实验室在技术开放、商业竞争与安全治理之间的矛盾。Anthropic 希望通过限制训练效率相关研究的传播，降低算法突破带来的算力放大效应，但对内外部研究采取不同限制，也引发了对科研公平性和技术集中化的质疑。需要区分的是，公开的研究发布策略及产品使用限制，并不能直接证明公司全面禁止员工参与开放研究。Teknium 对内部规定及 Kingma 险遭解雇的指控仍待独立核实。</description>
-    </item>
-    <item>
-      <title>[P1] Antigravity 应用新增 30 种语言本地化支持，可自动跟随系统语言</title>
-      <link>https://x.com/_mohansolo/status/2136353322076643684</link>
-      <guid isPermaLink="false">ai-news-1416</guid>
-      <pubDate>Fri, 25 Dec 2026 06:48:18 +0000</pubDate>
-      <description>Varun Mohan 宣布，AI 编程工具 Antigravity 现已支持 30 种语言本地化，并可自动同步系统语言，回应全球用户的多语言需求。
-核心看点：Antigravity 应用现已支持 30 种语言本地化。；应用可自动同步设备的系统语言，无需用户手动切换。；Varun Mohan 表示，多语言支持一直是用户呼声较高的功能，Antigravity 的全球用户规模也在快速增长。
-简评：此次更新属于 AI 编程工具的国际化体验升级，有助于降低非英语用户的使用门槛，推动 Antigravity 在全球市场的普及。更新主要涉及应用界面本地化，不涉及底层模型能力、编程性能、使用额度或定价变化。</description>
-    </item>
-    <item>
-      <title>[P1] 腾讯云发布新版 AI 网关：整合模型、MCP 和 Agent 网关，推出 AI 注册中心</title>
-      <link>https://www.qbitai.com/2026/12/519436.html</link>
-      <guid isPermaLink="false">ai-news-1418</guid>
-      <pubDate>Fri, 25 Dec 2026 06:04:38 +0000</pubDate>
-      <description>腾讯云新版 AI 网关统一管理多模型调用、MCP 工具和跨平台 Agent 协作，新增 Token 压缩功能，并推出 AI Registry，支持企业集中治理 AI 资源。
-核心看点：整合模型、MCP 和 Agent 三大网关，统一提供身份认证、权限管理、流量控制及调用审计。；支持 OpenAI 与 Anthropic 接口协议双向转换，可按用户意图、请求长度、时延及数据敏感性智能路由，并支持故障自动切换。；新增 Token 压缩功能，可压缩 Agent 执行过程中的日志及搜索结果；据腾讯云介绍，精确缓存与语义缓存可在高频问答场景节省 30% 至 60% 的 Token 费用。；支持导入 OpenAPI 文档批量生成 MCP 工具，无需修改后端代码，并可针对单个工具配置权限、限流和熔断策略。；推出 AI Registry，统一登记和检索 MCP 服务、Agent 及 Skill，支持 A2A 协议和 Dify 等平台的跨 Agent 任务委派与调用审计。
-简评：此次升级的核心是将传统微服务治理能力延伸至 Agent 基础设施。随着 Agent 自主决定模型选择、工具调用和任务委派，企业需要在动态调用链中持续管理权限、成本与故障风险。腾讯云通过统一网关和注册中心，将模型调度、工具开放及多 Agent 协作纳入同一治理体系，对已有复杂业务系统的企业具有实际工程价值。不过，文中的成本节省数据限于特定高频问答场景，未披露独立测试结果，也未量化 Token 压缩对任务准确率的影响。</description>
     </item>
   </channel>
 </rss>
