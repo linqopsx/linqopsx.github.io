@@ -1,23 +1,21 @@
 {
   "schema_version": 1,
-  "status": "elevated",
-  "likelihood_score": 0.2102,
+  "status": "low",
+  "likelihood_score": 0.0474,
   "prediction": {
     "window_start": "2027-01-03T00:46:10.250000Z",
     "window_end": "2027-01-03T23:09:30.750000Z",
-    "prob_24h": 0.2102,
-    "prob_48h": 0.3486,
+    "prob_24h": 0.0474,
+    "prob_48h": 0.115,
     "median_interval_days": 7.4416,
     "iqr_days": 0.9329,
-    "days_since_last_reset": 1.0,
+    "days_since_last_reset": 1.44,
     "sample_size": 5,
     "reasons_en": [
-      "1d elapsed in a ~7.4d typical reset cycle.",
-      "Recent Codex quota hint from Tibo (48h)."
+      "1.44d elapsed in a ~7.4d typical reset cycle."
     ],
     "reasons_zh": [
-      "距上次重置已过 1 天（历史中位周期约 7.4 天）。",
-      "近 48 小时 Tibo 提及 Codex 配额动态。"
+      "距上次重置已过 1.44 天（历史中位周期约 7.4 天）。"
     ]
   },
   "last_confirmed_reset": {
@@ -173,6 +171,6 @@
     "x-openai",
     "openai-status"
   ],
-  "generated_at": "2026-12-28T01:23:52.671290Z",
-  "content_hash": "97036f606dae49e1a385ea430c7e86314a1b428e2772d79dbac8b7e556569810"
+  "generated_at": "2026-12-28T11:56:51.449262Z",
+  "content_hash": "f093a4c17f593be5ac1c48e55988e4ac3f4567dc44de66620f0a04ed51a4116b"
 }
