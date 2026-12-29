@@ -5,7 +5,16 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:27:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:49:19 +0000</lastBuildDate>
+    <item>
+      <title>[P1] Meta AI 负责人 Alexandr Wang 称人类“愚蠢”，预言 AI 超越人类后人类将无需工作</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</link>
+      <guid isPermaLink="false">ai-news-1502</guid>
+      <pubDate>Tue, 29 Dec 2026 22:44:41 +0000</pubDate>
+      <description>Meta 首席 AI 官 Alexandr Wang 在私人活动中表示，AI 迟早会超越人类，在创业和经营企业方面表现得更好，其言论与 Meta 公开宣传的 AI 愿景形成反差。
+核心看点：《纽约时报》获得了 Alexandr Wang 在一场面向初创公司创始人的私人活动中的录音。；Wang 认为，Meta 及其他公司开发的 AI 迟早会超越人类能力。；他直言人类“非常愚蠢”，并断言 AI 在创办和经营企业方面将优于人类。；Wang 预言未来人类将无需工作，其表态与扎克伯格公开强调的 AI 赋能创业愿景存在明显差异。
+简评：作为 Meta 的核心 AI 决策者，Wang 的私人表态反映出其对 AI 长期能力及人类经济角色变化的激进预期。值得关注的是，他强调 AI 对人类能力的替代，而扎克伯格的公开叙事更侧重 AI 对个人创业能力的增强。不过，这些言论属于个人预测，并不代表 Meta 正式调整战略，报道也未提供相关技术突破或实现时间表。</description>
+    </item>
     <item>
       <title>[P1] TechCrunch 展望 2027 年：AI 使用成本下降，基础设施建设成本上升</title>
       <link>https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/</link>
@@ -14,6 +23,33 @@
       <description>自夏季以来，Token 消耗量增长 89%，但总支出持平。开放权重模型与推理效率提升正削弱模型溢价，算力建设成本攀升则可能加速 AI 云服务商洗牌。
 核心看点：Token 消耗量增长 89%，总支出却未同步增加，AI 使用量增长能否转化为收入增长受到质疑。；企业调查显示，58% 的高级决策者报告生产力提升，42% 报告成本下降，仅 21% 报告收入增长。；投资者对 2027 年 GPU 租赁价格走势存在分歧，但电力、网络、建设和融资成本仍将压迫依赖举债扩张的新兴 AI 云服务商。；推理模型、更长的 Context Window 和自主 Agent 将推动基础设施投资从单芯片性能转向内存、网络、供电及整体计算效率。；受访投资者预计，中国实验室将凭借低价模型争夺全球分发市场，OpenAI 和 Anthropic 则可能进一步布局应用与企业工作流。
 简评：文章揭示了 AI 商业化的核心矛盾：模型能力不断增强、单位推理成本持续下降，却未必能带来足以覆盖基础设施投资的收入增长。开放权重模型若能满足多数企业需求，闭源前沿模型将面临更大的定价压力，竞争优势可能转向专有数据、客户关系和工作流整合。与此同时，依赖债务融资的算力供应商将更容易受到资本成本和租赁价格波动的冲击。值得注意的是，文中关于 GPU 价格、行业整合及中美竞争格局的判断主要来自投资者预测，并非已确定的市场变化。</description>
+    </item>
+    <item>
+      <title>[P1] Google 2026 年度回顾：60 项重大动态，涵盖 Gemini 4 系列、Gemma 4 与第八代 TPU</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</link>
+      <guid isPermaLink="false">ai-news-1506</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
+      <description>Google 汇总 2026 年 60 项重大动态，回顾 Gemini 从 3.1 到 4 系列的演进，以及开放模型、多模态生成、Agent、AI 芯片和产品生态进展。
+核心看点：Gemini 从年初的 3.1 Pro 持续迭代至 3.8 系列，9 月以 Argon 开启 Gemini 4 系列。；下半年陆续推出 Carbon、Neon、Hydrogen、Titanium 和 Helium，覆盖网络防御、高吞吐量推理及并行子 Agent 等场景。；开放模型包括 Gemma 4、可在笔记本电脑运行的 Gemma 4 12B、轻量级多模态嵌入模型 EmbeddingGemma 2 和生物研究模型 CellGemma。；多模态产品持续更新，包括 Nano Banana 3、Genie 4、Gemini 4 Live 和 Gemini 4 Live Translate。；发布第八代 TPU 8t 和 TPU 8i，分别面向训练与推理；Tasks in Gemini 在六个国家免费开放。
+简评：这是一篇年度汇总，而非新模型的独立发布公告。全年动态显示，Google 在持续迭代通用模型的同时，进一步细分网络安全、实时语音、机器人和高并发 Agent 等应用方向，并通过开放模型、自研 TPU 和消费级产品构建完整的 AI 生态。值得关注的是 Gemini 4 系列采用元素名称区分模型，以及 Helium 对并行子 Agent 和高吞吐量工作负载的强调。文章未提供具体基准成绩、API 定价或技术架构细节，尚不足以判断各模型的实际性能提升。</description>
+    </item>
+    <item>
+      <title>[P0] Google 12 月 AI 发布汇总：Gemini Helium 输出 token 减少超 40%，多款前沿模型及 Agent 上线</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</link>
+      <guid isPermaLink="false">ai-news-1505</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
+      <description>Google 发布 Gemini Helium、Titanium、Nano Banana 3、Lyria 4 等新模型，推出全双工多模态交互与新一代 Gemini Agent，并开放 CellGemma、MedGemma 2 医疗模型。
+核心看点：Gemini Helium 持平 Hydrogen 的最高智能评分，输出 token 减少超 40%，内部测试中实时编程预估成本降低 20% 至 30%，正逐步接入 Gemini API、AI Studio 等平台。；网络安全模型 Gemini Titanium 在 Google 测试中发现的已验证漏洞数量达到同类竞品的 5 倍，目前仅向获批合作伙伴开放。；Nano Banana 3 支持对象级编辑、图层拆分及最高 8K 放大；Lyria 4 支持带时间戳的多轨音乐生成与局部修改；Gemini Live Duplex 1 实现视听与说话同步进行。；Gemini Decision 2 可直接输出多模态问题的校准概率，基准评分提升 13 分，每百万输入 token 收费 0.10 美元，不收取输出 token 费用。；新版 Gemini Agent 支持跨应用后台执行任务，企业版可接入 Anthropic 和 OpenAI 模型；Google 同时推出开放模型 CellGemma 和支持离线运行的 MedGemma 2。
+简评：本轮更新的核心是降低高能力模型的推理成本，并针对安全、决策、实时交互及内容创作推出专用模型。Helium 在维持智能评分的同时显著减少输出 token，有望降低编程和多步骤 Agent 工作流的使用成本；Decision 2 的直接概率输出与免输出计费机制，则为大规模分类和自动评估提供了更经济的选择。企业版 Gemini Agent 允许接入竞争对手模型，也体现了 Google 对跨模型工作流平台的布局。需要注意，文章属于月度发布汇总，多项性能与成本数据来自 Google 内部测试，实际收益仍需独立评测验证，部分模型也尚未全面开放。</description>
+    </item>
+    <item>
+      <title>[P0] 字节跳动发布 SeedWorld 世界模型：支持可编程世界模拟，五项公开基准刷新最佳成绩</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzkzMDY5MzYxNg==&amp;mid=2247495572&amp;idx=1&amp;sn=fa9cfbd42971b23d13e827de5b84f643</link>
+      <guid isPermaLink="false">ai-news-1507</guid>
+      <pubDate>Tue, 29 Dec 2026 14:50:00 +0000</pubDate>
+      <description>SeedWorld 1.0 Preview 支持空间、运动与事件独立控制、实时交互及原生音视频生成，并验证了模型内强化学习对机器人真机任务的提升效果，现已向受邀企业开放。
+核心看点：探索可编程世界模型（Programmable World Model）范式，支持精确控制空间布局、物体运动、相机视角及事件逻辑。；支持从图像、视频、草图和三维几何体构建 4D 世界，可通过键鼠、自然语言或拖拽轨迹进行实时交互。；具备物理现象模拟、长时场景记忆、多视角一致性及视频、环境音、对白和音乐联合生成能力。；据官方评测，在物理预测、视听物理、相机控制、交互导航和长时模拟五项公开基准上均超越此前最佳成绩。；通过 SeedWorld 模拟环境开展 VLA 强化学习，机器人真机任务成功率随训练算力增加而稳步提升；预览版已开放企业邀测及候补申请。
+简评：SeedWorld 的核心看点是将世界模型从提示词驱动的场景生成推进到可编程、可交互的环境模拟。空间、运动和事件的独立控制，为游戏开发、内容创作和具身智能训练提供了更精细的操作方式。尤其值得关注的是，字节跳动通过模型内多步交互和强化学习，验证了模拟训练对机器人真机任务的正向迁移效果，为世界模型作为 VLA 训练环境提供了实验依据。不过，文章正文未披露各项基准的具体分数、真机任务成功率增幅及交互延迟，实际泛化能力和训练成本仍待进一步验证。目前仅面向受邀企业开放，并非全面公测。</description>
     </item>
     <item>
       <title>[P1] The Verge 体验 Claude 办公套件：AI 原生办公或加剧职场低质内容泛滥</title>
@@ -59,6 +95,15 @@
       <description>DeepSeek 研究员刘胜与透露团队引入大量华为芯片，Attention 算子张量单元利用率超 98%；V4.1 Flash 在昇腾算子编写测试中的任务解决率已升至 65.3%。
 核心看点：刘胜与透露，DeepSeek 团队将华为平台上的算子优化至 95% 以上的 MFU，其编写的 Attention 算子张量单元利用率超过 98%。；在昇腾 950DT 算子编写测试中，DeepSeek V4 Pro、10 月版和 12 月版 V4.1 Flash 的任务解决率分别为 6.7%、50% 和 65.3%。；以 10 月版为基准，12 月版 V4.1 Flash 生成的算子效率加速比达到 3.57 倍。；新版 V4.1 Flash 已采用英伟达 GPU 与华为昇腾 950DT 联合训练，DeepInfer 推理框架也已针对昇腾进行多项优化。；刘胜与的工作重心已从手写算子转向分析 Agent 执行轨迹、构造训练数据、打磨 Skill 和提供反馈，推动模型参与下一代模型研发。
 简评：值得关注的是国产算力适配与 AI 辅助研发正在形成相互促进的关系：工程师将底层算子优化经验转化为模型能力，模型再参与训练和推理基础设施的优化。昇腾算子测试成绩的提升为这一趋势提供了量化依据，但尚不足以证明模型已实现完全自主的递归自我改进。此外，95% 以上的 MFU 和 98% 以上的张量单元利用率均属于特定算子的性能指标，不能直接等同于整套训练集群的利用率。V5 采用昇腾作为核心训练算力仍属产业链消息，尚未获得官方确认。</description>
+    </item>
+    <item>
+      <title>[P0] 腾讯混元发布并开源 Hypa：复用 Coding Agent 驱动机器人，任务成功率提升至 64.7%</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&amp;mid=2247499511&amp;idx=1&amp;sn=6d6d9acaf82e2e10d4908691c23a7910</link>
+      <guid isPermaLink="false">ai-news-1508</guid>
+      <pubDate>Tue, 29 Dec 2026 02:46:00 +0000</pubDate>
+      <description>腾讯混元发布具身智能框架 Hypa，将 Coding Agent 拓展至机器人控制，Hy4-Hypa 任务成功率从 34% 提升至 64.7%，单任务成本下降约 59%。
+核心看点：复用 Claude Code、Codex 等 Coding Agent 底座，将机器人观测与动作封装为五个极简接口。；通过仿真批量生成任务，支持从真机视频反推环境，自动完成场景构建、难度调整和结果评估。；Hy4-Hypa 任务成功率从 34% 提升至 64.7%，单任务成本从 1.28 美元降至 0.52 美元。；仅在固定双臂机器人上训练，迁移至未见过的单臂厨房任务时，零样本成功率从 23% 提升至 46%。；移除深度图和相机标定后，Hy4 成功率下降超过 80%，额外几何工具则未带来稳定提升。
+简评：Hypa 的核心价值在于探索将成熟 Coding Agent 的代码生成与推理能力迁移到物理世界，通过精简接口和自动化仿真降低机器人任务训练成本。跨机器人形态的零样本迁移结果显示出一定的泛化潜力。消融实验也表明，准确的空间观测信息可能比增加专用工具更重要。不过，团队仍将真机部署和大规模强化学习列为下一步计划，现阶段成果尚需真实物理环境验证。此次明确开源的是框架，文章未说明模型权重是否开放。</description>
     </item>
     <item>
       <title>[P0] Tibo 预告将于太平洋时间下午 4 点前重置使用额度</title>
@@ -230,51 +275,6 @@
       <description>量子位回顾 AI 创作从复杂工作流向自然语言指挥的演进，指出大模型通过编程和调用专业软件提升创作能力，但订阅成本与使用额度正限制创作者的试错空间。
 核心看点：文章通过鹈鹕骑车、水滴城市等案例，对比 Claude 4.5 与 Claude 5.6、GPT-5.6 Sol 与 GPT-6.3 Astra 的动画创作能力。；GPT-6.3 Astra 宣传片制作使用 Python 和 Blender；据文章援引 Anthropic 的介绍，Opus 5.6 无需专门的图像视频训练即可通过编程制作视觉内容。；AI 创作流程从手动配置 ComfyUI、跨平台协作，逐步转向由模型自主编程、调用专业软件并完成渲染。；据创作者披露，AI 复原圆明园项目参考了 300 多份历史资料，运行约 24 小时，消耗约 30 亿 Token。；文章指出，不同订阅套餐的每周使用额度直接影响复杂项目的迭代次数，而搭载 GPT-Ada 的 Voyager 计划目前面向企业和研究机构。
 简评：文章值得关注的核心是 AI 创作能力与资源成本之间的矛盾。随着通用大模型能够通过编程和工具调用完成复杂视觉任务，创作者的技术门槛正在下降，但长时间运行、多方案探索和反复修改仍需要大量推理资源。模型访问权限和订阅额度因此可能成为影响创作质量的重要变量。本文属于年度趋势观察，并非新模型发布或订阅政策调整公告；所列能力对比主要来自展示案例，缺少统一基准和可复现的成本测试。</description>
-    </item>
-    <item>
-      <title>[P1] OpenAI 翁家翌探索启发式学习：GPT-6.3 Astra 生成的非神经网络分类器在 ImageNet 上超越 AlexNet</title>
-      <link>https://www.qbitai.com/2026/12/519778.html</link>
-      <guid isPermaLink="false">ai-news-1440</guid>
-      <pubDate>Sun, 27 Dec 2026 04:32:38 +0000</pubDate>
-      <description>据报道，GPT-6.3 Astra 生成的237行 Python 推理程序在 ImageNet 上取得66%准确率，并在游戏、物理控制及围棋任务中展示了启发式学习的潜力。
-核心看点：ImageNet 分类器采用 Fisher 向量与岭回归，无需神经网络、预训练特征或梯度下降，Top-1 准确率达66.0%，超过 AlexNet 的56.5%，仍低于 ResNet-18 的69.8%。；分类器推理程序仅237行 Python，部署权重为62.18 MiB，在 H200 上的单图推理 P95 延迟为20.77毫秒，与 ResNet-18 相当。；在57款经典 Atari 游戏中，相较半年前的最高分取得53胜2平2负；在11项 MuJoCo 任务中对阵神经网络策略取得7胜1平3负。；约2000行 C++ 围棋程序经过300轮代码迭代和36000盘自弈后，对阵 Pachi 500 胜率达到75%，运行时无需调用大模型。；在 Fashion-MNIST、Omniglot、CamVid 和 NYU Depth V2 四项视觉任务中，非神经网络方案均未超过从零训练的 CNN。
-简评：这项实验的核心价值在于探索 Coding Agent 能否通过环境反馈和代码迭代，自动发现可独立部署的非神经网络策略。需要区分的是，最终程序不依赖神经网络，并不意味着整个研发过程摆脱了神经网络，代码生成仍依赖大模型，岭回归等方法也需要从数据中学习参数。超越 AlexNet 具有历史对照意义，但尚不足以证明该路线优于现代深度学习。后续值得关注代码及评测协议能否公开复现、策略搜索的总计算成本，以及跨任务泛化能力。启发式 AGI 目前仍属研究设想。</description>
-    </item>
-    <item>
-      <title>[P1] Claude Code 创始人谈 AI 编程：持续精简 Harness，纯文本取代向量 RAG，多 Agent 并非越多越好</title>
-      <link>https://www.qbitai.com/2026/12/519770.html</link>
-      <guid isPermaLink="false">ai-news-1441</guid>
-      <pubDate>Sun, 27 Dec 2026 02:20:08 +0000</pubDate>
-      <description>Anthropic 两位工程负责人披露 Claude Code 已近一年完全由 AI 编写，认为至少 80% 的编程体验来自基模，并分享简化 Harness、多 Agent 编排与自动化审查实践。
-核心看点：Boris Cherny 称，Claude Code 的代码已近一年 100% 由 AI 编写，工程师的工作重心转向产品构思、系统设计与结果验证。；Opus 5 发布时，Claude Code 删除约 80% 的系统提示词；Opus 5.5 发布时又削减剩余部分的 20% 至 50%，并持续精简专用工具。；团队放弃基于向量数据库的 RAG 方案，改用纯文本文件管理记忆，通过 grep 搜索代码，并让模型按需动态创建 Agent。；多 Agent 的主要价值是并行提速；潜在的能力增益主要来自更多有效 Token 和相互隔离的 Context Window，普通任务过度拆分反而可能降低效果。；据 Katelyn Lesse 介绍，团队借助 Claude 将核心 API 服务迁移至 Rust，CPU 占用降低 70%、内存占用降低 80%、延迟下降 20%。
-简评：访谈最值得关注的是 Anthropic 对 Agent 工程复杂度的重新评估：随着基模能力增强，固定工作流、角色预设和复杂检索系统可能从能力补偿手段变成性能负担。对 AI 编程工具开发者而言，应在模型升级后重新评估既有 Harness 的必要性，同时加强自动化审查、系统不变量验证与可靠性保障。不过，纯文本优于向量 RAG、多 Agent 收益有限等结论来自特定工程场景，不宜直接推广到所有任务。相关效率与性能数据均为受访者自述，文中未提供独立验证。关于下架 Claude Code 的讨论属于长期愿景，并非正式产品下线通知。</description>
-    </item>
-    <item>
-      <title>[P0] OpenAI 据报道以张量几何统一攻克多项数学猜想，引发对 AI 证明与 Lean 验证的讨论</title>
-      <link>https://www.qbitai.com/2026/12/519757.html</link>
-      <guid isPermaLink="false">ai-news-1442</guid>
-      <pubDate>Sun, 27 Dec 2026 02:15:14 +0000</pubDate>
-      <description>据量子位报道，OpenAI 发布多篇数学手稿，声称借助张量几何证明 abc 猜想、扩展黎曼猜想等重大难题，Anthropic 也取得类似进展，相关成果仍需独立核实。
-核心看点：据报道，OpenAI 分两批发布共 19 篇数学论文及手稿，核心框架为张量的欧几里得几何及其衍生的算术张量几何。；相关论文声称证明矩阵乘法指数等于 9/4，并解决 abc 猜想、Schanuel 猜想、Vojta 猜想及扩展黎曼猜想等重大问题。；Anthropic 数学家 Levent Alpöge 据称在大量使用 Claude 的情况下取得类似成果，可能采用了相近的理论路线。；数论学家 Joshua Zelinsky 对多个证明共享潜在错误以及 Lean 验证体系的可靠性提出疑问。；文章称部分证明已通过 MIT、滑铁卢大学等机构研究者的独立交叉检验，但未提供相关论文仓库及验证报告的直接链接。
-简评：如果报道中的成果得到确认，其意义将远超 AI 自动解题能力提升：AI 可能已经具备发展原创数学理论、建立跨领域联系并系统性解决开放问题的能力。不过，形式化验证通过不等于原始数学命题得到正确表达，也不能单凭多个证明采用同一框架就认定其具有普适性。文章所述突破极为重大，但参考资料主要为社交平台帖子，缺少论文原文、完整形式化证明及独立审查报告，应将其视为有待核实的里程碑级成果声明，而非已获数学界公认的结论。</description>
-    </item>
-    <item>
-      <title>[P0] Plus 用户额度重置已完成，明日将再迎一次节日特别重置</title>
-      <link>https://x.com/thsottiaux/status/2136995950824673692</link>
-      <guid isPermaLink="false">ai-news-1437</guid>
-      <pubDate>Sun, 27 Dec 2026 01:21:52 +0000</pubDate>
-      <description>Tibo 确认 Plus 套餐额度重置虽遇短暂延迟，但现已完成；为庆祝节日，明日还将追加一次重置，最迟于太平洋时间下午 4 点生效。
-核心看点：Plus 套餐本轮额度重置曾短暂受阻，目前已完成。；为庆祝节日，明日将额外重置一次额度。；下一次重置最迟于太平洋标准时间（PST）下午 4 点生效。
-简评：连续两次额度重置将使 Plus 用户在节日期间获得更多可用额度，尤其利好高频使用者。此次属于节日特别安排，未提及常规额度上限或长期重置周期的调整，也未明确其他套餐是否同步享受该福利。</description>
-    </item>
-    <item>
-      <title>[P1] Boris Cherny 分享大型存量代码库的 AI 编程提示词：从历史 Bug 反推 CI 检查</title>
-      <link>https://x.com/bcherny/status/2136982002243101156</link>
-      <guid isPermaLink="false">ai-news-1438</guid>
-      <pubDate>Sun, 27 Dec 2026 00:26:27 +0000</pubDate>
-      <description>Boris Cherny 建议让 AI 编程助手回顾历史 Bug 和回归问题，自动补充能够预防此类问题的 CI 检查，优先采用类型约束和 lint 规则。
-核心看点：面向大型存量代码库（brownfield codebases），利用历史缺陷记录改善代码质量。；让 AI 分析过往 Bug 和回归问题，并实现原本可以阻止这些问题的 CI 检查。；优先采用类型约束、lint 规则等简单的静态检查机制，强调修复方案的稳健性。
-简评：这一提示词将 AI 编程助手的用途从修复单个 Bug 拓展到系统性预防缺陷。其核心价值在于把历史故障经验转化为可重复执行的工程约束，减少同类问题再次出现的机会。对于积累了大量历史提交和缺陷记录的成熟项目，这是一种值得尝试的代码质量治理思路。不过，原帖未提供实际运行效果或量化数据。</description>
     </item>
   </channel>
 </rss>
