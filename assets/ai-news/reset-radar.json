@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "status": "low",
-  "likelihood_score": 0.0581,
+  "status": "announced_upcoming",
+  "likelihood_score": 0.98,
   "prediction": {
-    "window_start": "2027-01-03T00:46:10.250000Z",
-    "window_end": "2027-01-03T23:09:30.750000Z",
-    "prob_24h": 0.0581,
-    "prob_48h": 0.1347,
+    "window_start": "2026-12-30T00:00:00Z",
+    "window_end": "2026-12-31T00:00:00Z",
+    "prob_24h": 0.98,
+    "prob_48h": 0.98,
     "median_interval_days": 7.4416,
     "iqr_days": 0.9329,
-    "days_since_last_reset": 1.89,
+    "days_since_last_reset": 2.25,
     "sample_size": 5,
     "reasons_en": [
-      "1.89d elapsed in a ~7.4d typical reset cycle."
+      "Upcoming reset announced by Tibo."
     ],
     "reasons_zh": [
-      "距上次重置已过 1.89 天（历史中位周期约 7.4 天）。"
+      "Tibo 已预告新一轮配额重置。"
     ]
   },
   "last_confirmed_reset": {
@@ -34,8 +34,55 @@
     "classifier": "llm",
     "excerpt": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.\n\n[Quoted Tweet] @thsottiaux: It is time"
   },
-  "active_announcement": null,
+  "active_announcement": {
+    "event_type": "upcoming_reset",
+    "scope": "unknown",
+    "effective_at": null,
+    "expected_window_start": "2026-12-30T00:00:00Z",
+    "expected_window_end": "2026-12-31T00:00:00Z",
+    "confidence": 0.98,
+    "summary_en": "Another Codex usage reset is scheduled for December 30",
+    "summary_zh": "Codex 将于 12 月 30 日再次重置使用额度",
+    "source_id": "x-tibo-replies",
+    "source_name": "X · Tibo replies (@thsottiaux)",
+    "source_url": "https://x.com/thsottiaux/status/2137714741552595054",
+    "published_at": "2026-12-29T00:58:05Z",
+    "classifier": "llm",
+    "excerpt": "@mgeorgi We will reset again tomorrow"
+  },
   "recent_signals": [
+    {
+      "event_type": "upcoming_reset",
+      "scope": "unknown",
+      "effective_at": null,
+      "expected_window_start": "2026-12-30T00:00:00Z",
+      "expected_window_end": "2026-12-31T00:00:00Z",
+      "confidence": 0.98,
+      "summary_en": "Another Codex usage reset is scheduled for December 30",
+      "summary_zh": "Codex 将于 12 月 30 日再次重置使用额度",
+      "source_id": "x-tibo-replies",
+      "source_name": "X · Tibo replies (@thsottiaux)",
+      "source_url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "published_at": "2026-12-29T00:58:05Z",
+      "classifier": "llm",
+      "excerpt": "@mgeorgi We will reset again tomorrow"
+    },
+    {
+      "event_type": "upcoming_reset",
+      "scope": "unknown",
+      "effective_at": null,
+      "expected_window_start": null,
+      "expected_window_end": "2026-12-29T00:00:00Z",
+      "confidence": 0.99,
+      "summary_en": "Codex usage limits will reset by 4 PM PST",
+      "summary_zh": "Codex 使用额度将在太平洋标准时间下午 4 点前重置",
+      "source_id": "x-tibo",
+      "source_name": "X · Tibo (@thsottiaux)",
+      "source_url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "published_at": "2026-12-28T23:03:48Z",
+      "classifier": "llm",
+      "excerpt": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy."
+    },
     {
       "event_type": "confirmed_reset",
       "scope": "plus",
@@ -131,38 +178,6 @@
       "published_at": "2026-12-19T05:41:43Z",
       "classifier": "llm",
       "excerpt": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.\n\n[Quoted Tweet] @kimmonismus: Now that 6.3 is my daily driver, is miss @thsottiaux daily resets more than ever."
-    },
-    {
-      "event_type": "outage",
-      "scope": "unknown",
-      "effective_at": null,
-      "expected_window_start": null,
-      "expected_window_end": null,
-      "confidence": 1.0,
-      "summary_en": "Service disruption affecting Codex GitHub pull request reviews and other services resolved",
-      "summary_zh": "Codex GitHub 拉取请求审查及其他服务故障已解决",
-      "source_id": "openai-status",
-      "source_name": "OpenAI Status",
-      "source_url": "https://status.openai.com//incidents/01MA5BNV2RZZF6BR4WXDGV5ECD",
-      "published_at": "2026-12-18T20:47:26Z",
-      "classifier": "llm",
-      "excerpt": "Status: Resolved We’ve resolved the service disruption affecting Codex pull request reviews on GitHub, event-triggered ChatGPT Automations, API webhooks, Dots, mobile subscription updates, and the Compliance API. Thank you for your patience. Affected components Batch (Operational) Compliance API (Operational) Responses (Operational) Codex on Web (Operational) Dots (Operational)"
-    },
-    {
-      "event_type": "outage",
-      "scope": "unknown",
-      "effective_at": null,
-      "expected_window_start": null,
-      "expected_window_end": null,
-      "confidence": 1.0,
-      "summary_en": "ChatGPT and Codex recover from elevated error rates",
-      "summary_zh": "ChatGPT 和 Codex 错误率升高问题已解决，服务恢复正常",
-      "source_id": "openai-status",
-      "source_name": "OpenAI Status",
-      "source_url": "https://status.openai.com//incidents/01M9VJT5YX934SDTK57YZT3N62",
-      "published_at": "2026-12-15T01:43:59Z",
-      "classifier": "llm",
-      "excerpt": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Login (Operational) File uploads (Operational) Voice mode (Operational) Search (Operational) Conversations (Operational) Compliance API (Operational) Image Generation (Operational) Agent (Operational) Deep Research (Operational) Plugins (Operatio"
     }
   ],
   "sources_monitored": [
@@ -171,6 +186,6 @@
     "x-openai",
     "openai-status"
   ],
-  "generated_at": "2026-12-28T22:46:33.695594Z",
-  "content_hash": "08599327738d63038e4cc7f5e3dc4df81ba21ee6ce5869d80e1d766d17791268"
+  "generated_at": "2026-12-29T07:27:16.403215Z",
+  "content_hash": "2c5dbb1eb9486d83f26dc214c4251437c86a8ee5322bbd60d608b9f92aba6712"
 }

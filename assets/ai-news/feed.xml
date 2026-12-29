@@ -5,7 +5,16 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:46:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:27:15 +0000</lastBuildDate>
+    <item>
+      <title>[P0] Tibo 预告将于太平洋时间下午 4 点前重置使用额度</title>
+      <link>https://x.com/thsottiaux/status/2137685978311720999</link>
+      <guid isPermaLink="false">ai-news-1487</guid>
+      <pubDate>Mon, 28 Dec 2026 23:03:48 +0000</pubDate>
+      <description>Tibo 宣布将于太平洋标准时间下午 4 点前（北京时间次日上午 8 点前）进行一次额度重置，但未明确涉及的产品及用户范围。
+核心看点：预计于北京时间 12 月 29 日上午 8 点前完成重置。；原帖未明确具体产品、适用套餐及用户覆盖范围。
+简评：此次预告值得关注，额度重置可能让已触及使用上限的用户提前恢复使用。不过，原帖仅提及 reset，尚未确认是否面向全体用户，也没有说明是否涉及长期额度或计费策略调整。</description>
+    </item>
     <item>
       <title>[P0] Google 再次为所有 Antigravity 用户重置 Gemini 额度，原每周刷新时间不变</title>
       <link>https://x.com/googledevs/status/2137670038207467939</link>
@@ -266,15 +275,6 @@
       <description>Agnes AI 分享开源 Harness 的架构、递归式自我改进及训练推理优化实践，称训练显卡利用率从约30%提升至90%，未来计划开放自动化训练服务。
 核心看点：张毅泷认为，企业应通过垂类后训练、场景化 Harness 和在线学习，逐步减少对中心化模型 API 的依赖。；Agnes Harness 已开源，采用前后端解耦和插件式架构，支持 FDE 团队定制行业 Agent，并通过 MHS 连接物理设备。；Harness 层引入递归式自我改进（RSI），将 SOTA 模型的任务执行经验提炼为提示词和可复用的 Skill，降低重复任务对顶尖模型的依赖。；据公司披露，训练管线自动化后显卡利用率从约30%提升至90%；相同显卡配置下，推理并发从8路增至16路，TTFT 减半，TPS 提升50%。；Agnes Video 3.0 Preview 已上线，公司称其在 Artificial Analysis 文生视频榜单排名全球第一，正式版计划整合图生视频能力。
 简评：此次演讲最值得关注的是 Agnes AI 将企业专属智能的积累从模型权重延伸至 Harness 层。通过将高能力模型的执行经验转化为可复用的 Skill，企业有机会在不频繁更新模型权重的情况下优化特定业务流程，并降低推理成本。开源架构与 FDE 部署模式也为行业定制提供了具体路径。不过，文中的训练效率、推理性能及视频模型排名均来自企业披露，缺少完整测试条件和独立验证，尤其需要区分显卡利用率与严格定义的 MFU，不能直接将两者等同。</description>
-    </item>
-    <item>
-      <title>[P1] 2026 年 AI 安全研究员掀起“减速离职潮”：至少 16 人离开顶尖实验室</title>
-      <link>https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</link>
-      <guid isPermaLink="false">ai-news-1427</guid>
-      <pubDate>Fri, 25 Dec 2026 23:25:29 +0000</pubDate>
-      <description>据 TechCrunch 统计，至少 16 名研究员及工程师离开 OpenAI、Anthropic 等机构，多人警告 AI 发展速度超过安全研究进度，呼吁政府干预。
-核心看点：自 2026 年 2 月以来，至少 16 名研究员及工程师主动离职或被解雇，涉及 OpenAI、Anthropic 和 Google DeepMind 等机构。；多名前沿研究员担忧 AI 递归自我改进（RSI）加速，现有对齐技术和安全机制不足以控制未来系统。；Google DeepMind 可解释性研究负责人 Neel Nanda 等人转投独立安全评估机构 METR，部分前员工加入非营利组织 Encode 推动立法。；OpenAI 前研究员 Tomek Korbak 在宣誓证词中称，安全研究员经常需要为已经作出的产品发布决定事后提供依据。；据报道，Anthropic 试行新模型用于提升 AI 能力前的 14 天等待期，Sam Altman 则提议设立有权限制 AI 能力的联邦机构。
-简评：这轮离职潮值得关注的不只是人才流动，更是部分核心研究员对实验室内部安全治理机制失去信心。随着 AI increasingly 参与自身研发，递归自我改进的安全性成为争议焦点。多名研究员转向独立评估和政策倡导，反映出部分业内人士认为企业自愿约束已不足以应对潜在风险。算力上限、研发等待期和强制第三方安全测试可能成为后续监管博弈的重点。不过，离职人员的风险判断并不代表行业共识，具体风险程度仍需独立证据验证。</description>
     </item>
   </channel>
 </rss>
