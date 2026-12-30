@@ -5,7 +5,16 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 23:49:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:52:25 +0000</lastBuildDate>
+    <item>
+      <title>[P1] Meta 首席 AI 官 Alexandr Wang 私下警告：AI 巨头可能掏空经济，与扎克伯格公开表态形成反差</title>
+      <link>https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</link>
+      <guid isPermaLink="false">ai-news-1511</guid>
+      <pubDate>Wed, 30 Dec 2026 00:02:26 +0000</pubDate>
+      <description>Alexandr Wang 在一场非公开活动中预测，AI 将比人类更擅长创业，少数科技巨头可能掏空经济。他随后称相关言论被断章取义，并强调 AI 风险可以缓解。
+核心看点：据《纽约时报》获得的录音，Wang 认为 AI 将比人类更擅长创建企业，少数 AI 巨头可能吸走其他经济部门的财富。；Wang 坦言，加入 Meta 的部分原因是担心少数 AI 巨头主导经济，希望参与这一变革而非被其淘汰。；他预测政府将重新分配 AI 创造的巨额财富，并以挪威为例描述可能出现的社会形态。；上述言论与扎克伯格公开强调 AI 应赋能劳动者而非取代劳动者的立场形成反差。；Wang 为不当措辞道歉，但称报道断章取义；采访者 Neil Mehta 也表示，活动刻意鼓励探讨具有争议性的未来情景。
+简评：作为 Meta 首席 AI 官，Wang 的言论值得关注之处在于，他将 AI 对经济的影响从岗位替代延伸到企业竞争、财富集中与再分配。其对加入 Meta 动机的解释，也反映出对少数 AI 巨头主导经济的担忧。不过，这场讨论旨在探索具有争议性的未来情景，不能直接视为 Meta 的官方战略或 Wang 对未来的确定性判断。</description>
+    </item>
     <item>
       <title>[P1] Meta AI 负责人 Alexandr Wang 称人类“愚蠢”，预言 AI 超越人类后人类将无需工作</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</link>
@@ -266,15 +275,6 @@
       <description>开发者借助 GPT-6.3 Astra 完成888次流体仿真，筛选出高水花次数减少53%的马桶设计，但社区复现发现，加入更真实的物理约束后优势消失。
 核心看点：GPT-6.3 Astra 负责建模、编写二维混合 FLIP/PIC 流体求解器、参数搜索及动画渲染。；通过888次仿真筛选54种马桶截面，最优设计 Custom#18 在120次配对验证中将高水花次数从17次降至8次。；追加1680次仿真实验，探索卫生纸铺设方式及位置对防溅效果的影响。；社区复现发现，引入落体质量、流体阻力并延长模拟时间后，最优设计的高水花次数反而达到38次，高于对照组的23次。；项目代码、数据及设计坐标已在 GitHub 开源，作者公开列出二维模拟、纸巾物理属性简化等八项局限。
 简评：该项目展示了 vibe coding 从常规软件开发向科学计算和工程设计探索延伸的潜力，大模型能够参与从数值求解器编写到自动化参数搜索的完整流程。但社区复现导致实验结论反转，也说明代码能够运行、统计结果可以复现，并不意味着物理模型可靠。相比防溅效果本身，更值得关注的是 AI 辅助工程实践中如何验证建模假设、数值稳定性及现实适用性。现有结果尚不足以证明该设计在真实环境中有效。</description>
-    </item>
-    <item>
-      <title>[P1] 2026 年 AI 创作复盘：Claude 5.6、GPT-6.3 Astra 降低创作门槛，订阅额度成为新瓶颈</title>
-      <link>https://www.qbitai.com/2026/12/519794.html</link>
-      <guid isPermaLink="false">ai-news-1439</guid>
-      <pubDate>Sun, 27 Dec 2026 04:35:02 +0000</pubDate>
-      <description>量子位回顾 AI 创作从复杂工作流向自然语言指挥的演进，指出大模型通过编程和调用专业软件提升创作能力，但订阅成本与使用额度正限制创作者的试错空间。
-核心看点：文章通过鹈鹕骑车、水滴城市等案例，对比 Claude 4.5 与 Claude 5.6、GPT-5.6 Sol 与 GPT-6.3 Astra 的动画创作能力。；GPT-6.3 Astra 宣传片制作使用 Python 和 Blender；据文章援引 Anthropic 的介绍，Opus 5.6 无需专门的图像视频训练即可通过编程制作视觉内容。；AI 创作流程从手动配置 ComfyUI、跨平台协作，逐步转向由模型自主编程、调用专业软件并完成渲染。；据创作者披露，AI 复原圆明园项目参考了 300 多份历史资料，运行约 24 小时，消耗约 30 亿 Token。；文章指出，不同订阅套餐的每周使用额度直接影响复杂项目的迭代次数，而搭载 GPT-Ada 的 Voyager 计划目前面向企业和研究机构。
-简评：文章值得关注的核心是 AI 创作能力与资源成本之间的矛盾。随着通用大模型能够通过编程和工具调用完成复杂视觉任务，创作者的技术门槛正在下降，但长时间运行、多方案探索和反复修改仍需要大量推理资源。模型访问权限和订阅额度因此可能成为影响创作质量的重要变量。本文属于年度趋势观察，并非新模型发布或订阅政策调整公告；所列能力对比主要来自展示案例，缺少统一基准和可复现的成本测试。</description>
     </item>
   </channel>
 </rss>
