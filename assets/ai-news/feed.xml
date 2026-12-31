@@ -5,7 +5,34 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:23:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:47:03 +0000</lastBuildDate>
+    <item>
+      <title>[P0] 据报道，OpenAI Agent 以全新数学方法攻克黎曼猜想，顶尖数学家尚未完全理解</title>
+      <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link>
+      <guid isPermaLink="false">ai-news-1541</guid>
+      <pubDate>Thu, 31 Dec 2026 19:27:58 +0000</pubDate>
+      <description>TechCrunch 援引《纽约时报》称，OpenAI Agent 通过跨领域形成的“张量几何”方法证明黎曼猜想，Anthropic 研究员此前也借助 Claude 宣布获得独立证明。
+核心看点：据报道，OpenAI Agent 从芯片逻辑电路问题出发，发展出被称为“张量几何”的新方法，并将其迁移至代数问题和黎曼猜想。；Anthropic 研究员早三周宣布借助 Claude 通过另一条路径获得证明，引发成果归属争议。；斯坦福大学研究员 Alessandro Masullo 同期公布了一份据称完全未使用 AI 的证明。；牛津大学数论学家 James Maynard 表示，AI 正开始构建真正的数学理论，其方法甚至令顶尖数学家感到陌生。；报道认为，跨学科知识重组可能构成真正的原创性突破，但物理和生物学仍面临现实实验验证的挑战。
+简评：若相关证明通过独立审查，这将是 AI 数学推理与自动化科研领域的里程碑。相比解决单一难题，更值得关注的是 Agent 能否自主发展理论工具，并将其迁移至不同数学领域，这可能意味着 AI 正从已有知识的应用者转向新理论的提出者。不过，本文未提供原始论文、完整证明或同行评审结果，黎曼猜想是否已获公认的严格证明仍需核实，不能仅凭媒体报道认定其已被最终解决。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI 确认 Codex 隐私漏洞：关闭数据分析后仍上传本地 Git diff，相关功能已停用</title>
+      <link>https://x.com/thsottiaux/status/2138705110570336332</link>
+      <guid isPermaLink="false">ai-news-1542</guid>
+      <pubDate>Thu, 31 Dec 2026 18:33:28 +0000</pubDate>
+      <description>Codex 因代码缺陷在用户关闭数据分析后仍上传本地代码变更，涉及未跟踪文件及潜在敏感信息。OpenAI 已停用相关功能，并承诺开展审计。
+核心看点：OpenAI 确认该缺陷于 6 月引入，Git diff 采集逻辑因采用独立代码路径而绕过数据分析设置检查。；独立测试发现，上传内容包括任务开始前已有的代码变更、未跟踪文件，以及开发者在两轮交互之间手动创建的文件。；测试中的多种模拟 API Key、访问令牌及数据库密码均未经脱敏完整上传，但没有证据表明真实凭证已经泄露。；OpenAI 表示相关数据到达服务器后未被使用，且关闭模型训练的偏好始终由服务端强制执行。；团队已停用相关功能并部署服务端丢弃机制，计划重构设置管理逻辑、开展全面审计并公布预期采集的数据清单。
+简评：此次事件暴露了 AI 编程工具在数据采集与隐私控制方面的工程风险。关闭模型训练与关闭数据分析是两套独立机制，即使训练偏好得到严格执行，也不意味着本地代码不会被额外上传。尤其值得关注的是，采集范围超出了 Agent 实际执行的任务，可能涉及企业私有代码和敏感配置。OpenAI 已采取止损措施，但历史数据的保留期限、删除情况、受影响用户范围及其他客户端是否存在同类问题仍有待澄清。</description>
+    </item>
+    <item>
+      <title>[P1] TechCrunch 盘点 AI 项目“墓地”：Character.ai 破产，OpenAI 多款产品下线，AI 编程创业公司接连关停</title>
+      <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</link>
+      <guid isPermaLink="false">ai-news-1543</guid>
+      <pubDate>Thu, 31 Dec 2026 18:30:00 +0000</pubDate>
+      <description>TechCrunch 盘点 2026 年关停、转型或未达预期的 AI 项目，涵盖 OpenAI、Google、Character.ai 及多家 AI 编程创业公司，揭示商业化与平台竞争压力。
+核心看点：据标普全球市场情报 2025 年报告，42% 的企业在多数 AI 项目投入生产前就已将其放弃。；OpenAI 陆续关停 Sora、ChatGPT Atlas、Agent Builder 和 Evals 等产品，并将部分独立功能整合进 ChatGPT；ChatGPT Classic 计划于 2027 年 1 月 30 日退役。；AI 编程创业公司 Rocket 宣布年底关停，Anything 将于 2027 年 1 月 4 日下线应用构建器及现有版本的 Agent 构建平台 Skydive。；Character.ai 因法律、监管及运营压力申请破产，法院批准以超过 3200 万美元出售其消费者平台，应用将在新所有者运营下继续提供服务。；Google 关闭实验性 AI 编程工具 Opal，将相关经验融入 Gemini Skills；OpenAI 投资的 AI 笔记应用 Mem 因未能建立可持续商业模式宣布停运。
+简评：这份年度盘点反映出 AI 应用市场的两类主要风险：一是创业公司难以在融资、用户增长和商业化之间取得平衡；二是基础模型厂商持续将浏览器、自动化、图像生成和 Agent 等能力整合进核心产品，压缩独立应用的生存空间。对于开发者而言，值得关注的是 OpenAI 产品整合及工具迁移带来的平台依赖风险。不过，产品关停并不必然意味着技术失败，Google Opal 和 OpenAI Operator 等案例也体现了实验性产品向主平台功能演进的路径。本文属于行业回顾，而非单项模型下线或迁移公告。</description>
+    </item>
     <item>
       <title>[P1] Qwen-Audio-4-Live 登上 Artificial Analysis 语音交互榜第 5，τ-Voice 2.0 排名第一</title>
       <link>https://x.com/Alibaba_Qwen/status/2138573892587516379</link>
@@ -50,6 +77,15 @@
       <description>阿里通义千问宣布 Qwen-Audio-4-TTS 在 Artificial Analysis 的两项英语语音合成榜单中均排名第一，并已面向全球开放。
 核心看点：Qwen-Audio-4-TTS 在 Speech Arena 的 Provider Voice 和 Controlled Voice 两项英语榜单中均排名第一。；评测结果来自第三方 AI 评测机构 Artificial Analysis。；Qwen 官方宣布模型现已全球可用，此前评测机构称其 API 仅通过阿里云中国站提供。
 简评：Qwen-Audio-4-TTS 在两种不同语音评测设置下均取得英语榜首，体现了其在英语语音合成方面的竞争力。全球开放也有望扩大海外开发者的使用范围。不过，官方推文未明确说明国际版 API 的具体接入渠道、定价及使用限制，仍需进一步确认。</description>
+    </item>
+    <item>
+      <title>[P0] 通义发布 Qwen-Audio-4 系列并上线 API：全双工语音 Agent 支持边聊边办，TTS 与 ASR 全面升级</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&amp;mid=2247501958&amp;idx=1&amp;sn=d2be70a1a482568419446ab5a33f0c16</link>
+      <guid isPermaLink="false">ai-news-1544</guid>
+      <pubDate>Thu, 31 Dec 2026 03:12:00 +0000</pubDate>
+      <description>Qwen-Audio-4 系列 API 正式上线，Live 支持全双工交互与异步多任务执行，TTS 支持 138 种语言及音色与韵律解耦，ASR 支持 153 种语言及原生视觉上下文增强。
+核心看点：Qwen-Audio-4-Live 支持双向打断、前后台协同工具调用及动态任务修改，内部测试应答延迟为 625 毫秒，τ-Voice 2.0 端到端任务完成率达 84.2%。；Live 新增 Standby 模式，空闲时保持连接并降低推理开销，面向桌面语音助手、智能座舱及 AI 硬件等持续在线场景。；Qwen-Audio-4-TTS 支持 138 种语言、24 种中文方言，可独立控制音色与韵律，并精细调节情绪、重音和生成时长。据官方披露，其在 Artificial Analysis 语音合成及声音复刻榜单均排名第一。；Qwen-Audio-4-ASR 支持实时分角色识别、视觉上下文增强及原生文本润色，16 个重点语种的平均错误率由 9.07% 降至 5.24%，相对降低 42.2%。；TTS 部分后训练已在平头哥真武 810 芯片上完成，支持 Megatron、BF16、FlashAttention 和 Triton Kernel，初步实现向国产算力平台迁移。
+简评：本次发布最值得关注的是语音模型向实时 Agent 的演进。Live 通过前后台协同，将低延迟对话与复杂任务异步执行结合，允许用户在任务执行期间继续交流、修改条件或取消部分任务，提升了语音作为 Agent 交互入口的实用性。ASR 原生融合视觉上下文与文本润色，有望减少传统多模型级联方案的计算开销和工程复杂度；TTS 的音色与韵律解耦则增强了专业内容生产的可控性。不过，官方评测显示 Live 在 FDB v3 多步任务中的首次完整成功率为 67.0%，复杂任务可靠性仍有提升空间。文章未披露 API 定价及开放权重计划。</description>
     </item>
     <item>
       <title>[P0] 阿里发布 Qwen-Audio-4 系列：原生全双工语音交互、153 种语言识别与 138 种语言合成</title>
@@ -142,6 +178,15 @@
 简评：作为 Meta 首席 AI 官，Wang 的言论值得关注之处在于，他将 AI 对经济的影响从岗位替代延伸到企业竞争、财富集中与再分配。其对加入 Meta 动机的解释，也反映出对少数 AI 巨头主导经济的担忧。不过，这场讨论旨在探索具有争议性的未来情景，不能直接视为 Meta 的官方战略或 Wang 对未来的确定性判断。</description>
     </item>
     <item>
+      <title>[P1] Hugging Face 发布 ARD 1.0 并上线 Banyan，支持 Agent 动态检索超 12.5 万个公共数据变量</title>
+      <link>https://huggingface.co/blog/agentic-resource-discovery</link>
+      <guid isPermaLink="false">ai-news-1546</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>ARD 1.0 与 OKF 为 Agent 提供统一的数据发现协议，Banyan 支持免 API Key 的 MCP 接入，官方测试显示平均耗时降低 65%、推理成本降低 50%。
+核心看点：ARD 1.0 统一 AI Catalog 条目格式，支持 JSON-LD 元数据扩展、跨目录联邦检索与来源追踪。；Banyan 覆盖 SEC、世界银行、Eurostat 等机构的超 12.5 万个公共数据变量，Agent 可直接从原始发布方获取实时数据。；OKF 使用 Markdown 描述变量定义、单位、API 查询模板及使用注意事项，无需预先配置各数据源的专用连接器。；官方在 18 道多步骤公共数据问题上的测试显示，平均耗时降低 65%，未缓存输入与输出 Token 消耗降低 56%，推理成本降低 50%，各模型准确率持平或提升。；支持免 API Key 的 MCP 接入、本地 OKF 文件检索及企业私有数据目录与公共目录的联邦查询。
+简评：Banyan 的核心创新是将 RAG 的检索对象从文本片段转为结构化的数据源描述，让 Agent 在运行时找到准确的指标与查询方法，再直接访问权威数据源。这有助于减少模型探索陌生 API 和数据表结构的开销，尤其可能提升小型开放权重模型的数据分析能力。ARD 1.0 还将工具、Agent Skills 与数据发现纳入统一协议，为企业整合内外部数据目录提供了可复用的工程方案。不过，性能收益目前来自官方有限题集的测试，实际效果仍取决于目录覆盖率、元数据质量及上游 API 的可用性。</description>
+    </item>
+    <item>
       <title>[P1] Meta AI 负责人 Alexandr Wang 称人类“愚蠢”，预言 AI 超越人类后人类将无需工作</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</link>
       <guid isPermaLink="false">ai-news-1502</guid>
@@ -230,51 +275,6 @@
       <description>Sand.ai 开放 MAGI-2 基础模型权重及推理代码，采用多头潜空间 MoE 架构，每个 Token 激活约 270 亿参数，支持全模态参考和原生音画同步生成。
 核心看点：MAGI-2 拥有 4820 亿参数，预训练数据达 4 万亿 Token，参数规模较 114B 的 Preview 版扩大逾 4 倍。；支持文生视频、首帧图生视频及图片、视频、音频参考生成，可输出 540P 或 720P 有声视频，支持 25FPS 和 12.5FPS。；采用单流 Transformer 和多头潜空间 MoE 架构，每个 Token 仅激活约 270 亿参数，通过分片传输与本地专家路由降低跨设备通信开销。；发布时以 1165 Elo 登顶 Artificial Analysis 图生视频带音频盲测榜，四项任务平均 Elo 达 1150.3，较 Preview 版提升 151.8 分。；BF16 主模型权重达 965GB，官方 540P、25FPS 推理参考配置使用 8 张约 288GB 显存的 GPU，单卡峰值显存占用约 210GB。
 简评：此次开放的核心价值在于让研究机构和开发者无需从头训练，即可在具备较强综合生成能力的旗舰视频模型上开展量化、步数蒸馏、推理加速及软硬件适配研究。多头潜空间 MoE 也为超长多模态序列的专家并行提供了值得关注的工程方案。不过，近 1TB 的权重和高昂的多卡推理需求意味着开放权重并不等于低成本部署。文中提及的量化和少步生成成果来自 Preview 版或其他模型，正式版能否在保留生成质量的同时显著降低成本，仍需实际验证。</description>
-    </item>
-    <item>
-      <title>[P1] OpenAI Codex Cloud 支持 iOS 应用实时预览，可直接在 iPhone 上开发和修改 App</title>
-      <link>https://www.qbitai.com/2026/12/520014.html</link>
-      <guid isPermaLink="false">ai-news-1495</guid>
-      <pubDate>Tue, 29 Dec 2026 04:56:02 +0000</pubDate>
-      <description>Codex Cloud 新增 iPhone 和 iPad 应用实时交互预览，用户无需 Mac 即可在手机上生成和迭代应用原型，但原生编译、签名及真机安装仍需 Xcode。
-核心看点：用户可通过手机版 ChatGPT 的 Codex Cloud，以自然语言生成应用并实时交互预览、修改。；拥有默认云端环境的账号无需手动选择代码仓库即可开始开发。；功能面向拥有 Codex Cloud 访问权限的 ChatGPT Plus、Pro 和 Business 用户开放。；目前支持 iPhone 和 iPad 应用预览，暂不支持 Android 和 Apple Watch。；原生应用编译、代码签名和真机安装仍需配备 Xcode 的 Mac，云端虚拟机状态默认最长保留 7 天。
-简评：此次更新补齐了 Codex Cloud 在 iOS 应用开发中的实时交互预览能力，使用户能够仅凭手机完成从自然语言描述、代码生成到原型验证和迭代的流程。其核心价值在于降低应用创意验证的设备门槛，而非彻底替代 Xcode。由于原生编译、签名和真机安装仍依赖 Mac，现阶段更适合快速原型开发和早期产品验证，尚未覆盖完整的 iOS 应用交付流程。</description>
-    </item>
-    <item>
-      <title>[P1] DeepSeek 研究员刘胜与披露华为昇腾算子优化进展：MFU 超 95%，正教 AI 自主编写算子</title>
-      <link>https://www.qbitai.com/2026/12/519988.html</link>
-      <guid isPermaLink="false">ai-news-1497</guid>
-      <pubDate>Tue, 29 Dec 2026 02:51:21 +0000</pubDate>
-      <description>DeepSeek 研究员刘胜与透露团队引入大量华为芯片，Attention 算子张量单元利用率超 98%；V4.1 Flash 在昇腾算子编写测试中的任务解决率已升至 65.3%。
-核心看点：刘胜与透露，DeepSeek 团队将华为平台上的算子优化至 95% 以上的 MFU，其编写的 Attention 算子张量单元利用率超过 98%。；在昇腾 950DT 算子编写测试中，DeepSeek V4 Pro、10 月版和 12 月版 V4.1 Flash 的任务解决率分别为 6.7%、50% 和 65.3%。；以 10 月版为基准，12 月版 V4.1 Flash 生成的算子效率加速比达到 3.57 倍。；新版 V4.1 Flash 已采用英伟达 GPU 与华为昇腾 950DT 联合训练，DeepInfer 推理框架也已针对昇腾进行多项优化。；刘胜与的工作重心已从手写算子转向分析 Agent 执行轨迹、构造训练数据、打磨 Skill 和提供反馈，推动模型参与下一代模型研发。
-简评：值得关注的是国产算力适配与 AI 辅助研发正在形成相互促进的关系：工程师将底层算子优化经验转化为模型能力，模型再参与训练和推理基础设施的优化。昇腾算子测试成绩的提升为这一趋势提供了量化依据，但尚不足以证明模型已实现完全自主的递归自我改进。此外，95% 以上的 MFU 和 98% 以上的张量单元利用率均属于特定算子的性能指标，不能直接等同于整套训练集群的利用率。V5 采用昇腾作为核心训练算力仍属产业链消息，尚未获得官方确认。</description>
-    </item>
-    <item>
-      <title>[P0] 腾讯混元发布并开源 Hypa：复用 Coding Agent 驱动机器人，任务成功率提升至 64.7%</title>
-      <link>https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&amp;mid=2247499511&amp;idx=1&amp;sn=6d6d9acaf82e2e10d4908691c23a7910</link>
-      <guid isPermaLink="false">ai-news-1508</guid>
-      <pubDate>Tue, 29 Dec 2026 02:46:00 +0000</pubDate>
-      <description>腾讯混元发布具身智能框架 Hypa，将 Coding Agent 拓展至机器人控制，Hy4-Hypa 任务成功率从 34% 提升至 64.7%，单任务成本下降约 59%。
-核心看点：复用 Claude Code、Codex 等 Coding Agent 底座，将机器人观测与动作封装为五个极简接口。；通过仿真批量生成任务，支持从真机视频反推环境，自动完成场景构建、难度调整和结果评估。；Hy4-Hypa 任务成功率从 34% 提升至 64.7%，单任务成本从 1.28 美元降至 0.52 美元。；仅在固定双臂机器人上训练，迁移至未见过的单臂厨房任务时，零样本成功率从 23% 提升至 46%。；移除深度图和相机标定后，Hy4 成功率下降超过 80%，额外几何工具则未带来稳定提升。
-简评：Hypa 的核心价值在于探索将成熟 Coding Agent 的代码生成与推理能力迁移到物理世界，通过精简接口和自动化仿真降低机器人任务训练成本。跨机器人形态的零样本迁移结果显示出一定的泛化潜力。消融实验也表明，准确的空间观测信息可能比增加专用工具更重要。不过，团队仍将真机部署和大规模强化学习列为下一步计划，现阶段成果尚需真实物理环境验证。此次明确开源的是框架，文章未说明模型权重是否开放。</description>
-    </item>
-    <item>
-      <title>[P0] Tibo 预告将于太平洋时间下午 4 点前重置使用额度</title>
-      <link>https://x.com/thsottiaux/status/2137685978311720999</link>
-      <guid isPermaLink="false">ai-news-1487</guid>
-      <pubDate>Mon, 28 Dec 2026 23:03:48 +0000</pubDate>
-      <description>Tibo 宣布将于太平洋标准时间下午 4 点前（北京时间次日上午 8 点前）进行一次额度重置，但未明确涉及的产品及用户范围。
-核心看点：预计于北京时间 12 月 29 日上午 8 点前完成重置。；原帖未明确具体产品、适用套餐及用户覆盖范围。
-简评：此次预告值得关注，额度重置可能让已触及使用上限的用户提前恢复使用。不过，原帖仅提及 reset，尚未确认是否面向全体用户，也没有说明是否涉及长期额度或计费策略调整。</description>
-    </item>
-    <item>
-      <title>[P0] Google 再次为所有 Antigravity 用户重置 Gemini 额度，原每周刷新时间不变</title>
-      <link>https://x.com/googledevs/status/2137670038207467939</link>
-      <guid isPermaLink="false">ai-news-1472</guid>
-      <pubDate>Mon, 28 Dec 2026 22:00:27 +0000</pubDate>
-      <description>Google 宣布再次重置所有 Antigravity 用户的 Gemini 使用额度，且不影响原定的每周额度刷新时间，助力用户在年底使用 Neon 和 Helium 开发。
-核心看点：所有 Antigravity 用户均可享受此次 Gemini 额度重置。；此次额外重置不改变原有每周额度刷新时间。；官方特别提及 Neon 和 Helium，鼓励用户利用新增可用额度完成年底开发任务。
-简评：此次调整属于面向全体用户的额外额度重置，而非永久提高额度上限。由于原定每周刷新时间保持不变，用户可在下次常规刷新前获得额外使用机会。官方未披露具体额度数值，也未宣布长期配额或计费策略变化。</description>
     </item>
   </channel>
 </rss>

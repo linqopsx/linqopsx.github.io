@@ -9,7 +9,7 @@
     "prob_48h": 0.95,
     "median_interval_days": 7.4416,
     "iqr_days": 0.9329,
-    "days_since_last_reset": 4.67,
+    "days_since_last_reset": 4.93,
     "sample_size": 5,
     "reasons_en": [
       "Upcoming reset announced by Tibo."
@@ -186,6 +186,6 @@
     "x-openai",
     "openai-status"
   ],
-  "generated_at": "2026-12-31T17:23:59.656160Z",
-  "content_hash": "895896f2afe00d696c96da47eb17397923b11f49a96cae1c294679e91b32b1f9"
+  "generated_at": "2026-12-31T23:47:03.753562Z",
+  "content_hash": "93b5e93655137f0495dd99f4bf1b87ab40d73cf146891af33b7b4a3ee133bc7a"
 }
