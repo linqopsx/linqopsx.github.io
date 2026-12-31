@@ -5,7 +5,16 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:54:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:23:59 +0000</lastBuildDate>
+    <item>
+      <title>[P1] Qwen-Audio-4-Live 登上 Artificial Analysis 语音交互榜第 5，τ-Voice 2.0 排名第一</title>
+      <link>https://x.com/Alibaba_Qwen/status/2138573892587516379</link>
+      <guid isPermaLink="false">ai-news-1539</guid>
+      <pubDate>Thu, 31 Dec 2026 09:52:03 +0000</pubDate>
+      <description>Qwen-Audio-4-Live Alpha 版在 Artificial Analysis 语音交互指数中获得 88.9 分，排名第 5；在 τ-Voice 2.0 中以 89.6% 的成绩位居第一。
+核心看点：Artificial Analysis Speech to Speech Index 得分达 88.9，排名第 5。；相比 Qwen Audio 3.1 Realtime Flash 的 84.7 分，综合得分提升 4.2 分。；τ-Voice 2.0 成绩从 76.0% 提升至 89.6%，提高 13.6 个百分点，排名第一。；此次评测对象为阿里云上的 Alpha 版本。
+简评：第三方评测显示，Qwen-Audio-4-Live 相较上一代实时语音模型有明显进步，尤其是 τ-Voice 2.0 成绩提升突出。不过，单项排名第一并不意味着整体语音交互能力领先，其综合排名仍为第 5。当前结果基于 Alpha 版本，正式版表现及实际使用体验仍有待验证。</description>
+    </item>
     <item>
       <title>[P1] Qwen-Audio-4-ASR 登顶 AA-WER 非流式语音识别榜单，词错误率仅 1.58%</title>
       <link>https://x.com/Alibaba_Qwen/status/2138511056800755952</link>
@@ -266,15 +275,6 @@
       <description>Google 宣布再次重置所有 Antigravity 用户的 Gemini 使用额度，且不影响原定的每周额度刷新时间，助力用户在年底使用 Neon 和 Helium 开发。
 核心看点：所有 Antigravity 用户均可享受此次 Gemini 额度重置。；此次额外重置不改变原有每周额度刷新时间。；官方特别提及 Neon 和 Helium，鼓励用户利用新增可用额度完成年底开发任务。
 简评：此次调整属于面向全体用户的额外额度重置，而非永久提高额度上限。由于原定每周刷新时间保持不变，用户可在下次常规刷新前获得额外使用机会。官方未披露具体额度数值，也未宣布长期配额或计费策略变化。</description>
-    </item>
-    <item>
-      <title>[P1] OpenAI 提议用困惑度限制 AI 发展速度，研究揭示后训练与推理能力盲区</title>
-      <link>https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</link>
-      <guid isPermaLink="false">ai-news-1473</guid>
-      <pubDate>Mon, 28 Dec 2026 21:27:00 +0000</pubDate>
-      <description>OpenAI 提议以预训练困惑度为前沿模型设定发展上限，但研究发现，即使该指标不再改善，开放权重模型的能力仍可能以原有速度的 52% 提升。
-核心看点：OpenAI 首席科学家 Jakub Pachocki 提议以困惑度（Perplexity）建立行业共同限制，OpenAI 与 Anthropic 已先后披露内部测量数据。；METR 初步分析显示，GPT-4o 与 o1 的预训练对数困惑度均约为 0.904，但两者的数学、编程和推理能力存在显著差距。；OpenAI 一款未发布模型的对数困惑度已降至约 0.73，接近 Pachocki 预计可能出现下一次能力跃升的 0.7 水平。；Aether 对 19 款开放权重推理模型的研究估算，在预训练损失保持不变时，模型能力仍以领先开放权重模型整体进步速度的 52% 提升。；Anthropic 联合创始人 Jared Kaplan 警告，限制预训练可能促使实验室转向强化学习，放大奖励机制缺陷带来的安全风险。
-简评：困惑度相比训练算力更直接地反映预训练成果，但尚不足以作为前沿 AI 能力的统一监管指标。GPT-4o 与 o1 的对比表明，后训练和推理时计算投入可以带来该指标无法捕捉的能力提升。此外，各实验室采用不同的测试数据和计量单位，数值无法直接比较，指标本身也存在被人为操纵的可能。Aether 的研究为量化这一盲区提供了初步证据，但样本较小，且无法将剩余能力提升全部归因于后训练，也不能直接外推至闭源模型。更可靠的监管框架可能需要结合预训练损失、后训练投入、推理计算预算及实际高风险能力评测。</description>
     </item>
   </channel>
 </rss>
