@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "status": "announced_upcoming",
-  "likelihood_score": 0.98,
+  "status": "low",
+  "likelihood_score": 0.1117,
   "prediction": {
-    "window_start": "2026-12-30T00:00:00Z",
-    "window_end": "2026-12-31T00:00:00Z",
-    "prob_24h": 0.98,
-    "prob_48h": 0.98,
+    "window_start": "2027-01-03T00:46:10.250000Z",
+    "window_end": "2027-01-03T23:09:30.750000Z",
+    "prob_24h": 0.1117,
+    "prob_48h": 0.2304,
     "median_interval_days": 7.4416,
     "iqr_days": 0.9329,
-    "days_since_last_reset": 3.94,
+    "days_since_last_reset": 4.23,
     "sample_size": 5,
     "reasons_en": [
-      "Upcoming reset announced by Tibo."
+      "4.23d elapsed in a ~7.4d typical reset cycle."
     ],
     "reasons_zh": [
-      "Tibo 已预告新一轮配额重置。"
+      "距上次重置已过 4.23 天（历史中位周期约 7.4 天）。"
     ]
   },
   "last_confirmed_reset": {
@@ -34,22 +34,7 @@
     "classifier": "llm",
     "excerpt": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.\n\n[Quoted Tweet] @thsottiaux: It is time"
   },
-  "active_announcement": {
-    "event_type": "upcoming_reset",
-    "scope": "unknown",
-    "effective_at": null,
-    "expected_window_start": "2026-12-30T00:00:00Z",
-    "expected_window_end": "2026-12-31T00:00:00Z",
-    "confidence": 0.98,
-    "summary_en": "Another Codex usage reset is scheduled for December 30",
-    "summary_zh": "Codex 将于 12 月 30 日再次重置使用额度",
-    "source_id": "x-tibo-replies",
-    "source_name": "X · Tibo replies (@thsottiaux)",
-    "source_url": "https://x.com/thsottiaux/status/2137714741552595054",
-    "published_at": "2026-12-29T00:58:05Z",
-    "classifier": "llm",
-    "excerpt": "@mgeorgi We will reset again tomorrow"
-  },
+  "active_announcement": null,
   "recent_signals": [
     {
       "event_type": "upcoming_reset",
@@ -186,6 +171,6 @@
     "x-openai",
     "openai-status"
   ],
-  "generated_at": "2026-12-30T23:49:01.351043Z",
-  "content_hash": "2956c549e5ab85e9214329db401bddc95acb9d7329fe36d84142dc79f1d7183e"
+  "generated_at": "2026-12-31T06:54:04.115534Z",
+  "content_hash": "7d6a2dcb42a600955ac1bfe3899af57c7f02da3c0762ae1fc90c8dc8f9bbaae8"
 }
