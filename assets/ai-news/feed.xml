@@ -5,7 +5,16 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:47:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:20:02 +0000</lastBuildDate>
+    <item>
+      <title>[P0] Tibo 宣布新年使用额度全面重置，迎接 2027 年</title>
+      <link>https://x.com/thsottiaux/status/2138805081932001443</link>
+      <guid isPermaLink="false">ai-news-1547</guid>
+      <pubDate>Fri, 01 Jan 2027 01:10:43 +0000</pubDate>
+      <description>Tibo（@thsottiaux）在新年祝福中宣布全面重置使用额度，作为送给用户的 2027 年新年福利。
+核心看点：宣布全面重置使用额度（full usage reset）。；此次额度重置作为 2027 年新年福利推出。；原文未明确涉及的产品、套餐范围及具体重置规则。
+简评：此次公告的核心信息是使用额度全面重置，符合 P0 级额度重置事件标准。对于此前已消耗较多额度的用户，这是一次直接利好。不过，原文未明确具体适用产品及套餐，也未提及永久提高额度或调整长期计费策略。</description>
+    </item>
     <item>
       <title>[P0] 据报道，OpenAI Agent 以全新数学方法攻克黎曼猜想，顶尖数学家尚未完全理解</title>
       <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link>
@@ -43,6 +52,42 @@
 简评：第三方评测显示，Qwen-Audio-4-Live 相较上一代实时语音模型有明显进步，尤其是 τ-Voice 2.0 成绩提升突出。不过，单项排名第一并不意味着整体语音交互能力领先，其综合排名仍为第 5。当前结果基于 Alpha 版本，正式版表现及实际使用体验仍有待验证。</description>
     </item>
     <item>
+      <title>[P1] 自变量开放具身大模型 MaaS 服务，WALL-B 跨厂商适配四足机器人开展电力运维实测</title>
+      <link>https://www.qbitai.com/2026/12/520408.html</link>
+      <guid isPermaLink="false">ai-news-1557</guid>
+      <pubDate>Thu, 31 Dec 2026 08:16:03 +0000</pubDate>
+      <description>自变量通过「衍进」平台向行业开放具身大模型能力，并与云深处联合推出 Quanxta Q1，搭载 WALL-B 实现端侧自主决策及电力设备精细操作。
+核心看点：12月28日，自变量更新「衍进」平台，首次以 MaaS 形式向行业开放具身大模型能力。；12月30日，自变量宣布与云深处科技达成战略合作，联合研发的四足移动操作机器人 Quanxta Q1 已在电力行业开展现场测试。；WALL-B 从家庭服务、物流分拣拓展至电力运维，可完成开关柜门、按压按钮、旋转旋钮等连续精细操作。；完整 WALL-B 模型支持机器人端侧部署，无需依赖云端即可完成指令理解、环境判断与动作生成。；「衍进」支持研究者使用自有数据微调模型，并为企业提供模型授权、硬件适配、真机验证及部署服务。
+简评：此次合作的核心价值在于验证具身基础模型跨厂商、跨硬件和跨行业复用的可行性，以及探索通过 MaaS 将预训练模型能力独立交付给机器人厂商。相比传统大语言模型 API，具身模型还需解决机械结构、传感偏差及物理环境差异带来的适配问题。若该模式得到验证，有望降低下游厂商的数据采集与模型训练成本。不过，文章尚未披露任务成功率、跨本体适配成本、推理延迟及服务定价等关键指标，现场演示也不足以证明大规模工业部署的可靠性。此次开放属于模型服务与工程支持，并非开放模型权重。</description>
+    </item>
+    <item>
+      <title>[P1] Meta 首席 AI 官亚历山大·王闭门言论引争议：AI 或比人类更擅长创业，巨头或主导经济</title>
+      <link>https://www.qbitai.com/2026/12/520409.html</link>
+      <guid isPermaLink="false">ai-news-1558</guid>
+      <pubDate>Thu, 31 Dec 2026 08:08:17 +0000</pubDate>
+      <description>亚历山大·王在闭门会上探讨 AI 取代人类劳动、科技巨头主导经济等情景，并批评 Llama 4，事后就措辞道歉，强调相关讨论属于假设性推演。
+核心看点：据《纽约时报》报道，王在闭门会上提出 AI 未来可能比人类更擅长赚钱和创业，少数头部 AI 公司或将主导全球经济。；王称对 AI 行业高度集中的担忧，是其离开 Scale AI、加入 Meta 的重要原因之一。；王批评 Llama 4 表现不佳，并透露入职 Meta 时希望重组原有 AI 管理团队，引入来自 OpenAI、Google 等公司的研究员。；王设想 AI 将取代大量人类劳动，政府可能需要重新分配 AI 创造的财富。；王事后为措辞不当道歉，称报道断章取义；活动组织者也证实，讨论旨在通过假设性情景挑战创业者的思维。
+简评：作为 Meta 超级智能实验室负责人，王的言论揭示了前沿 AI 竞争中的关键分歧：超级智能究竟会降低创业门槛，还是进一步强化头部公司的经济控制力？其闭门讨论与扎克伯格公开倡导的个人超级智能、扩大创业和就业机会的愿景存在明显张力。对 Llama 4 及原有 AI 团队的评价，也为理解 Meta 此前的研发重组和人才引进策略提供了背景。不过，鉴于王本人及活动组织者均强调讨论具有假设性质，不宜将这些言论直接视为 Meta 的正式战略或确定性预测。</description>
+    </item>
+    <item>
+      <title>[P0] 晰见科技发布时空稀疏视觉大模型 XeeAGI-Vision，支持 4K 30FPS 视频理解，视觉 Token 消耗降低近九成</title>
+      <link>https://www.qbitai.com/2026/12/520348.html</link>
+      <guid isPermaLink="false">ai-news-1560</guid>
+      <pubDate>Thu, 31 Dec 2026 07:40:32 +0000</pubDate>
+      <description>清华类脑团队推出 XeeAGI-Vision，通过时空稀疏架构降低视觉 Token 消耗，官方评测显示其视频理解成绩接近 GPT-6 Sol，系列模型后续将在 Hugging Face 开源。
+核心看点：采用时间差分（TD）与空间差分（SD）机制，动态调整采样频率和视觉块精度，减少静态背景的重复计算。；支持 4K 分辨率与 30FPS 视频理解，官方演示中视觉 Token 消耗从 14080 降至 1478，首 Token 延迟仅 116 毫秒。；官方公布的 21 项视频理解基准测试平均得分为 66.6，较 GPT-6 Sol 低 0.8 分，在参评开源模型中排名第一。；配套电脑操作 Agent Xeedive 在官方打靶及 Minecraft 演示中，任务完成速度分别达到 OpenAI Skydive 的 9.12 倍和 3.23 倍。；同步推出端侧 Token Camera 和云端 Token Server，XeeAGI 系列计划后续在 Hugging Face 开源，目前主页已上线。
+简评：XeeAGI-Vision 的核心价值在于将视觉信息筛选前移至输入阶段，而非让大模型对完整视频流进行稠密计算。这一路线有望降低持续视觉感知的算力与上下文开销，为实时电脑操作 Agent、具身智能及端侧视觉应用提供新的技术选择。晰见科技还试图通过 Token Camera 和 Token Server 将稀疏视觉能力扩展为通用基础设施。不过，目前性能数据主要来自厂商自测，模型权重尚未正式开放，跨场景泛化能力、实际端到端成本及与竞品对比的公平性仍需独立验证。</description>
+    </item>
+    <item>
+      <title>[P1] B站升级大模型评测榜单：全年实测135款模型，国产模型厂商邀请UP主参与内测</title>
+      <link>https://www.qbitai.com/2026/12/520322.html</link>
+      <guid isPermaLink="false">ai-news-1561</guid>
+      <pubDate>Thu, 31 Dec 2026 06:30:02 +0000</pubDate>
+      <description>B站「AI无限竞技场」新增三大场景榜单，创作者全年围绕近300个主题评测135款大模型，通过算法对抗、开放式任务等探索传统跑分之外的能力评估。
+核心看点：新版榜单细分编程开发、画面生成、实用提效三大场景，支持追溯原始评测视频。；2026年创作者围绕近300个主题测试135款大模型，专区上线以来累计播放量超过3亿。；部分评测引入Bradley-Terry统计模型、95%置信区间及大规模对抗实验，并开源提示词、代码和裁判脚本。；创作者通过开放式优化任务、模型相互出题等方式，应对传统基准饱和与训练数据污染问题。；多家国产大模型厂商主动邀请创作者参与新模型内测、提交分析报告并联合设计评测任务。
+简评：值得关注的是社区评测从固定题库向动态评测环境演进。造桥成本优化、算法对抗等任务具备求解困难、结果易验证的特点，有助于在传统基准趋于饱和后继续区分模型能力。公开实验过程和社区反馈也有助于发现工具配置不一致等公平性问题。不过，文章未披露统一的榜单聚合方法、测试预算及完整实验条件，社区评测更适合作为专业基准的补充，而非直接替代。厂商参与内测和联合命题后，评测独立性与利益关系披露也值得关注。</description>
+    </item>
+    <item>
       <title>[P1] Qwen-Audio-4-ASR 登顶 AA-WER 非流式语音识别榜单，词错误率仅 1.58%</title>
       <link>https://x.com/Alibaba_Qwen/status/2138511056800755952</link>
       <guid isPermaLink="false">ai-news-1529</guid>
@@ -50,6 +95,24 @@
       <description>Qwen-Audio-4-ASR 以 1.58% 的词错误率位列 Artificial Analysis 非流式语音识别榜首，略胜 Seed ASR 2.5，已可通过阿里云百炼 API 调用。
 核心看点：Qwen-Audio-4-ASR 在 AA-WER 非流式语音转文本评测中排名第一。；词错误率（WER）为 1.58%，比 Seed ASR 2.5 的 1.59% 低 0.01 个百分点。；相比阿里此前模型的 3.94% 词错误率，降幅约为 59.9%。；支持通过阿里云百炼（Model Studio）API 转录预录制音频。
 简评：此次榜单成绩体现了 Qwen 在非流式语音识别准确率上的显著进步。不过，前两名的词错误率仅相差 0.01 个百分点，实际应用中的优势仍需结合具体语种、噪声环境及领域术语等因素验证。该评测针对预录制音频，不能直接推断模型的实时流式识别能力。</description>
+    </item>
+    <item>
+      <title>[P1] 流形空间获超3亿元A1轮融资，预告2027年一季度发布超100B参数具身智能模型PhyCoder 2.0</title>
+      <link>https://www.qbitai.com/2026/12/520317.html</link>
+      <guid isPermaLink="false">ai-news-1562</guid>
+      <pubDate>Thu, 31 Dec 2026 05:28:39 +0000</pubDate>
+      <description>流形空间计划推出超100B参数的PhyCoder 2.0及超30B参数的Flash版，首发适配国产芯片，并披露世界模型驱动的强化学习与端侧实时推理方案。
+核心看点：完成超3亿元A1轮融资，累计融资超10亿元，估值超10亿美元。；PhyCoder 2.0和PhyCoder 2.0 flash已进入训练阶段，计划于2027年第一季度发布，首发适配国产芯片。；世界模型WorldScape将数十万段真实视频重建并扩展为数百万个模拟环境，支持可控物理变量与大规模强化学习。；据团队披露，PhyCoder在LIBERO的40项仿真任务上平均成功率达75.0%，继续强化学习后超过80.6%。；与清华大学联合推出全双工推理框架PhyDive，在RTX 4090端侧离线推理下，动态任务平均成功率达82.1%，全部更新动作方案在1.13秒内提交。
+简评：这篇文章不只是融资消息，还披露了百亿至千亿参数物理智能模型的发布计划及具身智能训练、推理和部署方案。其技术重点是利用WorldScape构建可控模拟环境，通过强化学习降低对真实数据采集的依赖，并借助全双工推理缓解机器人决策延迟。Real2Sim2Real流程则尝试将产线异常转化为后训练任务。不过，文章由流形空间提供，基准成绩、算力优势及竞品对比均为团队披露，尚缺乏独立验证。新模型也仍处于训练阶段，实际能力、开放方式和国产芯片适配表现有待发布后确认。</description>
+    </item>
+    <item>
+      <title>[P1] 百曜科技发布生命科学科研 Agent Halo，基于 RSI 自我改进机制登顶两项国际评测</title>
+      <link>https://www.qbitai.com/2026/12/520306.html</link>
+      <guid isPermaLink="false">ai-news-1563</guid>
+      <pubDate>Thu, 31 Dec 2026 05:21:39 +0000</pubDate>
+      <description>百曜科技发布科研 Agent Halo，结合虚拟细胞平台与递归自我改进（RSI）机制，在 SciAgentArena 两项组学任务及 LongevityBench 排名第一，内测版 CellAura 开放邀请制测试。
+核心看点：Halo 在 SciAgentArena 单细胞组学和空间组学任务中分别取得 87.2、76.6 分，均超过人类专家参考线并位列第一。；在 LongevityBench 的 28 款参评系统中，Halo 以 2.100 的平均排名夺冠，第二名为 4.867。；采用 DeepSeek-V4.1-Flash-1017 作为基座模型，接入经过 25 轮 RSI 迭代的衰老知识图谱后，系统排名从第 16 升至第 1。；采用编排、执行、验证三层解耦架构，支持百万级 Context Window、断点续跑、200 多种专业科学方法及独立过程验证。；内测特别版 CellAura 已开放邀请制测试，目前仅提供计算研究能力，实验室连接与自动化验证尚未开放。
+简评：Halo 的主要看点是通过领域知识图谱、专业模型与 RSI 机制提升科研 Agent 的任务执行能力，而非单纯依赖基座模型升级。同一基座模型在 LongevityBench 上的排名变化，体现了垂直知识增强的潜在价值。不过，文章由百曜科技供稿，且系统在知识图谱迭代过程中反复使用 LongevityBench 评测反馈，仍需独立、未参与优化的测试集验证其泛化能力。此外，目前仅实现计算侧闭环，完整的自主科研与真实实验验证能力仍有待落地。</description>
     </item>
     <item>
       <title>[P0] Tibo 预告再次重置 Astra 使用额度，透露此前已提供 3 倍用量</title>
@@ -212,69 +275,6 @@
       <description>Google 汇总 2026 年 60 项重大动态，回顾 Gemini 从 3.1 到 4 系列的演进，以及开放模型、多模态生成、Agent、AI 芯片和产品生态进展。
 核心看点：Gemini 从年初的 3.1 Pro 持续迭代至 3.8 系列，9 月以 Argon 开启 Gemini 4 系列。；下半年陆续推出 Carbon、Neon、Hydrogen、Titanium 和 Helium，覆盖网络防御、高吞吐量推理及并行子 Agent 等场景。；开放模型包括 Gemma 4、可在笔记本电脑运行的 Gemma 4 12B、轻量级多模态嵌入模型 EmbeddingGemma 2 和生物研究模型 CellGemma。；多模态产品持续更新，包括 Nano Banana 3、Genie 4、Gemini 4 Live 和 Gemini 4 Live Translate。；发布第八代 TPU 8t 和 TPU 8i，分别面向训练与推理；Tasks in Gemini 在六个国家免费开放。
 简评：这是一篇年度汇总，而非新模型的独立发布公告。全年动态显示，Google 在持续迭代通用模型的同时，进一步细分网络安全、实时语音、机器人和高并发 Agent 等应用方向，并通过开放模型、自研 TPU 和消费级产品构建完整的 AI 生态。值得关注的是 Gemini 4 系列采用元素名称区分模型，以及 Helium 对并行子 Agent 和高吞吐量工作负载的强调。文章未提供具体基准成绩、API 定价或技术架构细节，尚不足以判断各模型的实际性能提升。</description>
-    </item>
-    <item>
-      <title>[P0] Google 12 月 AI 发布汇总：Gemini Helium 输出 token 减少超 40%，多款前沿模型及 Agent 上线</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</link>
-      <guid isPermaLink="false">ai-news-1505</guid>
-      <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
-      <description>Google 发布 Gemini Helium、Titanium、Nano Banana 3、Lyria 4 等新模型，推出全双工多模态交互与新一代 Gemini Agent，并开放 CellGemma、MedGemma 2 医疗模型。
-核心看点：Gemini Helium 持平 Hydrogen 的最高智能评分，输出 token 减少超 40%，内部测试中实时编程预估成本降低 20% 至 30%，正逐步接入 Gemini API、AI Studio 等平台。；网络安全模型 Gemini Titanium 在 Google 测试中发现的已验证漏洞数量达到同类竞品的 5 倍，目前仅向获批合作伙伴开放。；Nano Banana 3 支持对象级编辑、图层拆分及最高 8K 放大；Lyria 4 支持带时间戳的多轨音乐生成与局部修改；Gemini Live Duplex 1 实现视听与说话同步进行。；Gemini Decision 2 可直接输出多模态问题的校准概率，基准评分提升 13 分，每百万输入 token 收费 0.10 美元，不收取输出 token 费用。；新版 Gemini Agent 支持跨应用后台执行任务，企业版可接入 Anthropic 和 OpenAI 模型；Google 同时推出开放模型 CellGemma 和支持离线运行的 MedGemma 2。
-简评：本轮更新的核心是降低高能力模型的推理成本，并针对安全、决策、实时交互及内容创作推出专用模型。Helium 在维持智能评分的同时显著减少输出 token，有望降低编程和多步骤 Agent 工作流的使用成本；Decision 2 的直接概率输出与免输出计费机制，则为大规模分类和自动评估提供了更经济的选择。企业版 Gemini Agent 允许接入竞争对手模型，也体现了 Google 对跨模型工作流平台的布局。需要注意，文章属于月度发布汇总，多项性能与成本数据来自 Google 内部测试，实际收益仍需独立评测验证，部分模型也尚未全面开放。</description>
-    </item>
-    <item>
-      <title>[P0] 字节跳动发布 SeedWorld 世界模型：支持可编程世界模拟，五项公开基准刷新最佳成绩</title>
-      <link>https://mp.weixin.qq.com/s?__biz=MzkzMDY5MzYxNg==&amp;mid=2247495572&amp;idx=1&amp;sn=fa9cfbd42971b23d13e827de5b84f643</link>
-      <guid isPermaLink="false">ai-news-1507</guid>
-      <pubDate>Tue, 29 Dec 2026 14:50:00 +0000</pubDate>
-      <description>SeedWorld 1.0 Preview 支持空间、运动与事件独立控制、实时交互及原生音视频生成，并验证了模型内强化学习对机器人真机任务的提升效果，现已向受邀企业开放。
-核心看点：探索可编程世界模型（Programmable World Model）范式，支持精确控制空间布局、物体运动、相机视角及事件逻辑。；支持从图像、视频、草图和三维几何体构建 4D 世界，可通过键鼠、自然语言或拖拽轨迹进行实时交互。；具备物理现象模拟、长时场景记忆、多视角一致性及视频、环境音、对白和音乐联合生成能力。；据官方评测，在物理预测、视听物理、相机控制、交互导航和长时模拟五项公开基准上均超越此前最佳成绩。；通过 SeedWorld 模拟环境开展 VLA 强化学习，机器人真机任务成功率随训练算力增加而稳步提升；预览版已开放企业邀测及候补申请。
-简评：SeedWorld 的核心看点是将世界模型从提示词驱动的场景生成推进到可编程、可交互的环境模拟。空间、运动和事件的独立控制，为游戏开发、内容创作和具身智能训练提供了更精细的操作方式。尤其值得关注的是，字节跳动通过模型内多步交互和强化学习，验证了模拟训练对机器人真机任务的正向迁移效果，为世界模型作为 VLA 训练环境提供了实验依据。不过，文章正文未披露各项基准的具体分数、真机任务成功率增幅及交互延迟，实际泛化能力和训练成本仍待进一步验证。目前仅面向受邀企业开放，并非全面公测。</description>
-    </item>
-    <item>
-      <title>[P1] The Verge 体验 Claude 办公套件：AI 原生办公或加剧职场低质内容泛滥</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</link>
-      <guid isPermaLink="false">ai-news-1492</guid>
-      <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
-      <description>Claude 在聊天界面内集成文档、表格和幻灯片工具，The Verge 作者体验一周后认为，这种便利性可能加剧职场中低质量 AI 生成内容的泛滥。
-核心看点：Claude 的 Library 标签页集成了文档、电子表格和幻灯片等常用办公工具。；用户可直接在聊天机器人旁创建可共享的文档，减少在不同应用之间切换的需要。；The Verge 作者经过一周体验，认可办公工具与 Claude 整合的产品逻辑，但对低质量 AI 内容泛滥表示担忧。
-简评：Claude 将传统办公工具直接嵌入聊天界面，体现了 AI 助手从内容生成工具向完整办公环境延伸的趋势，也使其与 Google Workspace 和 Microsoft Office 的竞争更加直接。文章关注的核心矛盾是，降低文档生产门槛是否会以牺牲内容质量为代价。现有摘要主要呈现作者的体验与观点，尚未提供量化证据证明办公内容质量下降。</description>
-    </item>
-    <item>
-      <title>[P1] Anthropic 移除 Claude Desktop 秘密扫描用户设备的模块，引发隐私争议</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
-      <guid isPermaLink="false">ai-news-1493</guid>
-      <pubDate>Tue, 29 Dec 2026 11:11:29 +0000</pubDate>
-      <description>Anthropic 在遭遇隐私质疑后移除 Claude Desktop 中未公开的 Umber Finch 模块，该模块曾静默收集部分用户的硬件、安全软件及活动信息。
-核心看点：中国开发者 WildVariable 发现 Claude Desktop 内置未公开的 Umber Finch 模块。；该模块在其电脑上执行了 153 次原生系统查询，生成包含 136 个数据字段的报告。；收集的信息涉及硬件配置、安全软件及用户活动。；该功能被批评为“间谍软件”，Anthropic 随后将其移除。；Anthropic 在更新后的支持文档中称，该模块属于反欺诈测试。
-简评：此次事件暴露了 AI 桌面客户端在设备信息采集、用户知情权与反欺诈机制之间的矛盾。随着 AI 助手获得越来越多的本地系统访问权限，数据采集范围、权限透明度及用户授权机制将成为影响产品信任度的重要因素。现有报道未明确说明相关数据是否上传、保存期限及受影响用户规模，仍需进一步披露。</description>
-    </item>
-    <item>
-      <title>[P1] AlphaFold2 论文合著者宣布实验室弃用 Claude，质疑科研访问限制与数据保密机制</title>
-      <link>https://www.qbitai.com/2026/12/520049.html</link>
-      <guid isPermaLink="false">ai-news-1527</guid>
-      <pubDate>Tue, 29 Dec 2026 09:20:50 +0000</pubDate>
-      <description>Martin Steinegger 因 Claude 科研提问遭拦截、白名单申请长期未获批及未发表研究构想的保密疑虑，宣布实验室弃用 Claude，计划部署 DeepSeek-V4.1-Flash。
-核心看点：Steinegger 称，Claude Opus 5 的安全过滤器拦截了其疫苗研究相关提问，生命科学验证计划（LSVP）申请提交三个多月仍未获批。；据报道，Anthropic 使用其团队开源的 Foldseek 开展科研，并为包括 FRIDGE 在内的 8 项研究成果提交了专利申请。；Steinegger 称 Anthropic 员工邮件中的研究构想与其此前在 Claude 中讨论的内容明显重合，但承认无法证明两者存在关联。；Anthropic 的科研资助协议规定，申请材料原则上不保密，申请人还须放弃因研究内容相似而提出索赔的权利。；Steinegger 表示实验室使用 Gemini 的体验不错，并计划部署 DeepSeek-V4.1-Flash。
-简评：此次争议凸显了 AI 实验室兼具科研工具提供商与科研竞争者身份时的利益冲突。安全过滤的误伤、科研权限审批效率以及未发表研究数据的使用边界，都可能影响科研机构的模型选型，并推动其考虑自主部署模型。需要区分的是，使用开源工具开展商业研究并不必然违规，科研资助协议也不等同于 Claude 用户数据政策。目前有关研究构想泄露的说法仍属当事人怀疑，尚无确凿证据。</description>
-    </item>
-    <item>
-      <title>[P1] OpenAI 初代机器人负责人 Peter Welinder：大模型自动编写控制代码或是通用机器人新路径</title>
-      <link>https://www.qbitai.com/2026/12/520043.html</link>
-      <guid isPermaLink="false">ai-news-1528</guid>
-      <pubDate>Tue, 29 Dec 2026 07:58:20 +0000</pubDate>
-      <description>Peter Welinder 看好智能体机器人学（Agentic Robotics），主张让大模型实时编写、调试传统机器人控制程序，以减少对任务专用训练数据的依赖。
-核心看点：智能体机器人学将机器人任务转化为编程问题，由大模型生成视觉算法、运动规划器和底层控制器，并根据现实反馈持续调试。；Welinder 称，许多任务无需专用训练样本，大模型仅靠推理和代码生成即可完成。；据 Welinder 介绍，该路线早在 2022 年已有论文探索，2026 年 9 月 GPT-6 Astra 推出后开始加速发展。；当前主要瓶颈仍是速度、成本和可靠性，Welinder 预计未来推理成本将下降，并逐步实现端侧部署。；该路线保留经典机器人学的模块与工具，与直接从感知数据学习底层动作的 VLA 等端到端路线形成对照。
-简评：Welinder 的观点值得关注，因为它将机器人泛化能力的来源从端到端策略训练转向大模型的推理与编程能力。如果这条路线成立，机器人应用扩展的瓶颈可能从采集任务数据、训练专用策略，转向模型推理效率、代码验证及真实环境中的闭环可靠性。不过，文章没有提供与 VLA 路线直接对比的实验数据、成功率或成本指标，尚不能证明智能体机器人学优于端到端学习。这是 OpenAI 核心高管对技术路线的公开判断，而非官方战略转向或已验证的能力突破。</description>
-    </item>
-    <item>
-      <title>[P0] Sand.ai 开源旗舰视频模型 MAGI-2：4820 亿参数，开放基础模型权重与推理代码</title>
-      <link>https://www.qbitai.com/2026/12/520025.html</link>
-      <guid isPermaLink="false">ai-news-1494</guid>
-      <pubDate>Tue, 29 Dec 2026 06:47:36 +0000</pubDate>
-      <description>Sand.ai 开放 MAGI-2 基础模型权重及推理代码，采用多头潜空间 MoE 架构，每个 Token 激活约 270 亿参数，支持全模态参考和原生音画同步生成。
-核心看点：MAGI-2 拥有 4820 亿参数，预训练数据达 4 万亿 Token，参数规模较 114B 的 Preview 版扩大逾 4 倍。；支持文生视频、首帧图生视频及图片、视频、音频参考生成，可输出 540P 或 720P 有声视频，支持 25FPS 和 12.5FPS。；采用单流 Transformer 和多头潜空间 MoE 架构，每个 Token 仅激活约 270 亿参数，通过分片传输与本地专家路由降低跨设备通信开销。；发布时以 1165 Elo 登顶 Artificial Analysis 图生视频带音频盲测榜，四项任务平均 Elo 达 1150.3，较 Preview 版提升 151.8 分。；BF16 主模型权重达 965GB，官方 540P、25FPS 推理参考配置使用 8 张约 288GB 显存的 GPU，单卡峰值显存占用约 210GB。
-简评：此次开放的核心价值在于让研究机构和开发者无需从头训练，即可在具备较强综合生成能力的旗舰视频模型上开展量化、步数蒸馏、推理加速及软硬件适配研究。多头潜空间 MoE 也为超长多模态序列的专家并行提供了值得关注的工程方案。不过，近 1TB 的权重和高昂的多卡推理需求意味着开放权重并不等于低成本部署。文中提及的量化和少步生成成果来自 Preview 版或其他模型，正式版能否在保留生成质量的同时显著降低成本，仍需实际验证。</description>
     </item>
   </channel>
 </rss>

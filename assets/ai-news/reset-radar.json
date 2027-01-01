@@ -1,56 +1,57 @@
 {
   "schema_version": 1,
-  "status": "announced_upcoming",
-  "likelihood_score": 0.95,
+  "status": "recently_reset",
+  "likelihood_score": 0.05,
   "prediction": {
-    "window_start": "2027-01-01T00:00:00Z",
-    "window_end": "2027-01-02T00:00:00Z",
-    "prob_24h": 0.95,
-    "prob_48h": 0.95,
-    "median_interval_days": 7.4416,
-    "iqr_days": 0.9329,
-    "days_since_last_reset": 4.93,
-    "sample_size": 5,
+    "window_start": null,
+    "window_end": null,
+    "prob_24h": 0.05,
+    "prob_48h": 0.1,
+    "median_interval_days": 7.1255,
+    "iqr_days": 0.7432,
+    "days_since_last_reset": 0.26,
+    "sample_size": 6,
     "reasons_en": [
-      "Upcoming reset announced by Tibo."
+      "Quota reset confirmed within the last 24h."
     ],
     "reasons_zh": [
-      "Tibo 已预告新一轮配额重置。"
+      "过去 24 小时内已完成配额重置。"
     ]
   },
   "last_confirmed_reset": {
     "event_type": "confirmed_reset",
-    "scope": "plus",
-    "effective_at": "2026-12-27T01:21:52Z",
-    "expected_window_start": "2026-12-27T08:00:00Z",
-    "expected_window_end": "2026-12-28T00:00:00Z",
-    "confidence": 0.99,
-    "summary_en": "Codex Plus reset complete; another holiday reset due tomorrow by 4 PM PST",
-    "summary_zh": "Codex Plus 额度已重置，明日太平洋时间下午4点前将再次重置",
+    "scope": "all",
+    "effective_at": "2027-01-01T01:00:00Z",
+    "expected_window_start": null,
+    "expected_window_end": null,
+    "confidence": 0.98,
+    "summary_en": "Codex usage limits fully reset to celebrate the New Year",
+    "summary_zh": "Codex 新年用量额度已全面重置",
     "source_id": "x-tibo",
     "source_name": "X · Tibo (@thsottiaux)",
-    "source_url": "https://x.com/thsottiaux/status/2136995950824673692",
-    "published_at": "2026-12-27T01:21:52Z",
+    "source_url": "https://x.com/thsottiaux/status/2138805081932001443",
+    "published_at": "2027-01-01T01:10:43Z",
     "classifier": "llm",
-    "excerpt": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.\n\n[Quoted Tweet] @thsottiaux: It is time"
+    "excerpt": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.\n\n[Quoted Tweet] @thsottiaux: 5pm PST"
   },
-  "active_announcement": {
-    "event_type": "upcoming_reset",
-    "scope": "unknown",
-    "effective_at": null,
-    "expected_window_start": "2027-01-01T00:00:00Z",
-    "expected_window_end": "2027-01-02T00:00:00Z",
-    "confidence": 0.95,
-    "summary_en": "Codex quota reset scheduled for January 1",
-    "summary_zh": "Codex 使用额度将于 1 月 1 日重置",
-    "source_id": "x-tibo-replies",
-    "source_name": "X · Tibo replies (@thsottiaux)",
-    "source_url": "https://x.com/thsottiaux/status/2138509638547222619",
-    "published_at": "2026-12-31T05:36:44Z",
-    "classifier": "llm",
-    "excerpt": "@Cowsep Tomorrow = Reset"
-  },
+  "active_announcement": null,
   "recent_signals": [
+    {
+      "event_type": "confirmed_reset",
+      "scope": "all",
+      "effective_at": "2027-01-01T01:00:00Z",
+      "expected_window_start": null,
+      "expected_window_end": null,
+      "confidence": 0.98,
+      "summary_en": "Codex usage limits fully reset to celebrate the New Year",
+      "summary_zh": "Codex 新年用量额度已全面重置",
+      "source_id": "x-tibo",
+      "source_name": "X · Tibo (@thsottiaux)",
+      "source_url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "published_at": "2027-01-01T01:10:43Z",
+      "classifier": "llm",
+      "excerpt": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.\n\n[Quoted Tweet] @thsottiaux: 5pm PST"
+    },
     {
       "event_type": "upcoming_reset",
       "scope": "unknown",
@@ -162,22 +163,6 @@
       "published_at": "2026-12-25T19:39:35Z",
       "classifier": "llm",
       "excerpt": "Reset lands before 1pm PST today. Hope you have a fabulous day."
-    },
-    {
-      "event_type": "confirmed_reset",
-      "scope": "unknown",
-      "effective_at": null,
-      "expected_window_start": null,
-      "expected_window_end": null,
-      "confidence": 0.98,
-      "summary_en": "Codex usage quota reset to 100%",
-      "summary_zh": "Codex 使用额度已重置至 100%",
-      "source_id": "x-tibo",
-      "source_name": "X · Tibo (@thsottiaux)",
-      "source_url": "https://x.com/thsottiaux/status/2134413765903069224",
-      "published_at": "2026-12-19T22:21:11Z",
-      "classifier": "llm",
-      "excerpt": "Back to 100%. What will you do this weekend?\n\n[Quoted Tweet] @thsottiaux: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra."
     }
   ],
   "sources_monitored": [
@@ -186,6 +171,6 @@
     "x-openai",
     "openai-status"
   ],
-  "generated_at": "2026-12-31T23:47:03.753562Z",
-  "content_hash": "93b5e93655137f0495dd99f4bf1b87ab40d73cf146891af33b7b4a3ee133bc7a"
+  "generated_at": "2027-01-01T07:20:03.615163Z",
+  "content_hash": "dd6f055891df69b72163bb57c8fea8eedf8ce2b7f18a56275816660cfb072f5e"
 }
