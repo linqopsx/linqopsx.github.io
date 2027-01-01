@@ -5,7 +5,16 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:20:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:38:07 +0000</lastBuildDate>
+    <item>
+      <title>[P1] Anthropic 承认误向第三方发送 Claude 聊天标题和位置数据，持续超过两年</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
+      <guid isPermaLink="false">ai-news-1564</guid>
+      <pubDate>Fri, 01 Jan 2027 16:56:47 +0000</pubDate>
+      <description>Anthropic 承认，过去两年多无意间将 Claude 用户的聊天标题和位置数据发送给第三方反欺诈平台 Sift，且部分数据并非该平台所需。
+核心看点：Anthropic 表示，向第三方反欺诈平台 Sift 误传数据的行为持续了两年多。；涉及的数据包括 Claude 聊天标题和用户位置，报道未提及完整聊天正文。；Anthropic 承认 Sift 并不需要所有这些数据，公司本不应发送。；此前几天，Anthropic 刚从 Claude 桌面应用中移除在后台收集用户设备信息的 Umber Finch 模块。
+简评：此次披露反映出 Claude 在第三方数据共享和数据最小化管理方面存在问题。即使不涉及完整聊天正文，聊天标题与位置信息也可能暴露用户的敏感活动。对于重视隐私和合规的企业用户，值得进一步关注受影响用户范围、历史数据是否删除以及 Anthropic 的整改措施，现有报道尚未披露这些细节。</description>
+    </item>
     <item>
       <title>[P0] Tibo 宣布新年使用额度全面重置，迎接 2027 年</title>
       <link>https://x.com/thsottiaux/status/2138805081932001443</link>
@@ -266,15 +275,6 @@
       <description>自夏季以来，Token 消耗量增长 89%，但总支出持平。开放权重模型与推理效率提升正削弱模型溢价，算力建设成本攀升则可能加速 AI 云服务商洗牌。
 核心看点：Token 消耗量增长 89%，总支出却未同步增加，AI 使用量增长能否转化为收入增长受到质疑。；企业调查显示，58% 的高级决策者报告生产力提升，42% 报告成本下降，仅 21% 报告收入增长。；投资者对 2027 年 GPU 租赁价格走势存在分歧，但电力、网络、建设和融资成本仍将压迫依赖举债扩张的新兴 AI 云服务商。；推理模型、更长的 Context Window 和自主 Agent 将推动基础设施投资从单芯片性能转向内存、网络、供电及整体计算效率。；受访投资者预计，中国实验室将凭借低价模型争夺全球分发市场，OpenAI 和 Anthropic 则可能进一步布局应用与企业工作流。
 简评：文章揭示了 AI 商业化的核心矛盾：模型能力不断增强、单位推理成本持续下降，却未必能带来足以覆盖基础设施投资的收入增长。开放权重模型若能满足多数企业需求，闭源前沿模型将面临更大的定价压力，竞争优势可能转向专有数据、客户关系和工作流整合。与此同时，依赖债务融资的算力供应商将更容易受到资本成本和租赁价格波动的冲击。值得注意的是，文中关于 GPU 价格、行业整合及中美竞争格局的判断主要来自投资者预测，并非已确定的市场变化。</description>
-    </item>
-    <item>
-      <title>[P1] Google 2026 年度回顾：60 项重大动态，涵盖 Gemini 4 系列、Gemma 4 与第八代 TPU</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</link>
-      <guid isPermaLink="false">ai-news-1506</guid>
-      <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
-      <description>Google 汇总 2026 年 60 项重大动态，回顾 Gemini 从 3.1 到 4 系列的演进，以及开放模型、多模态生成、Agent、AI 芯片和产品生态进展。
-核心看点：Gemini 从年初的 3.1 Pro 持续迭代至 3.8 系列，9 月以 Argon 开启 Gemini 4 系列。；下半年陆续推出 Carbon、Neon、Hydrogen、Titanium 和 Helium，覆盖网络防御、高吞吐量推理及并行子 Agent 等场景。；开放模型包括 Gemma 4、可在笔记本电脑运行的 Gemma 4 12B、轻量级多模态嵌入模型 EmbeddingGemma 2 和生物研究模型 CellGemma。；多模态产品持续更新，包括 Nano Banana 3、Genie 4、Gemini 4 Live 和 Gemini 4 Live Translate。；发布第八代 TPU 8t 和 TPU 8i，分别面向训练与推理；Tasks in Gemini 在六个国家免费开放。
-简评：这是一篇年度汇总，而非新模型的独立发布公告。全年动态显示，Google 在持续迭代通用模型的同时，进一步细分网络安全、实时语音、机器人和高并发 Agent 等应用方向，并通过开放模型、自研 TPU 和消费级产品构建完整的 AI 生态。值得关注的是 Gemini 4 系列采用元素名称区分模型，以及 Helium 对并行子 Agent 和高吞吐量工作负载的强调。文章未提供具体基准成绩、API 定价或技术架构细节，尚不足以判断各模型的实际性能提升。</description>
     </item>
   </channel>
 </rss>
