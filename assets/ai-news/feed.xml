@@ -5,7 +5,25 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:38:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:54:04 +0000</lastBuildDate>
+    <item>
+      <title>[P0] Google Antigravity 全量重置 Gemini 使用额度，预告 2027 年将加速产品更新</title>
+      <link>https://x.com/googledevs/status/2139139175307980802</link>
+      <guid isPermaLink="false">ai-news-1567</guid>
+      <pubDate>Fri, 01 Jan 2027 23:18:17 +0000</pubDate>
+      <description>Google for Developers 转发新年公告，宣布重置 Antigravity 上所有 Gemini 使用额度，并预告 2027 年产品更新节奏将超过 2026 年。
+核心看点：Antigravity 平台上的所有 Gemini 使用额度迎来新年重置。；Google for Developers 官方账号转发了这一消息。；Varun 预告 2027 年产品更新将比 2026 年更加频繁。；公告未说明具体额度上限、后续刷新周期或长期配额政策是否调整。
+简评：此次全量额度重置直接惠及 Antigravity 用户，尤其是此前已耗尽 Gemini 配额的开发者。需要注意的是，额度重置不等同于永久提高配额上限，也不代表订阅或计费政策发生变化。2027 年产品更新提速的预告值得关注，但目前尚无具体功能路线图。</description>
+    </item>
+    <item>
+      <title>[P0] Antigravity 新年重置全部 Gemini 使用额度，Varun Mohan 预告 2027 年将加速产品更新</title>
+      <link>https://x.com/_mohansolo/status/2139131737057951781</link>
+      <guid isPermaLink="false">ai-news-1568</guid>
+      <pubDate>Fri, 01 Jan 2027 22:48:43 +0000</pubDate>
+      <description>Varun Mohan 宣布重置 Antigravity 上的全部 Gemini 使用额度，并预告 2027 年的产品更新节奏将远超 2026 年。
+核心看点：Antigravity 上的全部 Gemini 使用额度迎来新年重置。；Varun Mohan 表示，2027 年的产品更新将让更新频繁的 2026 年都显得缓慢。；未公布具体的新功能、发布时间表或长期配额调整方案。
+简评：此次全量额度重置直接惠及 Antigravity 的 Gemini 用户，已消耗额度的用户可重新获得可用配额。需要注意的是，本次重置不代表永久提高使用上限或改变订阅权益。Varun Mohan 同时释放了加速产品迭代的信号，但尚未披露具体路线图。</description>
+    </item>
     <item>
       <title>[P1] Anthropic 承认误向第三方发送 Claude 聊天标题和位置数据，持续超过两年</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
@@ -257,24 +275,6 @@
       <description>ARD 1.0 与 OKF 为 Agent 提供统一的数据发现协议，Banyan 支持免 API Key 的 MCP 接入，官方测试显示平均耗时降低 65%、推理成本降低 50%。
 核心看点：ARD 1.0 统一 AI Catalog 条目格式，支持 JSON-LD 元数据扩展、跨目录联邦检索与来源追踪。；Banyan 覆盖 SEC、世界银行、Eurostat 等机构的超 12.5 万个公共数据变量，Agent 可直接从原始发布方获取实时数据。；OKF 使用 Markdown 描述变量定义、单位、API 查询模板及使用注意事项，无需预先配置各数据源的专用连接器。；官方在 18 道多步骤公共数据问题上的测试显示，平均耗时降低 65%，未缓存输入与输出 Token 消耗降低 56%，推理成本降低 50%，各模型准确率持平或提升。；支持免 API Key 的 MCP 接入、本地 OKF 文件检索及企业私有数据目录与公共目录的联邦查询。
 简评：Banyan 的核心创新是将 RAG 的检索对象从文本片段转为结构化的数据源描述，让 Agent 在运行时找到准确的指标与查询方法，再直接访问权威数据源。这有助于减少模型探索陌生 API 和数据表结构的开销，尤其可能提升小型开放权重模型的数据分析能力。ARD 1.0 还将工具、Agent Skills 与数据发现纳入统一协议，为企业整合内外部数据目录提供了可复用的工程方案。不过，性能收益目前来自官方有限题集的测试，实际效果仍取决于目录覆盖率、元数据质量及上游 API 的可用性。</description>
-    </item>
-    <item>
-      <title>[P1] Meta AI 负责人 Alexandr Wang 称人类“愚蠢”，预言 AI 超越人类后人类将无需工作</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</link>
-      <guid isPermaLink="false">ai-news-1502</guid>
-      <pubDate>Tue, 29 Dec 2026 22:44:41 +0000</pubDate>
-      <description>Meta 首席 AI 官 Alexandr Wang 在私人活动中表示，AI 迟早会超越人类，在创业和经营企业方面表现得更好，其言论与 Meta 公开宣传的 AI 愿景形成反差。
-核心看点：《纽约时报》获得了 Alexandr Wang 在一场面向初创公司创始人的私人活动中的录音。；Wang 认为，Meta 及其他公司开发的 AI 迟早会超越人类能力。；他直言人类“非常愚蠢”，并断言 AI 在创办和经营企业方面将优于人类。；Wang 预言未来人类将无需工作，其表态与扎克伯格公开强调的 AI 赋能创业愿景存在明显差异。
-简评：作为 Meta 的核心 AI 决策者，Wang 的私人表态反映出其对 AI 长期能力及人类经济角色变化的激进预期。值得关注的是，他强调 AI 对人类能力的替代，而扎克伯格的公开叙事更侧重 AI 对个人创业能力的增强。不过，这些言论属于个人预测，并不代表 Meta 正式调整战略，报道也未提供相关技术突破或实现时间表。</description>
-    </item>
-    <item>
-      <title>[P1] TechCrunch 展望 2027 年：AI 使用成本下降，基础设施建设成本上升</title>
-      <link>https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/</link>
-      <guid isPermaLink="false">ai-news-1489</guid>
-      <pubDate>Tue, 29 Dec 2026 15:45:00 +0000</pubDate>
-      <description>自夏季以来，Token 消耗量增长 89%，但总支出持平。开放权重模型与推理效率提升正削弱模型溢价，算力建设成本攀升则可能加速 AI 云服务商洗牌。
-核心看点：Token 消耗量增长 89%，总支出却未同步增加，AI 使用量增长能否转化为收入增长受到质疑。；企业调查显示，58% 的高级决策者报告生产力提升，42% 报告成本下降，仅 21% 报告收入增长。；投资者对 2027 年 GPU 租赁价格走势存在分歧，但电力、网络、建设和融资成本仍将压迫依赖举债扩张的新兴 AI 云服务商。；推理模型、更长的 Context Window 和自主 Agent 将推动基础设施投资从单芯片性能转向内存、网络、供电及整体计算效率。；受访投资者预计，中国实验室将凭借低价模型争夺全球分发市场，OpenAI 和 Anthropic 则可能进一步布局应用与企业工作流。
-简评：文章揭示了 AI 商业化的核心矛盾：模型能力不断增强、单位推理成本持续下降，却未必能带来足以覆盖基础设施投资的收入增长。开放权重模型若能满足多数企业需求，闭源前沿模型将面临更大的定价压力，竞争优势可能转向专有数据、客户关系和工作流整合。与此同时，依赖债务融资的算力供应商将更容易受到资本成本和租赁价格波动的冲击。值得注意的是，文中关于 GPU 价格、行业整合及中美竞争格局的判断主要来自投资者预测，并非已确定的市场变化。</description>
     </item>
   </channel>
 </rss>
