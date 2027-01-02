@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "status": "recently_reset",
-  "likelihood_score": 0.05,
+  "status": "low",
+  "likelihood_score": 0.0464,
   "prediction": {
-    "window_start": null,
-    "window_end": null,
-    "prob_24h": 0.05,
-    "prob_48h": 0.1,
+    "window_start": "2027-01-07T19:05:33.500000Z",
+    "window_end": "2027-01-08T12:55:48.500000Z",
+    "prob_24h": 0.0464,
+    "prob_48h": 0.1151,
     "median_interval_days": 7.1255,
     "iqr_days": 0.7432,
-    "days_since_last_reset": 0.95,
+    "days_since_last_reset": 1.24,
     "sample_size": 6,
     "reasons_en": [
-      "Quota reset confirmed within the last 24h."
+      "1.24d elapsed in a ~7.1d typical reset cycle."
     ],
     "reasons_zh": [
-      "过去 24 小时内已完成配额重置。"
+      "距上次重置已过 1.24 天（历史中位周期约 7.1 天）。"
     ]
   },
   "last_confirmed_reset": {
@@ -171,6 +171,6 @@
     "x-openai",
     "openai-status"
   ],
-  "generated_at": "2027-01-01T23:54:05.248113Z",
-  "content_hash": "bf85e4d68fb6a9b644071277bd89df88af165506512c5ee4339796af7fdc1548"
+  "generated_at": "2027-01-02T06:50:39.521679Z",
+  "content_hash": "987c2de0e30e8cfa2491c7309bbb85f72c675696da474a24b09436eaf3a96b38"
 }

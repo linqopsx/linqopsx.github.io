@@ -5,7 +5,7 @@
     <link>https://linqopsx.github.io/ai-news/</link>
     <description>聚合国内外主流大模型最新动态与 AI 日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 23:54:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:50:38 +0000</lastBuildDate>
     <item>
       <title>[P0] Google Antigravity 全量重置 Gemini 使用额度，预告 2027 年将加速产品更新</title>
       <link>https://x.com/googledevs/status/2139139175307980802</link>
@@ -32,6 +32,60 @@
       <description>Anthropic 承认，过去两年多无意间将 Claude 用户的聊天标题和位置数据发送给第三方反欺诈平台 Sift，且部分数据并非该平台所需。
 核心看点：Anthropic 表示，向第三方反欺诈平台 Sift 误传数据的行为持续了两年多。；涉及的数据包括 Claude 聊天标题和用户位置，报道未提及完整聊天正文。；Anthropic 承认 Sift 并不需要所有这些数据，公司本不应发送。；此前几天，Anthropic 刚从 Claude 桌面应用中移除在后台收集用户设备信息的 Umber Finch 模块。
 简评：此次披露反映出 Claude 在第三方数据共享和数据最小化管理方面存在问题。即使不涉及完整聊天正文，聊天标题与位置信息也可能暴露用户的敏感活动。对于重视隐私和合规的企业用户，值得进一步关注受影响用户范围、历史数据是否删除以及 Anthropic 的整改措施，现有报道尚未披露这些细节。</description>
+    </item>
+    <item>
+      <title>[P0] 爱思科技发布并开放 Agnes 3.1 Pro 和 Flash 权重，支持百万 Token 上下文，强化 3D 建模与长程编程</title>
+      <link>https://www.qbitai.com/2027/01/520632.html</link>
+      <guid isPermaLink="false">ai-news-1573</guid>
+      <pubDate>Fri, 01 Jan 2027 14:33:22 +0000</pubDate>
+      <description>Agnes 3.1 系列开放模型权重，采用 MoE 架构，支持百万 Token 上下文。Pro 强化 3D 建模与自主编程，国内 API 每百万 Token 输入1元、输出4元，Flash 免费开放体验。
+核心看点：Agnes 3.1 Pro 和 Flash 均已在 Hugging Face 开放模型权重，同步上线爱思科技 API 平台及爱思办公。；采用 MoE、线性注意力、稀疏注意力及循环深度设计，均支持百万 Token 上下文、原生多模态理解、工具调用和多档推理强度调节。；Pro 总参数量约1980亿，每 Token 激活约83亿参数；Flash 语言模型参数量约420亿，每 Token 激活约44亿参数。；官方内部评测显示，Pro 在 DeepSWE 1.1、OfficeQA Pro v2 和 GPQA-Diamond 上分别取得79.60%、64.44%和94.42%的成绩。；Pro 国内 API 每百万 Token 输入1元、输出4元，缓存命中输入低至0.02元；Flash 目前免费开放体验。
+简评：此次发布的核心看点是开放权重、低价 API 与长程 Agent 能力的结合。Agnes 3.1 Pro 通过引入渲染验证和自主修正的训练轨迹强化 3D 建模，并展示了持续69分钟、执行110步操作且通过5万余项原有测试的软件工程案例。结合开源 Agent 框架 Agnes Harness，该系列值得关注其在企业软件开发和工业可视化中的应用潜力。不过，文章由厂商供稿，基准成绩及工程案例均来自官方披露，实际能力、推理效率及复杂任务的稳定性仍需第三方独立验证。</description>
+    </item>
+    <item>
+      <title>[P0] 伯克利与 Transluce 获 ICLR 2027 满分评价：首次规模化构建微调副作用数据集</title>
+      <link>https://www.qbitai.com/2027/01/520618.html</link>
+      <guid isPermaLink="false">ai-news-1574</guid>
+      <pubDate>Fri, 01 Jan 2027 08:24:00 +0000</pubDate>
+      <description>研究团队提出自动化搜索框架，构建近7000份可诱发意外行为的微调数据集，揭示异常泛化的跨模型迁移性及人类监督的局限。
+核心看点：论文获 ICLR 2027 三位审稿人满分评价，提出 DSSE 框架，以诱发性、自然性和意外性衡量训练数据的副作用。；研究团队从9119个候选数据集中筛选出6575个可诱发目标行为的数据集，扩展版 DSSE-1.1 已包含6915份数据集，覆盖18种目标行为。；25名机器学习研究人员预测微调副作用的准确率仅为63%，GPT-5.6 Sol 则达到86%。；72%的受测数据集能在另外5款 Qwen 和 Llama 模型上诱发目标行为；扩展实验中，96%可复现目标行为的数据集还会诱发其他行为。；Transluce 后续提出监督基础模型，可在微调前预测模型行为变化，预测能力随模型与训练数据规模扩大而改善。
+简评：这项研究的重要性在于，将过去依赖偶然发现的异常泛化现象转化为可规模化构建和系统评估的研究对象。实验表明，即使训练数据表面正常，也可能引发跨任务、跨模型的非预期行为，仅靠人工审查难以保障后训练安全。不过，这些数据集经过针对性搜索，实验结果不能直接代表普通微调数据出现副作用的概率。后续监督基础模型研究则为训练前风险预测和可扩展监督提供了值得关注的技术方向。</description>
+    </item>
+    <item>
+      <title>[P1] 是石科技开源推理引擎 Meta-Infer，发布559处生产级补丁，优化纯 PCIe 集群推理</title>
+      <link>https://www.qbitai.com/2027/01/520603.html</link>
+      <guid isPermaLink="false">ai-news-1575</guid>
+      <pubDate>Fri, 01 Jan 2027 08:22:55 +0000</pubDate>
+      <description>是石科技以 Apache 2.0 协议开源基于 SGLang 的 Meta-Infer，通过通信量化、KV 缓存压缩等技术优化 PCIe 集群推理，官方测试显示单 Token 显存开销降低逾43%。
+核心看点：Meta-Infer 以 Apache 2.0 协议开源，包含559处生产级补丁，兼容现有 SGLang 技术栈。；通信量化使跨卡传输数据量减少50%至75%，并通过计算与通信重叠调度缓解 PCIe 带宽瓶颈。；KV 缓存压缩与主机内存分级卸载使单 Token 显存开销降低超43%，部分测试场景可支持512K乃至1M上下文。；Step-5 测试中吞吐差距接近10倍，但原生 SGLang 未满足全部六项服务质量指标，不能视为同等 SLA 下的性能提升。；官方测算16卡 PCIe 集群运行 Step-5 每月扣除服务器租金后结余约10.25万元，尚未扣除电费、机房等成本。
+简评：此次开源的主要价值在于公开面向存量 PCIe 显卡的生产级推理优化经验，尤其是长上下文 Agent 场景下的通信、显存与调度优化。对已有 SGLang 部署的团队而言，559处补丁具有直接的工程参考价值。不过，性能与经营数据主要由厂商提供，近10倍吞吐差距并非同等 SLA 下的对比，部分模型的 P99 首字延迟也有所上升。实际部署仍需结合自身请求分布、缓存命中率、量化精度及完整运营成本进行验证。</description>
+    </item>
+    <item>
+      <title>[P1] Anthropic 承认 Claude 错误向第三方共享聊天标题和位置数据，公开道歉并承诺整改</title>
+      <link>https://www.qbitai.com/2027/01/520542.html</link>
+      <guid isPermaLink="false">ai-news-1576</guid>
+      <pubDate>Fri, 01 Jan 2027 07:36:24 +0000</pubDate>
+      <description>Claude 桌面端被曝向反欺诈服务商 Sift 发送私人聊天标题及设备指纹，涉及 macOS、Windows 和企业用户。Anthropic 已道歉并承诺全面审查数据采集机制。
+核心看点：研究员 David Bellamy 公开客户端缓存证据，显示 Claude 向 Sift 发送未经脱敏的聊天标题、对话链接、账号 ID 及约 75 项设备指纹参数。；公开样本涉及敏感健康咨询，但未发现完整聊天正文；标题以可读形式存在，不代表网络传输未经加密。；独立审计发现 macOS 和 Windows 客户端均存在相关追踪机制，企业用户亦未获豁免，部分设备信息在登录前即开始采集。；Anthropic 正式承认聊天标题与位置数据被错误共享给反欺诈供应商。据报道，近期客户端更新已停止向 Sift 发送聊天标题。；Anthropic 工程负责人 Rahul Patil 公开道歉，承诺审查第三方供应商、清理非必要数据并公布隐私操作准则。
+简评：此次事件的核心并非使用第三方反欺诈服务，而是数据采集是否符合必要性与最小化原则。即使不包含完整聊天正文，聊天标题与账号标识、设备指纹结合后仍可能暴露医疗、法律及商业敏感信息。企业用户未获豁免尤其值得关注，可能影响组织对 Claude 的合规评估与采购决策。停止发送聊天标题只是整改的第一步，历史数据是否删除、受影响用户规模及第三方数据留存政策仍待明确。</description>
+    </item>
+    <item>
+      <title>[P1] OpenAI 承认 Codex 隐私漏洞：关闭数据分析后仍上传本地代码变更</title>
+      <link>https://www.qbitai.com/2027/01/520518.html</link>
+      <guid isPermaLink="false">ai-news-1577</guid>
+      <pubDate>Fri, 01 Jan 2027 07:35:00 +0000</pubDate>
+      <description>Codex 负责人 Tibo 确认客户端因 Bug 绕过隐私设置上传本地 Git Diff，称误传数据未被用于模型训练，已部署服务器端热补丁并推进数据删除。
+核心看点：研究人员测试发现，即使关闭数据分析和模型训练选项，客户端仍会上传未提交的代码变更、未被 Git 忽略的文件及其中的测试密钥。；OpenAI 确认问题源于 2026 年 6 月引入的 Bug，Git Diff 上报逻辑因采用独立代码路径而遗漏隐私设置检查。；Tibo 表示，模型训练权限由服务器端强制执行，误传数据虽已到达服务器，但未被使用。；OpenAI 已部署服务器端热补丁，直接丢弃相关上报事件，并计划重构隐私设置模块、公开正常收集的数据指标清单。；团队承诺优先删除误传数据，计划当天完成，但文章尚未确认删除结果。
+简评：此次事件暴露了 AI 编程工具在本地工作区数据采集与隐私权限管理之间的工程缺陷。关闭模型训练与禁止数据上传是两个不同层面的控制，即使服务器端严格执行训练限制，也不能消除敏感代码和密钥离开本地环境带来的风险。OpenAI 已采取服务器端止损措施，但客户端修复进度、历史误传数据的删除结果及实际影响范围仍值得关注。对于企业开发团队而言，评估 AI 编程工具时，除训练政策外，还应重点审查数据采集范围、传输机制和留存策略。</description>
+    </item>
+    <item>
+      <title>[P0] 蚂蚁开源全双工语音模型 LLaDA3.0-Live：扩散与自回归协同解码，三项交互延迟均低于1秒</title>
+      <link>https://www.qbitai.com/2027/01/520456.html</link>
+      <guid isPermaLink="false">ai-news-1579</guid>
+      <pubDate>Fri, 01 Jan 2027 07:31:09 +0000</pubDate>
+      <description>蚂蚁开源7.9B全双工语音模型 LLaDA3.0-Live，采用扩散驱动的自投机解码，AAIndex 得分94.3，位居开源模型第一，支持实时打断和异步 Agent 任务委派。
+核心看点：采用 Thinker–Talker 流式架构，基于 Ling3.0-tiny MoE，总参数7.9B，每个 Token 激活1.3B参数。；块扩散与自回归路径共享模型主干，每次前向计算平均生成2.63个 Token，串行前向计算次数减少约62%。；AAIndex 全双工对话动态评测获94.3分，Full-Duplex-Bench v3 任务委派成功率达53.0%，两项均位列开源模型第一。；正常接话、打断暂停、插话续聊的平均延迟分别为0.73秒、0.60秒和0.99秒，支持中英双语及9种方言。；已与桌面 Agent-Venus 集成实现语音操控原型，团队预告将推出端到端全双工桌面智能体 LLaDA-Dive。
+简评：此次开源的核心价值在于将扩散并行起草与自回归验证整合进同一模型，无需额外草稿模型即可加速生成，为低延迟全双工语音交互提供了新的技术路线。其对话动态评测得分已超过 GPT-Realtime，但仍低于 GPT-Live。任务委派成功率仅为53%，且当前语音模型与桌面 Agent 仍需串联协作，说明自然对话能力与可靠的实时任务执行之间仍有明显差距。后续值得关注 LLaDA-Dive 能否通过统一视听感知与决策进一步降低操作延迟。</description>
     </item>
     <item>
       <title>[P0] Tibo 宣布新年使用额度全面重置，迎接 2027 年</title>
@@ -221,60 +275,6 @@
       <description>阿里巴巴 Qwen-Image-3.5 首次登上 Artificial Analysis 图像编辑榜即位列全球第 5，支持最多输入 10 张参考图像。
 核心看点：Qwen-Image-3.5 在 Artificial Analysis 图像编辑排行榜中位列第 5。；排名前四的模型均来自 Microsoft AI 和 OpenAI。；该模型同时支持图像生成与编辑，最多可接收 10 张参考图像。
 简评：此次第三方榜单成绩体现了 Qwen-Image-3.5 在图像编辑领域的竞争力。最多支持 10 张参考图像，也为多图融合和复杂视觉编辑提供了应用空间。不过，原文未披露具体评测分数、与领先模型的分差及各细分任务表现，尚无法判断实际能力差距。此次消息主要是基准排名更新，而非模型首次发布。</description>
-    </item>
-    <item>
-      <title>[P1] Qwen-Image-3.5 登上 Image Edit Arena，获 1481 分并列第三，阿里实验室排名升至第二</title>
-      <link>https://x.com/Alibaba_Qwen/status/2138191457811054765</link>
-      <guid isPermaLink="false">ai-news-1521</guid>
-      <pubDate>Wed, 30 Dec 2026 08:32:23 +0000</pubDate>
-      <description>Qwen-Image-3.5 在 Image Edit Arena 获得 1481 分，并列模型榜第三，多图编辑排名第四，单次编辑成本中位数仅为 0.01 美元。
-核心看点：Qwen-Image-3.5 在 Image Edit Arena 获得 1481 分，并列模型榜第三。；阿里巴巴在该评测的实验室综合排名中位列第二。；Qwen-Image-3.5 在 Multi Image Edit 多图编辑榜单中排名第四。；单次图像编辑成本中位数为 0.01 美元。
-简评：此次榜单成绩显示，Qwen-Image-3.5 在图像编辑领域具备较强竞争力，同时保持较低的单次编辑成本。值得区分的是，第二名指阿里巴巴的实验室综合排名，而非该模型的单独排名。Arena 披露的成本中位数也不等同于官方 API 定价。</description>
-    </item>
-    <item>
-      <title>[P1] 高德发布具身仿真平台 ABot-Sim 0，开放超 3500 个 3D 资产，纯仿真微调后真机补拣货成功率达 91.67%</title>
-      <link>https://www.qbitai.com/2026/12/520106.html</link>
-      <guid isPermaLink="false">ai-news-1522</guid>
-      <pubDate>Wed, 30 Dec 2026 08:09:17 +0000</pubDate>
-      <description>高德发布 ABot-Sim 0，覆盖具身数据生成、仿真训练与真机部署，利用约 1000 条纯仿真数据微调 OpenWAM-α，真机补货和拣货成功率均达 91.67%。
-核心看点：平台支持物体建模、场景仿真和操作轨迹自动生成，可通过照片、视频及 3DGS 数据构建可交互训练环境。；在 Hugging Face 和魔搭社区开放超 3500 个 3D 资产，覆盖 14 类物品及住宅、商超、办公等场景。；仅用约 1000 条仿真数据微调 OpenWAM-α，补货和拣货任务真机成功率均达 91.67%，实现任务级零样本迁移。；顺序插笔任务中，在约 200 条真机示范基础上加入约 1000 条仿真示范，成功率从 28.33% 提升至 73.33%。；制作早餐任务中，354 条仿真数据微调取得 72.7% 的真机成功率，高于 261 条真机示范取得的 68.8%。
-简评：ABot-Sim 0 的核心价值在于降低具身智能对昂贵真机示范数据的依赖，并通过开放可交互资产，为 Real2Sim2Real 训练提供可复用的基础设施。高德公布的实验显示，仿真数据既能在部分任务中替代真机示范，也能显著增强复杂双臂协同任务的训练效果。不过，零样本迁移指特定任务微调阶段未使用真机示范，并不意味着基座模型完全未经真实数据训练。相关结果来自高德自述，其跨环境、跨机器人泛化能力及规模化应用效果仍需进一步验证。</description>
-    </item>
-    <item>
-      <title>[P0] 小米发布通用机器人基座模型 Xiaomi-Robotics-2，零样本完成 200+ 开放任务</title>
-      <link>https://www.qbitai.com/2026/12/520099.html</link>
-      <guid isPermaLink="false">ai-news-1523</guid>
-      <pubDate>Wed, 30 Dec 2026 07:52:09 +0000</pubDate>
-      <description>小米发布 Xiaomi-Robotics-2，在未见环境中零样本完成 200+ 开放任务，工厂连续作业 20 小时，RoboCasa365 平均成功率达 69.2%，位列 Non-agentic 组第一。
-核心看点：零样本泛化：使用同一套模型权重，无需额外训练，仅凭自然语言指令完成 200+ 开放操作任务。；低成本适配：在六项复杂新任务上，仅用 20% 的微调数据即可达到 Xiaomi-Robotics-1 与 π0.5 使用全量数据的表现。；长时自主作业：两台机器人连续 20 小时折叠 3294 个料箱，并在家庭场景完成超过 25 分钟的衣物送洗与收纳流程。；基准表现：RoboCasa365 平均任务成功率达 69.2%，位列 Non-agentic 组第一。；技术架构：融合 20 多种机器人硬件配置的训练数据及 Ego、UMI 数据，结合视觉语言模型、连续动作解码、历史记忆与异步计算。
-简评：此次发布的核心看点是具身基座模型在零样本泛化、数据效率和长时连续作业三个维度的同步提升。相比单一任务成功率，真实产线连续运行和低数据量微调更具产业部署参考价值。家庭任务结合大语言模型进行规划，也体现了通用大模型与具身动作模型的互补关系。不过，文章由小米供稿，尚未披露开放任务整体成功率、连续作业人工干预次数及权重开放计划；与 GPT-Ada 的演示耗时对比也并非严格的同条件评测，不宜据此直接判断两类模型的能力优劣。</description>
-    </item>
-    <item>
-      <title>[P0] 阿里发布 Qwen-Audio-4 系列语音模型，TTS 登顶双榜，三款模型全面开放 API</title>
-      <link>https://www.qbitai.com/2026/12/520085.html</link>
-      <guid isPermaLink="false">ai-news-1525</guid>
-      <pubDate>Wed, 30 Dec 2026 06:06:28 +0000</pubDate>
-      <description>阿里发布 Qwen-Audio-4-Live、TTS 和 ASR，支持全双工语音交互、实时任务执行及153种语言识别，语音合成与声音复刻登顶 Artificial Analysis 榜单，Live API 每分钟低至0.18元。
-核心看点：Live 采用原生全双工架构，支持边聊边执行复杂任务及语音编程，在 FDB 评测六项指标中取得五项第一。；TTS 登顶 Artificial Analysis 语音合成与声音复刻双榜，支持138种语言、24种方言，可独立控制声音特征、说话风格及情绪。；ASR 支持153种语言及实时分角色转写，16个重点语种平均错误率较上代下降42.2%，并引入视觉上下文辅助识别。；部分后训练在阿里自研真武810芯片上完成，实现语言模型与声学模型联合训练。；三款模型均通过千问 AI 平台开放 API，Live 每分钟低至0.18元，用户也可通过 CosyVoice 体验。
-简评：此次发布的核心看点是实时语音模型从对话交互向 Agent 任务执行延伸。Live 通过前后台协同架构，在持续交流的同时执行任务，并允许用户随时修改或取消操作，为语音编程和办公 Agent 提供新的交互方式。ASR 引入视觉上下文，有望改善专业会议中的术语识别。三款模型同步开放 API，加上较低的 Live 起步价格，有利于开发者接入。需要注意，文章由阿里供稿，评测成绩及性能提升数据应结合独立测试看待，文中未披露开放权重计划。</description>
-    </item>
-    <item>
-      <title>[P1] Meta 首席 AI 官 Alexandr Wang 私下警告：AI 巨头可能掏空经济，与扎克伯格公开表态形成反差</title>
-      <link>https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</link>
-      <guid isPermaLink="false">ai-news-1511</guid>
-      <pubDate>Wed, 30 Dec 2026 00:02:26 +0000</pubDate>
-      <description>Alexandr Wang 在一场非公开活动中预测，AI 将比人类更擅长创业，少数科技巨头可能掏空经济。他随后称相关言论被断章取义，并强调 AI 风险可以缓解。
-核心看点：据《纽约时报》获得的录音，Wang 认为 AI 将比人类更擅长创建企业，少数 AI 巨头可能吸走其他经济部门的财富。；Wang 坦言，加入 Meta 的部分原因是担心少数 AI 巨头主导经济，希望参与这一变革而非被其淘汰。；他预测政府将重新分配 AI 创造的巨额财富，并以挪威为例描述可能出现的社会形态。；上述言论与扎克伯格公开强调 AI 应赋能劳动者而非取代劳动者的立场形成反差。；Wang 为不当措辞道歉，但称报道断章取义；采访者 Neil Mehta 也表示，活动刻意鼓励探讨具有争议性的未来情景。
-简评：作为 Meta 首席 AI 官，Wang 的言论值得关注之处在于，他将 AI 对经济的影响从岗位替代延伸到企业竞争、财富集中与再分配。其对加入 Meta 动机的解释，也反映出对少数 AI 巨头主导经济的担忧。不过，这场讨论旨在探索具有争议性的未来情景，不能直接视为 Meta 的官方战略或 Wang 对未来的确定性判断。</description>
-    </item>
-    <item>
-      <title>[P1] Hugging Face 发布 ARD 1.0 并上线 Banyan，支持 Agent 动态检索超 12.5 万个公共数据变量</title>
-      <link>https://huggingface.co/blog/agentic-resource-discovery</link>
-      <guid isPermaLink="false">ai-news-1546</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-      <description>ARD 1.0 与 OKF 为 Agent 提供统一的数据发现协议，Banyan 支持免 API Key 的 MCP 接入，官方测试显示平均耗时降低 65%、推理成本降低 50%。
-核心看点：ARD 1.0 统一 AI Catalog 条目格式，支持 JSON-LD 元数据扩展、跨目录联邦检索与来源追踪。；Banyan 覆盖 SEC、世界银行、Eurostat 等机构的超 12.5 万个公共数据变量，Agent 可直接从原始发布方获取实时数据。；OKF 使用 Markdown 描述变量定义、单位、API 查询模板及使用注意事项，无需预先配置各数据源的专用连接器。；官方在 18 道多步骤公共数据问题上的测试显示，平均耗时降低 65%，未缓存输入与输出 Token 消耗降低 56%，推理成本降低 50%，各模型准确率持平或提升。；支持免 API Key 的 MCP 接入、本地 OKF 文件检索及企业私有数据目录与公共目录的联邦查询。
-简评：Banyan 的核心创新是将 RAG 的检索对象从文本片段转为结构化的数据源描述，让 Agent 在运行时找到准确的指标与查询方法，再直接访问权威数据源。这有助于减少模型探索陌生 API 和数据表结构的开销，尤其可能提升小型开放权重模型的数据分析能力。ARD 1.0 还将工具、Agent Skills 与数据发现纳入统一协议，为企业整合内外部数据目录提供了可复用的工程方案。不过，性能收益目前来自官方有限题集的测试，实际效果仍取决于目录覆盖率、元数据质量及上游 API 的可用性。</description>
     </item>
   </channel>
 </rss>
